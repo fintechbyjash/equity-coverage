@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T22:51:49Z",
- "count": 17,
+ "updated_at": "2026-12-01T22:59:30Z",
+ "count": 18,
  "sectors": {
   "Consumer Discretionary": [
    "F",
@@ -18,7 +18,8 @@
   "Industrials": [
    "BE",
    "CAT",
-   "MVST"
+   "MVST",
+   "STGW"
   ],
   "Information Technology": [
    "A",
@@ -33,6 +34,120 @@
   ]
  },
  "models": [
+  {
+   "ticker": "STGW",
+   "name": "Stagwell Inc",
+   "cik": 876883,
+   "sector": "Industrials",
+   "industry": "Services-Advertising Agencies",
+   "exchange": "Nasdaq",
+   "sic": "7311",
+   "city": "New York",
+   "state": "NY",
+   "website": "https://www.stagwellglobal.com",
+   "generated_at": "2026-12-01T22:59:12Z",
+   "version": 1,
+   "price": 11.95,
+   "price_date": "2026-12-01",
+   "target": 12.08,
+   "upside": 0.0111,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 5.39,
+    "base": 12.08,
+    "bull": 20.98
+   },
+   "model_scenarios": {
+    "base": 4.06,
+    "bull": 7.04,
+    "bear": 1.81
+   },
+   "dcf_value": 2.15013903151443,
+   "comps_value": 8.69589598087854,
+   "exit_value": 3.6414617049795,
+   "model_value": 4.05581949077328,
+   "peer_avg_upside": 0.16108862357250306,
+   "anchor_peers": [
+    "CRTO",
+    "OMC",
+    "WPP",
+    "ANGI"
+   ],
+   "wacc": 0.0935,
+   "peers": [
+    "CRTO",
+    "OMC",
+    "WPP",
+    "ANGI"
+   ],
+   "peer_matches": {
+    "CRTO": "Same industry (Yahoo Finance)",
+    "OMC": "Same industry (Yahoo Finance)",
+    "WPP": "Same industry (Yahoo Finance)",
+    "ANGI": "Related SEC industry code, same sector"
+   },
+   "consensus": {
+    "target_mean": 13.125,
+    "target_median": 12.5,
+    "analysts": 8
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": null,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-29",
+    "accession": "0000876883-26-000033",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000033/stgw-20260930.htm"
+   },
+   "ev_ebitda": 12.6714711582135,
+   "ebitda_margin": 0.113526985218288,
+   "growth_next": 0.0729,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.1243,
+     "rev_fc": 2830.4,
+     "rev_act": 2841.2,
+     "rev_err": -0.0038,
+     "gm_fc": 0.3773,
+     "gm_act": 0.3513,
+     "gm_err_pts": 0.026
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.0281,
+     "growth_act": 0.0239,
+     "rev_fc": 2921.2,
+     "rev_act": 2909.0,
+     "rev_err": 0.0042,
+     "gm_fc": 0.3585,
+     "gm_act": 0.3654,
+     "gm_err_pts": -0.0069
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T22:59:12Z"
+  },
   {
    "ticker": "TXRH",
    "name": "Texas Roadhouse, Inc.",
