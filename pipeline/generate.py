@@ -27,7 +27,7 @@ import universe  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LIB = ROOT / os.environ.get("LIBRARY_DIR", "library")
-REPO_RAW = os.environ.get("REPO_RAW", "https://raw.githubusercontent.com/Jash-financebro/equity-coverage/main")
+REPO_RAW = os.environ.get("REPO_RAW", "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main")
 
 
 def slug(s: str) -> str:

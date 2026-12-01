@@ -919,10 +919,10 @@
   }
  ],
  "files": {
-  "card": "https://raw.githubusercontent.com/Jash-financebro/equity-coverage/main/library/consumer-staples/PEP/card.png",
-  "xlsx": "https://raw.githubusercontent.com/Jash-financebro/equity-coverage/main/library/consumer-staples/PEP/PEP_v3.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/Jash-financebro/equity-coverage/main/library/consumer-staples/PEP/PEP_tearsheet_v3.pdf",
-  "pdf": "https://raw.githubusercontent.com/Jash-financebro/equity-coverage/main/library/consumer-staples/PEP/PEP_report_v3.pdf"
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-11-25T01:52:47Z",

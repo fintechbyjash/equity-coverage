@@ -507,7 +507,7 @@ async function model(url, env, ctx) {
 
 async function sharePage(url, env, ctx) {
   const t = decodeURIComponent(url.pathname.slice(3)).toUpperCase().replace(/[^A-Z0-9-]/g, "");
-  const site = env.SITE_URL || "https://jash-financebro.github.io/equity-coverage/";
+  const site = env.SITE_URL || "https://fintechbyjash.github.io/equity-coverage/";
   const dest = `${site}#/m/${t}`;
   let m = null;
   try { m = (await library(env, ctx)).models.find((x) => x.ticker === t); } catch (_) { /* fall through */ }

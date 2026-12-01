@@ -2040,7 +2040,7 @@ ${esc(g.ex.ua || "")}</pre></details></td><td class="r num">${g.n}</td><td class
       <p>Everything runs on free tiers: GitHub Actions does the heavy lifting in a prebuilt container, and the Worker keeps the token that starts builds off the public site. Tests rebuild a model from saved SEC fixtures on every change and check that it balances, ties to the 10-K and matches the skill's formatting rules.</p>
       <h2>Stack</h2>
       <p class="mono note">Python · openpyxl · LibreOffice UNO · reportlab · matplotlib · GitHub Actions · GitHub Pages · Cloudflare Workers · SEC EDGAR XBRL · Yahoo Finance</p>
-      <p><a class="btn" href="https://github.com/Jash-financebro/equity-coverage" target="_blank" rel="noopener">Source on GitHub ↗</a>${site.portfolio ? ` <a class="btn" href="${esc(site.portfolio)}" target="_blank" rel="noopener">My portfolio ↗</a>` : ""}${site.linkedin ? ` <a class="btn" href="${esc(site.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>` : ""}</p>
+      <p><a class="btn" href="https://github.com/fintechbyjash/equity-coverage" target="_blank" rel="noopener">Source on GitHub ↗</a>${site.portfolio ? ` <a class="btn" href="${esc(site.portfolio)}" target="_blank" rel="noopener">My portfolio ↗</a>` : ""}${site.linkedin ? ` <a class="btn" href="${esc(site.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>` : ""}</p>
     </div>`;
   }
 

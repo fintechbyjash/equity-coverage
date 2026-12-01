@@ -11,7 +11,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://jash-financebro.github.io/equity-coverage/"
+SITE = "https://fintechbyjash.github.io/equity-coverage/"
 WINDOW_DAYS = 21
 MAX_ITEMS = 50
 

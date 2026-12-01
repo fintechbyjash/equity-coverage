@@ -24,4 +24,4 @@ jobs:
         with:
           context: docker/runner
           push: true
-          tags: ghcr.io/jash-financebro/equity-coverage-runner:latest
+          tags: ghcr.io/fintechbyjash/equity-coverage-runner:latest

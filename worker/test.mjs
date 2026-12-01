@@ -24,12 +24,12 @@ import { createHash } from "node:crypto";
 const kv = new Map();
 const UPLOADS = { list: async ({ prefix }) => ({ keys: [...kv.keys()].filter((k) => k.startsWith(prefix)).map((name) => ({ name })) }), get: async (k, t) => { const v = kv.get(k); if (v == null) return null; return t === "json" ? JSON.parse(v) : t === "arrayBuffer" ? v : v; },
                   put: async (k, v) => kv.set(k, v), delete: async (k) => kv.delete(k) };
-const env = { UPLOADS, GH_TOKEN: "x", GH_REPO: "o/r", ALLOWED_ORIGINS: "https://jash-financebro.github.io",
+const env = { UPLOADS, GH_TOKEN: "x", GH_REPO: "o/r", ALLOWED_ORIGINS: "https://fintechbyjash.github.io",
               OWNER_KEY_SHA256: createHash("sha256").update("secret-key").digest("hex"), SITE_URL: "https://site/" };
 const ctx = { waitUntil: (p) => p };
-const call = async (path, body) => { const r = await worker.fetch(new Request("https://w.dev" + path, body ? { method: "POST", body: JSON.stringify(body), headers: { Origin: "https://jash-financebro.github.io", "CF-Connecting-IP": "1.2.3.4" } } : { headers: { Origin: "https://jash-financebro.github.io" } }), env, ctx); return [r.status, await r.json(), r.headers.get("access-control-allow-origin")]; };
+const call = async (path, body) => { const r = await worker.fetch(new Request("https://w.dev" + path, body ? { method: "POST", body: JSON.stringify(body), headers: { Origin: "https://fintechbyjash.github.io", "CF-Connecting-IP": "1.2.3.4" } } : { headers: { Origin: "https://fintechbyjash.github.io" } }), env, ctx); return [r.status, await r.json(), r.headers.get("access-control-allow-origin")]; };
 const ok = (c, m) => { if (!c) { console.error("FAIL", m); process.exit(1); } };
-let [s, b, o] = await call("/api/generate", { ticker: "msft" }); ok(s === 404 && /NYSE/.test(b.error), "non-NYSE rejected " + JSON.stringify(b)); ok(o === "https://jash-financebro.github.io", "cors");
+let [s, b, o] = await call("/api/generate", { ticker: "msft" }); ok(s === 404 && /NYSE/.test(b.error), "non-NYSE rejected " + JSON.stringify(b)); ok(o === "https://fintechbyjash.github.io", "cors");
 [s, b] = await call("/api/generate", { ticker: "xom" }); ok(s === 200 && b.status === "queued" && dispatched.length === 1, "queued " + JSON.stringify(b));
 [s, b] = await call("/api/generate", { ticker: "XOM" }); ok(b.status === "running" && dispatched.length === 1, "dedupe in-flight " + JSON.stringify(b));
 [s, b] = await call(`/api/status?ticker=XOM&since=${encodeURIComponent(new Date(Date.now() - 1e4).toISOString())}`); ok(b.status === "queued", "status queued " + JSON.stringify(b));
@@ -40,7 +40,7 @@ index = { models: [{ ticker: "XOM", name: "Exxon", sector: "Energy", generated_a
 [s, b] = await call(`/api/status?ticker=XOM&since=${encodeURIComponent(new Date(Date.now() - 6e4).toISOString())}`); ok(b.status === "ready" && b.model.target === 120, "ready " + JSON.stringify(b));
 [s, b] = await call("/api/generate", { ticker: "XOM" }); ok(b.status === "ready" && b.cached, "fresh cache reused");
 [s, b] = await call("/api/library"); ok(s === 403, "library is private without the owner key " + s);
-{ const r = await worker.fetch(new Request("https://w.dev/api/library", { headers: { Origin: "https://jash-financebro.github.io", "X-Owner-Key": "secret-key" } }), env, ctx);
+{ const r = await worker.fetch(new Request("https://w.dev/api/library", { headers: { Origin: "https://fintechbyjash.github.io", "X-Owner-Key": "secret-key" } }), env, ctx);
   ok(r.status === 200 && (await r.json()).count === 2, "owner sees the library"); }
 [s, b] = await call("/api/recent"); ok(s === 200 && b.models.length === 1 && b.models[0].ticker === "XOM" && b.trending.length === 1, "recent = past 24h " + JSON.stringify(b));
 [s, b] = await call("/api/model?ticker=xom"); ok(s === 200 && b.detail.ok === 1, "model meta " + JSON.stringify(b));
@@ -51,7 +51,7 @@ ok(s === 429, "rate limit " + s + JSON.stringify(b));
 [s, b] = await call("/api/insights"); ok(s === 200 && b.totals.companies === 2 && b.sectors[0].name === "Energy" && !JSON.stringify(b).includes("XOM"), "insights without tickers " + JSON.stringify(b));
 // model updates: upload -> runner fetch -> runner result -> visitor status + file
 { const xlsx = new Uint8Array([0x50, 0x4b, 3, 4, 9, 9]);
-  let r = await worker.fetch(new Request("https://w.dev/api/update?ticker=ko", { method: "POST", body: xlsx, headers: { Origin: "https://jash-financebro.github.io", "X-Filename": "My KO model.xlsx", "CF-Connecting-IP": "9.9.9.9" } }), env, ctx);
+  let r = await worker.fetch(new Request("https://w.dev/api/update?ticker=ko", { method: "POST", body: xlsx, headers: { Origin: "https://fintechbyjash.github.io", "X-Filename": "My KO model.xlsx", "CF-Connecting-IP": "9.9.9.9" } }), env, ctx);
   const up = await r.json(); ok(r.status === 200 && up.id && up.token && dispatched.at(-1).inputs.id === up.id, "update queued " + JSON.stringify(up));
   r = await worker.fetch(new Request(`https://w.dev/api/update/input/${up.id}`), env, ctx); ok(r.status === 403, "runner auth required");
   r = await worker.fetch(new Request(`https://w.dev/api/update/input/${up.id}`, { headers: { Authorization: "Bearer x" } }), env, ctx);
