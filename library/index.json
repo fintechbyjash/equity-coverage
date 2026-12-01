@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T10:53:36Z",
+ "updated_at": "2026-12-01T17:11:39Z",
  "count": 9,
  "sectors": {
   "Consumer Discretionary": [
@@ -25,6 +25,122 @@
   ]
  },
  "models": [
+  {
+   "ticker": "LNG",
+   "name": "Cheniere Energy, Inc.",
+   "cik": 3570,
+   "sector": "Utilities",
+   "industry": "Natural Gas Distribution",
+   "exchange": "NYSE",
+   "sic": "4924",
+   "city": "Houston",
+   "state": "TX",
+   "website": "https://www.cheniere.com",
+   "generated_at": "2026-12-01T17:11:19Z",
+   "version": 12,
+   "price": 321.32,
+   "price_date": "2026-12-01",
+   "target": 338.03,
+   "upside": 0.052,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 283.71,
+    "base": 338.03,
+    "bull": 396.71
+   },
+   "model_scenarios": {
+    "base": 306.68,
+    "bull": 359.92,
+    "bear": 257.4
+   },
+   "dcf_value": 271.279188587234,
+   "comps_value": 502.223314585786,
+   "exit_value": 244.315290989049,
+   "model_value": 306.68245474767,
+   "peer_avg_upside": 0.2020186661407392,
+   "anchor_peers": [
+    "TRGP",
+    "KMI",
+    "VG",
+    "WMB",
+    "OKE"
+   ],
+   "wacc": 0.089,
+   "peers": [
+    "TRGP",
+    "KMI",
+    "VG",
+    "WMB",
+    "OKE"
+   ],
+   "peer_matches": {
+    "TRGP": "Same industry (Yahoo Finance)",
+    "KMI": "Same industry (Yahoo Finance)",
+    "VG": "Same industry (Yahoo Finance)",
+    "WMB": "Same industry (Yahoo Finance)",
+    "OKE": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 340.8,
+    "target_median": 347.0,
+    "analysts": 20
+   },
+   "beta_source": "default 1.0",
+   "fiscal_year": "FY2025",
+   "sector_check": null,
+   "pe_ttm": 22.87,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-29",
+    "accession": "0000003570-26-000038",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm"
+   },
+   "ev_ebitda": 8.36402923857868,
+   "ebitda_margin": 0.522677212655186,
+   "growth_next": -0.0103,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": -0.23,
+     "rev_fc": 22841.3,
+     "rev_act": 15703.0,
+     "rev_err": 0.4546,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.05,
+     "growth_act": 0.2721,
+     "rev_fc": 14917.8,
+     "rev_act": 19976.0,
+     "rev_err": -0.2532,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_v12.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_tearsheet_v12.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_report_v12.pdf"
+   },
+   "times_generated": 2,
+   "first_generated_at": "2026-11-24T03:10:47Z"
+  },
   {
    "ticker": "PEP",
    "name": "Pepsico Inc",
@@ -670,134 +786,6 @@
     "accession": "0001090872-26-000064",
     "period": "2026-07-31",
     "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm"
-   }
-  },
-  {
-   "ticker": "LNG",
-   "name": "Cheniere Energy, Inc.",
-   "cik": 3570,
-   "sector": "Utilities",
-   "industry": "Natural Gas Distribution",
-   "exchange": "NYSE",
-   "sic": "4924",
-   "city": "Houston",
-   "state": "TX",
-   "website": "https://www.cheniere.com",
-   "generated_at": "2026-11-25T14:59:40Z",
-   "version": 11,
-   "price": 296.53,
-   "price_date": "2026-11-25",
-   "target": 336.21,
-   "upside": 0.1338,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 281.04,
-    "base": 336.21,
-    "bull": 396.1
-   },
-   "model_scenarios": {
-    "base": 306.15,
-    "bull": 360.69,
-    "bear": 255.92
-   },
-   "dcf_value": 290.103316761621,
-   "comps_value": 480.932878021707,
-   "exit_value": 234.806210783867,
-   "model_value": 306.150386622537,
-   "peer_avg_upside": 0.28380916694728,
-   "anchor_peers": [
-    "TRGP",
-    "KMI",
-    "VG",
-    "WMB",
-    "OKE"
-   ],
-   "wacc": 0.0858,
-   "peers": [
-    "TRGP",
-    "KMI",
-    "VG",
-    "WMB",
-    "OKE"
-   ],
-   "peer_matches": {
-    "TRGP": "Same industry (Yahoo Finance)",
-    "KMI": "Same industry (Yahoo Finance)",
-    "VG": "Same industry (Yahoo Finance)",
-    "WMB": "Same industry (Yahoo Finance)",
-    "OKE": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 340.8,
-    "target_median": 347.0,
-    "analysts": 20
-   },
-   "beta_source": "default 1.0",
-   "fiscal_year": "FY2025",
-   "sector_check": null,
-   "pe_ttm": 21.11,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0000003570-26-000038",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm"
-   },
-   "ev_ebitda": 7.87918897806724,
-   "ebitda_margin": 0.522677212655186,
-   "growth_next": -0.0103,
-   "quality": {
-    "grade": "High",
-    "score": 3.0,
-    "reasons": [
-     "clean 10-K data, same-industry peers and a business that fits the DCF"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": -0.23,
-     "rev_fc": 22841.3,
-     "rev_act": 15703.0,
-     "rev_err": 0.4546,
-     "gm_fc": null,
-     "gm_act": null,
-     "gm_err_pts": null
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": -0.05,
-     "growth_act": 0.2721,
-     "rev_fc": 14917.8,
-     "rev_act": 19976.0,
-     "rev_err": -0.2532,
-     "gm_fc": null,
-     "gm_act": null,
-     "gm_err_pts": null
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_v11.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_tearsheet_v11.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_report_v11.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-11-24T03:10:47Z",
-   "mark": {
-    "price": 311.16,
-    "date": "2026-11-30"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0000003570-26-000038",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm"
    }
   },
   {
