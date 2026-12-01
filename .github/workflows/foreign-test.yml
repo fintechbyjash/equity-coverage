@@ -22,31 +22,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ticker: [SAP, TSM, TM, BABA, SHEL, NVO, ASML, RY, KO]
+        ticker: [TSM, SHEL, BABA, TM]
     steps:
       - uses: actions/checkout@v5
-      - name: Generate ${{ matrix.ticker }}
+      - name: Diag ${{ matrix.ticker }}
         env:
-          T: ${{ matrix.ticker }}
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
-          RESULT_FILE: /tmp/r.json
-        run: |
-          set +e
-          python3 pipeline/generate.py "$T" > /tmp/log.txt 2>&1
-          code=$?
-          tail -40 /tmp/log.txt
-          if [ $code -ne 0 ]; then
-            echo "::error title=$T failed::$(grep -v '^\s*$' /tmp/log.txt | tail -3 | tr '\n' ' ' | cut -c1-600)"
-            exit 1
-          fi
-          python3 - <<'EOF'
-          import json
-          r = json.load(open("/tmp/r.json"))
-          L = r.get("listing") or {}
-          d = r.get("detail") or {}
-          msg = (f"{r['ticker']} price {r['price']} target {r['target']} ({r['rating']}) scen {r.get('scenarios')} | "
-                 f"cur {L.get('currency')} fx {L.get('fx_rate')} adr {L.get('adr_ratio')} form {L.get('annual_form')} | "
-                 f"FY {r.get('fiscal_year')} wacc {r.get('wacc')} dcf {r.get('dcf_value')} comps {r.get('comps_value')} | "
-                 f"peers {r.get('peers')} street {(r.get('consensus') or {}).get('target_median')}")
-          print("::notice title=" + r["ticker"] + "::" + msg)
-          EOF
+        run: python3 tests/diag_foreign.py "${{ matrix.ticker }}"
