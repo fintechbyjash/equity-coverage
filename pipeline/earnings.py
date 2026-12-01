@@ -31,6 +31,7 @@ PAST = re.compile(r"\b(grew|increased|decreased|declined|rose|fell|was|were|repo
 NOISE = re.compile(r"forward-looking|safe harbor|risks and uncertainties|reconcil|see (?:the )?(?:table|appendix)|"
                    r"following table|footnote|non-gaap financial measures? (?:is|are) (?:included|provided)|"
                    r"this (?:press )?release contains|\(\d+\)|^\(?in (?:millions|thousands)", re.I)
+AMOUNT_OF = re.compile(r"\bof (?:[€$£¥]|RMB|NT\$|US\$|DKK|EUR|USD|CHF|SEK|JPY)\s?\d", re.I)
 CAPITAL = re.compile(r"\b(dividend|repurchas\w*|buyback|returned .{0,40}to (?:share|stock)holders)\b", re.I)
 QUOTE = re.compile(r"[“\"]([^”\"]{40,420})[”\"]\s*,?\s*(?:said|says|commented|added|stated)\s+([^.]{3,140})", re.I)
 QUOTE2 = re.compile(r"(?:said|says)\s+([A-Z][^,“\"]{3,80}),?\s*[“\"]([^”\"]{40,420})[”\"]")
@@ -75,7 +76,8 @@ def _ok_sentence(s: str, lo=40, hi=330, words=6) -> bool:
 def _rank_results(sents: list[str]) -> list[str]:
     scored = []
     for i, s in enumerate(sents):
-        if not _ok_sentence(s, 30) or not METRIC.search(s) or not re.search(r"\d", s) or not PAST.search(s) or re.search(r"[“”\"]", s):
+        stated = PAST.search(s) or AMOUNT_OF.search(s)  # "net sales of €11.7 billion" reads as a result too
+        if not _ok_sentence(s, 30) or not METRIC.search(s) or not re.search(r"\d", s) or not stated or re.search(r"[“”\"]", s):
             continue
         if guidance.KEYWORDS.search(s) and not PAST.search(s[:40]):
             continue  # outlook, shown separately
@@ -208,13 +210,16 @@ RESULTS_6K = re.compile(r"\b(results|earnings|financial (?:report|statements|hig
                         r"\bQ[1-4]\b|full[- ]year|annual results|trading (?:update|statement))", re.I)
 NOT_RESULTS_6K = re.compile(r"monthly revenue|net sales for (?:january|february|march|april|may|june|july|august|september|"
                             r"october|november|december)|share (?:buy-?back|repurchase) (?:transaction|update)|transaction in own shares|"
-                            r"director|notice of (?:annual )?general meeting|voting rights|total voting|form 20-f|annual report on form", re.I)
+                            r"director|notice of (?:annual )?general meeting|voting rights|total voting|form 20-f|annual report on form|production,? sales,? and export|sales,? production|production results|vehicle sales|monthly (?:sales|operating)|sales volume for|deliveries for (?:january|february|march|april|may|june|july|august|september|october|november|december)", re.I)
 SCAN_6K = 40
+COVER = re.compile(r"report of foreign (?:private )?issuer|pursuant to rule 13a-16|form 6-k|securities exchange act of 1934|"
+                   r"commission file number|indicate by check mark", re.I)
 
 
 def is_foreign(rec: dict) -> bool:
-    forms = rec.get("form", [])
-    return any(f in ("20-F", "40-F", "6-K") for f in forms[:200]) and not any(f in ("10-Q", "10-K") for f in forms[:200])
+    # look at every recent filing: banks can file hundreds of note offerings (424B2) between their reports
+    forms = set(rec.get("form", []))
+    return bool(forms & {"20-F", "40-F", "6-K"}) and not forms & {"10-Q", "10-K"}
 
 
 def _results_6k(cik: int, rec: dict, want: int) -> list[tuple[int, list[dict]]]:
@@ -289,8 +294,12 @@ def notes(ticker: str) -> dict:
             raw = raw if isinstance(raw, str) else raw.decode("utf-8", "ignore")
             text = _text(raw)
             sents = _sentences(text)
-            head = next((s for s in sents[:12] if re.search(r"\b(reports?|announces?|results|delivers)\b", s, re.I) and len(s) <= 220), None)
-            ev.update({"period": _period(text[:4000], filed), "source_url": main["url"], "source_label": _label(main),
+            head = next((s for s in sents[:25] if re.search(r"\b(reports?|announces?|results|delivers)\b", s, re.I) and len(s) <= 220
+                         and not COVER.search(s)), None)
+            if head and head.isupper():
+                head = head.capitalize()
+            per = _period(head, filed) if head else ""
+            ev.update({"period": per if per and not per.startswith("Filed") else _period(text[:4000], filed), "source_url": main["url"], "source_label": _label(main),
                        "headline": head, "results": _dedupe(_rank_results(sents), 6),
                        "outlook": _outlook(text, sents),
                        "quotes": _quotes(text),

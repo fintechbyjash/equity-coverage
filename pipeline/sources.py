@@ -218,7 +218,36 @@ def similar_symbols(ticker: str) -> list[str]:
         return []
 
 
-def news(ticker: str, n: int = 10) -> dict:
+NEWS_GENERIC = {"the", "first", "american", "united", "general", "international", "national", "global", "royal", "bank", "new",
+                "great", "china", "taiwan", "us", "north", "south", "west", "east", "southern", "northern", "western", "eastern"}
+NEWS_ALIASES = {"GOOGL": ["Google", "Alphabet"], "GOOG": ["Google", "Alphabet"], "TSM": ["TSMC"], "META": ["Facebook", "Instagram"],
+                "BRK-B": ["Berkshire"], "BRK-A": ["Berkshire"], "RY": ["RBC"], "TD": ["TD Bank"], "HSBC": ["HSBC"]}
+
+
+def news_terms(ticker: str, name: str | None) -> list[str]:
+    """Words a relevant headline must contain: the company's short name, its ticker and known aliases."""
+    import re as _re
+    words = [w for w in _re.sub(r"[/,.]|\b(inc|corp|corporation|co|ltd|plc|sa|se|nv|ag|a s|holdings?|group|company|limited)\b", " ",
+                                (name or ""), flags=_re.I).split() if w]
+    terms = []
+    if words:
+        first = words[0]
+        terms.append((" ".join(words[:2]) if first.lower() in NEWS_GENERIC and len(words) > 1 else first).lower())
+    terms += NEWS_ALIASES.get(ticker.upper(), [])
+    terms.append(ticker.upper())
+    return [t for t in dict.fromkeys(terms) if len(t) >= 2]
+
+
+def news_relevant(title: str, terms: list[str]) -> bool:
+    import re as _re
+    for t in terms:
+        flags = 0 if t.isupper() else _re.I  # tickers and acronyms must match in capitals; names in any case
+        if _re.search(r"(?<![A-Za-z])" + _re.escape(t) + r"(?![A-Za-z])", title, flags):
+            return True
+    return False
+
+
+def news(ticker: str, n: int = 10, name: str | None = None) -> dict:
     """Recent headlines for a company (title, publisher, time, link - never article text). Yahoo Finance search.
     Tagged stories are preferred; returns {"items": [], ...} when the source is unavailable."""
     sym = ticker.upper().replace(".", "-")
@@ -241,9 +270,10 @@ def news(ticker: str, n: int = 10) -> dict:
         items.append({"title": str(r["title"])[:220], "publisher": str(r.get("publisher") or "")[:60], "url": link,
                       "published": dt.datetime.fromtimestamp(ts, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if ts else None,
                       "tickers": list(r.get("relatedTickers") or [])[:8]})
-    tagged = [i for i in items if sym in i["tickers"]]
+    terms = news_terms(sym, name)
+    pool = [i for i in items if news_relevant(i["title"], terms)]  # the headline must name the company
     seen, keep = set(), []
-    for i in sorted(tagged if len(tagged) >= 3 else items, key=lambda x: x["published"] or "", reverse=True):
+    for i in sorted(pool, key=lambda x: x["published"] or "", reverse=True):
         if i["title"].lower() not in seen:
             seen.add(i["title"].lower())
             keep.append(i)

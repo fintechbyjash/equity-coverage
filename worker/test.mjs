@@ -17,12 +17,13 @@ globalThis.fetch = async (url, init = {}) => {
   if (url.includes("/contents/library/energy/XOM/meta.json")) return new Response(JSON.stringify({ ticker: "XOM", detail: { ok: 1 } }));
   if (url.includes("/dispatches")) { dispatched.push(JSON.parse(init.body)); runs.unshift({ display_title: `${url.includes("earnings.yml") ? "Earnings" : "Generate"} ${JSON.parse(init.body).inputs.ticker}`, status: "queued", created_at: new Date().toISOString(), html_url: "https://gh/run/1" }); return new Response(null, { status: 204 }); }
   if (url.includes("/v1/finance/search")) return new Response(JSON.stringify({ news: [
-    { title: "XOM beats on volumes", publisher: "Reuters", link: "https://example.com/a", providerPublishTime: 1764590000, relatedTickers: ["XOM"] },
-    { title: "Oil majors rally", publisher: "Bloomberg", link: "https://example.com/b", providerPublishTime: 1764600000, relatedTickers: ["XOM", "CVX"] },
-    { title: "Oil majors rally", publisher: "Dup", link: "https://example.com/c", providerPublishTime: 1764500000, relatedTickers: ["XOM"] },
+    { title: "Exxon beats on volumes", publisher: "Reuters", link: "https://example.com/a", providerPublishTime: 1764590000, relatedTickers: ["XOM"] },
+    { title: "Oil majors rally as Exxon gains", publisher: "Bloomberg", link: "https://example.com/b", providerPublishTime: 1764600000, relatedTickers: ["XOM", "CVX"] },
+    { title: "Oil majors rally as Exxon gains", publisher: "Dup", link: "https://example.com/c", providerPublishTime: 1764500000, relatedTickers: ["XOM"] },
     { title: "Unrelated", publisher: "X", link: "javascript:alert(1)", providerPublishTime: 1764600000 },
-    { title: "Exxon capex plan", publisher: "WSJ", link: "https://example.com/d", providerPublishTime: 1764400000, relatedTickers: ["XOM"] },
-    { title: "Market wrap", publisher: "CNBC", link: "https://example.com/e", providerPublishTime: 1764610000, relatedTickers: ["SPY"] }] }));
+    { title: "XOM capex plan", publisher: "WSJ", link: "https://example.com/d", providerPublishTime: 1764400000, relatedTickers: ["XOM"] },
+    { title: "Market wrap", publisher: "CNBC", link: "https://example.com/e", providerPublishTime: 1764610000, relatedTickers: ["SPY"] },
+    { title: "Racing team gets a new sponsor", publisher: "BW", link: "https://example.com/f", providerPublishTime: 1764620000, relatedTickers: ["XOM"] }] }));
   if (url.includes("/runs?created")) return new Response(JSON.stringify({ total_count: 3 }));
   if (url.includes("/runs?")) return new Response(JSON.stringify({ workflow_runs: runs }));
   return new Response("nope", { status: 404 });
@@ -111,7 +112,7 @@ ok(Math.abs(b.quotes[1].pe - 110 / 8) < 1e-9 && b.quotes[1].market_cap === 110 *
 { index.models = [{ ticker: "XOM", name: "Exxon", sector: "Energy", cik: 34088 }];
   const r = await worker.fetch(new Request("https://w.dev/api/news?t=XOM", { headers: { Origin: "https://fintechbyjash.github.io" } }), env, ctx);
   const b = await r.json();
-  ok(r.status === 200 && b.items.length === 3 && b.items[0].title === "Oil majors rally" && b.items.every((n) => n.url.startsWith("https://")) && !b.items.some((n) => n.title === "Market wrap"),
+  ok(r.status === 200 && b.items.length === 3 && b.items[0].title === "Oil majors rally as Exxon gains" && b.items.every((n) => n.url.startsWith("https://")) && !b.items.some((n) => /Market wrap|Racing/.test(n.title)),
      "news: tagged, de-duplicated, newest first, safe links " + JSON.stringify(b.items.map((n) => n.title)));
   const r2 = await worker.fetch(new Request("https://w.dev/api/news?t=ZZZZ", { headers: { Origin: "https://fintechbyjash.github.io" } }), env, ctx);
   ok(r2.status === 404, "news: only for tickers with a model"); }

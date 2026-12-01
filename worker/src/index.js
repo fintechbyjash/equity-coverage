@@ -372,23 +372,36 @@ async function newsFor(url, env, ctx) {
   const t = String(url.searchParams.get("t") || "").toUpperCase().replace(/[./]/g, "-");
   const m = (await library(env, ctx)).models.find((x) => x.ticker === t);
   if (!m) fail("No model for that ticker.", 404);
-  return cached(ctx, `news-v1-${t}`, 1800, async () => {
+  return cached(ctx, `news-v2-${t}`, 1800, async () => {
     const r = await fetch(`https://query2.finance.yahoo.com/v1/finance/search?q=${encodeURIComponent(t)}&quotesCount=0&newsCount=15&enableFuzzyQuery=false`,
       { headers: { "User-Agent": "Mozilla/5.0 (ModelBuilder)", Accept: "application/json" } });
     if (!r.ok) return { ticker: t, items: [], error: `news source ${r.status}` };
-    return { ticker: t, items: cleanNews((await r.json()).news || [], t), source: "Yahoo Finance", fetched_at: new Date().toISOString() };
+    return { ticker: t, items: cleanNews((await r.json()).news || [], t, m.name), source: "Yahoo Finance", fetched_at: new Date().toISOString() };
   });
 }
 
-export function cleanNews(raw, t) {
+const NEWS_GENERIC = new Set(["the", "first", "american", "united", "general", "international", "national", "global", "royal", "bank", "new",
+  "great", "china", "taiwan", "us", "north", "south", "west", "east", "southern", "northern", "western", "eastern"]);
+const NEWS_ALIASES = { GOOGL: ["Google", "Alphabet"], GOOG: ["Google", "Alphabet"], TSM: ["TSMC"], META: ["Facebook", "Instagram"],
+  "BRK-B": ["Berkshire"], "BRK-A": ["Berkshire"], RY: ["RBC"], TD: ["TD Bank"], HSBC: ["HSBC"] };
+export function newsTerms(t, name) {
+  const words = String(name || "").replace(/[/,.]|\b(inc|corp|corporation|co|ltd|plc|sa|se|nv|ag|a s|holdings?|group|company|limited)\b/gi, " ").split(/\s+/).filter(Boolean);
+  const terms = [];
+  if (words.length) terms.push((NEWS_GENERIC.has(words[0].toLowerCase()) && words.length > 1 ? words.slice(0, 2).join(" ") : words[0]).toLowerCase());
+  terms.push(...(NEWS_ALIASES[t] || []), t);
+  return [...new Set(terms)].filter((x) => x.length >= 2);
+}
+const esc_re = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+export function cleanNews(raw, t, name) {
+  const terms = newsTerms(t, name);
+  const relevant = (title) => terms.some((w) => new RegExp(`(?<![A-Za-z])${esc_re(w)}(?![A-Za-z])`, w === w.toUpperCase() ? "" : "i").test(title));
   const items = raw.filter((n) => n && n.title && /^https?:\/\//.test(n.link || "")).map((n) => ({
     title: String(n.title).slice(0, 220), publisher: String(n.publisher || "").slice(0, 60), url: n.link,
     published: n.providerPublishTime ? new Date(n.providerPublishTime * 1000).toISOString() : null,
     tickers: (n.relatedTickers || []).slice(0, 8),
-  }));
-  const tagged = items.filter((n) => n.tickers.includes(t));
+  })).filter((n) => relevant(n.title));
   const seen = new Set();
-  return (tagged.length >= 3 ? tagged : items).filter((n) => { const k = n.title.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
+  return items.filter((n) => { const k = n.title.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
     .sort((a, b) => String(b.published).localeCompare(String(a.published))).slice(0, 10);
 }
 
