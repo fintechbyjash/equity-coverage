@@ -1259,8 +1259,8 @@
 ],
 [
 "2026-12-01",
-152.618,
-108.572
+152.481,
+108.528
 ]
 ],
 "holdings": [
@@ -1278,22 +1278,22 @@
 ],
 "value": null,
 "stats": {
-"return_1y": 0.5261758982391191,
-"spy_return_1y": 0.08571596571949391,
-"ann_return": 0.5287486381956583,
-"ann_vol": 0.3196362403830272,
-"sharpe": 1.5221948475323583,
-"beta": -0.34318947831929253,
-"alpha": 0.5016049634759988,
+"return_1y": 0.5248137073425412,
+"spy_return_1y": 0.08528260837608603,
+"ann_return": 0.5273787172281015,
+"ann_vol": 0.319545928215623,
+"sharpe": 1.5184005627532184,
+"beta": -0.3441313019973321,
+"alpha": 0.5001534696698278,
 "max_drawdown": -0.2426661277828298,
-"risk_free": 0.0422
+"risk_free": 0.04218
 },
 "name": "Model portfolio (equal-weight coverage)",
 "custom": false,
 "coverage_targets": [
 {
 "ticker": "LNG",
-"upside": 0.069,
+"upside": 0.0695,
 "rating": "Hold"
 }
 ]
