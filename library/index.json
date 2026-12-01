@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T17:11:39Z",
- "count": 9,
+ "updated_at": "2026-12-01T17:12:06Z",
+ "count": 10,
  "sectors": {
   "Consumer Discretionary": [
    "SN"
@@ -13,7 +13,8 @@
    "CB"
   ],
   "Industrials": [
-   "BE"
+   "BE",
+   "CAT"
   ],
   "Information Technology": [
    "A",
@@ -25,6 +26,122 @@
   ]
  },
  "models": [
+  {
+   "ticker": "CAT",
+   "name": "Caterpillar Inc",
+   "cik": 18230,
+   "sector": "Industrials",
+   "industry": "Construction Machinery & Equip",
+   "exchange": "NYSE",
+   "sic": "3531",
+   "city": "Irving",
+   "state": "TX",
+   "website": "https://www.caterpillar.com",
+   "generated_at": "2026-12-01T17:11:49Z",
+   "version": 1,
+   "price": 589.15,
+   "price_date": "2026-12-01",
+   "target": 705.27,
+   "upside": 0.1971,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 618.73,
+    "base": 705.27,
+    "bull": 812.99
+   },
+   "model_scenarios": {
+    "base": 455.26,
+    "bull": 524.8,
+    "bear": 399.4
+   },
+   "dcf_value": 142.840433986918,
+   "comps_value": 1092.14236958604,
+   "exit_value": 449.24551445018,
+   "model_value": 455.262853292047,
+   "peer_avg_upside": 0.3470644788996542,
+   "anchor_peers": [
+    "DE",
+    "CNH",
+    "TEX",
+    "HY",
+    "MTW"
+   ],
+   "wacc": 0.1286,
+   "peers": [
+    "DE",
+    "CNH",
+    "TEX",
+    "HY",
+    "MTW"
+   ],
+   "peer_matches": {
+    "DE": "Same industry (Yahoo Finance)",
+    "CNH": "Same industry (Yahoo Finance)",
+    "TEX": "Same industry (Yahoo Finance)",
+    "HY": "Same industry (Yahoo Finance)",
+    "MTW": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 807.2604,
+    "target_median": 792.5,
+    "analysts": 26
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "sector_check": null,
+   "pe_ttm": 23.12,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-04",
+    "accession": "0000018230-26-000057",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm"
+   },
+   "ev_ebitda": 22.0548011262208,
+   "ebitda_margin": 0.198449451833878,
+   "growth_next": 0.0039,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": -0.0336,
+     "rev_fc": 75107.2,
+     "rev_act": 64809.0,
+     "rev_err": 0.1589,
+     "gm_fc": 0.3042,
+     "gm_act": 0.3797,
+     "gm_err_pts": -0.0755
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.0443,
+     "growth_act": 0.0429,
+     "rev_fc": 67680.1,
+     "rev_act": 67589.0,
+     "rev_err": 0.0013,
+     "gm_fc": 0.3623,
+     "gm_act": 0.3379,
+     "gm_err_pts": 0.0244
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T17:11:49Z"
+  },
   {
    "ticker": "LNG",
    "name": "Cheniere Energy, Inc.",
