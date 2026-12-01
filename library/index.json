@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T17:12:06Z",
- "count": 10,
+ "updated_at": "2026-12-01T17:25:55Z",
+ "count": 11,
  "sectors": {
   "Consumer Discretionary": [
    "SN"
@@ -14,7 +14,8 @@
   ],
   "Industrials": [
    "BE",
-   "CAT"
+   "CAT",
+   "MVST"
   ],
   "Information Technology": [
    "A",
@@ -26,6 +27,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "MVST",
+   "name": "Microvast Holdings, Inc.",
+   "cik": 1760689,
+   "sector": "Industrials",
+   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "exchange": "Nasdaq",
+   "sic": "3690",
+   "city": "Stafford",
+   "state": "TX",
+   "website": "https://www.microvast.com",
+   "generated_at": "2026-12-01T17:25:41Z",
+   "version": 1,
+   "price": 0.27,
+   "price_date": "2026-12-01",
+   "target": 0.31,
+   "upside": 0.1364,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 0.27,
+    "base": 0.31,
+    "bull": 0.35
+   },
+   "model_scenarios": {
+    "base": -2.05,
+    "bull": -2.33,
+    "bear": -1.8
+   },
+   "dcf_value": -5.26984733811734,
+   "comps_value": 0.304125787203192,
+   "exit_value": 0,
+   "model_value": -2.0471137778063,
+   "peer_avg_upside": 0.28643579707034206,
+   "anchor_peers": [
+    "CHPT",
+    "NRGV",
+    "NOVT",
+    "BYRN"
+   ],
+   "wacc": 0.1173,
+   "peers": [
+    "CHPT",
+    "NRGV",
+    "ULBI",
+    "NOVT",
+    "BYRN"
+   ],
+   "peer_matches": {
+    "CHPT": "Same SEC industry code and sector",
+    "NRGV": "Same SEC industry code",
+    "ULBI": "Same SEC industry code",
+    "NOVT": "Same SEC industry code",
+    "BYRN": "Same SEC industry code"
+   },
+   "consensus": {
+    "target_mean": 3.0,
+    "target_median": 3.0,
+    "analysts": 2
+   },
+   "beta_source": "1Y daily regression vs SPY",
+   "fiscal_year": "FY2025",
+   "sector_check": null,
+   "pe_ttm": null,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-09",
+    "accession": "0001628280-26-072316",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930.htm"
+   },
+   "ev_ebitda": 15.0844939567521,
+   "ebitda_margin": 0.0163338915970397,
+   "growth_next": 0.12,
+   "quality": {
+    "grade": "Medium",
+    "score": 1.5,
+    "reasons": [
+     "gaps in depreciation & amortization",
+     "few same-industry peers",
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.2387,
+     "rev_fc": 343.4,
+     "rev_act": 379.8,
+     "rev_err": -0.0958,
+     "gm_fc": 0.0444,
+     "gm_act": 0.3148,
+     "gm_err_pts": -0.2704
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.12,
+     "growth_act": 0.1256,
+     "rev_fc": 425.4,
+     "rev_act": 427.5,
+     "rev_err": -0.005,
+     "gm_fc": 0.1866,
+     "gm_act": null,
+     "gm_err_pts": null
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/MVST_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/MVST_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/MVST_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T17:25:41Z"
+  },
   {
    "ticker": "CAT",
    "name": "Caterpillar Inc",
