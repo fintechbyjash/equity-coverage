@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T19:18:39Z",
- "count": 15,
+ "updated_at": "2026-12-01T20:21:24Z",
+ "count": 16,
  "sectors": {
   "Consumer Discretionary": [
    "F",
@@ -11,6 +11,7 @@
    "PEP"
   ],
   "Financials": [
+   "AB",
    "CB"
   ],
   "Industrials": [
@@ -31,6 +32,93 @@
   ]
  },
  "models": [
+  {
+   "ticker": "AB",
+   "name": "Alliancebernstein Holding L.P.",
+   "cik": 825313,
+   "sector": "Financials",
+   "industry": "Investment Advice",
+   "exchange": "NYSE",
+   "sic": "6282",
+   "city": "Nashville",
+   "state": "TN",
+   "website": "https://www.alliancebernstein.com/corporate/en/home.html",
+   "generated_at": "2026-12-01T20:21:06Z",
+   "version": 1,
+   "price": 31.25,
+   "price_date": "2026-12-01",
+   "target": 32.31,
+   "upside": 0.034,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 32.31,
+    "base": 32.31,
+    "bull": 32.31
+   },
+   "model_scenarios": {
+    "base": 13.49,
+    "bull": 13.49,
+    "bear": 13.49
+   },
+   "dcf_value": 13.488834016817,
+   "comps_value": 0,
+   "exit_value": 13.488834016817,
+   "model_value": 13.488834016817,
+   "peer_avg_upside": null,
+   "anchor_peers": [],
+   "wacc": 0.089,
+   "peers": [],
+   "peer_matches": {},
+   "consensus": {
+    "target_mean": 36.71429,
+    "target_median": 37.0,
+    "analysts": 7
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": {
+    "kind": "financial",
+    "metric": "P/B",
+    "bvps": null,
+    "tbvps": null,
+    "pb": null,
+    "ptbv": null,
+    "roe": null,
+    "peer_multiple": null,
+    "implied_value": null,
+    "note": "Banks, insurers and other financials are valued on book value and returns on equity: debt is their raw material, so EV/EBITDA and unlevered free cash flow don't apply. Read the DCF here as a rough cross-check and lean on P/B, P/TBV and ROE."
+   },
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-29",
+    "accession": "0000825313-26-000083",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/825313/000082531326000083/ab-20260930.htm"
+   },
+   "ev_ebitda": 0,
+   "ebitda_margin": 0,
+   "growth_next": 0.03,
+   "quality": {
+    "grade": "Low",
+    "score": -1.0,
+    "reasons": [
+     "gaps in revenue, operating income, capital expenditures",
+     "only 0 usable peers",
+     "business model doesn't fit EV/EBITDA and free cash flow",
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T20:21:06Z"
+  },
   {
    "ticker": "MU",
    "name": "Micron Technology Inc",
