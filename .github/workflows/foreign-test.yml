@@ -29,3 +29,4 @@ jobs:
         env:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
         run: python3 tests/diag_foreign.py "${{ matrix.ticker }}"
+# temp-bump 2
