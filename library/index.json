@@ -1,8 +1,9 @@
 {
- "updated_at": "2026-12-01T17:27:57Z",
- "count": 13,
+ "updated_at": "2026-12-01T17:44:55Z",
+ "count": 14,
  "sectors": {
   "Consumer Discretionary": [
+   "F",
    "SN"
   ],
   "Consumer Staples": [
@@ -29,6 +30,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "F",
+   "name": "FORD Motor Co",
+   "cik": 37996,
+   "sector": "Consumer Discretionary",
+   "industry": "Motor Vehicles & Passenger Car Bodies",
+   "exchange": "NYSE",
+   "sic": "3711",
+   "city": "Dearborn",
+   "state": "MI",
+   "website": "https://www.ford.com",
+   "generated_at": "2026-12-01T17:44:38Z",
+   "version": 1,
+   "price": 12.22,
+   "price_date": "2026-12-01",
+   "target": 16.35,
+   "upside": 0.3375,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 13.98,
+    "base": 16.35,
+    "bull": 19.38
+   },
+   "model_scenarios": {
+    "base": 19.7,
+    "bull": 23.34,
+    "bear": 16.84
+   },
+   "dcf_value": 18.0415697890725,
+   "comps_value": 19.0717384298367,
+   "exit_value": 21.6619388186785,
+   "model_value": 19.6957511290677,
+   "peer_avg_upside": 0.1874938639074162,
+   "anchor_peers": [
+    "GM",
+    "STLA",
+    "HMC",
+    "TM",
+    "TSLA"
+   ],
+   "wacc": 0.1555,
+   "peers": [
+    "GM",
+    "STLA",
+    "HMC",
+    "TM",
+    "TSLA"
+   ],
+   "peer_matches": {
+    "GM": "Same industry (Yahoo Finance)",
+    "STLA": "Same industry (Yahoo Finance)",
+    "HMC": "Same industry (Yahoo Finance)",
+    "TM": "Same industry (Yahoo Finance)",
+    "TSLA": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 14.96368,
+    "target_median": 14.0,
+    "analysts": 19
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": null,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-29",
+    "accession": "0000037996-26-000191",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm"
+   },
+   "ev_ebitda": 3.26332381954445,
+   "ebitda_margin": 0.036338489963528,
+   "growth_next": 0.031,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.05,
+     "rev_fc": 197333.9,
+     "rev_act": 184992.0,
+     "rev_err": 0.0667,
+     "gm_fc": 0.1497,
+     "gm_act": 0.1436,
+     "gm_err_pts": 0.0061
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.0819,
+     "growth_act": 0.0123,
+     "rev_fc": 200134.8,
+     "rev_act": 187267.0,
+     "rev_err": 0.0687,
+     "gm_fc": 0.1455,
+     "gm_act": 0.0684,
+     "gm_err_pts": 0.0772
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T17:44:38Z"
+  },
   {
    "ticker": "NVDA",
    "name": "Nvidia Corp",
