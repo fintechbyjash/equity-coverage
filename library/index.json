@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T17:25:55Z",
- "count": 11,
+ "updated_at": "2026-12-01T17:27:24Z",
+ "count": 12,
  "sectors": {
   "Consumer Discretionary": [
    "SN"
@@ -19,6 +19,7 @@
   ],
   "Information Technology": [
    "A",
+   "AAPL",
    "GOOG",
    "GOOGL"
   ],
@@ -27,6 +28,122 @@
   ]
  },
  "models": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "cik": 320193,
+   "sector": "Information Technology",
+   "industry": "Electronic Computers",
+   "exchange": "Nasdaq",
+   "sic": "3571",
+   "city": "Cupertino",
+   "state": "CA",
+   "website": "https://www.apple.com",
+   "generated_at": "2026-12-01T17:27:12Z",
+   "version": 1,
+   "price": 350.76,
+   "price_date": "2026-12-01",
+   "target": 403.34,
+   "upside": 0.1499,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 338.22,
+    "base": 403.34,
+    "bull": 483.36
+   },
+   "model_scenarios": {
+    "base": 231.28,
+    "bull": 277.16,
+    "bear": 193.94
+   },
+   "dcf_value": 125.537408576916,
+   "comps_value": 271.561911012721,
+   "exit_value": 316.872453248379,
+   "model_value": 231.276326932662,
+   "peer_avg_upside": 0.29989717951481437,
+   "anchor_peers": [
+    "DELL",
+    "SMCI",
+    "IBM",
+    "CSCO",
+    "HPQ"
+   ],
+   "wacc": 0.1093,
+   "peers": [
+    "DELL",
+    "SMCI",
+    "IBM",
+    "CSCO",
+    "HPQ"
+   ],
+   "peer_matches": {
+    "DELL": "Same SEC industry code and sector",
+    "SMCI": "Same SEC industry code and sector",
+    "IBM": "Related SEC industry code, same sector",
+    "CSCO": "Related SEC industry code, same sector",
+    "HPQ": "Related SEC industry code, same sector"
+   },
+   "consensus": {
+    "target_mean": 347.35843,
+    "target_median": 356.5,
+    "analysts": 38
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "sector_check": null,
+   "pe_ttm": 39.06,
+   "last_filing": {
+    "form": "10-K",
+    "filed": "2026-11-03",
+    "accession": "0000320193-26-000026",
+    "period": "2026-09-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+   },
+   "ev_ebitda": 29.9681440952614,
+   "ebitda_margin": 0.358132463442446,
+   "growth_next": 0.1066,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "few same-industry peers"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.0042,
+     "growth_act": 0.0643,
+     "rev_fc": 389398.8,
+     "rev_act": 416161.0,
+     "rev_err": -0.0643,
+     "gm_fc": 0.4413,
+     "gm_act": 0.4691,
+     "gm_err_pts": -0.0277
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.042,
+     "growth_act": 0.1506,
+     "rev_fc": 433641.8,
+     "rev_act": 478834.0,
+     "rev_err": -0.0944,
+     "gm_fc": 0.4621,
+     "gm_act": 0.4879,
+     "gm_err_pts": -0.0258
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T17:27:12Z"
+  },
   {
    "ticker": "MVST",
    "name": "Microvast Holdings, Inc.",
