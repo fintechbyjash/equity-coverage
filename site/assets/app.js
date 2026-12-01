@@ -495,6 +495,21 @@
     if (days >= 30) return `<div class="warn section stale"><div><b>Priced ${days} days ago.</b> The share price, rates and street targets in this model are from ${esc(m.price_date)}. No newer annual or quarterly report has been filed, so the financials are current.</div>${btn}</div>`;
     return "";
   }
+  function agoText(iso) {
+    const t = Date.parse(iso || ""); if (!t) return "";
+    const h = (Date.now() - t) / 36e5;
+    if (h < 1) return "just now"; if (h < 24) return `${Math.floor(h)}h ago`;
+    const d = Math.floor(h / 24); return d < 30 ? `${d}d ago` : new Date(t).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+  }
+  function newsPanel(m, news, live) {
+    const items = (news?.items || []).filter((n) => /^https?:\/\//.test(n.url || ""));
+    if (!items.length) return live === false ? "" : `<section class="section card" id="sec-news"><div class="card-h"><h2>News</h2></div><p class="muted loading" style="padding:12px 18px;margin:0">Loading recent headlines…</p></section>`;
+    const when = news.fetched_at ? (live ? "updated " + agoText(news.fetched_at) : "as of " + agoText(news.fetched_at)) : "";
+    return `<section class="section card" id="sec-news"><div class="card-h"><h2>News</h2><span class="note">Recent headlines from ${esc(news.source || "Yahoo Finance")}${when ? ` · ${esc(when)}` : ""}. Links open the original article.</span></div>
+      <ul class="news">${items.slice(0, 8).map((n) => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${esc(n.title)}</a>
+        <span class="note">${esc(n.publisher || "")}${n.publisher && n.published ? " · " : ""}${esc(agoText(n.published))}</span></li>`).join("")}</ul>
+      <p class="note" style="padding:0 18px 14px;margin:0">Headlines are for context only and aren't used in the model. Model built ${esc(String(m.generated_at || "").slice(0, 10))}.</p></section>`;
+  }
   function forecastPanel(m) {
     const bt = m.backtest || [], fc = m.forecast_check || [];
     if (!bt.length && !fc.length) return "";
@@ -1387,6 +1402,7 @@
       ${quarterPanel(m)}
       ${guidancePanel(m)}
       ${forecastPanel(m)}
+      <div id="news-slot">${newsPanel(m, m.news)}</div>
       <div id="owners-slot"></div>
       <section class="section card" id="sec-fin"><div class="card-h"><h2>Financial summary</h2><span class="note">$mm except per share · shaded columns are projections (base case)</span></div>
         <div class="scroll"><table class="fin"><thead><tr><th><span class="sr-only">Line item</span></th>${years.map((y, i) => `<th class="r${i >= hn ? " proj" : ""}">${esc(y)}</th>`).join("")}</tr></thead><tbody>
@@ -1437,6 +1453,11 @@
       } catch (err) { msg.textContent = String(err.message || err); btn.disabled = false; }
     });
     ownersPanel(m.ticker).then((h) => { const el = document.getElementById("owners-slot"); if (el) el.innerHTML = h; });
+    fetch(`${base}/api/news?t=${encodeURIComponent(m.ticker)}`).then((r) => (r.ok ? r.json() : null)).then((nw) => {
+      const el = document.getElementById("news-slot"); if (!el) return;
+      if (nw?.items?.length) el.innerHTML = newsPanel(m, nw, true);
+      else el.innerHTML = newsPanel(m, m.news, false);
+    }).catch(() => { const el = document.getElementById("news-slot"); if (el) el.innerHTML = newsPanel(m, m.news, false); });
     fetch(`${base}/api/filing?t=${encodeURIComponent(m.ticker)}`).then((r) => (r.ok ? r.json() : null)).then((f) => {
       const el = document.getElementById("stale-slot"); if (el && f?.latest) { el.innerHTML = staleBanner(m, f.latest); document.getElementById("stale-rebuild")?.addEventListener("click", () => sessionStorage.setItem("mb_prefill", m.ticker)); }
     }).catch(() => {});
@@ -1639,9 +1660,10 @@
     return `${banner ? `<p class="note loading">${esc(banner)}</p>` : ""}
       <section class="card section er">
         <div class="card-h"><h2>${starBtn(n.ticker)} ${esc(n.name)} (${esc(n.ticker)})</h2><span class="note">${esc(ev.period || "")} · filed ${esc(ev.filed)}</span></div>
+        ${n.foreign ? `<p class="note fx-note" style="margin:10px 18px 0">Foreign company: results come from the ${esc(ev.form || "6-K")} it furnished to the SEC. Quoted figures are in the company's own reporting currency.</p>` : ""}
         ${ev.headline ? `<p class="er-head">${esc(ev.headline)}</p>` : ""}
         <div class="er-links"><a class="btn sm primary" href="${esc(ev.source_url || ev.filing_url)}" target="_blank" rel="noopener">Read the ${esc(srcLab.toLowerCase())} ↗</a>
-          <a class="btn sm" href="${esc(ev.filing_url)}" target="_blank" rel="noopener">8-K filing on SEC EDGAR ↗</a>
+          <a class="btn sm" href="${esc(ev.filing_url)}" target="_blank" rel="noopener">${esc(ev.form || n.form || "8-K")} filing on SEC EDGAR ↗</a>
           ${ev.call?.url ? `<a class="btn sm" href="${esc(ev.call.url)}" target="_blank" rel="noopener">Webcast / investor site ↗</a>` : ""}
           <a class="btn sm" href="#/m/${esc(n.ticker)}">Full model</a></div>
         ${(n.summary || []).length ? `<h3>In short</h3><ul class="er-sum">${n.summary.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
@@ -1656,7 +1678,7 @@
         ${docs ? `<h3>Everything filed with this release</h3><p class="er-docs">${docs}</p>` : ""}
       </section>
       ${(n.events || []).length > 1 ? `<section class="card section"><div class="card-h"><h2>Earlier earnings releases</h2></div><div class="scroll"><table><thead><tr><th>Filed</th><th>Documents</th></tr></thead><tbody>
-        ${n.events.slice(1).map((e) => `<tr><td class="num">${esc(e.filed)}</td><td>${(e.docs || []).map((d) => `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.label)} ↗</a>`).join(" · ") || `<a href="${esc(e.filing_url)}" target="_blank" rel="noopener">8-K ↗</a>`}</td></tr>`).join("")}</tbody></table></div></section>` : ""}
+        ${n.events.slice(1).map((e) => `<tr><td class="num">${esc(e.filed)}</td><td>${(e.docs || []).map((d) => `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.label)} ↗</a>`).join(" · ") || `<a href="${esc(e.filing_url)}" target="_blank" rel="noopener">${esc(e.form || "8-K")} ↗</a>`}</td></tr>`).join("")}</tbody></table></div></section>` : ""}
       <p class="note section">Pulled automatically from ${esc(n.name)}'s SEC filings on ${esc((n.built_at || "").slice(0, 10))}. Quoted lines are word for word from the linked documents; the “In short” lines are our summary of the tagged figures. Check the original before relying on any number. Not investment advice.</p>`;
   }
 

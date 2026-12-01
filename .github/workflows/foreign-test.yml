@@ -1,0 +1,48 @@
+name: Foreign earnings + news test (temporary)
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/foreign-test.yml"]
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  t:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    container:
+      image: ghcr.io/fintechbyjash/equity-coverage-runner:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+    strategy:
+      fail-fast: false
+      matrix:
+        ticker: [SAP, TSM, NVO, TM, ASML, SHEL, BABA, RY, KO]
+    steps:
+      - uses: actions/checkout@v5
+      - name: Earnings + news ${{ matrix.ticker }}
+        env:
+          T: ${{ matrix.ticker }}
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: |
+          python3 - <<'PY'
+          import sys, os, json
+          sys.path.insert(0, "pipeline")
+          import earnings, sources
+          T = os.environ["T"]
+          try:
+              n = earnings.notes(T)
+              ev = (n.get("events") or [{}])[0]
+              msg = (f"form {n.get('form')} events {len(n.get('events') or [])} | filed {ev.get('filed')} | period {ev.get('period')} | "
+                     f"head {ev.get('headline')} | results {len(ev.get('results') or [])}: {(ev.get('results') or [''])[0][:160]} | "
+                     f"quotes {len(ev.get('quotes') or [])} outlook {len(ev.get('outlook') or [])} | docs {[d['label'] for d in ev.get('docs') or []]} | note {n.get('note')}")
+          except Exception as e:
+              msg = f"EARNINGS ERROR {type(e).__name__}: {e}"
+          nw = sources.news(T)
+          msg += f" || news {len(nw['items'])}: " + " / ".join(f"{i['publisher']}: {i['title'][:70]}" for i in nw["items"][:3])
+          print(f"::notice title={T}::{msg}")
+          PY

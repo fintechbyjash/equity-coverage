@@ -218,6 +218,39 @@ def similar_symbols(ticker: str) -> list[str]:
         return []
 
 
+def news(ticker: str, n: int = 10) -> dict:
+    """Recent headlines for a company (title, publisher, time, link - never article text). Yahoo Finance search.
+    Tagged stories are preferred; returns {"items": [], ...} when the source is unavailable."""
+    sym = ticker.upper().replace(".", "-")
+    out = {"items": [], "source": "Yahoo Finance", "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    if FIXTURES:
+        return out
+    try:
+        data = _get(f"https://query2.finance.yahoo.com/v1/finance/search?q={requests.utils.quote(sym)}"
+                    "&quotesCount=0&newsCount=15&enableFuzzyQuery=false",
+                    headers={"User-Agent": "Mozilla/5.0 (ModelPulse)"}, tries=2)
+    except Exception as exc:  # noqa: BLE001
+        print(f"  ! news unavailable for {sym}: {str(exc)[:80]}")
+        return out
+    items = []
+    for r in data.get("news") or []:
+        link = str(r.get("link") or "")
+        if not r.get("title") or not link.startswith(("https://", "http://")):
+            continue
+        ts = r.get("providerPublishTime")
+        items.append({"title": str(r["title"])[:220], "publisher": str(r.get("publisher") or "")[:60], "url": link,
+                      "published": dt.datetime.fromtimestamp(ts, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if ts else None,
+                      "tickers": list(r.get("relatedTickers") or [])[:8]})
+    tagged = [i for i in items if sym in i["tickers"]]
+    seen, keep = set(), []
+    for i in sorted(tagged if len(tagged) >= 3 else items, key=lambda x: x["published"] or "", reverse=True):
+        if i["title"].lower() not in seen:
+            seen.add(i["title"].lower())
+            keep.append(i)
+    out["items"] = keep[:n]
+    return out
+
+
 _FX: dict[str, tuple[float, str]] = {}
 
 

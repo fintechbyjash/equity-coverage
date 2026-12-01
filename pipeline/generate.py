@@ -489,7 +489,7 @@ def update_index():
     for meta in LIB.glob("*/*/meta.json"):
         try:
             e = json.loads(meta.read_text())
-            for k in ("detail", "history", "guidance", "changes", "latest_quarter", "forecasts", "forecast_check"):
+            for k in ("detail", "history", "guidance", "changes", "latest_quarter", "forecasts", "forecast_check", "news"):
                 e.pop(k, None)
             entries.append(e)
         except Exception:  # noqa: BLE001
@@ -652,6 +652,7 @@ def generate(ticker: str, allow_any: bool = False, rebuild: bool = False, reason
         rec["forecasts"] = backtest.merge(prev_meta.get("forecasts"), snap)
     except Exception as exc:  # noqa: BLE001
         print("  ! forecast check skipped:", exc)
+    rec["news"] = sources.news(T)
     rec["history"] = ((prev_meta.get("history") or [])
                       + [{"date": rec["generated_at"][:10], "version": n, "price": rec["price"], "target": rec["target"],
                           "rating": rec["rating"]}])[-40:]

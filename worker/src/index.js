@@ -46,6 +46,7 @@ export default {
       if (url.pathname === "/api/error") return await errorRoutes(req, url, env, ctx, cors);
       if (url.pathname.startsWith("/api/earnings")) return await earningsRoutes(req, url, env, ctx, cors);
       if (url.pathname === "/api/filing" && req.method === "GET") return json(await latestFiling(url, env, ctx), 200, cors, 3600);
+      if (url.pathname === "/api/news" && req.method === "GET") return json(await newsFor(url, env, ctx), 200, cors, 900);
       if (url.pathname === "/api/sector" && req.method === "GET") return json(await sectorModels(url, env, ctx), 200, cors, 120);
       if (url.pathname === "/api/recent" && req.method === "GET") return json(await recent(env, ctx), 200, cors, 30);
       if (url.pathname === "/api/model" && req.method === "GET") return json(await model(url, env, ctx), 200, cors, 60);
@@ -364,6 +365,31 @@ async function latestFiling(url, env, ctx) {
     }
     return { ticker: t, latest: null };
   });
+}
+
+// Recent headlines for a company with a model: title, publisher, time and a link to the original article (no article text).
+async function newsFor(url, env, ctx) {
+  const t = String(url.searchParams.get("t") || "").toUpperCase().replace(/[./]/g, "-");
+  const m = (await library(env, ctx)).models.find((x) => x.ticker === t);
+  if (!m) fail("No model for that ticker.", 404);
+  return cached(ctx, `news-v1-${t}`, 1800, async () => {
+    const r = await fetch(`https://query2.finance.yahoo.com/v1/finance/search?q=${encodeURIComponent(t)}&quotesCount=0&newsCount=15&enableFuzzyQuery=false`,
+      { headers: { "User-Agent": "Mozilla/5.0 (ModelBuilder)", Accept: "application/json" } });
+    if (!r.ok) return { ticker: t, items: [], error: `news source ${r.status}` };
+    return { ticker: t, items: cleanNews((await r.json()).news || [], t), source: "Yahoo Finance", fetched_at: new Date().toISOString() };
+  });
+}
+
+export function cleanNews(raw, t) {
+  const items = raw.filter((n) => n && n.title && /^https?:\/\//.test(n.link || "")).map((n) => ({
+    title: String(n.title).slice(0, 220), publisher: String(n.publisher || "").slice(0, 60), url: n.link,
+    published: n.providerPublishTime ? new Date(n.providerPublishTime * 1000).toISOString() : null,
+    tickers: (n.relatedTickers || []).slice(0, 8),
+  }));
+  const tagged = items.filter((n) => n.tickers.includes(t));
+  const seen = new Set();
+  return (tagged.length >= 3 ? tagged : items).filter((n) => { const k = n.title.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
+    .sort((a, b) => String(b.published).localeCompare(String(a.published))).slice(0, 10);
 }
 
 async function sectorModels(url, env, ctx) {

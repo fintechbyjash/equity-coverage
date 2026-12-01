@@ -1,6 +1,7 @@
 """Earnings notes: a plain-English summary of a company's latest earnings, built from what it filed with the SEC.
 
-Source: the 8-K (Item 2.02 "Results of Operations") the company files on earnings day, and the press release and any
+Source: the 8-K (Item 2.02 "Results of Operations") a US company files on earnings day - or, for a foreign company,
+the 6-K it furnishes with its results release - and the press release and any
 slides, CFO commentary or prepared remarks attached to it as exhibits. Every line we show is quoted word for word from
 those documents and linked, so a reader can check it against the original. Most companies don't file call
 transcripts with the SEC; when one does, it's picked up the same way.
@@ -202,28 +203,85 @@ def _label(d: dict) -> str:
     return "Exhibit " + d["type"].replace("EX-", "") if d["type"].startswith("EX-") else (d["desc"] or "Document")
 
 
+RESULTS_6K = re.compile(r"\b(results|earnings|financial (?:report|statements|highlights)|quarterly (?:report|statement)|"
+                        r"interim (?:report|results|financial)|half[- ]year|first[- ]half|(?:first|second|third|fourth) quarter|"
+                        r"\bQ[1-4]\b|full[- ]year|annual results|trading (?:update|statement))", re.I)
+NOT_RESULTS_6K = re.compile(r"monthly revenue|net sales for (?:january|february|march|april|may|june|july|august|september|"
+                            r"october|november|december)|share (?:buy-?back|repurchase) (?:transaction|update)|transaction in own shares|"
+                            r"director|notice of (?:annual )?general meeting|voting rights|total voting|form 20-f|annual report on form", re.I)
+SCAN_6K = 40
+
+
+def is_foreign(rec: dict) -> bool:
+    forms = rec.get("form", [])
+    return any(f in ("20-F", "40-F", "6-K") for f in forms[:200]) and not any(f in ("10-Q", "10-K") for f in forms[:200])
+
+
+def _results_6k(cik: int, rec: dict, want: int) -> list[tuple[int, list[dict]]]:
+    """Recent 6-Ks that carry a results release: [(index into recent, exhibits)], newest first."""
+    out = []
+    seen = 0
+    for i, form in enumerate(rec.get("form", [])):
+        if form not in ("6-K", "6-K/A"):
+            continue
+        seen += 1
+        if seen > SCAN_6K or len(out) >= want:
+            break
+        accn = rec["accessionNumber"][i]
+        base = f"https://www.sec.gov/Archives/edgar/data/{cik}/{accn.replace('-', '')}"
+        docs = _exhibits(base, accn)
+        primary = rec.get("primaryDocument", [""] * (i + 1))[i]
+        blob = " ".join(f"{d['desc']} {d['url'].rsplit('/', 1)[-1]}" for d in docs) + " " + (
+            rec.get("primaryDocDescription", [""] * (i + 1))[i] or "")
+        hit = bool(RESULTS_6K.search(blob)) and not NOT_RESULTS_6K.search(blob)
+        if not hit and primary:
+            # descriptions are often just "6-K" / "EX-99.1": read the opening of the main document
+            try:
+                d = next((x for x in docs if x["type"].upper().startswith("EX-99")), None)
+                url = d["url"] if d else f"{base}/{primary}"
+                raw = sources._get(url, headers={"User-Agent": sources.SEC_UA}, as_json=False)
+                head = _text(raw if isinstance(raw, str) else raw.decode("utf-8", "ignore"))[:2500]
+                hit = bool(re.search(r"\b(results|earnings|financial report|interim report|quarterly statement)\b", head, re.I)
+                           and re.search(r"\b(quarter|half[- ]year|six months|nine months|full[- ]year|fiscal year|Q[1-4])\b", head, re.I)
+                           and not NOT_RESULTS_6K.search(head[:600]))
+            except Exception:  # noqa: BLE001
+                hit = False
+        if hit:
+            if not any(d["type"].upper().startswith("EX-99") for d in docs) and primary:
+                docs = [{"type": "EX-99", "desc": "Results release", "url": f"{base}/{primary}"}] + docs
+            out.append((i, docs))
+    return out
+
+
 def notes(ticker: str) -> dict:
     T = ticker.upper().replace(".", "-")
     cik, title = sources.cik_for(T)
     subs = sources.submissions(cik)
     name = subs.get("name") or title
     rec = subs.get("filings", {}).get("recent", {})
-    events = []
+    events = []  # (index into recent filings, exhibits if already fetched)
     for i, form in enumerate(rec.get("form", [])):
         if form in ("8-K", "8-K/A") and "2.02" in (rec.get("items", [""] * (i + 1))[i] or ""):
-            events.append(i)
+            events.append((i, None))
         if len(events) >= QUARTERS_LISTED:
             break
+    foreign = not events and is_foreign(rec)
+    if foreign:
+        events = _results_6k(cik, rec, QUARTERS_LISTED)
+    form_name = "6-K" if foreign else "8-K"
     out = {"ticker": T, "name": name, "cik": cik, "built_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-           "ir_site": subs.get("website") or "", "events": [], "edgar": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}&type=8-K"}
+           "ir_site": subs.get("website") or "", "events": [], "form": form_name, "foreign": foreign,
+           "edgar": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}&type={form_name}"}
     if not events:
-        out["note"] = "No earnings release (8-K, Item 2.02) found in the company's recent SEC filings."
+        out["note"] = ("No results release found among the company's recent 6-K filings." if is_foreign(rec)
+                       else "No earnings release (8-K, Item 2.02) found in the company's recent SEC filings.")
         return out
-    for n, i in enumerate(events):
+    for n, (i, pre) in enumerate(events):
         accn, filed = rec["accessionNumber"][i], rec["filingDate"][i]
         base = f"https://www.sec.gov/Archives/edgar/data/{cik}/{accn.replace('-', '')}"
-        ev = {"filed": filed, "accession": accn, "filing_url": f"{base}/{accn}-index.htm", "docs": []}
-        exs = [d for d in _exhibits(base, accn) if d["type"].upper().startswith("EX-99") or re.search(r"ex-?99", d["url"], re.I)]
+        ev = {"filed": filed, "accession": accn, "filing_url": f"{base}/{accn}-index.htm", "docs": [], "form": rec["form"][i]}
+        exs = [d for d in (pre if pre is not None else _exhibits(base, accn))
+               if d["type"].upper().startswith("EX-99") or re.search(r"ex-?99", d["url"], re.I)]
         ev["docs"] = [{"label": _label(d), "url": d["url"], "type": d["type"]} for d in exs][:6]
         if n == 0 and exs:
             main = next((d for d in exs if _label(d) == "Press release"), exs[0])
@@ -318,6 +376,9 @@ def prewarm(top_n: int = 30):
                 latest = next((rec["accessionNumber"][i] for i, f in enumerate(rec.get("form", []))
                                if f in ("8-K", "8-K/A") and "2.02" in (rec.get("items", [""] * (i + 1))[i] or "")), None)
                 if latest and latest == ((have["notes"].get("events") or [{}])[0]).get("accession"):
+                    continue
+                if not latest and is_foreign(rec):
+                    # 6-K filers: no cheap way to spot a new results release, so refresh only when the notes are a week old
                     continue
             data = notes(T)
             data["status"] = "ok"
