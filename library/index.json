@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T17:44:55Z",
- "count": 14,
+ "updated_at": "2026-12-01T19:18:39Z",
+ "count": 15,
  "sectors": {
   "Consumer Discretionary": [
    "F",
@@ -23,6 +23,7 @@
    "AAPL",
    "GOOG",
    "GOOGL",
+   "MU",
    "NVDA"
   ],
   "Utilities": [
@@ -30,6 +31,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "MU",
+   "name": "Micron Technology Inc",
+   "cik": 723125,
+   "sector": "Information Technology",
+   "industry": "Semiconductors & Related Devices",
+   "exchange": "Nasdaq",
+   "sic": "3674",
+   "city": "Boise",
+   "state": "ID",
+   "website": "https://www.micron.com",
+   "generated_at": "2026-12-01T19:18:23Z",
+   "version": 1,
+   "price": 727.12,
+   "price_date": "2026-12-01",
+   "target": 1134.17,
+   "upside": 0.5598,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 1109.5,
+    "base": 1134.17,
+    "bull": 1164.03
+   },
+   "model_scenarios": {
+    "base": 973.06,
+    "bull": 998.68,
+    "bear": 951.9
+   },
+   "dcf_value": 83.4470126807265,
+   "comps_value": 4121.84727802668,
+   "exit_value": 288.28242792685,
+   "model_value": 973.061231848366,
+   "peer_avg_upside": 0.4723348799003789,
+   "anchor_peers": [
+    "NVDA",
+    "AVGO",
+    "INTC",
+    "AMD",
+    "ASX"
+   ],
+   "wacc": 0.1819,
+   "peers": [
+    "NVDA",
+    "AVGO",
+    "INTC",
+    "AMD",
+    "ASX"
+   ],
+   "peer_matches": {
+    "NVDA": "Same industry (Yahoo Finance)",
+    "AVGO": "Same industry (Yahoo Finance)",
+    "INTC": "Same industry (Yahoo Finance)",
+    "AMD": "Same industry (Yahoo Finance)",
+    "ASX": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 1503.0222,
+    "target_median": 1520.0,
+    "analysts": 45
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 9.78,
+   "last_filing": {
+    "form": "10-K",
+    "filed": "2026-10-09",
+    "accession": "0000723125-26-000023",
+    "period": "2026-09-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+   },
+   "ev_ebitda": 7.23615619631028,
+   "ebitda_margin": 0.817213262456077,
+   "growth_next": 0.12,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.05,
+     "growth_act": 0.4885,
+     "rev_fc": 23855.4,
+     "rev_act": 37378.0,
+     "rev_err": -0.3618,
+     "gm_fc": 0.2235,
+     "gm_act": 0.3979,
+     "gm_err_pts": -0.1744
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.12,
+     "growth_act": 2.5633,
+     "rev_fc": 41863.4,
+     "rev_act": 133188.0,
+     "rev_err": -0.6857,
+     "gm_fc": 0.2235,
+     "gm_act": 0.8072,
+     "gm_err_pts": -0.5836
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T19:18:23Z"
+  },
   {
    "ticker": "F",
    "name": "FORD Motor Co",
