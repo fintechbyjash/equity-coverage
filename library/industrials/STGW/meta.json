@@ -1,0 +1,996 @@
+{
+ "ticker": "STGW",
+ "name": "Stagwell Inc",
+ "cik": 876883,
+ "sector": "Industrials",
+ "industry": "Services-Advertising Agencies",
+ "exchange": "Nasdaq",
+ "sic": "7311",
+ "city": "New York",
+ "state": "NY",
+ "website": "https://www.stagwellglobal.com",
+ "generated_at": "2026-12-01T22:59:12Z",
+ "version": 1,
+ "price": 11.95,
+ "price_date": "2026-12-01",
+ "target": 12.08,
+ "upside": 0.0111,
+ "rating": "Hold",
+ "scenarios": {
+  "bear": 5.39,
+  "base": 12.08,
+  "bull": 20.98
+ },
+ "model_scenarios": {
+  "base": 4.06,
+  "bull": 7.04,
+  "bear": 1.81
+ },
+ "dcf_value": 2.15013903151443,
+ "comps_value": 8.69589598087854,
+ "exit_value": 3.6414617049795,
+ "model_value": 4.05581949077328,
+ "peer_avg_upside": 0.16108862357250306,
+ "anchor_peers": [
+  "CRTO",
+  "OMC",
+  "WPP",
+  "ANGI"
+ ],
+ "wacc": 0.0935,
+ "peers": [
+  "CRTO",
+  "OMC",
+  "WPP",
+  "ANGI"
+ ],
+ "peer_matches": {
+  "CRTO": "Same industry (Yahoo Finance)",
+  "OMC": "Same industry (Yahoo Finance)",
+  "WPP": "Same industry (Yahoo Finance)",
+  "ANGI": "Related SEC industry code, same sector"
+ },
+ "consensus": {
+  "target_mean": 13.125,
+  "target_median": 12.5,
+  "analysts": 8
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2025",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 816.027,
+    "prior": 742.998,
+    "chg": 0.09828963200439311
+   },
+   "operating_income": {
+    "cur": 48.059,
+    "prior": 60.913,
+    "chg": -0.21102227767471637
+   },
+   "net_income": {
+    "cur": 18.119,
+    "prior": 24.619,
+    "chg": -0.26402372151590237
+   },
+   "eps_diluted": {
+    "cur": -3.23,
+    "prior": -0.15,
+    "chg": null
+   }
+  },
+  "ttm": {
+   "revenue": 3113.921,
+   "operating_income": 125.878,
+   "net_income": 9.69,
+   "eps_diluted": -5.39,
+   "cfo": 412.594,
+   "capex": 44.808
+  },
+  "fy": {
+   "revenue": 2909.0,
+   "operating_income": 159.001,
+   "net_income": 29.101,
+   "eps_diluted": -2.31,
+   "cfo": 291.028,
+   "capex": 43.741
+  },
+  "as_of": "2026-09-30",
+  "is_10q": true,
+  "label": "Quarter ended Sep 30, 2026"
+ },
+ "pe_ttm": null,
+ "guidance": {
+  "filed": "2026-10-29",
+  "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000030/a3q26earningspresentatio.htm",
+  "sentences": [
+   "Free Cash Flow Conversion of 55% in \u201827 and \u201828, in-line with FY26 Guidance."
+  ],
+  "revenue_growth_range": null
+ },
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-10-29",
+  "accession": "0000876883-26-000033",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000033/stgw-20260930.htm"
+ },
+ "ev_ebitda": 12.6714711582135,
+ "ebitda_margin": 0.113526985218288,
+ "growth_next": 0.0729,
+ "quality": {
+  "grade": "High",
+  "score": 2.5,
+  "reasons": [
+   "model value far from the street before anchoring"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    2527.177,
+    2841.216,
+    2909,
+    3121.0661,
+    3315.19641142,
+    3485.59750696699,
+    3627.46132550054,
+    3736.28516526556
+   ],
+   "growth": [
+    null,
+    0.124264742833604,
+    0.0238573906383746,
+    0.0729,
+    0.0622,
+    0.0514000000000001,
+    0.0407,
+    0.03
+   ],
+   "gross": [
+    906.003,
+    998.238,
+    1063.042,
+    1118.90219685,
+    1188.49791349407,
+    1249.58670624767,
+    1300.44488519195,
+    1339.4582317477
+   ],
+   "gm": [
+    0.358503974988693,
+    0.351341819840519,
+    0.365432107253352,
+    0.3585,
+    0.3585,
+    0.3585,
+    0.3585,
+    0.3585
+   ],
+   "ebit": [
+    90.527,
+    133.068,
+    159.001,
+    148.87485297,
+    158.134868824734,
+    166.263001082325,
+    173.029905226376,
+    178.220802383167
+   ],
+   "ebit_m": [
+    0.0358213928031159,
+    0.0468348763346398,
+    0.0546583018219319,
+    0.0477,
+    0.0477,
+    0.0477,
+    0.0477000000000001,
+    0.0477
+   ],
+   "ebitda": [
+    233.358,
+    284.72,
+    330.25,
+    185.41535297,
+    186.860690259734,
+    191.731819778082,
+    197.441066222594,
+    202.578378321703
+   ],
+   "ebitda_m": [
+    0.0923393968843496,
+    0.100210614046943,
+    0.113526985218288,
+    0.0594076982124794,
+    0.0563648927755975,
+    0.0550068731099475,
+    0.0544295441097087,
+    0.0542191961697614
+   ],
+   "ni": [
+    0.134,
+    2.259,
+    29.101,
+    79.1233680291697,
+    80.5372016858305,
+    82.199335742672,
+    83.2984484386362,
+    83.7952112078626
+   ],
+   "eps": [
+    0.00109683228288451,
+    0.0195158614969936,
+    0.110013117951936,
+    0.290405007926779,
+    0.28698463589988,
+    0.284376165812713,
+    0.279785094487818,
+    0.273255956106761
+   ]
+  },
+  "bs": {
+   "cash": [
+    119.737,
+    131.339,
+    104.537
+   ],
+   "ta": [
+    3767.047,
+    3908.221,
+    4214.547
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    1145.828,
+    1353.624,
+    1326.013
+   ],
+   "tl": [
+    2930.983,
+    3122.904,
+    3413.212
+   ],
+   "equity": [
+    836.064,
+    785.317,
+    801.335
+   ]
+  },
+  "cf": {
+   "cfo": [
+    81.007,
+    142.859,
+    291.028
+   ],
+   "capex": [
+    -14.238,
+    -18.912,
+    -43.741
+   ],
+   "div": [
+    0,
+    0,
+    0
+   ],
+   "buyback": [
+    -223.835,
+    -108.249,
+    -134.261
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-03-13",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000010/0000876883-26-000010-index.htm"
+   },
+   {
+    "filed": "2026-03-13",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000010/0000876883-26-000010-index.htm"
+   },
+   {
+    "filed": "2026-03-13",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000010/0000876883-26-000010-index.htm"
+   }
+  ],
+  "fcf": [
+   143.3208092805,
+   137.489391432747,
+   134.928505176013,
+   133.175234963581,
+   130.969208414196
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.1029,
+     0.0922,
+     0.0814,
+     0.0707,
+     0.06
+    ],
+    "growth_delta": [
+     0.03,
+     0.030000000000000006,
+     0.03,
+     0.03,
+     0.03
+    ],
+    "cogs": 0.6315,
+    "margin_delta": 0.010000000000000009,
+    "tg": 0.03,
+    "exit_factor": 1.1,
+    "model": 7.04359059002222,
+    "target": 20.983479372834,
+    "upside": 0.755939696471461
+   },
+   "base": {
+    "growth": [
+     0.0729,
+     0.0622,
+     0.0514,
+     0.0407,
+     0.03
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.6415,
+    "margin_delta": -0.0,
+    "tg": 0.025,
+    "exit_factor": 1,
+    "model": 4.05581949077328,
+    "target": 12.082645,
+    "upside": 0.0111000000000001
+   },
+   "bear": {
+    "growth": [
+     0.0429,
+     0.0322,
+     0.0214,
+     0.0107,
+     0
+    ],
+    "growth_delta": [
+     -0.030000000000000006,
+     -0.03,
+     -0.030000000000000002,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.6515,
+    "margin_delta": -0.010000000000000009,
+    "tg": 0.02,
+    "exit_factor": 0.9,
+    "model": 1.80771874876724,
+    "target": 5.38535404519061,
+    "upside": -0.549342757724635
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 2909,
+   "rev": [
+    3121.0661,
+    3315.19641142,
+    3485.59750696699,
+    3627.46132550054,
+    3736.28516526556
+   ],
+   "ebit": [
+    148.87485297,
+    158.134868824734,
+    166.263001082325,
+    173.029905226376,
+    178.220802383167
+   ],
+   "da": [
+    36.5405,
+    28.725821435,
+    25.468818695757,
+    24.4111609962179,
+    24.3575759385358
+   ],
+   "capex": [
+    -20.91114287,
+    -22.211815956514,
+    -23.3535032966788,
+    -24.3039908808537,
+    -25.0331106072793
+   ],
+   "nwc": [
+    30.9227977200001,
+    28.1877212181839,
+    24.7422390734228,
+    20.5986264510725,
+    15.8012215338804
+   ],
+   "tax": [
+    0.35,
+    0.35,
+    0.35,
+    0.35,
+    0.35
+   ],
+   "wacc": 0.0934632968091797,
+   "g": 0.025,
+   "ev_ebitda_now": 12.6714711582135,
+   "debt": -1326.013,
+   "cash": 104.537,
+   "nci_ratio": -0.04630000000000006,
+   "shares": 247.973,
+   "comps_value": 8.69589598087854,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 12.082645,
+   "base_model": 4.05581949077328,
+   "price": 11.95,
+   "check": {
+    "dcf": 2.15013903151443,
+    "exit": 3.6414617049795,
+    "model": 4.05581949077328,
+    "target": 12.082645
+   }
+  },
+  "valuation": {
+   "dcf": 2.15013903151443,
+   "exit": 3.6414617049795,
+   "comps": 8.69589598087854,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 4.05581949077328,
+   "anchor": {
+    "street": 12.5,
+    "peer_up": 0.1611,
+    "peer_value": 13.875145,
+    "w_model": 0.5,
+    "w_street": 0.25,
+    "w_peer": 0.25,
+    "anchored": 8.62169599538664,
+    "band": 0.15,
+    "lo": 12.082645,
+    "hi": 15.667645,
+    "upside": 0.0111000000000001
+   },
+   "target": 12.082645
+  },
+  "comps": [
+   {
+    "name": "Criteo S.A.",
+    "ticker": "CRTO",
+    "price": 20.91,
+    "mcap": 1028.9811,
+    "ev": 686.9811,
+    "ebitda": 236.1,
+    "ev_ebitda": 2.90970393900889,
+    "pe": 7.92045454545455
+   },
+   {
+    "name": "Omnicom Group INC.",
+    "ticker": "OMC",
+    "price": 91.58,
+    "mcap": 24987.603,
+    "ev": 27441.403,
+    "ebitda": 721.4,
+    "ev_ebitda": 38.0390948156363,
+    "pe": null
+   },
+   {
+    "name": "WPP plc",
+    "ticker": "WPP",
+    "price": 25.86,
+    "mcap": 5579.5536,
+    "ev": 8498.1536,
+    "ebitda": 497.3,
+    "ev_ebitda": 17.088585562035,
+    "pe": null
+   },
+   {
+    "name": "Angi Inc.",
+    "ticker": "ANGI",
+    "price": 5.36,
+    "mcap": 248.972,
+    "ev": 442.972,
+    "ebitda": 110.7,
+    "ev_ebitda": 4.00155374887082,
+    "pe": 5.70212765957447
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 10.5450696554529,
+   "pe": 6.81129110251451
+  },
+  "comps_self": {
+   "ev_ebitda": 12.6714711582135,
+   "pe": 108.623409848459
+  },
+  "wacc": {
+   "rf": 0.05054,
+   "beta": 1.216,
+   "erp": 0.055,
+   "ke": 0.11742,
+   "kd_at": 0.0399266,
+   "we": 0.690854921956962,
+   "wd": 0.309145078043038,
+   "wacc": 0.0934632968091797
+  },
+  "sens": {
+   "g": [
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.035
+   ],
+   "wacc": [
+    0.0834632968091797,
+    0.0884632968091797,
+    0.0934632968091797,
+    0.0984632968091797,
+    0.10346329680918
+   ],
+   "grid": [
+    [
+     2.38014019388029,
+     2.80077900412035,
+     3.29336702577984,
+     3.87809078374037,
+     4.58346744739628
+    ],
+    [
+     1.90711721025767,
+     2.26386657965823,
+     2.67682944368281,
+     3.16042856781644,
+     3.73448210703406
+    ],
+    [
+     1.49424241859849,
+     1.7998701703916,
+     2.15013903151442,
+     2.55560024455303,
+     3.03041457915131
+    ],
+    [
+     1.1307089654462,
+     1.39485391091799,
+     1.69495489933159,
+     2.03888973776414,
+     2.43701886734211
+    ],
+    [
+     0.808153158507644,
+     1.03822123859231,
+     1.29761106393122,
+     1.59230965386487,
+     1.93005299969963
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-02",
+    5.35
+   ],
+   [
+    "2025-12-09",
+    5.72
+   ],
+   [
+    "2025-12-16",
+    5.52
+   ],
+   [
+    "2025-12-23",
+    5.0
+   ],
+   [
+    "2025-12-31",
+    4.89
+   ],
+   [
+    "2026-01-08",
+    4.9
+   ],
+   [
+    "2026-01-15",
+    6.22
+   ],
+   [
+    "2026-01-23",
+    6.64
+   ],
+   [
+    "2026-01-30",
+    6.01
+   ],
+   [
+    "2026-02-06",
+    5.18
+   ],
+   [
+    "2026-02-13",
+    4.93
+   ],
+   [
+    "2026-02-23",
+    4.4
+   ],
+   [
+    "2026-03-02",
+    4.82
+   ],
+   [
+    "2026-03-09",
+    5.24
+   ],
+   [
+    "2026-03-16",
+    5.98
+   ],
+   [
+    "2026-03-23",
+    6.22
+   ],
+   [
+    "2026-03-30",
+    6.22
+   ],
+   [
+    "2026-04-07",
+    6.27
+   ],
+   [
+    "2026-04-14",
+    6.56
+   ],
+   [
+    "2026-04-21",
+    7.02
+   ],
+   [
+    "2026-04-28",
+    6.72
+   ],
+   [
+    "2026-05-05",
+    6.64
+   ],
+   [
+    "2026-05-12",
+    6.06
+   ],
+   [
+    "2026-05-19",
+    6.29
+   ],
+   [
+    "2026-05-27",
+    6.99
+   ],
+   [
+    "2026-06-03",
+    6.59
+   ],
+   [
+    "2026-06-10",
+    6.53
+   ],
+   [
+    "2026-06-17",
+    6.66
+   ],
+   [
+    "2026-06-25",
+    6.79
+   ],
+   [
+    "2026-07-02",
+    7.4
+   ],
+   [
+    "2026-07-10",
+    7.81
+   ],
+   [
+    "2026-07-17",
+    7.51
+   ],
+   [
+    "2026-07-24",
+    7.42
+   ],
+   [
+    "2026-07-31",
+    8.45
+   ],
+   [
+    "2026-08-07",
+    9.17
+   ],
+   [
+    "2026-08-14",
+    9.12
+   ],
+   [
+    "2026-08-21",
+    8.73
+   ],
+   [
+    "2026-08-28",
+    8.74
+   ],
+   [
+    "2026-09-04",
+    8.77
+   ],
+   [
+    "2026-09-14",
+    8.8
+   ],
+   [
+    "2026-09-21",
+    8.35
+   ],
+   [
+    "2026-09-28",
+    8.22
+   ],
+   [
+    "2026-10-05",
+    8.53
+   ],
+   [
+    "2026-10-12",
+    8.86
+   ],
+   [
+    "2026-10-19",
+    8.95
+   ],
+   [
+    "2026-10-26",
+    8.68
+   ],
+   [
+    "2026-11-02",
+    10.77
+   ],
+   [
+    "2026-11-09",
+    11.5
+   ],
+   [
+    "2026-11-16",
+    11.41
+   ],
+   [
+    "2026-11-23",
+    10.73
+   ],
+   [
+    "2026-12-01",
+    11.95
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-03-13",
+   "price_date": "2026-12-01",
+   "generated_at": "2026-12-01T22:59:12Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=876883&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": 0.12,
+   "growth_act": 0.1243,
+   "rev_fc": 2830.4,
+   "rev_act": 2841.2,
+   "rev_err": -0.0038,
+   "gm_fc": 0.3773,
+   "gm_act": 0.3513,
+   "gm_err_pts": 0.026
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.0281,
+   "growth_act": 0.0239,
+   "rev_fc": 2921.2,
+   "rev_act": 2909.0,
+   "rev_err": 0.0042,
+   "gm_fc": 0.3585,
+   "gm_act": 0.3654,
+   "gm_err_pts": -0.0069
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-01",
+   "version": 1,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    3121.0661,
+    3315.1964,
+    3485.5975,
+    3627.4613,
+    3736.2852
+   ],
+   "gm": [
+    0.3585,
+    0.3585,
+    0.3585,
+    0.3585,
+    0.3585
+   ],
+   "ebit_m": [
+    0.0477,
+    0.0477,
+    0.0477,
+    0.0477,
+    0.0477
+   ],
+   "eps": [
+    0.2904,
+    0.287,
+    0.2844,
+    0.2798,
+    0.2733
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "What StoneX Took From Its Boston Roadshow With Stagwell (STGW)",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stonex-took-boston-roadshow-stagwell-214959678.html",
+    "published": "2026-11-18T21:49:59Z",
+    "tickers": [
+     "STGW",
+     "^GSPC"
+    ]
+   },
+   {
+    "title": "New Survey by Stagwell's (STGW) The Harris Poll Finds America's Doctors and Scientists Worry About the Future of U.S. Scientific Innovation",
+    "publisher": "ACCESS Newswire",
+    "url": "https://finance.yahoo.com/healthcare/articles/survey-stagwells-stgw-harris-poll-170000329.html",
+    "published": "2026-11-10T17:00:00Z",
+    "tickers": [
+     "STGW",
+     "BAYN.DE"
+    ]
+   },
+   {
+    "title": "Stagwell (STGW) Reiterated Guidance After Mixed Results, Is The Stock Fully Valued?",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stagwell-stgw-reiterated-guidance-mixed-151438475.html",
+    "published": "2026-11-07T15:14:38Z",
+    "tickers": [
+     "STGW"
+    ]
+   },
+   {
+    "title": "Stagwell Inc. (STGW) Reports Equity Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+    "publisher": "ACCESS Newswire",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stagwell-inc-stgw-reports-equity-210600733.html",
+    "published": "2026-11-06T21:06:00Z",
+    "tickers": [
+     "STGW"
+    ]
+   },
+   {
+    "title": "Stagwell Media Names Kate Richling as Chief Brand and Communications Officer",
+    "publisher": "ACCESS Newswire",
+    "url": "https://finance.yahoo.com/media-advertising/articles/stagwell-media-names-kate-richling-140000612.html",
+    "published": "2026-11-06T14:00:00Z",
+    "tickers": [
+     "STGW"
+    ]
+   },
+   {
+    "title": "Stagwell (STGW) Announces November and December Investor Conference Schedule",
+    "publisher": "ACCESS Newswire",
+    "url": "https://finance.yahoo.com/media-advertising/articles/stagwell-stgw-announces-november-december-213000053.html",
+    "published": "2026-11-05T21:30:00Z",
+    "tickers": [
+     "STGW"
+    ]
+   },
+   {
+    "title": "Stagwell: 3 Key Takeaways for Long-Term Investors",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stagwell-3-key-takeaways-long-102037275.html",
+    "published": "2026-11-02T10:20:37Z",
+    "tickers": [
+     "STGW"
+    ]
+   },
+   {
+    "title": "Stagwell (STGW) Q3 2026 Earnings Call Transcript",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/media-advertising/articles/stagwell-stgw-q3-2026-earnings-152910326.html",
+    "published": "2026-10-31T15:29:10Z",
+    "tickers": [
+     "STGW"
+    ]
+   },
+   {
+    "title": "B. Riley Adjusts Price Target on Stagwell to $12 From $10, Keeps Buy Rating",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/b-riley-adjusts-price-target-125956869.html",
+    "published": "2026-10-30T12:59:56Z",
+    "tickers": [
+     "STGW"
+    ]
+   },
+   {
+    "title": "Stagwell Inc. Q3 2026 Earnings Call Summary",
+    "publisher": "Moby",
+    "url": "https://finance.yahoo.com/technology/ai/articles/stagwell-inc-q3-2026-earnings-123000938.html",
+    "published": "2026-10-30T12:30:00Z",
+    "tickers": [
+     "NVDA",
+     "STGW",
+     "PLTR",
+     "NOW"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-01T22:59:29Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-01",
+   "version": 1,
+   "price": 11.95,
+   "target": 12.08,
+   "rating": "Hold"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-01T22:59:12Z"
+}
