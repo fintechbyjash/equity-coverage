@@ -22,11 +22,30 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ticker: [TSM, SHEL, BABA, TM]
+        ticker: [SAP, TSM, TM, BABA, SHEL, NVO, ASML, RY, AZN, SONY, BHP, INFY, KO]
     steps:
       - uses: actions/checkout@v5
-      - name: Diag ${{ matrix.ticker }}
+      - name: Generate ${{ matrix.ticker }}
         env:
+          T: ${{ matrix.ticker }}
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
-        run: python3 tests/diag_foreign.py "${{ matrix.ticker }}"
-# temp-bump 2
+          RESULT_FILE: /tmp/r.json
+        run: |
+          set +e
+          python3 pipeline/generate.py "$T" > /tmp/log.txt 2>&1
+          code=$?
+          tail -40 /tmp/log.txt
+          if [ $code -ne 0 ]; then
+            echo "::error title=$T failed::$(grep -v '^\s*$' /tmp/log.txt | tail -3 | tr '\n' ' ' | cut -c1-600)"
+            exit 1
+          fi
+          python3 - <<'PY'
+          import json
+          r = json.load(open("/tmp/r.json"))
+          L = r.get("listing") or {}
+          msg = (f"{r['ticker']} price {r['price']} target {r['target']} ({r['rating']}) | street {(r.get('consensus') or {}).get('target_median')} | "
+                 f"dcf {round(r.get('dcf_value') or 0, 1)} comps {round(r.get('comps_value') or 0, 1)} exit {round(r.get('exit_value') or 0, 1)} | "
+                 f"cur {L.get('currency')} fx {L.get('fx_rate')} adr {L.get('adr_ratio')} {L.get('annual_form')} FY {r.get('fiscal_year')} | "
+                 f"wacc {r.get('wacc')} ev/ebitda {r.get('ev_ebitda')} margin {r.get('ebitda_margin')} | note {L.get('note')}")
+          print("::notice title=" + r["ticker"] + "::" + msg)
+          PY
