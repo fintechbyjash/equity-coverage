@@ -1,19 +1,23 @@
-"""Temporary: print what the pipeline reads for a foreign filer (run in Actions)."""
-import sys, json
+"""Temporary: list the tags a foreign filer uses for capex, operating profit and debt (run in Actions)."""
+import sys, json, re
 sys.path.insert(0, "pipeline")
-import sources, fundamentals, listing, universe
+import sources, universe
 T = sys.argv[1]
 me = next(c for c in universe.load()["companies"] if c["ticker"] == T)
 facts = sources.company_facts(me["cik"])
-mkt = sources.price_history(T); qs = sources.quote_summary(T)
-fin = fundamentals.build(facts)
-raw = {k: fin["items"][k] for k in ("revenue", "operating_income", "d_and_a", "capex", "cfo", "net_income", "eps_diluted",
-                                    "shares_diluted", "long_term_debt", "short_term_debt", "cash", "equity")}
-ifrs = facts["facts"].get("ifrs-full", {})
-rev_ends = {c: sorted({r["end"] for u in ifrs.get(c, {}).get("units", {}).values() for r in u
-                       if r.get("form", "").startswith(("20-F", "40-F")) and "start" in r})[-3:]
-            for c in ("Revenue", "RevenueFromContractsWithCustomers")}
-out = {"labels": fin["labels"], "cur": fin["currency"], "concepts": {k: fin["concepts"].get(k) for k in raw},
-       "raw": raw, "dei": fundamentals.shares_outstanding(facts), "price": mkt["price"],
-       "yahoo_cap": qs.get("market_cap"), "nasdaq_cap": listing._nasdaq_cap(T), "rev_ends": rev_ends}
-print("::notice title=" + T + " diag::" + json.dumps(out, default=str))
+pat = re.compile(r"Purchase|PaymentsToAcquire|Capital|Operating(Profit|Income)|ProfitLossFromOperating|Borrowing|Debt|Bond|Notes|Lease|OperatingActivities|Interest", re.I)
+out = {}
+for ns, tags in facts["facts"].items():
+    for name, node in tags.items():
+        if not pat.search(name):
+            continue
+        for unit, rows in node.get("units", {}).items():
+            ann = [r for r in rows if str(r.get("form", "")).startswith(("20-F", "40-F", "10-K"))]
+            if not ann:
+                continue
+            last = max(r["end"] for r in ann)
+            if last < "2024-01-01":
+                continue
+            v = [r["val"] for r in ann if r["end"] == last][-1]
+            out[f"{ns[:4]}:{name}"] = f"{unit} {last} {v:.4g}"
+print("::notice title=" + T + " tags::" + json.dumps(out)[:60000])
