@@ -1,10 +1,11 @@
 {
- "updated_at": "2026-12-01T20:21:24Z",
- "count": 16,
+ "updated_at": "2026-12-01T22:51:49Z",
+ "count": 17,
  "sectors": {
   "Consumer Discretionary": [
    "F",
-   "SN"
+   "SN",
+   "TXRH"
   ],
   "Consumer Staples": [
    "KO",
@@ -32,6 +33,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "TXRH",
+   "name": "Texas Roadhouse, Inc.",
+   "cik": 1289460,
+   "sector": "Consumer Discretionary",
+   "industry": "Retail-Eating  Places",
+   "exchange": "Nasdaq",
+   "sic": "5812",
+   "city": "Louisville",
+   "state": "KY",
+   "website": "https://www.texasroadhouse.com",
+   "generated_at": "2026-12-01T22:51:32Z",
+   "version": 1,
+   "price": 186.84,
+   "price_date": "2026-12-01",
+   "target": 193.51,
+   "upside": 0.0357,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 150.97,
+    "base": 193.51,
+    "bull": 225.77
+   },
+   "model_scenarios": {
+    "base": 133.92,
+    "bull": 156.24,
+    "bear": 104.48
+   },
+   "dcf_value": 79.101192466707,
+   "comps_value": 113.305540100386,
+   "exit_value": 199.034968470833,
+   "model_value": 133.915572395093,
+   "peer_avg_upside": 0.18565921489284973,
+   "anchor_peers": [
+    "EAT",
+    "ARCO",
+    "YUM",
+    "BLMN",
+    "CAKE"
+   ],
+   "wacc": 0.0954,
+   "peers": [
+    "EAT",
+    "ARCO",
+    "YUM",
+    "BLMN",
+    "CAKE"
+   ],
+   "peer_matches": {
+    "EAT": "Same industry (Yahoo Finance)",
+    "ARCO": "Same industry (Yahoo Finance)",
+    "YUM": "Same industry (Yahoo Finance)",
+    "BLMN": "Same industry (Yahoo Finance)",
+    "CAKE": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 211.8,
+    "target_median": 215.0,
+    "analysts": 25
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 29.38,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-06",
+    "accession": "0001628280-26-071362",
+    "period": "2026-09-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1289460/000162828026071362/txrh-20260929.htm"
+   },
+   "ev_ebitda": 17.7972144765036,
+   "ebitda_margin": 0.115918902021495,
+   "growth_next": 0.12,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.1601,
+     "rev_fc": 5187.5,
+     "rev_act": 5373.3,
+     "rev_err": -0.0346,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.12,
+     "growth_act": 0.0939,
+     "rev_fc": 6018.1,
+     "rev_act": 5878.1,
+     "rev_err": 0.0238,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T22:51:32Z"
+  },
   {
    "ticker": "AB",
    "name": "Alliancebernstein Holding L.P.",
