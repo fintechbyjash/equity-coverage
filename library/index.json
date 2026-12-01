@@ -1,11 +1,12 @@
 {
- "updated_at": "2026-12-01T22:59:30Z",
- "count": 18,
+ "updated_at": "2026-12-01T23:06:33Z",
+ "count": 19,
  "sectors": {
   "Consumer Discretionary": [
    "F",
    "SN",
-   "TXRH"
+   "TXRH",
+   "VSXY"
   ],
   "Consumer Staples": [
    "KO",
@@ -34,6 +35,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "VSXY",
+   "name": "Victoria's Secret & Co.",
+   "cik": 1856437,
+   "sector": "Consumer Discretionary",
+   "industry": "Retail-Women'S Clothing Stores",
+   "exchange": "NYSE",
+   "sic": "5621",
+   "city": "Reynoldsburg",
+   "state": "OH",
+   "website": "https://www.victoriassecretandco.com",
+   "generated_at": "2026-12-01T23:06:17Z",
+   "version": 1,
+   "price": 99.06,
+   "price_date": "2026-12-01",
+   "target": 90.97,
+   "upside": -0.0817,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 66.79,
+    "base": 90.97,
+    "bull": 122.42
+   },
+   "model_scenarios": {
+    "base": 34.26,
+    "bull": 46.1,
+    "bear": 25.15
+   },
+   "dcf_value": 17.0530899686589,
+   "comps_value": 37.0390434445201,
+   "exit_value": 50.0691144100486,
+   "model_value": 34.2566904403871,
+   "peer_avg_upside": 0.06825831916106676,
+   "anchor_peers": [
+    "URBN",
+    "AEO",
+    "ANF",
+    "GAP",
+    "GCO"
+   ],
+   "wacc": 0.1563,
+   "peers": [
+    "URBN",
+    "AEO",
+    "ANF",
+    "GAP",
+    "GCO"
+   ],
+   "peer_matches": {
+    "URBN": "Same industry (Yahoo Finance)",
+    "AEO": "Same industry (Yahoo Finance)",
+    "ANF": "Same industry (Yahoo Finance)",
+    "GAP": "Same industry (Yahoo Finance)",
+    "GCO": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 103.5,
+    "target_median": 105.5,
+    "analysts": 12
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 22.11,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-09-04",
+    "accession": "0001856437-26-000021",
+    "period": "2026-08-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000021/vsco-20260801.htm"
+   },
+   "ev_ebitda": 16.4212609823183,
+   "ebitda_margin": 0.0776743476270411,
+   "growth_next": 0.0296,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.0455,
+     "growth_act": 0.0078,
+     "rev_fc": 5900.9,
+     "rev_act": 6230.0,
+     "rev_err": -0.0528,
+     "gm_fc": 0.3627,
+     "gm_act": 0.3666,
+     "gm_err_pts": -0.0039
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": -0.009,
+     "growth_act": 0.0518,
+     "rev_fc": 6173.8,
+     "rev_act": 6553.0,
+     "rev_err": -0.0579,
+     "gm_fc": 0.3627,
+     "gm_act": 0.3638,
+     "gm_err_pts": -0.0011
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T23:06:17Z"
+  },
   {
    "ticker": "STGW",
    "name": "Stagwell Inc",
