@@ -206,12 +206,13 @@ def _label(d: dict) -> str:
 
 
 RESULTS_6K = re.compile(r"\b(results|earnings|financial (?:report|statements|highlights)|quarterly (?:report|statement)|"
-                        r"interim (?:report|results|financial)|half[- ]year|first[- ]half|(?:first|second|third|fourth) quarter|"
-                        r"\bQ[1-4]\b|full[- ]year|annual results|trading (?:update|statement))", re.I)
+                        r"interim (?:report|results|financial)|half[- ]year|first[- ]half|(?:first|second|third|fourth|1st|2nd|3rd|4th) quarter|"
+                        r"\bQ[1-4]\b|full[- ]year|annual results)", re.I)
 NOT_RESULTS_6K = re.compile(r"monthly revenue|net sales for (?:january|february|march|april|may|june|july|august|september|"
-                            r"october|november|december)|share (?:buy-?back|repurchase) (?:transaction|update)|transaction in own shares|"
-                            r"director|notice of (?:annual )?general meeting|voting rights|total voting|form 20-f|annual report on form|production,? sales,? and export|sales,? production|production results|vehicle sales|monthly (?:sales|operating)|sales volume for|deliveries for (?:january|february|march|april|may|june|july|august|september|october|november|december)", re.I)
-SCAN_6K = 40
+                            r"october|november|december)|share (?:buy-?back|repurchase) (?:transaction|update)|transactions? in own shares|"
+                            r"director(?:/pdmr)? (?:shareholding|dealing|declaration)|notice of (?:annual |extraordinary )?general meeting|total voting rights|"
+                            r"form 20-f|annual report on form|update note|outlooks presented may vary|production,? sales,? and export|sales,? production|production results|vehicle sales|monthly (?:sales|operating)|sales volume for|deliveries for (?:january|february|march|april|may|june|july|august|september|october|november|december)", re.I)
+SCAN_6K = 30
 COVER = re.compile(r"report of foreign (?:private )?issuer|pursuant to rule 13a-16|form 6-k|securities exchange act of 1934|"
                    r"commission file number|indicate by check mark", re.I)
 
@@ -223,14 +224,15 @@ def is_foreign(rec: dict) -> bool:
 
 
 def _results_6k(cik: int, rec: dict, want: int) -> list[tuple[int, list[dict]]]:
-    """Recent 6-Ks that carry a results release: [(index into recent, exhibits)], newest first."""
+    """Recent 6-Ks that carry a results release: [(index into recent, exhibits)], newest first.
+    Results releases are long documents, so big 6-Ks are checked first; daily notices (buybacks, holdings) are small."""
+    sizes = rec.get("size", [])
+    all6 = [i for i, f in enumerate(rec.get("form", [])) if f in ("6-K", "6-K/A")][:250]
+    big = [i for i in all6 if (sizes[i] if i < len(sizes) else 0) >= 60_000][:SCAN_6K]
+    small = [i for i in all6 if i not in big][:15]
     out = []
-    seen = 0
-    for i, form in enumerate(rec.get("form", [])):
-        if form not in ("6-K", "6-K/A"):
-            continue
-        seen += 1
-        if seen > SCAN_6K or len(out) >= want:
+    for i in big + small:
+        if len(out) >= want:
             break
         accn = rec["accessionNumber"][i]
         base = f"https://www.sec.gov/Archives/edgar/data/{cik}/{accn.replace('-', '')}"
@@ -238,23 +240,26 @@ def _results_6k(cik: int, rec: dict, want: int) -> list[tuple[int, list[dict]]]:
         primary = rec.get("primaryDocument", [""] * (i + 1))[i]
         blob = " ".join(f"{d['desc']} {d['url'].rsplit('/', 1)[-1]}" for d in docs) + " " + (
             rec.get("primaryDocDescription", [""] * (i + 1))[i] or "")
-        hit = bool(RESULTS_6K.search(blob)) and not NOT_RESULTS_6K.search(blob)
+        if NOT_RESULTS_6K.search(blob):
+            continue
+        hit = bool(RESULTS_6K.search(blob))
         if not hit and primary:
             # descriptions are often just "6-K" / "EX-99.1": read the opening of the main document
             try:
                 d = next((x for x in docs if x["type"].upper().startswith("EX-99")), None)
                 url = d["url"] if d else f"{base}/{primary}"
                 raw = sources._get(url, headers={"User-Agent": sources.SEC_UA}, as_json=False)
-                head = _text(raw if isinstance(raw, str) else raw.decode("utf-8", "ignore"))[:2500]
+                head = _text(raw if isinstance(raw, str) else raw.decode("utf-8", "ignore"))[:3000]
                 hit = bool(re.search(r"\b(results|earnings|financial report|interim report|quarterly statement)\b", head, re.I)
                            and re.search(r"\b(quarter|half[- ]year|six months|nine months|full[- ]year|fiscal year|Q[1-4])\b", head, re.I)
-                           and not NOT_RESULTS_6K.search(head[:600]))
+                           and not NOT_RESULTS_6K.search(head[:1500]))
             except Exception:  # noqa: BLE001
                 hit = False
         if hit:
             if not any(d["type"].upper().startswith("EX-99") for d in docs) and primary:
                 docs = [{"type": "EX-99", "desc": "Results release", "url": f"{base}/{primary}"}] + docs
             out.append((i, docs))
+    out.sort(key=lambda x: x[0])  # newest first (recent filings are listed newest first)
     return out
 
 

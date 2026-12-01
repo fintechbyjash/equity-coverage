@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ticker: [SAP, TSM, NVO, TM, ASML, SHEL, BABA, RY, KO, SONY]
+        ticker: [SAP, TSM, NVO, TM, ASML, SHEL, BABA, RY, KO, SONY, TTE, UL]
     steps:
       - uses: actions/checkout@v5
       - name: Earnings + news ${{ matrix.ticker }}
