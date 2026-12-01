@@ -82,7 +82,8 @@ IFRS = {'revenue': ['Revenue', 'RevenueFromContractsWithCustomers', 'RevenueFrom
         'eps_diluted': ['DilutedEarningsLossPerShare', 'BasicAndDilutedEarningsLossPerShare', 'DilutedEarningsLossPerShareFromContinuingOperations'],
         'shares_diluted': ['AdjustedWeightedAverageShares', 'WeightedAverageShares'],
         'cfo': ['CashFlowsFromUsedInOperatingActivities', 'CashFlowsFromUsedInOperatingActivitiesContinuingOperations'],
-        'capex': ['PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities', 'PurchaseOfPropertyPlantAndEquipment', 'PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets'],
+        'capex': ['PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities', 'PurchaseOfPropertyPlantAndEquipment', 'PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets',
+        'PurchaseOfOtherLongtermAssetsClassifiedAsInvestingActivities'],
         'dividends': ['DividendsPaidClassifiedAsFinancingActivities', 'DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities', 'DividendsPaid', 'DividendsPaidOrdinaryShares'],
         'cash': ['CashAndCashEquivalents'],
         'current_assets': ['CurrentAssets'],
@@ -232,6 +233,51 @@ def build(facts: dict, years: int = 5) -> dict:
                 eq = eq / 1e6 if eq is not None else items["equity"][i]
                 if eq is not None:
                     items["total_liabilities"][i] = round(items["total_assets"][i] - eq, 3)
+
+    def annual(concept, kind="stock"):
+        return {e: v[0] / 1e6 for e, v in _annual_values(_facts(facts, concept, cur), kind).items()}
+
+    # operating profit: many IFRS income statements don't present it - derive it as pre-tax profit + interest
+    if any(v is None for v in items["operating_income"]):
+        hit = False
+        for i in range(len(ends)):
+            if items["operating_income"][i] is None and items["pretax_income"][i] is not None:
+                items["operating_income"][i] = round(items["pretax_income"][i] + (items["interest_expense"][i] or 0), 3)
+                hit = True
+        if hit:
+            used["operating_income"] = (used.get("operating_income") or "") + " (derived: pre-tax income + interest)"
+
+    # debt: IFRS filers often tag bonds apart from bank borrowings; US-GAAP filers sometimes tag only notes
+    extras = {"long_term_debt": ["NoncurrentPortionOfNoncurrentBondsIssued", "NoncurrentBondsIssued"],
+              "short_term_debt": ["CurrentBondsIssuedAndCurrentPortionOfNoncurrentBondsIssued", "CurrentBondsIssued"]}
+    total_b = annual("Borrowings")
+    for key, tags in extras.items():
+        bonds = next((v for v in (annual(t) for t in tags) if v), {})
+        if not bonds:
+            continue
+        for i, e in enumerate(ends):
+            b = bonds.get(e)
+            if b is None:
+                continue
+            cur_v = items[key][i] or 0
+            others = (items["long_term_debt"][i] or 0) + (items["short_term_debt"][i] or 0)
+            if total_b.get(e) and others + b > total_b[e] * 1.05:
+                continue  # the borrowings figure already includes the bonds
+            items[key][i] = round(cur_v + b, 3)
+            used[key] = (used.get(key) or "") + " + bonds issued"
+    if all(v is None for v in items["long_term_debt"]):
+        parts = [annual(t) for t in ("SeniorLongTermNotes", "ConvertibleDebtNoncurrent", "LongTermNotesPayable",
+                                     "UnsecuredLongTermDebt", "LongTermBankLoansNoncurrent")]
+        parts = [p for p in parts if p]
+        if parts:
+            items["long_term_debt"] = [round(sum(p.get(e, 0) for p in parts), 3) if any(e in p for p in parts) else None
+                                       for e in ends]
+            used["long_term_debt"] = "sum of notes / convertible / bank-loan tags"
+
+    # capital spending: when no standard tag exists (custom company tags), assume capex = D&A and say so
+    if all(v is None for v in items["capex"]) and any(v for v in items["d_and_a"]):
+        items["capex"] = [abs(v) if v is not None else None for v in items["d_and_a"]]
+        used["capex"] = "not tagged - estimated as equal to D&A"
 
     # detail lines a company doesn't tag in some years: an explicit 0 so every model link has a value to flow
     for key in ZERO_IF_UNTAGGED:

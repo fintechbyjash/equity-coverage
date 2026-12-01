@@ -58,21 +58,35 @@ def share_basis(fin: dict, facts: dict, ticker: str, price: float, qs: dict | No
         return ordinary / fin["adr_ratio"]
     qs = qs if qs is not None else sources.quote_summary(ticker)
     caps = [c for c in ((qs or {}).get("market_cap"), _nasdaq_cap(ticker)) if c]
-    ratios = [snap(ordinary / (c / price)) for c in caps]
-    ratios = [r for r in ratios if r]
-    if not ratios:
-        # no usable market cap: keep ordinary shares, but say so (most foreign listings are 1:1)
-        print(f"  ! {ticker}: couldn't confirm the ADR ratio (caps {caps}); assuming 1 US share = 1 ordinary share")
+    # the cover-page count and the income-statement count can be on different bases (ADS vs ordinary):
+    # use whichever lines up with a common ADR ratio
+    diluted = (it.get("shares_diluted") or [None])[-1]
+    found = []
+    for base in [b for b in (ordinary, diluted) if b]:
+        for c in caps:
+            r = snap(base / (c / price))
+            if r:
+                found.append((abs(base / (c / price) / r - 1), r, base))
+    if not found:
+        print(f"  ! {ticker}: couldn't confirm the ADR ratio (caps {caps}); using market cap / price as the share count")
+        fin["adr_ratio_note"] = "share count taken from market cap / price"
         fin["adr_ratio"] = 1.0
-        fin["adr_ratio_note"] = "assumed 1:1 (market cap unavailable)"
-        return ordinary
-    ratio = max(set(ratios), key=ratios.count)
+        return round(caps[0] / price, 3) if caps else ordinary
+    _err, ratio, base = min(found)
     print(f"  US listing = {ratio:g} ordinary share(s) (from market cap / US price)")
+    if base != diluted and diluted and abs(diluted / ordinary - 1) > 0.25:
+        # the two counts disagree by more than dilution: restate the income-statement count onto the same basis
+        r2 = snap(diluted / (base / ratio))
+        if r2 and r2 != 1:
+            fundamentals.per_listed_share(fin, r2)  # records adr_ratio = r2 (ordinary shares per US share)
+            return round(base / ratio, 3)
+        fin["adr_ratio"] = ratio
+        return round(base / ratio, 3)
     if ratio != 1:
         fundamentals.per_listed_share(fin, ratio)
     else:
         fin["adr_ratio"] = 1.0
-    return round(ordinary / ratio, 3)
+    return round(base / ratio, 3)
 
 
 def prepare(facts: dict, ticker: str, price: float, years: int = 5, qs: dict | None = None) -> tuple[dict, float]:
