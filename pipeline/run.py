@@ -166,10 +166,10 @@ def process(calc, path: Path | None, cfg: dict, now: str, ctx: dict) -> dict:
     cik, sec_name = sources.cik_for(ticker)
     facts = sources.company_facts(cik)
     subs = sources.submissions(cik)
-    fin = fundamentals.build(facts)
-    shares = fundamentals.shares_outstanding(facts) or fin["items"]["shares_diluted"][-1]
     mkt = sources.price_history(ticker)
     qs = sources.quote_summary(ticker)
+    import listing
+    fin, shares = listing.prepare(facts, ticker, mkt["price"], qs=qs)
     filings = sources.annual_filings(subs, cik)
     recent = sources.recent_filings(subs, cik)
     price = mkt["price"]

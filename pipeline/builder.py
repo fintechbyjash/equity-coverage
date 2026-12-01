@@ -1066,12 +1066,17 @@ def _cover(wb, T, label, live, ctx, VS, WA, RB, IS, BS, CF):
         ws[c].alignment = Alignment(horizontal="left", vertical="center")
     ws.row_dimensions[6].height = 50
     CV.put("C7", "Rating rule: Buy at 15%+ upside to target, Sell at 10%+ downside, otherwise Hold.")
+    import listing as _listing
+    _note = _listing.note(ctx.get("fin") or {})
+    if _note:
+        CV.put("C8", "Foreign filer: " + _note)
 
     band(9, "COMPANY SNAPSHOT")
     kv(10, "C", "Company:", live["company"]); kv(10, "F", "Ticker:", T); kv(10, "I", "Exchange:", ctx.get("exchange") or "NYSE")
     kv(11, "C", "Sector:", ctx.get("sector") or "n/a"); kv(11, "F", "Price date:", "=Live_Data!$B$7")
-    kv(11, "I", "Currency:", "USD ($mm)")
-    kv(12, "C", "Share price:", "=Live_Data!$B$6", PS); kv(12, "F", "Latest 10-K filed:", "=Live_Data!$B$11")
+    _fx = (ctx.get("fin") or {}).get("fx")
+    kv(11, "I", "Currency:", f"USD ($mm), from {_fx['currency']} at {_fx['rate']:.6g}" if _fx else "USD ($mm)")
+    kv(12, "C", "Share price:", "=Live_Data!$B$6", PS); kv(12, "F", f"Latest {(ctx.get('fin') or {}).get('annual_form') or '10-K'} filed:", "=Live_Data!$B$11")
     kv(12, "I", "Active case:", f'=CHOOSE({RB.ref("$D$5")},"Bull","Base","Bear")')
     kv(13, "C", "Shares out. (mm):", "=Live_Data!$B$8", NUM)
 

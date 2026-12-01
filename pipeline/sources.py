@@ -181,7 +181,7 @@ def _quote_summary(ticker: str) -> dict:
         else:
             data = _get(
                 f"https://query2.finance.yahoo.com/v10/finance/quoteSummary/{sym}"
-                f"?modules=financialData,defaultKeyStatistics,summaryProfile&crumb={_yahoo_crumb()}",
+                f"?modules=financialData,defaultKeyStatistics,summaryProfile,price&crumb={_yahoo_crumb()}",
                 headers={"User-Agent": "Mozilla/5.0 (ModelPulse)"}, tries=2)
         res = data["quoteSummary"]["result"][0]
     except Exception as exc:  # noqa: BLE001
@@ -189,6 +189,7 @@ def _quote_summary(ticker: str) -> dict:
             print(f"  ! consensus unavailable for {sym}: {exc}")
         return {}
     fd, ks, sp = res.get("financialData", {}), res.get("defaultKeyStatistics", {}), res.get("summaryProfile", {})
+    pr = res.get("price", {})
     raw = lambda d, k: (d.get(k) or {}).get("raw") if isinstance(d.get(k), dict) else d.get(k)  # noqa: E731
     return {
         "target_mean": raw(fd, "targetMeanPrice"), "target_median": raw(fd, "targetMedianPrice"),
@@ -197,6 +198,8 @@ def _quote_summary(ticker: str) -> dict:
         "beta": raw(ks, "beta"), "sector": sp.get("sector"), "industry": sp.get("industry"),
         "revenue": (raw(fd, "totalRevenue") / 1e6) if raw(fd, "totalRevenue") else None,
         "website": sp.get("website"), "source": "Yahoo Finance",
+        "market_cap": (raw(pr, "marketCap") / 1e6) if raw(pr, "marketCap") else None,
+        "quote_currency": pr.get("currency"), "country": sp.get("country"),
     }
 
 
@@ -213,6 +216,35 @@ def similar_symbols(ticker: str) -> list[str]:
     except Exception as exc:  # noqa: BLE001
         print(f"  ! similar companies unavailable for {sym}: {exc}")
         return []
+
+
+_FX: dict[str, tuple[float, str]] = {}
+
+
+def fx_rate(cur: str) -> tuple[float, str]:
+    """US dollars per one unit of `cur` and its date (Yahoo Finance spot rate)."""
+    cur = cur.upper()
+    if cur == "USD":
+        return 1.0, dt.date.today().isoformat()
+    if cur in _FX:
+        return _FX[cur]
+    if FIXTURES:
+        data = _fixture("fx.json")
+        _FX[cur] = (float(data[cur]), data.get("as_of", ""))
+        return _FX[cur]
+    rate = when = None
+    try:
+        h = price_history(f"{cur}USD=X")
+        rate, when = h["price"], h["as_of"]
+    except Exception as exc:  # noqa: BLE001
+        print(f"  ! {cur}USD=X unavailable ({exc}); trying {cur}=X")
+    if not rate:
+        h = price_history(f"{cur}=X")  # quoted as units of cur per USD
+        rate, when = (1 / h["price"] if h["price"] else None), h["as_of"]
+    if not rate or rate <= 0:
+        raise RuntimeError(f"no exchange rate for {cur}")
+    _FX[cur] = (float(rate), when)
+    return _FX[cur]
 
 
 def rates() -> dict:

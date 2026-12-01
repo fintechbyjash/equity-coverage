@@ -66,7 +66,7 @@ def main():
             print(f"  ! {T}: no price ({exc})")
         try:
             subs = sources.submissions(meta["cik"])
-            latest = sources.recent_filings(subs, meta["cik"], forms=("10-K", "10-K/A", "10-Q", "10-Q/A"), limit=1)
+            latest = sources.recent_filings(subs, meta["cik"], forms=("10-K", "10-K/A", "10-Q", "10-Q/A", "20-F", "20-F/A", "40-F", "40-F/A"), limit=1)
             if latest:
                 meta["latest_filing_seen"] = latest[0]
             have = (meta.get("last_filing") or {}).get("accession")

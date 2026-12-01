@@ -37,9 +37,9 @@ def peer_snapshot(ticker: str) -> dict:
     try:
         cik, name = sources.cik_for(t)
         facts = sources.company_facts(cik)
-        fin = fundamentals.build(facts)
-        shares = fundamentals.shares_outstanding(facts) or fin["items"]["shares_diluted"][-1]
         mkt = sources.price_history(t)
+        import listing
+        fin, shares = listing.prepare(facts, t, mkt["price"])
         rt = ratios.compute(fin, mkt["price"], shares)
         qs = sources.quote_summary(t)
         g = rt["groups"]

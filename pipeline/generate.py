@@ -21,6 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import analytics  # noqa: E402
 import fundamentals  # noqa: E402
+import listing  # noqa: E402
 import ratios  # noqa: E402
 import sources  # noqa: E402
 import universe  # noqa: E402
@@ -131,7 +132,7 @@ def pick_peers(me: dict, uni: list[dict], my_rev: float | None, n: int = 5) -> l
     for t, why, c, _yr in ranked[:15]:
         try:
             facts = sources.company_facts(c["cik"])
-            fin = fundamentals.build(facts, years=3)
+            fin = listing.to_usd(fundamentals.build(facts, years=3))
             rev = fin["items"]["revenue"][-1]
             if not rev or rev <= 0:
                 continue
@@ -154,7 +155,10 @@ def pick_peers(me: dict, uni: list[dict], my_rev: float | None, n: int = 5) -> l
             continue
         it = p["fin"]["items"]
         last = lambda k: (it.get(k) or [None])[-1] or 0  # noqa: E731
-        shares = fundamentals.shares_outstanding(p["facts"]) or last("shares_diluted")
+        try:
+            shares = listing.share_basis(p["fin"], p["facts"], p["c"]["ticker"], px)
+        except Exception:  # noqa: BLE001
+            shares = None
         if not shares:
             continue
         q = sources.quote_summary(p["c"]["ticker"])
@@ -271,9 +275,10 @@ def sector_check(me, fin, facts, price, shares, peers) -> dict | None:
     eq, ni = last("equity"), last("net_income")
     out = {"kind": kind}
     if kind in ("bank", "insurer", "financial"):
-        gw = fundamentals.latest_annual(facts, ["Goodwill"]) or 0
+        gw = fundamentals.latest_annual(facts, ["Goodwill"], fin=fin) or 0
         intang = fundamentals.latest_annual(facts, ["IntangibleAssetsNetExcludingGoodwill",
-                                                    "FiniteLivedIntangibleAssetsNet"]) or 0
+                                                    "FiniteLivedIntangibleAssetsNet",
+                                                    "IntangibleAssetsOtherThanGoodwill"], fin=fin) or 0
         bvps = eq / shares if eq else None
         tbvps = (eq - gw - intang) / shares if eq else None
         eq_prev = last("equity", -2)
@@ -502,18 +507,16 @@ def market_inputs(T: str, me: dict, now) -> dict:
     """Latest 10-K financials, price, consensus, rates and the Live_Data payload for one company."""
     facts = sources.company_facts(me["cik"])
     subs = sources.submissions(me["cik"])
-    try:
-        fin = fundamentals.build(facts)
-    except fundamentals.NonUSD as e:
-        raise SystemExit(f"{T}: files its financials with the SEC in {e} (IFRS / 20-F filer). Models are built in "
-                         "US dollars from US-GAAP 10-K data, so this company can't be modeled yet")
-    except ValueError:
-        raise SystemExit(f"{T}: no annual 10-K XBRL financials on file with the SEC yet - nothing to model")
-    if len(fin["labels"]) < 2:
-        raise SystemExit(f"{T}: fewer than two years of annual XBRL financials - nothing to model")
-    shares = fundamentals.shares_outstanding(facts) or fin["items"]["shares_diluted"][-1]
     mkt = sources.price_history(T)
     qs = sources.quote_summary(T)
+    try:
+        fin, shares = listing.prepare(facts, T, mkt["price"], qs=qs)
+    except ValueError:
+        raise SystemExit(f"{T}: no annual XBRL financials (10-K, 20-F or 40-F) on file with the SEC yet - nothing to model")
+    if len(fin["labels"]) < 2:
+        raise SystemExit(f"{T}: fewer than two years of annual XBRL financials - nothing to model")
+    if mkt.get("currency") and mkt["currency"] != "USD":
+        raise SystemExit(f"{T}: Yahoo quotes this listing in {mkt['currency']}, not US dollars - nothing to compare a target with")
     rates = sources.rates()
     try:
         spy = sources.price_history("SPY")["history"]
@@ -534,7 +537,8 @@ def market_inputs(T: str, me: dict, now) -> dict:
         "ticker": T, "company": name, "price": price, "price_date": mkt["as_of"], "shares": shares,
         "market_cap": price * shares if shares else None, "net_debt": debt - (items["cash"][-1] or 0),
         "tenk_filed": filings[0]["filed"] if filings else "", "tenk_url": filings[0]["url"] if filings else "",
-        "sources": f"SEC EDGAR XBRL (CIK {me['cik']}); prices & consensus: {mkt['source']}",
+        "sources": f"SEC EDGAR XBRL (CIK {me['cik']}); prices & consensus: {mkt['source']}"
+                   + (f"; {listing.note(fin)}" if listing.note(fin) else ""),
         "refreshed_at": now.strftime("%Y-%m-%d %H:%M UTC"), "financials": fin,
         "market": {**wacc, "street_mean": qs.get("target_mean"), "street_median": qs.get("target_median"),
                    "street_high": qs.get("target_high"), "street_low": qs.get("target_low"),
@@ -613,6 +617,10 @@ def generate(ticker: str, allow_any: bool = False, rebuild: bool = False, reason
         "peer_matches": {p["ticker"]: p.get("match") for p in peers},
         "consensus": {k: qs.get(k) for k in ("target_mean", "target_median", "analysts")},
         "beta_source": beta_src, "fiscal_year": fin["labels"][-1],
+        "listing": ({"currency": (fin.get("fx") or {}).get("currency") or fin.get("currency"),
+                     "fx_rate": (fin.get("fx") or {}).get("rate"), "fx_date": (fin.get("fx") or {}).get("as_of"),
+                     "adr_ratio": fin.get("adr_ratio"), "annual_form": fin.get("annual_form"),
+                     "note": listing.note(fin)} if fin.get("foreign") or fin.get("fx") else None),
     }
     rec["sector_check"] = sector_check(me, fin, facts, price, shares, peers)
     try:
@@ -626,7 +634,8 @@ def generate(ticker: str, allow_any: bool = False, rebuild: bool = False, reason
     import guidance
     next_g = (model["rb_cases"]["growth"]["base"] or [None])[0]
     rec["guidance"] = None if sources.FIXTURES else guidance.latest(subs, me["cik"], next_g)
-    recent = sources.recent_filings(subs, me["cik"], forms=("10-K", "10-K/A", "10-Q", "10-Q/A"), limit=1)
+    recent = sources.recent_filings(subs, me["cik"], forms=("10-K", "10-K/A", "10-Q", "10-Q/A", "20-F", "20-F/A",
+                                                           "40-F", "40-F/A"), limit=1)
     rec["last_filing"] = recent[0] if recent else None
     rec["ev_ebitda"] = (model.get("comps_self") or {}).get("ev_ebitda")
     rec["ebitda_margin"] = (model["is"]["ebitda_m"] or [None] * 3)[2]

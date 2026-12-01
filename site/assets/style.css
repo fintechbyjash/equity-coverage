@@ -512,3 +512,4 @@ th.sortable { cursor: pointer; }
   table.stack td.hide-sm { display: flex; }
 }
 @media (max-width: 520px) { table.stack td[data-l]:has(> .btn:only-child)::before { content: none; } }
+.fx-note { font-size: 13px; color: var(--ink-2); background: var(--bg-2, rgba(0,0,0,.03)); border-left: 3px solid var(--s1); padding: 8px 12px; border-radius: 4px; }

@@ -357,7 +357,7 @@ async function latestFiling(url, env, ctx) {
     if (!r.ok) return { ticker: t, latest: null, error: `SEC ${r.status}` };
     const rec = (await r.json()).filings?.recent || {};
     for (let i = 0; i < (rec.form || []).length; i++) {
-      if (["10-K", "10-K/A", "10-Q", "10-Q/A"].includes(rec.form[i])) {
+      if (["10-K", "10-K/A", "10-Q", "10-Q/A", "20-F", "20-F/A", "40-F", "40-F/A"].includes(rec.form[i])) {
         return { ticker: t, latest: { form: rec.form[i], filed: rec.filingDate[i], accession: rec.accessionNumber[i], period: rec.reportDate[i],
           url: `https://www.sec.gov/Archives/edgar/data/${Number(m.cik)}/${rec.accessionNumber[i].replace(/-/g, "")}/${rec.primaryDocument[i]}` } };
       }

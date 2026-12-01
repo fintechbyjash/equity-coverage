@@ -360,7 +360,7 @@
         await new Promise((res) => setTimeout(res, 3000));
         const s = await fetch(`${base}/api/status?ticker=${encodeURIComponent(t)}&since=${encodeURIComponent(since)}`).then((x) => x.json());
         if (s.status === "ready") { draw(6); RECENT = null; announce(`${t} model is ready`); out.innerHTML = resultCard(s.model, "Fresh build"); stat.innerHTML = ""; return; }
-        if (s.status === "failed") throw new Error(`We couldn't build ${esc(t)}. The usual reasons: no annual US-GAAP XBRL financials on file yet (new registrants, recent reorganizations), a foreign filer reporting in another currency, or a fund or trust. <a href="${esc(s.run_url)}" target="_blank" rel="noopener">Build log</a>.`);
+        if (s.status === "failed") throw new Error(`We couldn't build ${esc(t)}. The usual reasons: no annual XBRL financials on file yet (new registrants, recent reorganizations), a foreign company whose filings don't use standard IFRS tags, or a fund or trust. <a href="${esc(s.run_url)}" target="_blank" rel="noopener">Build log</a>.`);
         draw(phaseOf(s), s.status === "queued" ? "waiting for a free build machine" : "");
       }
       throw new Error("This is taking longer than usual. Try the model page in a few minutes: " + `<a href="#/m/${esc(t)}">${esc(t)}</a>`);
@@ -492,7 +492,7 @@
     if (seen && used.accession && seen.accession !== used.accession && seen.filed >= (used.filed || "")) {
       return `<div class="warn section stale"><div><b>Newer filing available.</b> ${esc(m.name)} filed a ${esc(seen.form)} on ${esc(seen.filed)}${seen.period ? ` (period ending ${esc(seen.period)})` : ""}, after this model was built from the ${esc(used.form || "10-K")} filed ${esc(used.filed || "earlier")}. <a href="${esc(seen.url)}" target="_blank" rel="noopener">Open the filing ↗</a></div>${btn}</div>`;
     }
-    if (days >= 30) return `<div class="warn section stale"><div><b>Priced ${days} days ago.</b> The share price, rates and street targets in this model are from ${esc(m.price_date)}. No newer 10-K or 10-Q has been filed, so the financials are current.</div>${btn}</div>`;
+    if (days >= 30) return `<div class="warn section stale"><div><b>Priced ${days} days ago.</b> The share price, rates and street targets in this model are from ${esc(m.price_date)}. No newer annual or quarterly report has been filed, so the financials are current.</div>${btn}</div>`;
     return "";
   }
   function forecastPanel(m) {
@@ -1349,6 +1349,7 @@
           <div><div class="note">Peer median P/FFO</div><b>${mult(chk.peer_multiple)}</b></div><div><div class="note">Implied value</div><b>${usd(chk.implied_value)}</b></div>`}</div></div>` : ""}
 
       <div id="stale-slot">${staleBanner(m, null)}</div>
+      ${m.listing?.note ? `<div class="note section fx-note"><b>Foreign filer.</b> ${esc(m.listing.note)}</div>` : ""}
       ${changesPanel(m)}
       <section class="section card"><div class="card-h"><h2>Valuation range</h2><span class="note">bars show ranges; the dashed line is the target</span></div><div class="chart-wrap" id="ff"></div></section>
 

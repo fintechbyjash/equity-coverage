@@ -70,6 +70,35 @@ LINE_ITEMS: list[tuple[str, str, str, list[str]]] = [
         "EquityMethodInvestments", "LongTermInvestments"]),
 ]
 
+# IFRS (ifrs-full) names used by 20-F / 40-F filers, tried after the US-GAAP names above
+IFRS = {'revenue': ['Revenue', 'RevenueFromContractsWithCustomers', 'RevenueFromSaleOfGoods'],
+        'cogs': ['CostOfSales'],
+        'operating_income': ['ProfitLossFromOperatingActivities'],
+        'd_and_a': ['DepreciationAndAmortisationExpense', 'AdjustmentsForDepreciationAndAmortisationExpense', 'DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss', 'AdjustmentsForDepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss', 'DepreciationExpense'],
+        'interest_expense': ['FinanceCosts', 'InterestExpenseOnBorrowings', 'InterestPaidClassifiedAsOperatingActivities'],
+        'pretax_income': ['ProfitLossBeforeTax'],
+        'income_tax': ['IncomeTaxExpenseContinuingOperations'],
+        'net_income': ['ProfitLossAttributableToOwnersOfParent'],
+        'eps_diluted': ['DilutedEarningsLossPerShare', 'BasicAndDilutedEarningsLossPerShare', 'DilutedEarningsLossPerShareFromContinuingOperations'],
+        'shares_diluted': ['AdjustedWeightedAverageShares', 'WeightedAverageShares'],
+        'cfo': ['CashFlowsFromUsedInOperatingActivities', 'CashFlowsFromUsedInOperatingActivitiesContinuingOperations'],
+        'capex': ['PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities', 'PurchaseOfPropertyPlantAndEquipment', 'PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets'],
+        'dividends': ['DividendsPaidClassifiedAsFinancingActivities', 'DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities', 'DividendsPaid', 'DividendsPaidOrdinaryShares'],
+        'cash': ['CashAndCashEquivalents'],
+        'current_assets': ['CurrentAssets'],
+        'current_liabilities': ['CurrentLiabilities'],
+        'short_term_debt': ['CurrentBorrowings', 'ShorttermBorrowings', 'CurrentPortionOfLongtermBorrowings', 'CurrentLoansAndBorrowings', 'CurrentBondsIssued'],
+        'long_term_debt': ['NoncurrentPortionOfNoncurrentBorrowings', 'LongtermBorrowings', 'NoncurrentBorrowings', 'NoncurrentLoansAndBorrowings', 'Borrowings'],
+        'equity': ['EquityAttributableToOwnersOfParent', 'Equity'],
+        'ppe_net': ['PropertyPlantAndEquipment'],
+        'sga': ['SellingGeneralAndAdministrativeExpense', 'AdministrativeExpense'],
+        'buybacks': ['PaymentsToAcquireOrRedeemEntitysShares', 'PurchaseOfTreasuryShares'],
+        'debt_repaid': ['RepaymentsOfBorrowingsClassifiedAsFinancingActivities', 'RepaymentsOfBorrowings', 'RepaymentsOfNoncurrentBorrowings', 'RepaymentsOfBondsNotesAndDebentures'],
+        'debt_issued': ['ProceedsFromBorrowingsClassifiedAsFinancingActivities', 'ProceedsFromBorrowings', 'ProceedsFromNoncurrentBorrowings', 'ProceedsFromIssueOfBondsNotesAndDebentures'],
+        'cfi': ['CashFlowsFromUsedInInvestingActivities'],
+        'cff': ['CashFlowsFromUsedInFinancingActivities'],
+        'equity_investments': ['InvestmentsAccountedForUsingEquityMethod']}
+
 PER_SHARE = {"eps_diluted"}
 ZERO_IF_UNTAGGED = ("short_term_debt", "debt_repaid", "debt_issued", "buybacks", "dividends",
                     "equity_investments")
@@ -81,28 +110,47 @@ def _d(s: str) -> dt.date:
 
 
 class NonUSD(ValueError):
-    """Company reports in another currency (typically an IFRS 20-F filer)."""
+    """Kept for callers that still catch it; build() now converts instead of raising."""
+
+
+def concepts_for(key: str) -> list[str]:
+    """US-GAAP names first, then IFRS names (net income: owners of the parent before total profit)."""
+    base = next(c for k, _l, _kind, c in LINE_ITEMS if k == key)
+    extra = IFRS.get(key, [])
+    if key == "net_income":
+        return ["NetIncomeLoss"] + extra + [c for c in base if c != "NetIncomeLoss"]
+    return base + [c for c in extra if c not in base]
+
+
+def _node(facts: dict, concept: str) -> dict | None:
+    f = facts.get("facts", {})
+    return f.get("us-gaap", {}).get(concept) or f.get("ifrs-full", {}).get(concept)
 
 
 def reporting_currency(facts: dict) -> str | None:
-    """Currency of the revenue / net income facts; None if no such facts."""
+    """Currency the company reports in: the unit with the most annual revenue / net income facts."""
     for key in ("revenue", "net_income"):
-        for _k, _l, _kind, concepts in [x for x in LINE_ITEMS if x[0] == key]:
-            for c in concepts:
-                node = facts.get("facts", {}).get("us-gaap", {}).get(c) or facts.get("facts", {}).get("ifrs-full", {}).get(c)
-                if node and node.get("units"):
-                    units = node["units"]
-                    return "USD" if "USD" in units else next(iter(units))
+        for c in concepts_for(key):
+            node = _node(facts, c)
+            if node and node.get("units"):
+                counts = {u: sum(1 for r in rows if r.get("form") in ANNUAL_FORMS)
+                          for u, rows in node["units"].items() if "/" not in u}
+                if counts and max(counts.values()) > 0:
+                    return max(counts, key=lambda u: (counts[u], u == "USD"))
     return None
 
 
 def _facts(facts: dict, concept: str, unit_pref: str) -> list[dict]:
-    node = facts.get("facts", {}).get("us-gaap", {}).get(concept) \
-        or facts.get("facts", {}).get("ifrs-full", {}).get(concept)
+    node = _node(facts, concept)
     if not node:
         return []
     units = node.get("units", {})
-    rows = units.get(unit_pref) or next(iter(units.values()), [])
+    rows = units.get(unit_pref)
+    if rows is None:
+        # never mix currencies: only fall back to a unit of the same kind (money / per share / shares)
+        kind = "ps" if "/" in unit_pref else ("sh" if unit_pref == "shares" else "money")
+        same = [u for u in units if ("ps" if "/" in u else ("sh" if u == "shares" else "money")) == kind]
+        rows = units[same[0]] if len(same) == 1 and kind != "money" else []
     return [r for r in rows if r.get("form") in ANNUAL_FORMS]
 
 
@@ -125,14 +173,13 @@ def _annual_values(rows: list[dict], kind: str) -> dict[str, tuple[float, str]]:
 def build(facts: dict, years: int = 5) -> dict:
     """Return {"periods": [...end dates oldest->newest], "labels": [...], "items": {key: [...]},
     "concepts": {key: concept used}} in $ millions (EPS in $, shares in millions)."""
-    cur = reporting_currency(facts)
-    if cur and cur != "USD":
-        raise NonUSD(cur)
+    cur = reporting_currency(facts) or "USD"
     series: dict[str, dict[str, float]] = {}
     used: dict[str, str] = {}
     src: dict[str, dict[str, tuple]] = {}  # key -> end -> (concept, accn, filed, form)
-    for key, _label, kind, concepts in LINE_ITEMS:
-        unit = "USD/shares" if key in PER_SHARE else ("shares" if key in SHARE_COUNTS else "USD")
+    for key, _label, kind, _c in LINE_ITEMS:
+        concepts = concepts_for(key)
+        unit = f"{cur}/shares" if key in PER_SHARE else ("shares" if key in SHARE_COUNTS else cur)
         # pick the concept with the most recent data as primary, fill older gaps from the rest
         ranked = []
         for c in concepts:
@@ -176,8 +223,9 @@ def build(facts: dict, years: int = 5) -> dict:
 
     # total liabilities is often not tagged: derive it from assets - total equity (incl. NCI)
     if any(v is None for v in items["total_liabilities"]):
-        eq_total = _annual_values(_facts(facts, "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
-                                         "USD"), "stock")
+        eq_total = (_annual_values(_facts(facts, "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+                                          cur), "stock")
+                    or _annual_values(_facts(facts, "Equity", cur), "stock"))
         for i, e in enumerate(ends):
             if items["total_liabilities"][i] is None and items["total_assets"][i] is not None:
                 eq = eq_total.get(e, (None,))[0]
@@ -193,8 +241,35 @@ def build(facts: dict, years: int = 5) -> dict:
 
     labels = [f"FY{_d(e).year}" for e in ends]
     sources_ = {key: [src.get(key, {}).get(e) for e in ends] for key, *_ in LINE_ITEMS}
+    forms = [x[3] for x in (sources_.get("revenue") or []) + (sources_.get("net_income") or []) if x]
+    annual_form = (forms[-1] if forms else "10-K").replace("/A", "")
     return {"periods": ends, "labels": labels, "items": items, "concepts": used, "sources": sources_,
+            "currency": cur, "annual_form": annual_form, "foreign": annual_form in ("20-F", "40-F"),
             "meta": {key: {"label": label, "kind": kind} for key, label, kind, _ in LINE_ITEMS}}
+
+
+MONEY_SKIP = SHARE_COUNTS
+
+
+def to_usd(fin: dict, rate: float, cur: str, as_of: str) -> dict:
+    """Restate every money line (and EPS) in US dollars at one spot rate, so growth rates and margins are the
+    company's own, not exchange-rate moves. Records the rate on fin["fx"]."""
+    for key, vals in fin["items"].items():
+        if key in MONEY_SKIP:
+            continue
+        nd = 4 if key in PER_SHARE else 3
+        fin["items"][key] = [round(v * rate, nd) if v is not None else None for v in vals]
+    fin["fx"] = {"currency": cur, "rate": rate, "as_of": as_of}
+    return fin
+
+
+def per_listed_share(fin: dict, ratio: float) -> dict:
+    """Restate share counts and EPS per US-listed share (ADR): 1 ADR = ratio ordinary shares."""
+    it = fin["items"]
+    it["shares_diluted"] = [round(v / ratio, 3) if v is not None else None for v in it["shares_diluted"]]
+    it["eps_diluted"] = [round(v * ratio, 4) if v is not None else None for v in it["eps_diluted"]]
+    fin["adr_ratio"] = ratio
+    return fin
 
 
 def shares_outstanding(facts: dict) -> float | None:
@@ -212,12 +287,15 @@ def shares_outstanding(facts: dict) -> float | None:
     return round(total / 1e6, 3)
 
 
-def latest_annual(facts: dict, concepts: list[str], kind: str = "stock") -> float | None:
-    """Latest 10-K value ($mm) of the first concept that has data (used for one-off checks like goodwill)."""
+def latest_annual(facts: dict, concepts: list[str], kind: str = "stock", fin: dict | None = None) -> float | None:
+    """Latest annual value ($mm) of the first concept that has data (used for one-off checks like goodwill).
+    With fin, reads the company's reporting currency and converts at fin's exchange rate."""
+    cur = (fin or {}).get("currency") or "USD"
+    rate = ((fin or {}).get("fx") or {}).get("rate") or 1.0
     for c in concepts:
-        vals = _annual_values(_facts(facts, c, "USD"), kind)
+        vals = _annual_values(_facts(facts, c, cur), kind)
         if vals:
-            return round(vals[max(vals)][0] / 1e6, 3)
+            return round(vals[max(vals)][0] / 1e6 * rate, 3)
     return None
 
 
