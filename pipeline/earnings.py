@@ -212,7 +212,7 @@ NOT_RESULTS_6K = re.compile(r"monthly revenue|net sales for (?:january|february|
                             r"october|november|december)|share (?:buy-?back|repurchase) (?:transaction|update)|transactions? in own shares|"
                             r"director(?:/pdmr)? (?:shareholding|dealing|declaration)|notice of (?:annual |extraordinary )?general meeting|total voting rights|"
                             r"form 20-f|annual report on form|update note|outlooks presented may vary|production,? sales,? and export|sales,? production|production results|vehicle sales|monthly (?:sales|operating)|sales volume for|deliveries for (?:january|february|march|april|may|june|july|august|september|october|november|december)", re.I)
-SCAN_6K = 30
+SCAN_6K = 12
 COVER = re.compile(r"report of foreign (?:private )?issuer|pursuant to rule 13a-16|form 6-k|securities exchange act of 1934|"
                    r"commission file number|indicate by check mark", re.I)
 
@@ -223,44 +223,54 @@ def is_foreign(rec: dict) -> bool:
     return bool(forms & {"20-F", "40-F", "6-K"}) and not forms & {"10-Q", "10-K"}
 
 
+NAME_HINT = re.compile(r"q[1-4]|results|earnings|interim|half|\bhy|h1|quarter|financial[-_]?report|announcement", re.I)
+STRONG_NOT = re.compile(r"transactions? in own shares|total voting rights|notice of (?:annual |extraordinary )?general meeting|"
+                        r"update note|outlooks presented may vary|director(?:/pdmr)? (?:shareholding|dealing)", re.I)
+
+
 def _results_6k(cik: int, rec: dict, want: int) -> list[tuple[int, list[dict]]]:
     """Recent 6-Ks that carry a results release: [(index into recent, exhibits)], newest first.
-    Results releases are long documents, so big 6-Ks are checked first; daily notices (buybacks, holdings) are small."""
-    sizes = rec.get("size", [])
-    all6 = [i for i, f in enumerate(rec.get("form", [])) if f in ("6-K", "6-K/A")][:250]
-    big = [i for i in all6 if (sizes[i] if i < len(sizes) else 0) >= 60_000][:SCAN_6K]
-    small = [i for i in all6 if i not in big][:15]
-    out = []
-    for i in big + small:
-        if len(out) >= want:
-            break
+
+    Foreign filers label nearly every 6-K just "FORM 6-K" and furnish many small notices (buybacks, holdings), so
+    descriptions don't help. Results releases stand out as the largest 6-Ks and often name the quarter in the file
+    name (caq32026.htm, shellq320266-k.htm). Rank by those signals, then confirm each candidate from its text."""
+    forms, dates, sizes = rec.get("form", []), rec.get("filingDate", []), rec.get("size", [])
+    prim = rec.get("primaryDocument", [])
+    idx = [i for i, f in enumerate(forms) if f in ("6-K", "6-K/A")]
+    if not idx:
+        return []
+    cutoff = (dt.date.fromisoformat(dates[idx[0]]) - dt.timedelta(days=400)).isoformat()
+    idx = [i for i in idx if dates[i] >= cutoff]
+    size = lambda i: sizes[i] if i < len(sizes) and sizes[i] else 0  # noqa: E731
+    hint = lambda i: bool(NAME_HINT.search(prim[i] if i < len(prim) else ""))  # noqa: E731
+    cands = sorted(idx, key=lambda i: (hint(i) and size(i) > 150_000, size(i)), reverse=True)[:SCAN_6K]
+    found = []
+    for i in cands:
         accn = rec["accessionNumber"][i]
         base = f"https://www.sec.gov/Archives/edgar/data/{cik}/{accn.replace('-', '')}"
         docs = _exhibits(base, accn)
-        primary = rec.get("primaryDocument", [""] * (i + 1))[i]
-        blob = " ".join(f"{d['desc']} {d['url'].rsplit('/', 1)[-1]}" for d in docs) + " " + (
-            rec.get("primaryDocDescription", [""] * (i + 1))[i] or "")
-        if NOT_RESULTS_6K.search(blob):
+        primary = prim[i] if i < len(prim) else ""
+        main = next((d for d in docs if d["type"].upper().startswith("EX-99") and d["url"].lower().endswith((".htm", ".html"))), None)
+        url = main["url"] if main else (f"{base}/{primary}" if primary else None)
+        if not url:
             continue
-        hit = bool(RESULTS_6K.search(blob))
-        if not hit and primary:
-            # descriptions are often just "6-K" / "EX-99.1": read the opening of the main document
-            try:
-                d = next((x for x in docs if x["type"].upper().startswith("EX-99")), None)
-                url = d["url"] if d else f"{base}/{primary}"
-                raw = sources._get(url, headers={"User-Agent": sources.SEC_UA}, as_json=False)
-                head = _text(raw if isinstance(raw, str) else raw.decode("utf-8", "ignore"))[:3000]
-                hit = bool(re.search(r"\b(results|earnings|financial report|interim report|quarterly statement)\b", head, re.I)
-                           and re.search(r"\b(quarter|half[- ]year|six months|nine months|full[- ]year|fiscal year|Q[1-4])\b", head, re.I)
-                           and not NOT_RESULTS_6K.search(head[:1500]))
-            except Exception:  # noqa: BLE001
-                hit = False
-        if hit:
-            if not any(d["type"].upper().startswith("EX-99") for d in docs) and primary:
-                docs = [{"type": "EX-99", "desc": "Results release", "url": f"{base}/{primary}"}] + docs
-            out.append((i, docs))
-    out.sort(key=lambda x: x[0])  # newest first (recent filings are listed newest first)
-    return out
+        try:
+            raw = sources._get(url, headers={"User-Agent": sources.SEC_UA}, as_json=False)
+            head = _text(raw if isinstance(raw, str) else raw.decode("utf-8", "ignore"))[:6000]
+        except Exception:  # noqa: BLE001
+            continue
+        if STRONG_NOT.search(head[:1500]) or NOT_RESULTS_6K.search(head[:400]):
+            continue
+        if not (re.search(r"\b(results|financial report|interim report|quarterly (?:report|statement)|earnings release|"
+                          r"reports? (?:(?:first|second|third|fourth) quarter|Q[1-4]|full[- ]year|half[- ]year))\b", head, re.I)
+                and re.search(r"\b(quarter|half[- ]year|first half|six months|nine months|twelve months|full[- ]year|fiscal year|"
+                              r"Q[1-4]|1H|H1|9M)\b", head, re.I)):
+            continue
+        if not main and primary:
+            docs = [{"type": "EX-99", "desc": "Results release", "url": f"{base}/{primary}"}] + docs
+        found.append((i, docs))
+    found.sort(key=lambda x: x[0])  # newest first (recent filings are listed newest first)
+    return found[:want]
 
 
 def notes(ticker: str) -> dict:

@@ -21,10 +21,30 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ticker: [NVO, SHEL, SONY, TTE]
+        ticker: [SAP, TSM, NVO, TM, ASML, SHEL, BABA, RY, KO, SONY, TTE, UL]
     steps:
       - uses: actions/checkout@v5
-      - name: Diag ${{ matrix.ticker }}
+      - name: Earnings + news ${{ matrix.ticker }}
         env:
+          T: ${{ matrix.ticker }}
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
-        run: python3 tests/diag_6k.py "${{ matrix.ticker }}"
+        run: |
+          python3 - <<'PY'
+          import sys, os, time
+          sys.path.insert(0, "pipeline")
+          import earnings, sources, universe
+          T = os.environ["T"]
+          t0 = time.time()
+          try:
+              n = earnings.notes(T)
+              ev = (n.get("events") or [{}])[0]
+              msg = (f"{time.time() - t0:.0f}s | form {n.get('form')} events {len(n.get('events') or [])} {[e.get('filed') for e in n.get('events') or []]} | period {ev.get('period')} | "
+                     f"head {ev.get('headline')} | results {len(ev.get('results') or [])}: {(ev.get('results') or [''])[0][:140]} | "
+                     f"quotes {len(ev.get('quotes') or [])} outlook {len(ev.get('outlook') or [])} | docs {[d['label'] for d in ev.get('docs') or []]} | note {n.get('note')}")
+          except Exception as e:
+              msg = f"EARNINGS ERROR {type(e).__name__}: {e}"
+          me = next((c for c in universe.load()["companies"] if c["ticker"] == T), {})
+          nw = sources.news(T, name=me.get("name"))
+          msg += f" || news {len(nw['items'])}: " + " / ".join(f"{i['publisher']}: {i['title'][:60]}" for i in nw["items"][:3])
+          print(f"::notice title={T}::{msg}")
+          PY
