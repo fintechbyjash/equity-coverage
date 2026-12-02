@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T17:28:00Z",
- "count": 19,
+ "updated_at": "2026-12-02T19:22:04Z",
+ "count": 20,
  "sectors": {
   "Consumer Discretionary": [
    "F",
@@ -20,6 +20,7 @@
    "BE",
    "CAT",
    "MVST",
+   "RKLB",
    "STGW"
   ],
   "Information Technology": [
@@ -35,6 +36,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab Corp",
+   "cik": 1819994,
+   "sector": "Industrials",
+   "industry": "Guided Missiles & Space Vehicles & Parts",
+   "exchange": "Nasdaq",
+   "sic": "3760",
+   "city": "Long Beach",
+   "state": "CA",
+   "website": "https://rocketlabcorp.com",
+   "generated_at": "2026-12-02T19:21:45Z",
+   "version": 1,
+   "price": 58.77,
+   "price_date": "2026-12-02",
+   "target": 84.12,
+   "upside": 0.4314,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 65.67,
+    "base": 84.12,
+    "bull": 104.85
+   },
+   "model_scenarios": {
+    "base": -0.67,
+    "bull": -0.83,
+    "bear": -0.52
+   },
+   "dcf_value": -1.67073323833513,
+   "comps_value": 0,
+   "exit_value": 0,
+   "model_value": -0.668293295334053,
+   "peer_avg_upside": 0.5814047022045135,
+   "anchor_peers": [
+    "LOAR",
+    "KRMN",
+    "DCO",
+    "ATRO",
+    "RDW"
+   ],
+   "wacc": 0.2254,
+   "peers": [
+    "LOAR",
+    "KRMN",
+    "DCO",
+    "ATRO",
+    "RDW"
+   ],
+   "peer_matches": {
+    "LOAR": "Same industry (Yahoo Finance)",
+    "KRMN": "Same industry (Yahoo Finance)",
+    "DCO": "Same industry (Yahoo Finance)",
+    "ATRO": "Same industry (Yahoo Finance)",
+    "RDW": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 90.31818,
+    "target_median": 95.0,
+    "analysts": 22
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": null,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-09",
+    "accession": "0001819994-26-000074",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+   },
+   "ev_ebitda": -196.393622953657,
+   "ebitda_margin": -0.307250427468308,
+   "growth_next": 0.12,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.7834,
+     "rev_fc": 273.9,
+     "rev_act": 436.2,
+     "rev_err": -0.372,
+     "gm_fc": 0.09,
+     "gm_act": 0.2663,
+     "gm_err_pts": -0.1763
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.12,
+     "growth_act": 0.3796,
+     "rev_fc": 488.6,
+     "rev_act": 601.8,
+     "rev_err": -0.1882,
+     "gm_fc": 0.2102,
+     "gm_act": 0.3443,
+     "gm_err_pts": -0.1341
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-02T19:21:45Z"
+  },
   {
    "ticker": "VSXY",
    "name": "Victoria's Secret & Co.",
