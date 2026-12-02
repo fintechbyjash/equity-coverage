@@ -1,10 +1,11 @@
 {
- "updated_at": "2026-12-02T20:24:40Z",
- "count": 21,
+ "updated_at": "2026-12-02T20:35:27Z",
+ "count": 22,
  "sectors": {
   "Consumer Discretionary": [
    "F",
    "SN",
+   "TSLA",
    "TXRH",
    "VSXY"
   ],
@@ -37,6 +38,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "cik": 1318605,
+   "sector": "Consumer Discretionary",
+   "industry": "Motor Vehicles & Passenger Car Bodies",
+   "exchange": "Nasdaq",
+   "sic": "3711",
+   "city": "Austin",
+   "state": "TX",
+   "website": "https://www.tesla.com",
+   "generated_at": "2026-12-02T20:35:14Z",
+   "version": 1,
+   "price": 426.61,
+   "price_date": "2026-12-02",
+   "target": 532.96,
+   "upside": 0.2493,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 438.92,
+    "base": 532.96,
+    "bull": 653.79
+   },
+   "model_scenarios": {
+    "base": 28.32,
+    "bull": 34.73,
+    "bear": 23.32
+   },
+   "dcf_value": 7.05644642034166,
+   "comps_value": 9.71535641235648,
+   "exit_value": 58.8741260083473,
+   "model_value": 28.3153002539469,
+   "peer_avg_upside": 0.39929948156276257,
+   "anchor_peers": [
+    "STLA",
+    "GM",
+    "F",
+    "LI",
+    "NIO"
+   ],
+   "wacc": 0.1461,
+   "peers": [
+    "STLA",
+    "GM",
+    "F",
+    "LI",
+    "NIO"
+   ],
+   "peer_matches": {
+    "STLA": "Same industry (Yahoo Finance)",
+    "GM": "Same industry (Yahoo Finance)",
+    "F": "Same industry (Yahoo Finance)",
+    "LI": "Same industry (Yahoo Finance)",
+    "NIO": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 421.97684,
+    "target_median": 443.5,
+    "analysts": 41
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 468.8,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-22",
+    "accession": "0001628280-26-066775",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+   },
+   "ev_ebitda": 178.788075693127,
+   "ebitda_margin": 0.0989697027217986,
+   "growth_next": -0.0101,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.0095,
+     "rev_fc": 108385.8,
+     "rev_act": 97690.0,
+     "rev_err": 0.1095,
+     "gm_fc": 0.2528,
+     "gm_act": 0.1786,
+     "gm_err_pts": 0.0742
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.0951,
+     "growth_act": -0.0293,
+     "rev_fc": 106978.8,
+     "rev_act": 94827.0,
+     "rev_err": 0.1281,
+     "gm_fc": 0.1825,
+     "gm_act": 0.1803,
+     "gm_err_pts": 0.0022
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-02T20:35:14Z"
+  },
   {
    "ticker": "SHLS",
    "name": "Shoals Technologies Group, Inc.",
