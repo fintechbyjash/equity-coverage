@@ -1,0 +1,1009 @@
+{
+ "ticker": "RKLB",
+ "name": "Rocket Lab Corp",
+ "cik": 1819994,
+ "sector": "Industrials",
+ "industry": "Guided Missiles & Space Vehicles & Parts",
+ "exchange": "Nasdaq",
+ "sic": "3760",
+ "city": "Long Beach",
+ "state": "CA",
+ "website": "https://rocketlabcorp.com",
+ "generated_at": "2026-12-02T19:21:45Z",
+ "version": 1,
+ "price": 58.77,
+ "price_date": "2026-12-02",
+ "target": 84.12,
+ "upside": 0.4314,
+ "rating": "Buy",
+ "scenarios": {
+  "bear": 65.67,
+  "base": 84.12,
+  "bull": 104.85
+ },
+ "model_scenarios": {
+  "base": -0.67,
+  "bull": -0.83,
+  "bear": -0.52
+ },
+ "dcf_value": -1.67073323833513,
+ "comps_value": 0,
+ "exit_value": 0,
+ "model_value": -0.668293295334053,
+ "peer_avg_upside": 0.5814047022045135,
+ "anchor_peers": [
+  "LOAR",
+  "KRMN",
+  "DCO",
+  "ATRO",
+  "RDW"
+ ],
+ "wacc": 0.2254,
+ "peers": [
+  "LOAR",
+  "KRMN",
+  "DCO",
+  "ATRO",
+  "RDW"
+ ],
+ "peer_matches": {
+  "LOAR": "Same industry (Yahoo Finance)",
+  "KRMN": "Same industry (Yahoo Finance)",
+  "DCO": "Same industry (Yahoo Finance)",
+  "ATRO": "Same industry (Yahoo Finance)",
+  "RDW": "Same industry (Yahoo Finance)"
+ },
+ "consensus": {
+  "target_mean": 90.31818,
+  "target_median": 95.0,
+  "analysts": 22
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2025",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 267.834,
+    "prior": 155.08,
+    "chg": 0.7270698994067577
+   },
+   "operating_income": {
+    "cur": -79.189,
+    "prior": -58.969,
+    "chg": null
+   },
+   "net_income": {
+    "cur": -79.677,
+    "prior": -18.257,
+    "chg": null
+   },
+   "eps_diluted": {
+    "cur": -0.12,
+    "prior": -0.03,
+    "chg": null
+   }
+  },
+  "ttm": {
+   "revenue": 881.9,
+   "operating_income": -243.714,
+   "net_income": -226.879,
+   "eps_diluted": -0.37,
+   "cfo": -191.785,
+   "capex": 133.839
+  },
+  "fy": {
+   "revenue": 601.799,
+   "operating_income": -228.838,
+   "net_income": -198.209,
+   "eps_diluted": -0.37,
+   "cfo": -165.521,
+   "capex": 156.285
+  },
+  "as_of": "2026-09-30",
+  "is_10q": true,
+  "label": "Quarter ended Sep 30, 2026"
+ },
+ "pe_ttm": null,
+ "guidance": null,
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-11-09",
+  "accession": "0001819994-26-000074",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+ },
+ "ev_ebitda": -196.393622953657,
+ "ebitda_margin": -0.307250427468308,
+ "growth_next": 0.12,
+ "quality": {
+  "grade": "High",
+  "score": 2.5,
+  "reasons": [
+   "model value far from the street before anchoring"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    244.592,
+    436.214,
+    601.799,
+    674.01488,
+    739.7313308,
+    795.21118061,
+    836.959767592025,
+    862.068560619786
+   ],
+   "growth": [
+    null,
+    0.783435271799568,
+    0.379595794724608,
+    0.12,
+    0.0974999999999999,
+    0.075,
+    0.0525,
+    0.03
+   ],
+   "gross": [
+    51.409,
+    116.149,
+    207.181,
+    179.490162544,
+    196.99045339204,
+    211.764737396443,
+    222.882386109756,
+    229.568857693049
+   ],
+   "gm": [
+    0.210182671550991,
+    0.266266098749696,
+    0.344269432152596,
+    0.2663,
+    0.2663,
+    0.2663,
+    0.2663,
+    0.2663
+   ],
+   "ebit": [
+    -177.918,
+    -189.801,
+    -228.838,
+    -308.833618016,
+    -338.94489577256,
+    -364.365762955502,
+    -383.494965510666,
+    -394.999814475986
+   ],
+   "ebit_m": [
+    -0.72740727415451,
+    -0.435109831413022,
+    -0.380256530835046,
+    -0.4582,
+    -0.4582,
+    -0.4582,
+    -0.4582,
+    -0.4582
+   ],
+   "ebitda": [
+    -148.174,
+    -156.146,
+    -184.903,
+    -236.792456516,
+    -249.148773678882,
+    -257.503400237108,
+    -260.616154466665,
+    -257.610283870077
+   ],
+   "ebitda_m": [
+    -0.605800680316609,
+    -0.35795733286873,
+    -0.307250427468308,
+    -0.35131636339542,
+    -0.336809816355128,
+    -0.323817630480973,
+    -0.311384327608089,
+    -0.29882806964317
+   ],
+   "ni": [
+    -182.571,
+    -190.175,
+    -198.209,
+    -234.245406079398,
+    -279.102391012129,
+    -350.375231352365,
+    -421.888268181529,
+    -491.715874160856
+   ],
+   "eps": [
+    -0.378960412480696,
+    -0.383471457665396,
+    -0.373510595196593,
+    -0.428561756190686,
+    -0.49575678063841,
+    -0.604228601125099,
+    -0.706363264859881,
+    -0.799296038880071
+   ]
+  },
+  "bs": {
+   "cash": [
+    162.518,
+    271.042,
+    828.66
+   ],
+   "ta": [
+    941.211,
+    1184.342,
+    2324.478
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    105.351,
+    56.094,
+    1.716
+   ],
+   "tl": [
+    386.667,
+    801.889,
+    602.624
+   ],
+   "equity": [
+    554.544,
+    382.453,
+    1721.854
+   ]
+  },
+  "cf": {
+   "cfo": [
+    -98.867,
+    -48.89,
+    -165.521
+   ],
+   "capex": [
+    -54.707,
+    -67.093,
+    -156.285
+   ],
+   "div": [
+    0,
+    0,
+    0
+   ],
+   "buyback": [
+    0,
+    0,
+    0
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-02-26",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/0001819994-26-000013-index.htm"
+   },
+   {
+    "filed": "2026-02-26",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/0001819994-26-000013-index.htm"
+   },
+   {
+    "filed": "2026-02-26",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/0001819994-26-000013-index.htm"
+   }
+  ],
+  "fcf": [
+   -373.969787747238,
+   -395.172470561166,
+   -409.378772292323,
+   -414.867621507449,
+   -410.472130721203
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.15,
+     0.1275,
+     0.105,
+     0.0825,
+     0.06
+    ],
+    "growth_delta": [
+     0.03,
+     0.03,
+     0.03,
+     0.030000000000000006,
+     0.03
+    ],
+    "cogs": 0.7237,
+    "margin_delta": 0.010000000000000009,
+    "tg": 0.03,
+    "exit_factor": 1.1,
+    "model": -0.832982366626331,
+    "target": 104.845177004536,
+    "upside": 0.784143231592547
+   },
+   "base": {
+    "growth": [
+     0.12,
+     0.0975,
+     0.075,
+     0.0525,
+     0.03
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.7337,
+    "margin_delta": -0.0,
+    "tg": 0.025,
+    "exit_factor": 1,
+    "model": -0.668293295334053,
+    "target": 84.116221,
+    "upside": 0.4314
+   },
+   "bear": {
+    "growth": [
+     0.09,
+     0.0675,
+     0.045,
+     0.0225,
+     0
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.7437,
+    "margin_delta": -0.010000000000000009,
+    "tg": 0.02,
+    "exit_factor": 0.9,
+    "model": -0.521710255385914,
+    "target": 65.6662208739831,
+    "upside": 0.117437605274961
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 601.799,
+   "rev": [
+    674.01488,
+    739.7313308,
+    795.21118061,
+    836.959767592025,
+    862.068560619786
+   ],
+   "ebit": [
+    -308.833618016,
+    -338.94489577256,
+    -364.365762955502,
+    -383.494965510666,
+    -394.999814475986
+   ],
+   "da": [
+    72.0411615,
+    89.796122093678,
+    106.862362718395,
+    122.878811044001,
+    137.389530605909
+   ],
+   "capex": [
+    -150.777128656,
+    -165.47789869996,
+    -177.888741102457,
+    -187.227900010336,
+    -192.844737010646
+   ],
+   "nwc": [
+    -24.2632041439999,
+    -22.10044240404,
+    -18.657873491103,
+    -14.040049802055,
+    -8.44408709523589
+   ],
+   "tax": [
+    0.1226,
+    0.1226,
+    0.1226,
+    0.1226,
+    0.1226
+   ],
+   "wacc": 0.225435665218049,
+   "g": 0.025,
+   "ev_ebitda_now": -196.393622953657,
+   "debt": -1.716,
+   "cash": 828.66,
+   "nci_ratio": -0.0,
+   "shares": 632.021,
+   "comps_value": 0,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 84.116221,
+   "base_model": -0.668293295334053,
+   "price": 58.77,
+   "check": {
+    "dcf": -1.67073323833513,
+    "exit": 0,
+    "model": -0.668293295334053,
+    "target": 84.116221
+   }
+  },
+  "valuation": {
+   "dcf": -1.67073323833513,
+   "exit": 0,
+   "comps": 0,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": -0.668293295334053,
+   "anchor": {
+    "street": 95,
+    "peer_up": 0.5814,
+    "peer_value": 92.930971,
+    "w_model": 0.5,
+    "w_street": 0.25,
+    "w_peer": 0.25,
+    "anchored": 46.648596102333,
+    "band": 0.15,
+    "lo": 84.116221,
+    "hi": 101.745721,
+    "upside": 0.4314
+   },
+   "target": 84.116221
+  },
+  "comps": [
+   {
+    "name": "Loar Holdings Inc.",
+    "ticker": "LOAR",
+    "price": 69.89,
+    "mcap": 6547.9941,
+    "ev": 7178.8941,
+    "ebitda": 118.2,
+    "ev_ebitda": 60.7351446700508,
+    "pe": 93.1866666666667
+   },
+   {
+    "name": "Karman Holdings Inc.",
+    "ticker": "KRMN",
+    "price": 31.81,
+    "mcap": 4215.7793,
+    "ev": 4680.9793,
+    "ebitda": 115.7,
+    "ev_ebitda": 40.4579023336214,
+    "pe": 244.692307692308
+   },
+   {
+    "name": "Ducommun Inc",
+    "ticker": "DCO",
+    "price": 150.37,
+    "mcap": 2273.5944,
+    "ev": 2533.2944,
+    "ebitda": -2.1,
+    "ev_ebitda": null,
+    "pe": null
+   },
+   {
+    "name": "Astronics Corp",
+    "ticker": "ATRO",
+    "price": 64.43,
+    "mcap": 2079.8004,
+    "ev": 2396.1004,
+    "ebitda": 98.2,
+    "ev_ebitda": 24.4002077393075,
+    "pe": 79.5432098765432
+   },
+   {
+    "name": "Redwire Corp",
+    "ticker": "RDW",
+    "price": 7.09,
+    "mcap": 1774.0598,
+    "ev": 1764.7598,
+    "ebitda": -197,
+    "ev_ebitda": null,
+    "pe": null
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 40.4579023336214,
+   "pe": 93.1866666666667
+  },
+  "comps_self": {
+   "ev_ebitda": -196.393622953657,
+   "pe": -157.331547634063
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 3.176,
+   "erp": 0.055,
+   "ke": 0.22544,
+   "kd_at": 0.131614629676357,
+   "we": 0.999953799468775,
+   "wd": 4.62005312252582e-05,
+   "wacc": 0.225435665218049
+  },
+  "sens": {
+   "g": [
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.035
+   ],
+   "wacc": [
+    0.215435665218049,
+    0.220435665218049,
+    0.225435665218049,
+    0.230435665218049,
+    0.235435665218049
+   ],
+   "grid": [
+    [
+     -1.74791722590902,
+     -1.78590251573717,
+     -1.82588245765871,
+     -1.86801840025437,
+     -1.91248957643839
+    ],
+    [
+     -1.67341752111045,
+     -1.70896524221074,
+     -1.74633185962459,
+     -1.78566064191816,
+     -1.82711030976239
+    ],
+    [
+     -1.60245288585785,
+     -1.63576214074205,
+     -1.67073323833513,
+     -1.70749372772393,
+     -1.74618455349938
+    ],
+    [
+     -1.5347773777678,
+     -1.56602734584508,
+     -1.59879846985428,
+     -1.63320458851244,
+     -1.66937119027484
+    ],
+    [
+     -1.47016736246669,
+     -1.49951966456518,
+     -1.53026680161564,
+     -1.56251061827223,
+     -1.59636312151768
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-02",
+    41.9
+   ],
+   [
+    "2025-12-09",
+    53.43
+   ],
+   [
+    "2025-12-16",
+    55.49
+   ],
+   [
+    "2025-12-23",
+    77.18
+   ],
+   [
+    "2025-12-31",
+    69.76
+   ],
+   [
+    "2026-01-08",
+    83.08
+   ],
+   [
+    "2026-01-15",
+    90.76
+   ],
+   [
+    "2026-01-23",
+    88.9
+   ],
+   [
+    "2026-01-30",
+    80.07
+   ],
+   [
+    "2026-02-06",
+    72.32
+   ],
+   [
+    "2026-02-13",
+    67.44
+   ],
+   [
+    "2026-02-23",
+    70.21
+   ],
+   [
+    "2026-03-02",
+    70.97
+   ],
+   [
+    "2026-03-09",
+    71.48
+   ],
+   [
+    "2026-03-16",
+    71.31
+   ],
+   [
+    "2026-03-23",
+    68.0
+   ],
+   [
+    "2026-03-30",
+    57.38
+   ],
+   [
+    "2026-04-07",
+    66.32
+   ],
+   [
+    "2026-04-14",
+    72.22
+   ],
+   [
+    "2026-04-21",
+    86.64
+   ],
+   [
+    "2026-04-28",
+    78.59
+   ],
+   [
+    "2026-05-05",
+    78.76
+   ],
+   [
+    "2026-05-12",
+    117.56
+   ],
+   [
+    "2026-05-19",
+    127.31
+   ],
+   [
+    "2026-05-27",
+    150.23
+   ],
+   [
+    "2026-06-03",
+    114.7
+   ],
+   [
+    "2026-06-10",
+    105.05
+   ],
+   [
+    "2026-06-17",
+    107.98
+   ],
+   [
+    "2026-06-25",
+    80.69
+   ],
+   [
+    "2026-07-02",
+    100.46
+   ],
+   [
+    "2026-07-10",
+    81.04
+   ],
+   [
+    "2026-07-17",
+    67.62
+   ],
+   [
+    "2026-07-24",
+    63.91
+   ],
+   [
+    "2026-07-31",
+    64.95
+   ],
+   [
+    "2026-08-07",
+    82.83
+   ],
+   [
+    "2026-08-14",
+    80.25
+   ],
+   [
+    "2026-08-21",
+    72.57
+   ],
+   [
+    "2026-08-28",
+    64.39
+   ],
+   [
+    "2026-09-04",
+    64.26
+   ],
+   [
+    "2026-09-14",
+    62.55
+   ],
+   [
+    "2026-09-21",
+    69.89
+   ],
+   [
+    "2026-09-28",
+    72.19
+   ],
+   [
+    "2026-10-05",
+    73.02
+   ],
+   [
+    "2026-10-12",
+    65.71
+   ],
+   [
+    "2026-10-19",
+    51.36
+   ],
+   [
+    "2026-10-26",
+    53.82
+   ],
+   [
+    "2026-11-02",
+    52.07
+   ],
+   [
+    "2026-11-09",
+    58.86
+   ],
+   [
+    "2026-11-16",
+    57.37
+   ],
+   [
+    "2026-11-23",
+    49.63
+   ],
+   [
+    "2026-12-01",
+    58.19
+   ],
+   [
+    "2026-12-02",
+    58.765
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-02-26",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T19:21:45Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1819994&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": 0.12,
+   "growth_act": 0.7834,
+   "rev_fc": 273.9,
+   "rev_act": 436.2,
+   "rev_err": -0.372,
+   "gm_fc": 0.09,
+   "gm_act": 0.2663,
+   "gm_err_pts": -0.1763
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.12,
+   "growth_act": 0.3796,
+   "rev_fc": 488.6,
+   "rev_act": 601.8,
+   "rev_err": -0.1882,
+   "gm_fc": 0.2102,
+   "gm_act": 0.3443,
+   "gm_err_pts": -0.1341
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-02",
+   "version": 1,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    674.0149,
+    739.7313,
+    795.2112,
+    836.9598,
+    862.0686
+   ],
+   "gm": [
+    0.2663,
+    0.2663,
+    0.2663,
+    0.2663,
+    0.2663
+   ],
+   "ebit_m": [
+    -0.4582,
+    -0.4582,
+    -0.4582,
+    -0.4582,
+    -0.4582
+   ],
+   "eps": [
+    -0.4286,
+    -0.4958,
+    -0.6042,
+    -0.7064,
+    -0.7993
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Is Rocket Lab Stock Increasing Your Market Risk?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-stock-increasing-market-134424527.html",
+    "published": "2026-12-02T13:44:24Z",
+    "tickers": [
+     "RKLB",
+     "^GSPC",
+     "RKT"
+    ]
+   },
+   {
+    "title": "Rocket Lab (RKLB) Could Be 36% Undervalued As Valuation Views Split",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-rklb-could-36-111148545.html",
+    "published": "2026-12-02T11:11:48Z",
+    "tickers": [
+     "RKLB",
+     "290A.T"
+    ]
+   },
+   {
+    "title": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-rocket-lab-stock-033302102.html",
+    "published": "2026-12-02T03:33:02Z",
+    "tickers": [
+     "RKLB",
+     "TSLA",
+     "SPCX",
+     "^IXIC",
+     "NVDA"
+    ]
+   },
+   {
+    "title": "RKLB Stock Slips Overnight: Rocket Lab CFO Files To Sell $7.6M In Shares \u2014 Traders Weigh Upside Against SpaceX",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rklb-stock-slips-overnight-rocket-015632648.html",
+    "published": "2026-12-02T01:56:32Z",
+    "tickers": [
+     "RKLB",
+     "SPCX"
+    ]
+   },
+   {
+    "title": "What Just Happened To Rocket Lab Stock?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-rocket-lab-stock-191314386.html",
+    "published": "2026-12-01T19:13:14Z",
+    "tickers": [
+     "RKLB",
+     "^GSPC",
+     "RKT"
+    ]
+   },
+   {
+    "title": "Rocket Lab\u2019s $3.57 Billion Opportunity Could Make 2027 a Defining Year for Investors",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-3-57-billion-160431217.html",
+    "published": "2026-12-01T16:04:31Z",
+    "tickers": [
+     "RKLB",
+     "IRDM"
+    ]
+   },
+   {
+    "title": "What Happens To Rocket Lab Stock If Neutron Slips Again?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/happens-rocket-lab-stock-neutron-135502001.html",
+    "published": "2026-12-01T13:55:02Z",
+    "tickers": [
+     "RKLB"
+    ]
+   },
+   {
+    "title": "Are Rocket Lab\u2019s Neutron Deals Really Pricing Over $64 Million a Launch? Here\u2019s the Upside Scenario",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-neutron-deals-really-065333802.html",
+    "published": "2026-12-01T06:53:33Z",
+    "tickers": [
+     "RKLB",
+     "PL",
+     "FLY",
+     "SPCX"
+    ]
+   },
+   {
+    "title": "Rocket Lab Surges 8% as Cantor Calls It \u2018Materially Undervalued,\u2019 Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6%",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-surges-8-cantor-174715889.html",
+    "published": "2026-11-30T17:47:15Z",
+    "tickers": [
+     "RKLB",
+     "LUNR",
+     "PL",
+     "IRDM"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T19:22:02Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-02",
+   "version": 1,
+   "price": 58.77,
+   "target": 84.12,
+   "rating": "Buy"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-02T19:21:45Z"
+}
