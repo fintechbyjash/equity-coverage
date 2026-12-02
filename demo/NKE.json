@@ -1,0 +1,965 @@
+{
+ "ticker": "NKE",
+ "name": "NIKE, Inc.",
+ "cik": 320187,
+ "sector": "Consumer Discretionary",
+ "industry": "Rubber & Plastics Footwear",
+ "exchange": "NYSE",
+ "sic": "3021",
+ "city": "Beaverton",
+ "state": "OR",
+ "website": "https://www.nike.com",
+ "generated_at": "2026-12-02T23:23:05Z",
+ "version": 1,
+ "price": 35.46,
+ "price_date": "2026-12-02",
+ "target": 33.81,
+ "upside": -0.0466,
+ "rating": "Hold",
+ "scenarios": {
+  "bear": 28.27,
+  "base": 33.81,
+  "bull": 41.18
+ },
+ "model_scenarios": {
+  "base": 32.01,
+  "bull": 38.99,
+  "bear": 26.77
+ },
+ "dcf_value": 27.7374573202209,
+ "comps_value": 45.9729176840066,
+ "exit_value": 29.3076024690294,
+ "model_value": 32.0126074525015,
+ "peer_avg_upside": 0.20112005622722262,
+ "anchor_peers": [
+  "DECK",
+  "CROX",
+  "ONON"
+ ],
+ "wacc": 0.0938,
+ "peers": [
+  "DECK",
+  "CROX",
+  "ONON"
+ ],
+ "peer_matches": {
+  "DECK": "Same industry (Yahoo Finance)",
+  "CROX": "Same industry (Yahoo Finance)",
+  "ONON": "Same industry (Yahoo Finance)"
+ },
+ "consensus": {
+  "target_mean": 36.5,
+  "target_median": 34.4,
+  "analysts": 38
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2026",
+ "listing": {
+  "currency": "USD",
+  "fx_rate": null,
+  "fx_date": null,
+  "adr_ratio": null,
+  "annual_form": "10-K",
+  "note": "share count taken from market cap / price (1,485mm); the SEC cover page showed 855mm, likely only some share classes."
+ },
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 11213.0,
+    "prior": 11720.0,
+    "chg": -0.043259385665529004
+   },
+   "net_income": {
+    "cur": 712.0,
+    "prior": 727.0,
+    "chg": -0.02063273727647863
+   },
+   "eps_diluted": {
+    "cur": 0.48,
+    "prior": 0.49,
+    "chg": -0.020408163265306145
+   },
+   "cfo": {
+    "cur": 135.0,
+    "prior": 222.0,
+    "chg": -0.3918918918918919
+   },
+   "capex": {
+    "cur": 199.0,
+    "prior": 207.0,
+    "chg": -0.03864734299516903
+   }
+  },
+  "ttm": {
+   "revenue": 45891.0,
+   "net_income": 3093.0,
+   "eps_diluted": 2.09,
+   "cfo": 2781.0,
+   "capex": 676.0
+  },
+  "fy": {
+   "revenue": 46398.0,
+   "net_income": 3108.0,
+   "eps_diluted": 2.1,
+   "cfo": 2868.0,
+   "capex": 684.0
+  },
+  "as_of": "2026-08-31",
+  "is_10q": true,
+  "label": "Quarter ended Aug 31, 2026"
+ },
+ "pe_ttm": 16.97,
+ "guidance": {
+  "filed": "2026-10-01",
+  "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+  "sentences": [
+   "Revenues are expected to decline high-single digits in fiscal 2027.",
+   "Adjusted Diluted earnings per share** is expected to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027."
+  ],
+  "revenue_growth_range": null
+ },
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-10-02",
+  "accession": "0000320187-26-000193",
+  "period": "2026-08-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm"
+ },
+ "ev_ebitda": 11.4155492016355,
+ "ebitda_margin": 0.100155179102548,
+ "growth_next": -0.0785,
+ "quality": {
+  "grade": "High",
+  "score": 3.0,
+  "reasons": [
+   "clean 10-K data, same-industry peers and a business that fits the DCF"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2024A",
+   "FY2025A",
+   "FY2026A",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E",
+   "FY2031E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    51362,
+    46309,
+    46398,
+    42755.757,
+    42058.8381609,
+    41764.4262937737,
+    41856.30803162,
+    42337.6555739836
+   ],
+   "growth": [
+    null,
+    -0.0983801253845256,
+    0.00192187263814803,
+    -0.0785,
+    -0.0163,
+    -0.00700000000000001,
+    0.00219999999999998,
+    0.0115000000000001
+   ],
+   "gross": [
+    22887,
+    19790,
+    19911,
+    18346.4953287,
+    18047.4474548422,
+    17921.1153226583,
+    17960.5417763681,
+    18167.0880067964
+   ],
+   "gm": [
+    0.445601806783225,
+    0.427346736055626,
+    0.429134876503298,
+    0.4291,
+    0.4291,
+    0.4291,
+    0.4291,
+    0.4291
+   ],
+   "ebit": [
+    6700,
+    3885,
+    3900,
+    3659.8927992,
+    3600.23654657304,
+    3575.03489074703,
+    3582.89996750667,
+    3624.103317133
+   ],
+   "ebit_m": [
+    0.130446633698065,
+    0.0838929797663521,
+    0.084055347213242,
+    0.0856,
+    0.0856,
+    0.0856000000000001,
+    0.0856,
+    0.0856
+   ],
+   "ebitda": [
+    7496,
+    4660,
+    4647,
+    4401.8339992,
+    4324.62988236917,
+    4283.01016076882,
+    4276.3275274465,
+    4305.44264508176
+   ],
+   "ebitda_m": [
+    0.145944472567268,
+    0.100628387570451,
+    0.100155179102548,
+    0.102953012835207,
+    0.102823332062215,
+    0.102551634030403,
+    0.102166859155757,
+    0.101692986697342
+   ],
+   "ni": [
+    5700,
+    3219,
+    3108,
+    3095.91719625448,
+    3124.42912941547,
+    3140.6546340761,
+    3177.4484527328,
+    3235.27973894193
+   ],
+   "eps": [
+    3.72622082761326,
+    2.16388814197365,
+    2.09858203916273,
+    2.12441412104439,
+    2.17884041702831,
+    2.22576765786393,
+    2.28845860755657,
+    2.36799776030246
+   ]
+  },
+  "bs": {
+   "cash": [
+    9860,
+    7464,
+    7563
+   ],
+   "ta": [
+    38110,
+    36579,
+    38410
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    8903,
+    7961,
+    7942
+   ],
+   "tl": [
+    23680,
+    23366,
+    23545
+   ],
+   "equity": [
+    14430,
+    13213,
+    14865
+   ]
+  },
+  "cf": {
+   "cfo": [
+    7429,
+    3698,
+    2868
+   ],
+   "capex": [
+    -812,
+    -430,
+    -684
+   ],
+   "div": [
+    -2169,
+    -2300,
+    -2407
+   ],
+   "buyback": [
+    -4250,
+    -2985,
+    -146
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-07-15",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/0000320187-26-000088-index.htm"
+   },
+   {
+    "filed": "2026-07-15",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/0000320187-26-000088-index.htm"
+   },
+   {
+    "filed": "2026-07-15",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/0000320187-26-000088-index.htm"
+   }
+  ],
+  "fcf": [
+   3537.19416378248,
+   3072.72555626895,
+   2984.20116933731,
+   2920.4893726826,
+   2879.63506850358
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     -0.0485,
+     0.0137,
+     0.023,
+     0.0322,
+     0.0415
+    ],
+    "growth_delta": [
+     0.03,
+     0.03,
+     0.03,
+     0.03,
+     0.030000000000000002
+    ],
+    "cogs": 0.5609,
+    "margin_delta": 0.010000000000000009,
+    "tg": 0.035,
+    "exit_factor": 1.1,
+    "model": 38.9925795241691,
+    "target": 41.1799869129728,
+    "upside": 0.161308147573966
+   },
+   "base": {
+    "growth": [
+     -0.0785,
+     -0.0163,
+     -0.007,
+     0.0022,
+     0.0115
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.5709,
+    "margin_delta": -0.0,
+    "tg": 0.03,
+    "exit_factor": 1,
+    "model": 32.0126074525015,
+    "target": 33.8084520704004,
+    "upside": -0.0465749557134687
+   },
+   "bear": {
+    "growth": [
+     -0.1085,
+     -0.0463,
+     -0.037,
+     -0.0278,
+     -0.0185
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.030000000000000002,
+     -0.03,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.5809,
+    "margin_delta": -0.010000000000000009,
+    "tg": 0.025,
+    "exit_factor": 0.9,
+    "model": 26.7659710461687,
+    "target": 28.2674896312268,
+    "upside": -0.202834471764613
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 46398,
+   "rev": [
+    42755.757,
+    42058.8381609,
+    41764.4262937737,
+    41856.30803162,
+    42337.6555739836
+   ],
+   "ebit": [
+    3659.8927992,
+    3600.23654657304,
+    3575.03489074703,
+    3582.89996750667,
+    3624.103317133
+   ],
+   "da": [
+    741.9412,
+    724.39333579613,
+    707.97527002179,
+    693.427559939827,
+    681.339327948762
+   ],
+   "capex": [
+    -628.5096279,
+    -618.26492096523,
+    -613.937066518473,
+    -615.287728064814,
+    -622.363536937559
+   ],
+   "nwc": [
+    507.194019999999,
+    97.5686374739998,
+    41.2176613976826,
+    -12.8634432984818,
+    -67.3886559309085
+   ],
+   "tax": [
+    0.2031,
+    0.2031,
+    0.2031,
+    0.2031,
+    0.2031
+   ],
+   "wacc": 0.0937601091154786,
+   "g": 0.03,
+   "ev_ebitda_now": 11.4155492016355,
+   "debt": -7942,
+   "cash": 7563,
+   "nci_ratio": 0.0,
+   "shares": 1485.309,
+   "comps_value": 45.9729176840066,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 33.8084520704004,
+   "fade_index": [
+    1.0151999999999985,
+    1.0343872799999994,
+    1.0577644325280007,
+    1.0855836371034853,
+    1.1181511462165912
+   ],
+   "base_model": 32.0126074525015,
+   "price": 35.46,
+   "check": {
+    "dcf": 27.7374573202209,
+    "exit": 29.3076024690294,
+    "model": 32.0126074525015,
+    "target": 33.8084520704004
+   }
+  },
+  "valuation": {
+   "dcf": 27.7374573202209,
+   "exit": 29.3076024690294,
+   "comps": 45.9729176840066,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 32.0126074525015,
+   "anchor": {
+    "street": 34.4,
+    "vs_street": -0.0171961607441744,
+    "upside": -0.0465749557134687,
+    "method": "independent"
+   },
+   "target": 33.8084520704004
+  },
+  "comps": [
+   {
+    "name": "Deckers Outdoor Corp",
+    "ticker": "DECK",
+    "price": 81.45,
+    "mcap": 10871.946,
+    "ev": 8964.746,
+    "ebitda": 1338.7,
+    "ev_ebitda": 6.69660566220961,
+    "pe": 11.6025641025641,
+    "fwd_pe": 9.93292682926829
+   },
+   {
+    "name": "Crocs, Inc.",
+    "ticker": "CROX",
+    "price": 163.43,
+    "mcap": 7473.6539,
+    "ev": 8574.1539,
+    "ebitda": 228.8,
+    "ev_ebitda": 37.4744488636364,
+    "pe": null,
+    "fwd_pe": 10.207995003123
+   },
+   {
+    "name": "On Holding AG",
+    "ticker": "ONON",
+    "price": 30.74,
+    "mcap": 18251.875,
+    "ev": 17050.275,
+    "ebitda": 594.3,
+    "ev_ebitda": 28.689676930843,
+    "pe": null,
+    "fwd_pe": 14.8502415458937
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 28.689676930843,
+   "pe": 11.6025641025641,
+   "fwd_pe": 10.207995003123
+  },
+  "comps_self": {
+   "ev_ebitda": 11.4155492016355,
+   "pe": 16.8971235521236,
+   "fwd_pe": 25.8832116788321,
+   "fwd_eps": 1.37
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 1.02077,
+   "erp": 0.05,
+   "ke": 0.1017985,
+   "kd_at": 0.0404518153846154,
+   "we": 0.868967802662549,
+   "wd": 0.131032197337451,
+   "wacc": 0.0937601091154786
+  },
+  "sens": {
+   "g": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+   ],
+   "wacc": [
+    0.0837601091154786,
+    0.0887601091154786,
+    0.0937601091154786,
+    0.0987601091154786,
+    0.103760109115479
+   ],
+   "grid": [
+    [
+     29.5046888048353,
+     30.9073767349157,
+     32.5709807890814,
+     34.5757662073464,
+     37.0386824344206
+    ],
+    [
+     27.4525859819626,
+     28.6026333966337,
+     29.9483998853471,
+     31.5444944539055,
+     33.4679251579878
+    ],
+    [
+     25.6799005242736,
+     26.6338696751992,
+     27.7374573202209,
+     29.0288573538909,
+     30.5604726800739
+    ],
+    [
+     24.1332761981628,
+     24.932626871035,
+     25.8482296387852,
+     26.9074335986369,
+     28.1468965770297
+    ],
+    [
+     22.7721076647841,
+     23.447841036244,
+     24.2151867140796,
+     25.0941298992065,
+     26.1109246654113
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-03",
+    65.65
+   ],
+   [
+    "2025-12-10",
+    65.79
+   ],
+   [
+    "2025-12-17",
+    65.69
+   ],
+   [
+    "2025-12-24",
+    60.0
+   ],
+   [
+    "2026-01-02",
+    63.28
+   ],
+   [
+    "2026-01-09",
+    65.92
+   ],
+   [
+    "2026-01-16",
+    64.38
+   ],
+   [
+    "2026-01-26",
+    64.99
+   ],
+   [
+    "2026-02-02",
+    62.18
+   ],
+   [
+    "2026-02-09",
+    62.41
+   ],
+   [
+    "2026-02-17",
+    64.82
+   ],
+   [
+    "2026-02-24",
+    64.09
+   ],
+   [
+    "2026-03-03",
+    59.39
+   ],
+   [
+    "2026-03-10",
+    56.08
+   ],
+   [
+    "2026-03-17",
+    55.12
+   ],
+   [
+    "2026-03-24",
+    53.49
+   ],
+   [
+    "2026-03-31",
+    52.82
+   ],
+   [
+    "2026-04-08",
+    43.13
+   ],
+   [
+    "2026-04-15",
+    45.44
+   ],
+   [
+    "2026-04-22",
+    45.68
+   ],
+   [
+    "2026-04-29",
+    44.39
+   ],
+   [
+    "2026-05-06",
+    43.88
+   ],
+   [
+    "2026-05-13",
+    42.34
+   ],
+   [
+    "2026-05-20",
+    44.19
+   ],
+   [
+    "2026-05-28",
+    47.37
+   ],
+   [
+    "2026-06-04",
+    43.62
+   ],
+   [
+    "2026-06-11",
+    45.96
+   ],
+   [
+    "2026-06-18",
+    45.2
+   ],
+   [
+    "2026-06-26",
+    40.75
+   ],
+   [
+    "2026-07-06",
+    43.34
+   ],
+   [
+    "2026-07-13",
+    43.76
+   ],
+   [
+    "2026-07-20",
+    43.47
+   ],
+   [
+    "2026-07-27",
+    42.14
+   ],
+   [
+    "2026-08-03",
+    42.64
+   ],
+   [
+    "2026-08-10",
+    42.11
+   ],
+   [
+    "2026-08-17",
+    39.09
+   ],
+   [
+    "2026-08-24",
+    40.75
+   ],
+   [
+    "2026-08-31",
+    39.06
+   ],
+   [
+    "2026-09-08",
+    38.1
+   ],
+   [
+    "2026-09-15",
+    36.22
+   ],
+   [
+    "2026-09-22",
+    36.1
+   ],
+   [
+    "2026-09-29",
+    35.84
+   ],
+   [
+    "2026-10-06",
+    34.61
+   ],
+   [
+    "2026-10-13",
+    35.33
+   ],
+   [
+    "2026-10-20",
+    37.88
+   ],
+   [
+    "2026-10-27",
+    37.56
+   ],
+   [
+    "2026-11-03",
+    38.48
+   ],
+   [
+    "2026-11-10",
+    38.67
+   ],
+   [
+    "2026-11-17",
+    35.85
+   ],
+   [
+    "2026-11-24",
+    35.75
+   ],
+   [
+    "2026-12-02",
+    35.46
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-07-15",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:23:05Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=320187&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.0486,
+   "growth_act": -0.0984,
+   "rev_fc": 53859.0,
+   "rev_act": 46309.0,
+   "rev_err": 0.163,
+   "gm_fc": 0.4456,
+   "gm_act": 0.4273,
+   "gm_err_pts": 0.0183
+  },
+  {
+   "year": "FY2026",
+   "from": "FY2025",
+   "growth_fc": -0.0491,
+   "growth_act": 0.0019,
+   "rev_fc": 44034.3,
+   "rev_act": 46398.0,
+   "rev_err": -0.0509,
+   "gm_fc": 0.4352,
+   "gm_act": 0.4291,
+   "gm_err_pts": 0.0061
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2026",
+   "made": "2026-12-02",
+   "version": 1,
+   "years": [
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030",
+    "FY2031"
+   ],
+   "revenue": [
+    42755.757,
+    42058.8382,
+    41764.4263,
+    41856.308,
+    42337.6556
+   ],
+   "gm": [
+    0.4291,
+    0.4291,
+    0.4291,
+    0.4291,
+    0.4291
+   ],
+   "ebit_m": [
+    0.0856,
+    0.0856,
+    0.0856,
+    0.0856,
+    0.0856
+   ],
+   "eps": [
+    2.1244,
+    2.1788,
+    2.2258,
+    2.2885,
+    2.368
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "A 65-Year-Old With $350,000 in Prudential, Agree Realty and Nike Collects $1,341 a Month in Dividends. How Safe Is Each Check?",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/65-old-350-000-prudential-222023709.html",
+    "published": "2026-12-02T22:20:23Z",
+    "tickers": [
+     "NKE",
+     "PRU",
+     "ADC"
+    ]
+   },
+   {
+    "title": "Bill Bowerman's Handmade 1972 Nike Spikes and First Nike Running Poster Headline $250,000-Plus Lot at RR Auction",
+    "publisher": "Business Wire",
+    "url": "https://finance.yahoo.com/media-advertising/articles/bill-bowermans-handmade-1972-nike-131100439.html",
+    "published": "2026-12-02T13:11:00Z",
+    "tickers": [
+     "NKE"
+    ]
+   },
+   {
+    "title": "RBC Raises Price Target on Nike to $40 From $39, Keeps Sector Perform Rating",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-raises-price-target-nike-115200323.html",
+    "published": "2026-12-02T11:52:00Z",
+    "tickers": [
+     "NKE"
+    ]
+   },
+   {
+    "title": "Caught Out By NIKE's Fall? Here's What Bears Saw",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/caught-nikes-fall-heres-bears-061211591.html",
+    "published": "2026-12-02T06:12:11Z",
+    "tickers": [
+     "NKE"
+    ]
+   },
+   {
+    "title": "Nike Now Yields 4.6%, but Its Latest Dividend Announcement Raises Concerns",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nike-now-yields-4-6-191717790.html",
+    "published": "2026-12-01T19:17:17Z",
+    "tickers": [
+     "NKE",
+     "LULU",
+     "UAA"
+    ]
+   },
+   {
+    "title": "A 67-Year-Old With $1,250,000 in Nike, Clorox and Kimberly-Clark Collects $4,774 a Month in Dividends. How Safe Is Each Check?",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/67-old-1-250-000-135103738.html",
+    "published": "2026-12-01T13:51:03Z",
+    "tickers": [
+     "NKE",
+     "CLX",
+     "KMB"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:23:16Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-02",
+   "version": 1,
+   "price": 35.46,
+   "target": 33.81,
+   "rating": "Hold"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/NKE/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/NKE/NKE_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/NKE/NKE_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/NKE/NKE_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-02T23:23:05Z"
+}
