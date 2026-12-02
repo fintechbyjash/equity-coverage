@@ -1,0 +1,1013 @@
+{
+ "ticker": "V",
+ "name": "VISA INC.",
+ "cik": 1403161,
+ "sector": "Industrials",
+ "industry": "Services-Business Services, Nec",
+ "exchange": "NYSE",
+ "sic": "7389",
+ "city": "San Francisco",
+ "state": "CA",
+ "website": "https://corporate.visa.com",
+ "generated_at": "2026-12-02T23:23:32Z",
+ "version": 1,
+ "price": 433.11,
+ "price_date": "2026-12-02",
+ "target": 393.33,
+ "upside": -0.0918,
+ "rating": "Hold",
+ "scenarios": {
+  "bear": 323.3,
+  "base": 393.33,
+  "bull": 474.46
+ },
+ "model_scenarios": {
+  "base": 361.77,
+  "bull": 436.38,
+  "bear": 297.35
+ },
+ "dcf_value": 292.053546695777,
+ "comps_value": 305.385413021475,
+ "exit_value": 459.666766319322,
+ "model_value": 361.765207810335,
+ "peer_avg_upside": 0.2156572605911415,
+ "anchor_peers": [
+  "AXP",
+  "PYPL",
+  "MA",
+  "UBER",
+  "MELI"
+ ],
+ "wacc": 0.0922,
+ "peers": [
+  "AXP",
+  "PYPL",
+  "MA",
+  "UBER",
+  "MELI"
+ ],
+ "peer_matches": {
+  "AXP": "Same industry (Yahoo Finance)",
+  "PYPL": "Same industry (Yahoo Finance)",
+  "MA": "Same industry (Yahoo Finance)",
+  "UBER": "Same SEC industry code",
+  "MELI": "Same SEC industry code"
+ },
+ "consensus": {
+  "target_mean": 454.10422,
+  "target_median": 462.5,
+  "analysts": 38
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2026",
+ "listing": {
+  "currency": "USD",
+  "fx_rate": null,
+  "fx_date": null,
+  "adr_ratio": null,
+  "annual_form": "10-K",
+  "note": "share count taken from market cap / price (1,866mm); the SEC cover page showed 469mm, likely only some share classes."
+ },
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 12139.0,
+    "prior": 10724.0,
+    "chg": 0.13194703468854896
+   },
+   "operating_income": {
+    "cur": 7262.0,
+    "prior": 6148.0,
+    "chg": 0.18119713728041642
+   },
+   "net_income": {
+    "cur": 6002.0,
+    "prior": 5090.0,
+    "chg": 0.1791748526522594
+   },
+   "cfo": {
+    "cur": 7386.0,
+    "prior": 6238.0,
+    "chg": 0.1840333440205193
+   },
+   "capex": {
+    "cur": 493.0,
+    "prior": 389.0,
+    "chg": 0.26735218508997427
+   }
+  },
+  "ttm": {
+   "revenue": 45903.0,
+   "operating_income": 28110.0,
+   "net_income": 23504.0,
+   "cfo": 23728.0,
+   "capex": 1671.0
+  },
+  "fy": {
+   "revenue": 45903.0,
+   "operating_income": 28110.0,
+   "net_income": 23504.0,
+   "cfo": 23728.0,
+   "capex": 1671.0
+  },
+  "as_of": "2026-09-30",
+  "is_10q": false,
+  "label": "Quarter ended Sep 30, 2026"
+ },
+ "guidance": null,
+ "last_filing": {
+  "form": "10-K",
+  "filed": "2026-11-05",
+  "accession": "0001403161-26-000134",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm"
+ },
+ "ev_ebitda": 27.6904970013215,
+ "ebitda_margin": 0.642942727054877,
+ "growth_next": 0.1129,
+ "quality": {
+  "grade": "High",
+  "score": 2.5,
+  "reasons": [
+   "gaps in diluted shares (mm)"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2024A",
+   "FY2025A",
+   "FY2026A",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E",
+   "FY2031E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    35926,
+    40000,
+    45903,
+    51085.4487,
+    56796.80186466,
+    62215.2167625486,
+    67136.4404084661,
+    71345.895222077
+   ],
+   "growth": [
+    null,
+    0.113399766186049,
+    0.147575,
+    0.1129,
+    0.1118,
+    0.0953999999999999,
+    0.0791,
+    0.0627
+   ],
+   "gross": [
+    35926,
+    40000,
+    45903,
+    51085.4487,
+    56796.80186466,
+    62215.2167625486,
+    67136.4404084661,
+    71345.895222077
+   ],
+   "gm": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ebit": [
+    23595,
+    23994,
+    28110,
+    31284.72878388,
+    34782.3614619178,
+    38100.5987453847,
+    41114.3561061447,
+    43692.2262339999
+   ],
+   "ebit_m": [
+    0.656766687078996,
+    0.59985,
+    0.612378275929678,
+    0.6124,
+    0.6124,
+    0.6124,
+    0.6124,
+    0.6124
+   ],
+   "ebitda": [
+    24629,
+    25214,
+    29513,
+    32962.58798388,
+    36520.3835170614,
+    39947.7119641685,
+    43099.7521712872,
+    45829.4345642708
+   ],
+   "ebitda_m": [
+    0.685548071034905,
+    0.63035,
+    0.642942727054877,
+    0.645244170751113,
+    0.64300070282276,
+    0.642089090786801,
+    0.641972554831074,
+    0.64235558922652
+   ],
+   "ni": [
+    19743,
+    20058,
+    23504,
+    26129.513212942,
+    28800.1136273831,
+    31438.8079319746,
+    33894.394410903,
+    36060.4279662637
+   ],
+   "eps": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "bs": {
+   "cash": [
+    11975,
+    17164,
+    12938
+   ],
+   "ta": [
+    94511,
+    99627,
+    94360
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    20836,
+    25171,
+    22071
+   ],
+   "tl": [
+    55374,
+    61718,
+    58249
+   ],
+   "equity": [
+    39137,
+    37909,
+    36111
+   ]
+  },
+  "cf": {
+   "cfo": [
+    19950,
+    23059,
+    23728
+   ],
+   "capex": [
+    -1257,
+    -1482,
+    -1671
+   ],
+   "div": [
+    -4217,
+    -4634,
+    -5112
+   ],
+   "buyback": [
+    -16713,
+    -18316,
+    -20451
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-11-05",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/0001403161-26-000134-index.htm"
+   },
+   {
+    "filed": "2026-11-05",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/0001403161-26-000134-index.htm"
+   },
+   {
+    "filed": "2026-11-05",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/0001403161-26-000134-index.htm"
+   }
+  ],
+  "fcf": [
+   27269.933162204,
+   30178.532892032,
+   32794.163194325,
+   35151.9658261229,
+   37131.6067140694
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.1429,
+     0.1418,
+     0.1254,
+     0.1091,
+     0.0927
+    ],
+    "growth_delta": [
+     0.03,
+     0.030000000000000013,
+     0.030000000000000013,
+     0.03,
+     0.03
+    ],
+    "cogs": 0,
+    "margin_delta": 0,
+    "tg": 0.035,
+    "exit_factor": 1.1,
+    "model": 436.378250213398,
+    "target": 474.458808657688,
+    "upside": 0.0954695311992067
+   },
+   "base": {
+    "growth": [
+     0.1129,
+     0.1118,
+     0.0954,
+     0.0791,
+     0.0627
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0,
+    "margin_delta": 0,
+    "tg": 0.03,
+    "exit_factor": 1,
+    "model": 361.765207810335,
+    "target": 393.334657324364,
+    "upside": -0.0918365834906509
+   },
+   "bear": {
+    "growth": [
+     0.0829,
+     0.0818,
+     0.0654,
+     0.0491,
+     0.0327
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.030000000000000006,
+     -0.030000000000000006
+    ],
+    "cogs": 0.01,
+    "margin_delta": -0.01,
+    "tg": 0.025,
+    "exit_factor": 0.9,
+    "model": 297.353699564165,
+    "target": 323.302277270185,
+    "upside": -0.253533104130164
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 45903,
+   "rev": [
+    51085.4487,
+    56796.80186466,
+    62215.2167625486,
+    67136.4404084661,
+    71345.895222077
+   ],
+   "ebit": [
+    31284.72878388,
+    34782.3614619178,
+    38100.5987453847,
+    41114.3561061447,
+    43692.2262339999
+   ],
+   "da": [
+    1677.8592,
+    1738.02205514362,
+    1847.11321878379,
+    1985.39606514252,
+    2137.20833027086
+   ],
+   "capex": [
+    -1859.51033268,
+    -2067.40358787362,
+    -2264.63389015677,
+    -2443.76643086817,
+    -2596.9905860836
+   ],
+   "nwc": [
+    1278.78019429,
+    1408.99082572162,
+    1336.72295530911,
+    1214.06587344787,
+    1038.47250251779
+   ],
+   "tax": [
+    0.1634,
+    0.1634,
+    0.1634,
+    0.1634,
+    0.1634
+   ],
+   "wacc": 0.0922318428789602,
+   "g": 0.03,
+   "ev_ebitda_now": 27.6904970013215,
+   "debt": -22071,
+   "cash": 13032,
+   "nci_ratio": 0.0,
+   "shares": 1865.8,
+   "comps_value": 305.385413021475,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 393.334657324364,
+   "fade_index": [
+    1.0561599999999989,
+    1.1085666591999999,
+    1.156323710878337,
+    1.1985757792738299,
+    1.234533052652046
+   ],
+   "base_model": 361.765207810335,
+   "price": 433.11,
+   "check": {
+    "dcf": 292.053546695777,
+    "exit": 459.666766319322,
+    "model": 361.765207810335,
+    "target": 393.334657324364
+   }
+  },
+  "valuation": {
+   "dcf": 292.053546695777,
+   "exit": 459.666766319322,
+   "comps": 305.385413021475,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 361.765207810335,
+   "anchor": {
+    "street": 462.5,
+    "vs_street": -0.14954668686624,
+    "upside": -0.0918365834906509,
+    "method": "independent"
+   },
+   "target": 393.334657324364
+  },
+  "comps": [
+   {
+    "name": "American Express Co",
+    "ticker": "AXP",
+    "price": 320.43,
+    "mcap": 214864.3365,
+    "ev": 224830.3365,
+    "ebitda": 15572,
+    "ev_ebitda": 14.4381156241973,
+    "pe": 20.834200260078,
+    "fwd_pe": 15.8471810089021
+   },
+   {
+    "name": "PayPal Holdings, Inc.",
+    "ticker": "PYPL",
+    "price": 58.99,
+    "mcap": 49000.6334,
+    "ev": 50938.6334,
+    "ebitda": 7028,
+    "ev_ebitda": 7.24795580535003,
+    "pe": 10.9038817005545,
+    "fwd_pe": 9.99830508474576
+   },
+   {
+    "name": "Mastercard Inc",
+    "ticker": "MA",
+    "price": 672.19,
+    "mcap": 585598.4842,
+    "ev": 594032.4842,
+    "ebitda": 20040,
+    "ev_ebitda": 29.6423395309381,
+    "pe": 40.6894673123487,
+    "fwd_pe": 29.0237478411054
+   },
+   {
+    "name": "Uber Technologies, Inc",
+    "ticker": "UBER",
+    "price": 66.13,
+    "mcap": 135030.847,
+    "ev": 138446.847,
+    "ebitda": 6284,
+    "ev_ebitda": 22.0316433800127,
+    "pe": 13.9809725158562,
+    "fwd_pe": 15.0295454545455
+   },
+   {
+    "name": "Mercadolibre Inc",
+    "ticker": "MELI",
+    "price": 1524.04,
+    "mcap": 77268.828,
+    "ev": 87414.828,
+    "ebitda": 4019,
+    "ev_ebitda": 21.7503926349838,
+    "pe": 38.6812182741117,
+    "fwd_pe": 28.7771903323263
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 21.7503926349838,
+   "pe": 20.834200260078,
+   "fwd_pe": 15.8471810089021
+  },
+  "comps_self": {
+   "ev_ebitda": 27.6904970013215,
+   "pe": 0,
+   "fwd_pe": 25.2689614935823,
+   "fwd_eps": 17.14
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 0.85662,
+   "erp": 0.05,
+   "ke": 0.093591,
+   "kd_at": 0.0424683387320685,
+   "we": 0.97341380344195,
+   "wd": 0.0265861965580499,
+   "wacc": 0.0922318428789602
+  },
+  "sens": {
+   "g": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+   ],
+   "wacc": [
+    0.0822318428789602,
+    0.0872318428789602,
+    0.0922318428789602,
+    0.0972318428789602,
+    0.10223184287896
+   ],
+   "grid": [
+    [
+     312.254592929002,
+     329.190880270721,
+     349.369689110478,
+     373.820787069139,
+     404.061615309933
+    ],
+    [
+     288.108534266533,
+     301.939873394193,
+     318.187933429638,
+     337.546751029792,
+     361.004247914971
+    ],
+    [
+     267.347314783525,
+     278.781735414106,
+     292.053546695777,
+     307.644313756967,
+     326.219996953956
+    ],
+    [
+     249.311147090564,
+     258.86416651494,
+     269.838092910671,
+     282.575413396639,
+     297.538299205204
+    ],
+    [
+     233.500863389446,
+     241.555730460014,
+     250.72573827039,
+     261.25968427102,
+     273.486324158463
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-03",
+    329.61
+   ],
+   [
+    "2025-12-10",
+    325.73
+   ],
+   [
+    "2025-12-17",
+    344.41
+   ],
+   [
+    "2025-12-24",
+    355.14
+   ],
+   [
+    "2026-01-02",
+    346.48
+   ],
+   [
+    "2026-01-09",
+    349.77
+   ],
+   [
+    "2026-01-16",
+    328.3
+   ],
+   [
+    "2026-01-26",
+    328.49
+   ],
+   [
+    "2026-02-02",
+    333.84
+   ],
+   [
+    "2026-02-09",
+    325.58
+   ],
+   [
+    "2026-02-17",
+    319.5
+   ],
+   [
+    "2026-02-24",
+    307.22
+   ],
+   [
+    "2026-03-03",
+    320.83
+   ],
+   [
+    "2026-03-10",
+    314.43
+   ],
+   [
+    "2026-03-17",
+    308.46
+   ],
+   [
+    "2026-03-24",
+    303.76
+   ],
+   [
+    "2026-03-31",
+    302.24
+   ],
+   [
+    "2026-04-08",
+    308.96
+   ],
+   [
+    "2026-04-15",
+    315.91
+   ],
+   [
+    "2026-04-22",
+    311.29
+   ],
+   [
+    "2026-04-29",
+    334.86
+   ],
+   [
+    "2026-05-06",
+    318.8
+   ],
+   [
+    "2026-05-13",
+    320.31
+   ],
+   [
+    "2026-05-20",
+    330.75
+   ],
+   [
+    "2026-05-28",
+    324.95
+   ],
+   [
+    "2026-06-04",
+    320.18
+   ],
+   [
+    "2026-06-11",
+    319.05
+   ],
+   [
+    "2026-06-18",
+    327.24
+   ],
+   [
+    "2026-06-26",
+    336.23
+   ],
+   [
+    "2026-07-06",
+    357.25
+   ],
+   [
+    "2026-07-13",
+    357.75
+   ],
+   [
+    "2026-07-20",
+    360.57
+   ],
+   [
+    "2026-07-27",
+    362.53
+   ],
+   [
+    "2026-08-03",
+    365.67
+   ],
+   [
+    "2026-08-10",
+    361.32
+   ],
+   [
+    "2026-08-17",
+    358.84
+   ],
+   [
+    "2026-08-24",
+    382.41
+   ],
+   [
+    "2026-08-31",
+    379.37
+   ],
+   [
+    "2026-09-08",
+    368.64
+   ],
+   [
+    "2026-09-15",
+    375.62
+   ],
+   [
+    "2026-09-22",
+    362.04
+   ],
+   [
+    "2026-09-29",
+    365.88
+   ],
+   [
+    "2026-10-06",
+    370.64
+   ],
+   [
+    "2026-10-13",
+    396.06
+   ],
+   [
+    "2026-10-20",
+    406.57
+   ],
+   [
+    "2026-10-27",
+    401.86
+   ],
+   [
+    "2026-11-03",
+    420.42
+   ],
+   [
+    "2026-11-10",
+    423.0
+   ],
+   [
+    "2026-11-17",
+    416.77
+   ],
+   [
+    "2026-11-24",
+    416.78
+   ],
+   [
+    "2026-12-02",
+    433.11
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-11-05",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:23:32Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1403161&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.1071,
+   "growth_act": 0.1134,
+   "rev_fc": 39774.6,
+   "rev_act": 40000.0,
+   "rev_err": -0.0056,
+   "gm_fc": null,
+   "gm_act": null,
+   "gm_err_pts": null
+  },
+  {
+   "year": "FY2026",
+   "from": "FY2025",
+   "growth_fc": 0.1068,
+   "growth_act": 0.1476,
+   "rev_fc": 44271.9,
+   "rev_act": 45903.0,
+   "rev_err": -0.0355,
+   "gm_fc": null,
+   "gm_act": null,
+   "gm_err_pts": null
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2026",
+   "made": "2026-12-02",
+   "version": 1,
+   "years": [
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030",
+    "FY2031"
+   ],
+   "revenue": [
+    51085.4487,
+    56796.8019,
+    62215.2168,
+    67136.4404,
+    71345.8952
+   ],
+   "gm": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ebit_m": [
+    0.6124,
+    0.6124,
+    0.6124,
+    0.6124,
+    0.6124
+   ],
+   "eps": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Visa Insider Sold Shares Worth $2,517,438, According to a Recent SEC Filing",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/visa-insider-sold-shares-worth-215510291.html",
+    "published": "2026-12-02T21:55:10Z",
+    "tickers": [
+     "V"
+    ]
+   },
+   {
+    "title": "Mastercard Just Raised Its Dividend 15%. Here\u2019s How It Stacks Up Against Visa",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-just-raised-dividend-15-204728220.html",
+    "published": "2026-12-02T20:47:28Z",
+    "tickers": [
+     "MA",
+     "V"
+    ]
+   },
+   {
+    "title": "Visa\u2019s AI-Powered Fraud Defenses Help Protect Holiday Shoppers as Fraud Attempts Surge During Black Friday and Cyber Monday",
+    "publisher": "Business Wire",
+    "url": "https://finance.yahoo.com/technology/ai/articles/visa-ai-powered-fraud-defenses-194800066.html",
+    "published": "2026-12-02T19:48:00Z",
+    "tickers": [
+     "V"
+    ]
+   },
+   {
+    "title": "HSBC India Launches Apple Pay for Visa and Mastercard Credit Cards",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/technology/articles/hsbc-india-launches-apple-pay-152454596.html",
+    "published": "2026-12-02T15:24:54Z",
+    "tickers": [
+     "HSBC",
+     "V",
+     "MA",
+     "AAPL"
+    ]
+   },
+   {
+    "title": "Visa, Barq Expand Saudi Arabia Payments Partnership",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/technology/articles/visa-barq-expand-saudi-arabia-130244891.html",
+    "published": "2026-12-02T13:02:44Z",
+    "tickers": [
+     "V"
+    ]
+   },
+   {
+    "title": "barq and Visa Expand Their Collaboration to Advance Digital Payments in Saudi Arabia",
+    "publisher": "ACCESS Newswire",
+    "url": "https://finance.yahoo.com/technology/articles/barq-visa-expand-collaboration-advance-122500861.html",
+    "published": "2026-12-02T12:25:00Z",
+    "tickers": [
+     "V"
+    ]
+   },
+   {
+    "title": "Visa Ramps Up Fraud Defense: Time for You to Go on the Offensive?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/visa-ramps-fraud-defense-time-113900556.html",
+    "published": "2026-12-02T11:39:00Z",
+    "tickers": [
+     "V",
+     "MA",
+     "AXP"
+    ]
+   },
+   {
+    "title": "Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch",
+    "publisher": "Electronic Payments",
+    "url": "https://finance.yahoo.com/news/visa-completes-2-4bn-acquisition-110806830.html",
+    "published": "2026-12-02T11:08:06Z",
+    "tickers": [
+     "V"
+    ]
+   },
+   {
+    "title": "Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One.",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/visa-had-5-declines-20-105002291.html",
+    "published": "2026-12-02T10:50:02Z",
+    "tickers": [
+     "V",
+     "^IXIC",
+     "^GSPC"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:23:42Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-02",
+   "version": 1,
+   "price": 433.11,
+   "target": 393.33,
+   "rating": "Hold"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/V/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/V/V_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/V/V_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/V/V_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-02T23:23:32Z"
+}
