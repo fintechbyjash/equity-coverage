@@ -139,13 +139,15 @@ def _clip(x, lo, hi, default):
 
 TG_BASE = 0.03       # long-run (terminal) nominal growth, base case
 FADE_KEEP = 0.4      # share of the year-2 growth premium over terminal growth still left in year 5
+PREMIUM_CAP = 0.15   # ...measured on at most 15 points of premium, so year-5 growth tops out near 9%
+EXIT_CAP = 25        # exit EV/EBITDA bounded 4x-25x
 
 
 def growth_path(g1: float, g2: float, tg: float) -> list[float]:
     """Base-case revenue growth for years 1-5: consensus (or history) for years 1-2, then a straight-line fade
     to a year-5 rate that still keeps 40% of the year-2 premium over long-run growth. Years 6-10 (DCF tab)
     keep fading from there to the terminal rate."""
-    g5 = tg + (g2 - tg) * FADE_KEEP
+    g5 = tg + min(g2 - tg, PREMIUM_CAP) * FADE_KEEP
     return [g1, g2, g2 + (g5 - g2) / 3, g2 + 2 * (g5 - g2) / 3, g5]
 
 
@@ -162,7 +164,7 @@ def _consensus_growth(fin: dict, est: list | None) -> tuple[float | None, float 
     if not last_end.isdigit():
         return None, None, ""
     y1, y2 = by_year.get(int(last_end) + 1), by_year.get(int(last_end) + 2)
-    clip = lambda v: max(-0.3, min(0.8, v))  # noqa: E731
+    clip = lambda v: max(-0.3, min(0.5, v))  # noqa: E731
     g1 = clip(y1["growth"]) if y1 else None
     g2 = clip(y2["growth"]) if y2 else None
     n = max((e.get("analysts") or 0) for e in (y1, y2) if e) if (y1 or y2) else 0
@@ -303,11 +305,11 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
         g2 = (cg["g2"] if cg["g2"] is not None else g1 + (tg0 - g1) * 0.25) - (0.01 if d["conservative"] else 0)
         src = (f"Years 1-2: Wall Street consensus revenue growth ({cg['who']}, Yahoo Finance)"
                + ("" if cg["g2"] is not None else "; year 2 eased a quarter of the way toward long-run growth")
-               + "; then fading toward long-run growth (40% of the premium left in year 5)")
+               + "; then fading toward long-run growth (40% of up to 15 points of premium left in year 5)")
     else:
         g1 = g2 = d["base_growth"]
         src = ("No consensus available - years 1-2: 2-year revenue CAGR from the 10-K (clipped to -5%/+12%); "
-               "then fading toward long-run growth (40% of the premium left in year 5)")
+               "then fading toward long-run growth (40% of up to 15 points of premium left in year 5)")
     fade = growth_path(g1, g2, tg0)
     RB.line(9, "Bull case growth", {c: round(v + 0.03, 4) for c, v in zip(PROJ, fade)}, PCT)
     RB.line(10, "Base case growth", {c: round(v, 4) for c, v in zip(PROJ, fade)}, PCT, note=src)
@@ -554,7 +556,7 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     DC.line(9, "Less: capital expenditures", {c: f"={CF.ref(c + '12')}" for c in PROJ})
     DC.line(10, "Less: increase in net working capital", {c: f"={CF.ref(c + '7')}+{CF.ref(c + '8')}" for c in PROJ})
     DC.line(11, "Unlevered Free Cash Flow", {c: f"={c}7+{c}8+{c}9+{c}10" for c in PROJ}, total=True)
-    DC.line(13, "Discount period (years)", {c: (1 if i == 0 else f"={PROJ[i - 1]}13+1") for i, c in enumerate(PROJ)}, '0.0')
+    DC.line(13, "Discount period (years, mid-year convention)", {c: (0.5 if i == 0 else f"={PROJ[i - 1]}13+1") for i, c in enumerate(PROJ)}, '0.0')
     DC.line(14, "WACC", {c: f"={WA.ref('$D$23')}" for c in PROJ}, PCT)
     DC.line(15, "Discount factor", {c: f"=1/(1+{c}14)^{c}13" for c in PROJ}, '0.0000')
     DC.line(16, "PV of unlevered free cash flow", {c: f"={c}11*{c}15" for c in PROJ})
@@ -578,7 +580,7 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     DC.line(18, "Sum of PV of UFCF, years 1-5", {"D": "=SUM(G16:K16)"}, total=True)
     DC.line(19, "Terminal growth rate (selected scenario)", {"D": f"={rb('$D$43')}"}, PCT)
     DC.line(20, "Terminal value (perpetuity growth, after year 10)", {"D": "=P11*(1+D19)/(P14-D19)"})
-    DC.line(21, "PV of terminal value", {"D": "=D20*P15"})
+    DC.line(21, "PV of terminal value (discounted from the end of year 10)", {"D": "=D20/(1+P14)^(P13+0.5)"})
     DC.line(22, "Enterprise Value", {"D": "=D18+D17+D21"}, total=True)
     DC.line(23, "Less: total debt incl. revolver (latest 10-K)", {"D": f"=-({BS.ref('F13')}+{BS.ref('F14')})"})
     DC.line(24, "Plus: cash and equity-method / long-term investments (latest 10-K)",
@@ -606,17 +608,17 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
         for gc in gcols:
             w, g = f"$C{r}", f"{gc}$36"
             pv = "+".join(f"${c}$11/(1+{w})^${c}$13" for c in PROJ + FADE)
-            tv = f"($P$11*(1+{g})/({w}-{g}))/(1+{w})^$P$13"
+            tv = f"($P$11*(1+{g})/({w}-{g}))/(1+{w})^($P$13+0.5)"
             DC.put(f"{gc}{r}", f"=IFERROR(({pv}+{tv}+$D$23+$D$24)*(1+$D$26/$D$25)/$D$28,0)", PS)
 
     DC.section(44, "Terminal value - exit multiple method")
     DC.line(45, "Current EV / EBITDA (market, latest FY)",
             {"D": f"=IFERROR((Live_Data!$B$9+{BS.ref('F13')}+{BS.ref('F14')}-{BS.ref('F5')})/{IS.ref('F14')},0)"}, MULT)
-    DC.line(46, "Exit multiple (current, bounded 4x-30x, scenario factor applied)",
-            {"D": f"=MIN(30,MAX(4,D45))*{rb('$D$45')}"}, MULT)
+    DC.line(46, f"Exit multiple (current, bounded 4x-{EXIT_CAP}x, scenario factor applied)",
+            {"D": f"=MIN({EXIT_CAP},MAX(4,D45))*{rb('$D$45')}"}, MULT)
     DC.line(47, "Final-year EBITDA", {"D": f"={IS.ref('K14')}"})
     DC.line(48, "Terminal value (exit multiple)", {"D": "=D46*D47"})
-    DC.line(49, "PV of terminal value", {"D": "=D48*K15"})
+    DC.line(49, "PV of terminal value (discounted from the end of year 5)", {"D": "=D48/(1+K14)^(K13+0.5)"})
     DC.line(50, "Enterprise Value (exit multiple)", {"D": "=D18+D49"}, total=True)
     DC.line(51, "Equity Value to Common (exit multiple)", {"D": "=(D50+D23+D24)*(1+D26/D25)"}, total=True)
     DC.line(52, "Exit-multiple value per share", {"D": "=IFERROR(MAX(0,D51/D28),0)"}, PS)
@@ -712,6 +714,9 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     VS.line(13, "Model value (blended intrinsic, per share)", {"D": "=D11+D12"}, PS)
     VS.line(14, "Current share price", {"D": "=Live_Data!$B$6"}, PS)
     VS.line(15, "Model upside / (downside)", {"D": "=IFERROR(D13/D14-1,0)"}, PCT)
+    VS.line(16, "12-month roll-forward (cost of equity - dividend yield)",
+            {"D": f"={WA.ref('$D$9')}-MIN(0.08,IFERROR(-{CF.ref('F19')}/Live_Data!$B$9,0))"}, PCT,
+            note="Model value is worth this much more in a year; a 12-month target rolls it forward")
     VS.section(17, "Scenario comparison")
     for col, name in zip("DEF", ("Bear", "Base", "Bull")):
         VS.put(f"{col}18", name, bold=True)
@@ -739,10 +744,10 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     VS.line(31, "Model target vs. Wall Street consensus", {"D": "=IFERROR(IF(D30>0,D45/D30-1,0),0)"}, PCT)
     VS.line(43, "Target Price (final, active case)", {"D": "=D45*IFERROR(D13/D29,1)"}, PS)
     VS.line(44, "Upside / (downside) to final target", {"D": "=IFERROR(D43/D14-1,0)"}, PCT)
-    VS.line(45, "Base-case target (model value; comps, then consensus, if the model value is not positive)",
-            {"D": "=IF(D29>0,D29,IF(D6>0,D6,D30))"}, PS)
-    VS.put("B46", "The target is the weighted model value: 40% DCF perpetuity growth, 40% DCF exit multiple, "
-                  "20% trading comps. The street's target is shown only to compare against.")
+    VS.line(45, "Base-case 12-month target (model value x (1 + roll-forward); comps, then consensus, if not positive)",
+            {"D": "=IF(D29>0,D29*(1+D16),IF(D6>0,D6,D30))"}, PS)
+    VS.put("B46", "The target is the weighted model value (40% DCF perpetuity growth, 40% DCF exit multiple, "
+                  "20% trading comps), rolled forward 12 months. The street's target is shown only to compare against.")
 
     _cover(wb, T, label, live, ctx, VS, WA, RB, IS, BS, CF)
     SN = _scenarios(wb, T, label, live, d, RB, IS, DC, VS)
@@ -902,13 +907,13 @@ def _monte_carlo(wb, T, label, live, IS, RB, WA, DC, VS):
             prevR, bprev = ("$C$9", "$C$9") if i == 0 else (f"{rv[i - 1]}{r}", f"${yrs[i]}$9")
             put(f"{c}{r}", f"={R}{r}*(${y}$10/${y}$9+$D{r})*(1-${y}$11)+${y}$12*(1+0.5*({R}{r}/${y}$9-1))"
                            f"+${y}$13*{R}{r}/${y}$9+${y}$14*IFERROR(({R}{r}-{prevR})/(${y}$9-{bprev}),{R}{r}/${y}$9)", NUM)
-        put(f"R{r}", "=" + "+".join(f"{c}{r}/(1+E{r})^{i + 1}" for i, c in enumerate(uf)), NUM)
-        fade = "+".join(f"${c}$29/(1+E{r})^{6 + i}" for i, c in enumerate(yrs[1:]))
+        put(f"R{r}", "=" + "+".join(f"{c}{r}/(1+E{r})^{i + 0.5}" for i, c in enumerate(uf)), NUM)
+        fade = "+".join(f"${c}$29/(1+E{r})^{5.5 + i}" for i, c in enumerate(yrs[1:]))
         put(f"S{r}", f"=((R{r}+Q{r}*({fade})+Q{r}*$H$29*(1+F{r})/(E{r}-F{r})/(1+E{r})^10+$D$18+$D$19)*(1+$D$20))/$D$21", PS)
         put(f"T{r}", f"=L{r}*($H$10/$H$9+D{r})+$H$12*(1+0.5*(L{r}/$H$9-1))", NUM)
         put(f"U{r}", f"=MAX(0,((R{r}+G{r}*T{r}/(1+E{r})^5+$D$18+$D$19)*(1+$D$20))/$D$21)", PS)
         put(f"V{r}", f"=$D$23*S{r}+$D$24*U{r}+$D$25*$D$22", PS)
-        put(f"W{r}", f"=IF($D$26>0,V{r},$D$27*V{r}/$D$26)", PS)
+        put(f"W{r}", f"=IF($D$26>0,$D$27*V{r}/$D$26,$D$27)", PS)
 
     for c, h in zip(cols, hdr):
         put(f"{c}{first - 3}", h)

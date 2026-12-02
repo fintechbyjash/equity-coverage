@@ -387,16 +387,16 @@
       ufcf.push(ebit * (1 - x.tax[i]) + da + capex + nwc);
       if (i === 4) { ebitda5 = ebit + da; ebit5 = ebit; }
     }
-    const df = [1, 2, 3, 4, 5].map((t) => 1 / (1 + o.wacc) ** t);
+    const df = [0.5, 1.5, 2.5, 3.5, 4.5].map((t) => 1 / (1 + o.wacc) ** t);   // mid-year convention
     const spv = ufcf.reduce((a, u, i) => a + u * df[i], 0);
     const bridge = (ev) => ((ev + x.debt + x.cash) * (1 + x.nci_ratio)) / x.shares;   // nci_ratio is negative (DCF D26/D25)
     const g = Math.min(o.g, o.wacc - 0.005);
     // years 6-10: cash flow keeps growing along the DCF tab's fade path, then the perpetuity starts after year 10
     const fi = x.fade_index && x.fade_index.length === 5 ? x.fade_index : null;
-    const fadePV = fi ? fi.reduce((a, f, k) => a + (ufcf[4] * f) / (1 + o.wacc) ** (6 + k), 0) : 0;
+    const fadePV = fi ? fi.reduce((a, f, k) => a + (ufcf[4] * f) / (1 + o.wacc) ** (5.5 + k), 0) : 0;
     const lastF = fi ? ufcf[4] * fi[4] : ufcf[4], lastT = fi ? 10 : 5;
     const dcf = bridge(spv + fadePV + (lastF * (1 + g)) / (o.wacc - g) / (1 + o.wacc) ** lastT);
-    const exit = Math.max(0, bridge(spv + o.mult * ebitda5 * df[4]));
+    const exit = Math.max(0, bridge(spv + o.mult * ebitda5 / (1 + o.wacc) ** 5));
     const model = x.w_dcf * dcf + x.w_exit * exit + x.w_comps * x.comps_value;
     const target = x.anchored_base * (x.base_model ? model / x.base_model : 1);
     return { dcf, exit, model, target, upside: target / x.price - 1, rev5: rev[5], margin5: ebit5 / rev[5], ufcf };
@@ -415,7 +415,7 @@
   function runMonteCarlo(m, seed, N = 10000) {
     const el = document.getElementById("mc-body"); if (!el) return;
     const d = m.detail || {}, x = d.dcf_inputs, cs = d.cases || {}, sd = mcSpreads(cs);
-    const bounded = Math.min(30, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4)), mult0 = bounded * (cs.base?.exit_factor || 1);
+    const bounded = Math.min(25, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4)), mult0 = bounded * (cs.base?.exit_factor || 1);
     const R = rng32(hashStr(m.ticker + ":" + (m.version || 0)) + seed * 7919);
     const norm = () => { let u = 0, v = 0; while (!u) u = R(); while (!v) v = R(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
     const out = new Float64Array(N); let n = 0;
@@ -849,7 +849,7 @@
   function modelQuestions(m) {
     const d = m.detail || {}, x = d.dcf_inputs, cs = d.cases || {}, T = esc(m.ticker), out = [];
     if (x) {
-      const S = { dg: 0, dm: 0, wacc: x.wacc, g: x.g, mult: Math.min(30, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4)) };
+      const S = { dg: 0, dm: 0, wacc: x.wacc, g: x.g, mult: Math.min(25, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4)) };
       const base = valuate(x, S), hi = valuate(x, { ...S, wacc: x.wacc + 0.01 });
       out.push({ q: `${T}'s WACC is ${pct(x.wacc, 1)}. If it rose to ${pct(x.wacc + 0.01, 1)}, what would happen to the perpetuity DCF value (now ${usd(base.dcf)})?`,
         o: ["It would fall", "It would rise", "It wouldn't change"], a: 0, e: `It falls to about ${usd(hi.dcf)} (${signed(hi.dcf / base.dcf - 1)}). Every future cash flow is discounted harder, and the terminal value shrinks most.` });
@@ -1470,7 +1470,7 @@
     document.getElementById("stale-rebuild")?.addEventListener("click", () => sessionStorage.setItem("mb_prefill", m.ticker));
 
     if (x) {
-      const bounded = Math.min(30, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4));
+      const bounded = Math.min(25, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4));
       const S = { dg: 0, dm: 0, wacc: x.wacc, g: x.g, mult: bounded * (cs.base?.exit_factor || 1) };
       const el = (id) => document.getElementById(id);
       const sync = () => {
@@ -2025,8 +2025,8 @@ ${esc(g.ex.ua || "")}</pre></details></td><td class="r num">${g.n}</td><td class
       <h2>4. Valuation</h2>
       <ol class="steps">
         <li><b>WACC.</b> CAPM cost of equity: the live 10-year Treasury yield plus an adjusted beta (0.67 × raw + 0.33, kept within 0.6–2.0) times a 5% equity risk premium, blended with the after-tax cost of debt at market weights.</li>
-        <li><b>DCF.</b> Five years forecast in full through the three statements, then five more years where cash flow growth fades to the 3% terminal rate, then a perpetuity. A second DCF sells the business at the end of year 5 at today's EV/EBITDA (bounded at 4–30×).</li>
-        <li><b>Price target.</b> 40% perpetuity DCF, 40% exit-multiple DCF and 20% trading comps (peer median EV/EBITDA). The target is the model's own number. Wall Street's consensus is shown beside it for comparison, never blended in. If the model value isn't positive (negative cash flows), the comps value is used instead.</li>
+        <li><b>DCF.</b> Five years forecast in full through the three statements, then five more years where cash flow growth fades to the 3% terminal rate, then a perpetuity, with cash flows discounted mid-year. A second DCF sells the business at the end of year 5 at today's EV/EBITDA (bounded at 4–30×).</li>
+        <li><b>Price target.</b> 40% perpetuity DCF, 40% exit-multiple DCF and 20% trading comps (peer median EV/EBITDA). The blend is rolled forward 12 months at the cost of equity less the dividend yield, since a price target is next year's value. The target is the model's own number. Wall Street's consensus is shown beside it for comparison, never blended in. If the model value isn't positive (negative cash flows), the comps value is used instead.</li>
         <li><b>Rating.</b> Buy at 15%+ upside, Sell at 10%+ downside, otherwise Hold.</li>
       </ol>
       <h2>5. Current data, guidance and checks</h2>

@@ -100,7 +100,7 @@ for stance in ("Balanced", "Bearish"):
     vsh = wb["MSFT Target Price"]
     blend = vsh["D5"].value * vsh["D8"].value + vsh["D6"].value * vsh["D9"].value + vsh["D7"].value * vsh["D10"].value
     px_ = vsh["D14"].value
-    final = blend  # independent: the target is the model's own blended value (street shown for comparison only)
+    final = blend * (1 + vsh["D16"].value)  # independent: model value rolled forward 12 months (street only compared)
     print(f"   final cases {[round(vsh[c + '24'].value, 2) for c in 'DEF']} | model {blend:.2f} | street {vsh['D30'].value} "
           f"({vsh['D31'].value:+.1%} vs street) | final {res['target']:.2f}")
     if dcf["L11"].value is None or dcf["P11"].value is None or abs(dcf["P12"].value - dcf["D19"].value) > 1e-9:
