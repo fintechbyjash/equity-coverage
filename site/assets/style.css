@@ -519,3 +519,5 @@ ul.news li { padding: 9px 0; border-bottom: 1px solid var(--line, rgba(0,0,0,.08
 ul.news li:last-child { border-bottom: 0; }
 ul.news a { color: var(--ink); text-decoration: none; font-weight: 500; line-height: 1.35; }
 ul.news a:hover, ul.news a:focus-visible { text-decoration: underline; }
+
+.pill[class~="Not"], .pill.Not { background: var(--bg-2, rgba(0,0,0,.06)); color: var(--ink-2); }

@@ -757,6 +757,10 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     VS.line(44, "Upside / (downside) to final target", {"D": "=IFERROR(D43/D14-1,0)"}, PCT)
     VS.line(45, "Base-case 12-month target (model value x (1 + roll-forward); comps, then consensus, if not positive)",
             {"D": "=IF(D29>0,D29*(1+D16),IF(D6>0,D6,D30))"}, PS)
+    VS.line(47, "Model supports a rating (1 = yes): positive free cash flow, model value 0.3x-3x the price",
+            {"D": f"=IF(AND(D29>0,IFERROR(D13/D14,0)>=0.3,IFERROR(D13/D14,0)<=3,{CF.ref('F10')}+{CF.ref('F12')}>0),1,0)"}, "0",
+            note="When free cash flow is negative or the model lands far from the price, a DCF isn't a sound basis "
+                 "for a call: the model is shown, but no Buy / Hold / Sell")
     VS.put("B46", "The target is the weighted model value (40% DCF perpetuity growth, 40% DCF exit multiple, "
                   "20% trading comps), rolled forward 12 months. The street's target is shown only to compare against.")
 
@@ -1125,7 +1129,7 @@ def _cover(wb, T, label, live, ctx, VS, WA, RB, IS, BS, CF):
     CV.put("C5", "12-MONTH PRICE TARGET", bold=True)
     _big(CV, "C6", f"={vs('$D$43')}", '$#,##0.00', 36, fill=HILITE)
     CV.put("F5", "RATING", bold=True)
-    _big(CV, "F6", '=IF(G6>=0.15,"BUY",IF(G6<=-0.1,"SELL","HOLD"))', None, 28, fill=HILITE)
+    _big(CV, "F6", f'=IF({vs("$D$47")}<>1,"NOT RATED",IF(G6>=0.15,"BUY",IF(G6<=-0.1,"SELL","HOLD")))', None, 28, fill=HILITE)
     CV.put("G5", "UPSIDE", bold=True)
     _big(CV, "G6", f"={vs('$D$44')}", PCT, 24, fill=HILITE)
     CV.put("I5", "BEAR / BASE / BULL", bold=True)
@@ -1134,7 +1138,8 @@ def _cover(wb, T, label, live, ctx, VS, WA, RB, IS, BS, CF):
     for c in ("C6", "F6", "G6", "I6"):
         ws[c].alignment = Alignment(horizontal="left", vertical="center")
     ws.row_dimensions[6].height = 50
-    CV.put("C7", "Rating rule: Buy at 15%+ upside to target, Sell at 10%+ downside, otherwise Hold.")
+    CV.put("C7", "Rating rule: Buy at 15%+ upside to target, Sell at 10%+ downside, otherwise Hold. Not rated when "
+                 "free cash flow is negative or the model value is under 0.3x or over 3x the price.")
     import listing as _listing
     _note = _listing.note(ctx.get("fin") or {})
     if _note:

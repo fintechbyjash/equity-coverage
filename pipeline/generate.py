@@ -212,6 +212,7 @@ def read_model(path: Path, T: str) -> dict:
                                             for n, c in (("bear", "D"), ("base", "E"), ("bull", "F"))}}
     m["dcf"]["tax_rate"] = [g("DCF", f"{c}6") for c in "GHIJK"]
     m["val"]["anchored_base"], m["val"]["base_model"] = vs(45), vs(29)
+    m["val"]["rated"] = vs(47)
     rbx = wb[f"{T} Revenue Build"]
     m["rb_cases"] = {
         "growth": {n: [rbx[f"{c}{r}"].value for c in "GHIJK"] for n, r in (("bull", 9), ("base", 10), ("bear", 11))},
@@ -627,7 +628,8 @@ def generate(ticker: str, allow_any: bool = False, rebuild: bool = False, reason
         "sic": me["sic"], "city": me.get("city"), "state": me.get("state"), "website": me.get("website") or qs.get("website"),
         "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "version": n, "price": round(price, 2),
         "price_date": mkt["as_of"], "target": round(target, 2) if target else None,
-        "upside": round(upside, 4) if upside is not None else None, "rating": rating_for(upside),
+        "upside": round(upside, 4) if upside is not None else None,
+        "rating": rating_for(upside) if model["val"].get("rated", 1) == 1 else "Not rated",
         "scenarios": {k: round(model["val"]["cases"][k]["target"], 2) for k in ("bear", "base", "bull")
                       if model["val"]["cases"][k]["target"]},
         "model_scenarios": {k: round(v, 2) for k, v in res["scenarios"].items() if v},

@@ -1370,6 +1370,7 @@
           <div><div class="note">Peer median P/FFO</div><b>${mult(chk.peer_multiple)}</b></div><div><div class="note">Implied value</div><b>${usd(chk.implied_value)}</b></div>`}</div></div>` : ""}
 
       <div id="stale-slot">${staleBanner(m, null)}</div>
+      ${m.rating === "Not rated" ? `<div class="note section fx-note"><b>Not rated.</b> Free cash flow is negative or the model value lands far from the share price (under 0.3x or over 3x), so a DCF isn't a sound basis for a Buy / Hold / Sell call here. The model's numbers are shown for reference; for companies like this, analysts lean on revenue multiples and milestones instead.</div>` : ""}
       ${m.listing?.note ? `<div class="note section fx-note"><b>${m.listing.annual_form && /20-F|40-F/.test(m.listing.annual_form) ? "Foreign filer." : "Data note."}</b> ${esc(m.listing.note)}</div>` : ""}
       ${changesPanel(m)}
       <section class="section card"><div class="card-h"><h2>Valuation range</h2><span class="note">bars show ranges; the dashed line is the target</span></div><div class="chart-wrap" id="ff"></div></section>
