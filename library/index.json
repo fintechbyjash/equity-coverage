@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T20:42:58Z",
+ "updated_at": "2026-12-02T23:35:43Z",
  "count": 22,
  "sectors": {
   "Consumer Discretionary": [
@@ -39,1854 +39,7 @@
  },
  "models": [
   {
-   "ticker": "NVDA",
-   "name": "Nvidia Corp",
-   "cik": 1045810,
-   "sector": "Information Technology",
-   "industry": "Semiconductors & Related Devices",
-   "exchange": "Nasdaq",
-   "sic": "3674",
-   "city": "Santa Clara",
-   "state": "CA",
-   "website": "https://www.nvidia.com",
-   "generated_at": "2026-12-02T20:42:42Z",
-   "version": 2,
-   "price": 152.47,
-   "price_date": "2026-12-02",
-   "target": 217.97,
-   "upside": 0.4296,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 195.1,
-    "base": 217.97,
-    "bull": 245.5
-   },
-   "model_scenarios": {
-    "base": 107.67,
-    "bull": 121.27,
-    "bear": 96.37
-   },
-   "dcf_value": 37.0345933746227,
-   "comps_value": 231.664000001457,
-   "exit_value": 116.312220909274,
-   "model_value": 107.67152571385,
-   "peer_avg_upside": 0.5796319571305169,
-   "anchor_peers": [
-    "MU",
-    "TSM",
-    "AVGO",
-    "INTC",
-    "AMD"
-   ],
-   "wacc": 0.174,
-   "peers": [
-    "MU",
-    "TSM",
-    "AVGO",
-    "INTC",
-    "AMD"
-   ],
-   "peer_matches": {
-    "MU": "Same industry (Yahoo Finance)",
-    "TSM": "Same industry (Yahoo Finance)",
-    "AVGO": "Same industry (Yahoo Finance)",
-    "INTC": "Same industry (Yahoo Finance)",
-    "AMD": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 239.10759,
-    "target_median": 235.0,
-    "analysts": 58
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2026",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 19.28,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-08-26",
-    "accession": "0001045810-26-000075",
-    "period": "2026-07-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
-   },
-   "ev_ebitda": 27.5642873226751,
-   "ebitda_margin": 0.616982652428012,
-   "growth_next": 0.12,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.12,
-     "growth_act": 1.142,
-     "rev_fc": 68232.6,
-     "rev_act": 130497.0,
-     "rev_err": -0.4771,
-     "gm_fc": 0.6493,
-     "gm_act": 0.7499,
-     "gm_err_pts": -0.1006
-    },
-    {
-     "year": "FY2026",
-     "from": "FY2025",
-     "growth_fc": 0.12,
-     "growth_act": 0.6547,
-     "rev_fc": 146156.6,
-     "rev_act": 215938.0,
-     "rev_err": -0.3232,
-     "gm_fc": 0.7272,
-     "gm_act": 0.7107,
-     "gm_err_pts": 0.0165
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_v2.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_tearsheet_v2.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v2.pdf"
-   },
-   "times_generated": 2,
-   "first_generated_at": "2026-12-01T17:27:42Z"
-  },
-  {
-   "ticker": "TSLA",
-   "name": "Tesla, Inc.",
-   "cik": 1318605,
-   "sector": "Consumer Discretionary",
-   "industry": "Motor Vehicles & Passenger Car Bodies",
-   "exchange": "Nasdaq",
-   "sic": "3711",
-   "city": "Austin",
-   "state": "TX",
-   "website": "https://www.tesla.com",
-   "generated_at": "2026-12-02T20:35:14Z",
-   "version": 1,
-   "price": 426.61,
-   "price_date": "2026-12-02",
-   "target": 532.96,
-   "upside": 0.2493,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 438.92,
-    "base": 532.96,
-    "bull": 653.79
-   },
-   "model_scenarios": {
-    "base": 28.32,
-    "bull": 34.73,
-    "bear": 23.32
-   },
-   "dcf_value": 7.05644642034166,
-   "comps_value": 9.71535641235648,
-   "exit_value": 58.8741260083473,
-   "model_value": 28.3153002539469,
-   "peer_avg_upside": 0.39929948156276257,
-   "anchor_peers": [
-    "STLA",
-    "GM",
-    "F",
-    "LI",
-    "NIO"
-   ],
-   "wacc": 0.1461,
-   "peers": [
-    "STLA",
-    "GM",
-    "F",
-    "LI",
-    "NIO"
-   ],
-   "peer_matches": {
-    "STLA": "Same industry (Yahoo Finance)",
-    "GM": "Same industry (Yahoo Finance)",
-    "F": "Same industry (Yahoo Finance)",
-    "LI": "Same industry (Yahoo Finance)",
-    "NIO": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 421.97684,
-    "target_median": 443.5,
-    "analysts": 41
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 468.8,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-10-22",
-    "accession": "0001628280-26-066775",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
-   },
-   "ev_ebitda": 178.788075693127,
-   "ebitda_margin": 0.0989697027217986,
-   "growth_next": -0.0101,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": 0.0095,
-     "rev_fc": 108385.8,
-     "rev_act": 97690.0,
-     "rev_err": 0.1095,
-     "gm_fc": 0.2528,
-     "gm_act": 0.1786,
-     "gm_err_pts": 0.0742
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.0951,
-     "growth_act": -0.0293,
-     "rev_fc": 106978.8,
-     "rev_act": 94827.0,
-     "rev_err": 0.1281,
-     "gm_fc": 0.1825,
-     "gm_act": 0.1803,
-     "gm_err_pts": 0.0022
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-02T20:35:14Z"
-  },
-  {
-   "ticker": "SHLS",
-   "name": "Shoals Technologies Group, Inc.",
-   "cik": 1831651,
-   "sector": "Information Technology",
-   "industry": "Semiconductors & Related Devices",
-   "exchange": "Nasdaq",
-   "sic": "3674",
-   "city": "Portland",
-   "state": "TN",
-   "website": "https://www.shoals.com",
-   "generated_at": "2026-12-02T20:24:22Z",
-   "version": 1,
-   "price": 7.79,
-   "price_date": "2026-12-02",
-   "target": 9.15,
-   "upside": 0.1744,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 7.77,
-    "base": 9.15,
-    "bull": 10.92
-   },
-   "model_scenarios": {
-    "base": 3.39,
-    "bull": 4.05,
-    "bear": 2.88
-   },
-   "dcf_value": 1.88624810000759,
-   "comps_value": 3.42775923799358,
-   "exit_value": 4.88259763472339,
-   "model_value": 3.39309014149111,
-   "peer_avg_upside": 0.3244171900903077,
-   "anchor_peers": [
-    "SEDG",
-    "ARRY",
-    "ENPH"
-   ],
-   "wacc": 0.1525,
-   "peers": [
-    "TOYO",
-    "SEDG",
-    "ARRY",
-    "ENPH",
-    "TYGO"
-   ],
-   "peer_matches": {
-    "TOYO": "Same industry (Yahoo Finance)",
-    "SEDG": "Same industry (Yahoo Finance)",
-    "ARRY": "Same industry (Yahoo Finance)",
-    "ENPH": "Same industry (Yahoo Finance)",
-    "TYGO": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 11.41786,
-    "target_median": 11.925,
-    "analysts": 14
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 35.43,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-11-04",
-    "accession": "0001831651-26-000123",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000123/shls-20260930.htm"
-   },
-   "ev_ebitda": 18.5918707444232,
-   "ebitda_margin": 0.147690767065476,
-   "growth_next": -0.014,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": -0.1835,
-     "rev_fc": 547.6,
-     "rev_act": 399.2,
-     "rev_err": 0.3717,
-     "gm_fc": 0.3876,
-     "gm_act": 0.3557,
-     "gm_err_pts": 0.0319
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.105,
-     "growth_act": 0.1907,
-     "rev_fc": 441.1,
-     "rev_act": 475.3,
-     "rev_err": -0.072,
-     "gm_fc": 0.3557,
-     "gm_act": 0.3503,
-     "gm_err_pts": 0.0054
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-02T20:24:22Z"
-  },
-  {
-   "ticker": "RKLB",
-   "name": "Rocket Lab Corp",
-   "cik": 1819994,
-   "sector": "Industrials",
-   "industry": "Guided Missiles & Space Vehicles & Parts",
-   "exchange": "Nasdaq",
-   "sic": "3760",
-   "city": "Long Beach",
-   "state": "CA",
-   "website": "https://rocketlabcorp.com",
-   "generated_at": "2026-12-02T19:21:45Z",
-   "version": 1,
-   "price": 58.77,
-   "price_date": "2026-12-02",
-   "target": 84.12,
-   "upside": 0.4314,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 65.67,
-    "base": 84.12,
-    "bull": 104.85
-   },
-   "model_scenarios": {
-    "base": -0.67,
-    "bull": -0.83,
-    "bear": -0.52
-   },
-   "dcf_value": -1.67073323833513,
-   "comps_value": 0,
-   "exit_value": 0,
-   "model_value": -0.668293295334053,
-   "peer_avg_upside": 0.5814047022045135,
-   "anchor_peers": [
-    "LOAR",
-    "KRMN",
-    "DCO",
-    "ATRO",
-    "RDW"
-   ],
-   "wacc": 0.2254,
-   "peers": [
-    "LOAR",
-    "KRMN",
-    "DCO",
-    "ATRO",
-    "RDW"
-   ],
-   "peer_matches": {
-    "LOAR": "Same industry (Yahoo Finance)",
-    "KRMN": "Same industry (Yahoo Finance)",
-    "DCO": "Same industry (Yahoo Finance)",
-    "ATRO": "Same industry (Yahoo Finance)",
-    "RDW": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 90.31818,
-    "target_median": 95.0,
-    "analysts": 22
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": null,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-11-09",
-    "accession": "0001819994-26-000074",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
-   },
-   "ev_ebitda": -196.393622953657,
-   "ebitda_margin": -0.307250427468308,
-   "growth_next": 0.12,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": 0.7834,
-     "rev_fc": 273.9,
-     "rev_act": 436.2,
-     "rev_err": -0.372,
-     "gm_fc": 0.09,
-     "gm_act": 0.2663,
-     "gm_err_pts": -0.1763
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.12,
-     "growth_act": 0.3796,
-     "rev_fc": 488.6,
-     "rev_act": 601.8,
-     "rev_err": -0.1882,
-     "gm_fc": 0.2102,
-     "gm_act": 0.3443,
-     "gm_err_pts": -0.1341
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-02T19:21:45Z"
-  },
-  {
-   "ticker": "VSXY",
-   "name": "Victoria's Secret & Co.",
-   "cik": 1856437,
-   "sector": "Consumer Discretionary",
-   "industry": "Retail-Women'S Clothing Stores",
-   "exchange": "NYSE",
-   "sic": "5621",
-   "city": "Reynoldsburg",
-   "state": "OH",
-   "website": "https://www.victoriassecretandco.com",
-   "generated_at": "2026-12-01T23:06:17Z",
-   "version": 1,
-   "price": 99.06,
-   "price_date": "2026-12-01",
-   "target": 90.97,
-   "upside": -0.0817,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 66.79,
-    "base": 90.97,
-    "bull": 122.42
-   },
-   "model_scenarios": {
-    "base": 34.26,
-    "bull": 46.1,
-    "bear": 25.15
-   },
-   "dcf_value": 17.0530899686589,
-   "comps_value": 37.0390434445201,
-   "exit_value": 50.0691144100486,
-   "model_value": 34.2566904403871,
-   "peer_avg_upside": 0.06825831916106676,
-   "anchor_peers": [
-    "URBN",
-    "AEO",
-    "ANF",
-    "GAP",
-    "GCO"
-   ],
-   "wacc": 0.1563,
-   "peers": [
-    "URBN",
-    "AEO",
-    "ANF",
-    "GAP",
-    "GCO"
-   ],
-   "peer_matches": {
-    "URBN": "Same industry (Yahoo Finance)",
-    "AEO": "Same industry (Yahoo Finance)",
-    "ANF": "Same industry (Yahoo Finance)",
-    "GAP": "Same industry (Yahoo Finance)",
-    "GCO": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 103.5,
-    "target_median": 105.5,
-    "analysts": 12
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2026",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 22.11,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-09-04",
-    "accession": "0001856437-26-000021",
-    "period": "2026-08-01",
-    "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000021/vsco-20260801.htm"
-   },
-   "ev_ebitda": 16.4212609823183,
-   "ebitda_margin": 0.0776743476270411,
-   "growth_next": 0.0296,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": -0.0455,
-     "growth_act": 0.0078,
-     "rev_fc": 5900.9,
-     "rev_act": 6230.0,
-     "rev_err": -0.0528,
-     "gm_fc": 0.3627,
-     "gm_act": 0.3666,
-     "gm_err_pts": -0.0039
-    },
-    {
-     "year": "FY2026",
-     "from": "FY2025",
-     "growth_fc": -0.009,
-     "growth_act": 0.0518,
-     "rev_fc": 6173.8,
-     "rev_act": 6553.0,
-     "rev_err": -0.0579,
-     "gm_fc": 0.3627,
-     "gm_act": 0.3638,
-     "gm_err_pts": -0.0011
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T23:06:17Z",
-   "mark": {
-    "price": 95.17,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-09-04",
-    "accession": "0001856437-26-000021",
-    "period": "2026-08-01",
-    "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000021/vsco-20260801.htm"
-   }
-  },
-  {
-   "ticker": "STGW",
-   "name": "Stagwell Inc",
-   "cik": 876883,
-   "sector": "Industrials",
-   "industry": "Services-Advertising Agencies",
-   "exchange": "Nasdaq",
-   "sic": "7311",
-   "city": "New York",
-   "state": "NY",
-   "website": "https://www.stagwellglobal.com",
-   "generated_at": "2026-12-01T22:59:12Z",
-   "version": 1,
-   "price": 11.95,
-   "price_date": "2026-12-01",
-   "target": 12.08,
-   "upside": 0.0111,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 5.39,
-    "base": 12.08,
-    "bull": 20.98
-   },
-   "model_scenarios": {
-    "base": 4.06,
-    "bull": 7.04,
-    "bear": 1.81
-   },
-   "dcf_value": 2.15013903151443,
-   "comps_value": 8.69589598087854,
-   "exit_value": 3.6414617049795,
-   "model_value": 4.05581949077328,
-   "peer_avg_upside": 0.16108862357250306,
-   "anchor_peers": [
-    "CRTO",
-    "OMC",
-    "WPP",
-    "ANGI"
-   ],
-   "wacc": 0.0935,
-   "peers": [
-    "CRTO",
-    "OMC",
-    "WPP",
-    "ANGI"
-   ],
-   "peer_matches": {
-    "CRTO": "Same industry (Yahoo Finance)",
-    "OMC": "Same industry (Yahoo Finance)",
-    "WPP": "Same industry (Yahoo Finance)",
-    "ANGI": "Related SEC industry code, same sector"
-   },
-   "consensus": {
-    "target_mean": 13.125,
-    "target_median": 12.5,
-    "analysts": 8
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": null,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0000876883-26-000033",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000033/stgw-20260930.htm"
-   },
-   "ev_ebitda": 12.6714711582135,
-   "ebitda_margin": 0.113526985218288,
-   "growth_next": 0.0729,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": 0.1243,
-     "rev_fc": 2830.4,
-     "rev_act": 2841.2,
-     "rev_err": -0.0038,
-     "gm_fc": 0.3773,
-     "gm_act": 0.3513,
-     "gm_err_pts": 0.026
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.0281,
-     "growth_act": 0.0239,
-     "rev_fc": 2921.2,
-     "rev_act": 2909.0,
-     "rev_err": 0.0042,
-     "gm_fc": 0.3585,
-     "gm_act": 0.3654,
-     "gm_err_pts": -0.0069
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T22:59:12Z",
-   "mark": {
-    "price": 11.9,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0000876883-26-000033",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000033/stgw-20260930.htm"
-   }
-  },
-  {
-   "ticker": "TXRH",
-   "name": "Texas Roadhouse, Inc.",
-   "cik": 1289460,
-   "sector": "Consumer Discretionary",
-   "industry": "Retail-Eating  Places",
-   "exchange": "Nasdaq",
-   "sic": "5812",
-   "city": "Louisville",
-   "state": "KY",
-   "website": "https://www.texasroadhouse.com",
-   "generated_at": "2026-12-01T22:51:32Z",
-   "version": 1,
-   "price": 186.84,
-   "price_date": "2026-12-01",
-   "target": 193.51,
-   "upside": 0.0357,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 150.97,
-    "base": 193.51,
-    "bull": 225.77
-   },
-   "model_scenarios": {
-    "base": 133.92,
-    "bull": 156.24,
-    "bear": 104.48
-   },
-   "dcf_value": 79.101192466707,
-   "comps_value": 113.305540100386,
-   "exit_value": 199.034968470833,
-   "model_value": 133.915572395093,
-   "peer_avg_upside": 0.18565921489284973,
-   "anchor_peers": [
-    "EAT",
-    "ARCO",
-    "YUM",
-    "BLMN",
-    "CAKE"
-   ],
-   "wacc": 0.0954,
-   "peers": [
-    "EAT",
-    "ARCO",
-    "YUM",
-    "BLMN",
-    "CAKE"
-   ],
-   "peer_matches": {
-    "EAT": "Same industry (Yahoo Finance)",
-    "ARCO": "Same industry (Yahoo Finance)",
-    "YUM": "Same industry (Yahoo Finance)",
-    "BLMN": "Same industry (Yahoo Finance)",
-    "CAKE": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 211.8,
-    "target_median": 215.0,
-    "analysts": 25
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 29.38,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-11-06",
-    "accession": "0001628280-26-071362",
-    "period": "2026-09-29",
-    "url": "https://www.sec.gov/Archives/edgar/data/1289460/000162828026071362/txrh-20260929.htm"
-   },
-   "ev_ebitda": 17.7972144765036,
-   "ebitda_margin": 0.115918902021495,
-   "growth_next": 0.12,
-   "quality": {
-    "grade": "High",
-    "score": 3.0,
-    "reasons": [
-     "clean 10-K data, same-industry peers and a business that fits the DCF"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": 0.1601,
-     "rev_fc": 5187.5,
-     "rev_act": 5373.3,
-     "rev_err": -0.0346,
-     "gm_fc": null,
-     "gm_act": null,
-     "gm_err_pts": null
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.12,
-     "growth_act": 0.0939,
-     "rev_fc": 6018.1,
-     "rev_act": 5878.1,
-     "rev_err": 0.0238,
-     "gm_fc": null,
-     "gm_act": null,
-     "gm_err_pts": null
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T22:51:32Z",
-   "mark": {
-    "price": 188.62,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-11-06",
-    "accession": "0001628280-26-071362",
-    "period": "2026-09-29",
-    "url": "https://www.sec.gov/Archives/edgar/data/1289460/000162828026071362/txrh-20260929.htm"
-   }
-  },
-  {
-   "ticker": "AB",
-   "name": "Alliancebernstein Holding L.P.",
-   "cik": 825313,
-   "sector": "Financials",
-   "industry": "Investment Advice",
-   "exchange": "NYSE",
-   "sic": "6282",
-   "city": "Nashville",
-   "state": "TN",
-   "website": "https://www.alliancebernstein.com/corporate/en/home.html",
-   "generated_at": "2026-12-01T20:21:06Z",
-   "version": 1,
-   "price": 31.25,
-   "price_date": "2026-12-01",
-   "target": 32.31,
-   "upside": 0.034,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 32.31,
-    "base": 32.31,
-    "bull": 32.31
-   },
-   "model_scenarios": {
-    "base": 13.49,
-    "bull": 13.49,
-    "bear": 13.49
-   },
-   "dcf_value": 13.488834016817,
-   "comps_value": 0,
-   "exit_value": 13.488834016817,
-   "model_value": 13.488834016817,
-   "peer_avg_upside": null,
-   "anchor_peers": [],
-   "wacc": 0.089,
-   "peers": [],
-   "peer_matches": {},
-   "consensus": {
-    "target_mean": 36.71429,
-    "target_median": 37.0,
-    "analysts": 7
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "listing": null,
-   "sector_check": {
-    "kind": "financial",
-    "metric": "P/B",
-    "bvps": null,
-    "tbvps": null,
-    "pb": null,
-    "ptbv": null,
-    "roe": null,
-    "peer_multiple": null,
-    "implied_value": null,
-    "note": "Banks, insurers and other financials are valued on book value and returns on equity: debt is their raw material, so EV/EBITDA and unlevered free cash flow don't apply. Read the DCF here as a rough cross-check and lean on P/B, P/TBV and ROE."
-   },
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0000825313-26-000083",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/825313/000082531326000083/ab-20260930.htm"
-   },
-   "ev_ebitda": 0,
-   "ebitda_margin": 0,
-   "growth_next": 0.03,
-   "quality": {
-    "grade": "Low",
-    "score": -1.0,
-    "reasons": [
-     "gaps in revenue, operating income, capital expenditures",
-     "only 0 usable peers",
-     "business model doesn't fit EV/EBITDA and free cash flow",
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T20:21:06Z",
-   "mark": {
-    "price": 31.65,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0000825313-26-000083",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/825313/000082531326000083/ab-20260930.htm"
-   }
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron Technology Inc",
-   "cik": 723125,
-   "sector": "Information Technology",
-   "industry": "Semiconductors & Related Devices",
-   "exchange": "Nasdaq",
-   "sic": "3674",
-   "city": "Boise",
-   "state": "ID",
-   "website": "https://www.micron.com",
-   "generated_at": "2026-12-01T19:18:23Z",
-   "version": 1,
-   "price": 727.12,
-   "price_date": "2026-12-01",
-   "target": 1134.17,
-   "upside": 0.5598,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 1109.5,
-    "base": 1134.17,
-    "bull": 1164.03
-   },
-   "model_scenarios": {
-    "base": 973.06,
-    "bull": 998.68,
-    "bear": 951.9
-   },
-   "dcf_value": 83.4470126807265,
-   "comps_value": 4121.84727802668,
-   "exit_value": 288.28242792685,
-   "model_value": 973.061231848366,
-   "peer_avg_upside": 0.4723348799003789,
-   "anchor_peers": [
-    "NVDA",
-    "AVGO",
-    "INTC",
-    "AMD",
-    "ASX"
-   ],
-   "wacc": 0.1819,
-   "peers": [
-    "NVDA",
-    "AVGO",
-    "INTC",
-    "AMD",
-    "ASX"
-   ],
-   "peer_matches": {
-    "NVDA": "Same industry (Yahoo Finance)",
-    "AVGO": "Same industry (Yahoo Finance)",
-    "INTC": "Same industry (Yahoo Finance)",
-    "AMD": "Same industry (Yahoo Finance)",
-    "ASX": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 1503.0222,
-    "target_median": 1520.0,
-    "analysts": 45
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2026",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 9.78,
-   "last_filing": {
-    "form": "10-K",
-    "filed": "2026-10-09",
-    "accession": "0000723125-26-000023",
-    "period": "2026-09-03",
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-   },
-   "ev_ebitda": 7.23615619631028,
-   "ebitda_margin": 0.817213262456077,
-   "growth_next": 0.12,
-   "quality": {
-    "grade": "High",
-    "score": 3.0,
-    "reasons": [
-     "clean 10-K data, same-industry peers and a business that fits the DCF"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": -0.05,
-     "growth_act": 0.4885,
-     "rev_fc": 23855.4,
-     "rev_act": 37378.0,
-     "rev_err": -0.3618,
-     "gm_fc": 0.2235,
-     "gm_act": 0.3979,
-     "gm_err_pts": -0.1744
-    },
-    {
-     "year": "FY2026",
-     "from": "FY2025",
-     "growth_fc": 0.12,
-     "growth_act": 2.5633,
-     "rev_fc": 41863.4,
-     "rev_act": 133188.0,
-     "rev_err": -0.6857,
-     "gm_fc": 0.2235,
-     "gm_act": 0.8072,
-     "gm_err_pts": -0.5836
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T19:18:23Z",
-   "mark": {
-    "price": 734.13,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-K",
-    "filed": "2026-10-09",
-    "accession": "0000723125-26-000023",
-    "period": "2026-09-03",
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-   }
-  },
-  {
-   "ticker": "F",
-   "name": "FORD Motor Co",
-   "cik": 37996,
-   "sector": "Consumer Discretionary",
-   "industry": "Motor Vehicles & Passenger Car Bodies",
-   "exchange": "NYSE",
-   "sic": "3711",
-   "city": "Dearborn",
-   "state": "MI",
-   "website": "https://www.ford.com",
-   "generated_at": "2026-12-01T17:44:38Z",
-   "version": 1,
-   "price": 12.22,
-   "price_date": "2026-12-01",
-   "target": 16.35,
-   "upside": 0.3375,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 13.98,
-    "base": 16.35,
-    "bull": 19.38
-   },
-   "model_scenarios": {
-    "base": 19.7,
-    "bull": 23.34,
-    "bear": 16.84
-   },
-   "dcf_value": 18.0415697890725,
-   "comps_value": 19.0717384298367,
-   "exit_value": 21.6619388186785,
-   "model_value": 19.6957511290677,
-   "peer_avg_upside": 0.1874938639074162,
-   "anchor_peers": [
-    "GM",
-    "STLA",
-    "HMC",
-    "TM",
-    "TSLA"
-   ],
-   "wacc": 0.1555,
-   "peers": [
-    "GM",
-    "STLA",
-    "HMC",
-    "TM",
-    "TSLA"
-   ],
-   "peer_matches": {
-    "GM": "Same industry (Yahoo Finance)",
-    "STLA": "Same industry (Yahoo Finance)",
-    "HMC": "Same industry (Yahoo Finance)",
-    "TM": "Same industry (Yahoo Finance)",
-    "TSLA": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 14.96368,
-    "target_median": 14.0,
-    "analysts": 19
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": null,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0000037996-26-000191",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm"
-   },
-   "ev_ebitda": 3.26332381954445,
-   "ebitda_margin": 0.036338489963528,
-   "growth_next": 0.031,
-   "quality": {
-    "grade": "High",
-    "score": 3.0,
-    "reasons": [
-     "clean 10-K data, same-industry peers and a business that fits the DCF"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": 0.05,
-     "rev_fc": 197333.9,
-     "rev_act": 184992.0,
-     "rev_err": 0.0667,
-     "gm_fc": 0.1497,
-     "gm_act": 0.1436,
-     "gm_err_pts": 0.0061
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.0819,
-     "growth_act": 0.0123,
-     "rev_fc": 200134.8,
-     "rev_act": 187267.0,
-     "rev_err": 0.0687,
-     "gm_fc": 0.1455,
-     "gm_act": 0.0684,
-     "gm_err_pts": 0.0772
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T17:44:38Z",
-   "mark": {
-    "price": 11.57,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0000037996-26-000191",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm"
-   }
-  },
-  {
-   "ticker": "AAPL",
-   "name": "Apple Inc.",
-   "cik": 320193,
-   "sector": "Information Technology",
-   "industry": "Electronic Computers",
-   "exchange": "Nasdaq",
-   "sic": "3571",
-   "city": "Cupertino",
-   "state": "CA",
-   "website": "https://www.apple.com",
-   "generated_at": "2026-12-01T17:27:12Z",
-   "version": 1,
-   "price": 350.76,
-   "price_date": "2026-12-01",
-   "target": 403.34,
-   "upside": 0.1499,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 338.22,
-    "base": 403.34,
-    "bull": 483.36
-   },
-   "model_scenarios": {
-    "base": 231.28,
-    "bull": 277.16,
-    "bear": 193.94
-   },
-   "dcf_value": 125.537408576916,
-   "comps_value": 271.561911012721,
-   "exit_value": 316.872453248379,
-   "model_value": 231.276326932662,
-   "peer_avg_upside": 0.29989717951481437,
-   "anchor_peers": [
-    "DELL",
-    "SMCI",
-    "IBM",
-    "CSCO",
-    "HPQ"
-   ],
-   "wacc": 0.1093,
-   "peers": [
-    "DELL",
-    "SMCI",
-    "IBM",
-    "CSCO",
-    "HPQ"
-   ],
-   "peer_matches": {
-    "DELL": "Same SEC industry code and sector",
-    "SMCI": "Same SEC industry code and sector",
-    "IBM": "Related SEC industry code, same sector",
-    "CSCO": "Related SEC industry code, same sector",
-    "HPQ": "Related SEC industry code, same sector"
-   },
-   "consensus": {
-    "target_mean": 347.35843,
-    "target_median": 356.5,
-    "analysts": 38
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2026",
-   "sector_check": null,
-   "pe_ttm": 39.06,
-   "last_filing": {
-    "form": "10-K",
-    "filed": "2026-11-03",
-    "accession": "0000320193-26-000026",
-    "period": "2026-09-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
-   },
-   "ev_ebitda": 29.9681440952614,
-   "ebitda_margin": 0.358132463442446,
-   "growth_next": 0.1066,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "few same-industry peers"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": -0.0042,
-     "growth_act": 0.0643,
-     "rev_fc": 389398.8,
-     "rev_act": 416161.0,
-     "rev_err": -0.0643,
-     "gm_fc": 0.4413,
-     "gm_act": 0.4691,
-     "gm_err_pts": -0.0277
-    },
-    {
-     "year": "FY2026",
-     "from": "FY2025",
-     "growth_fc": 0.042,
-     "growth_act": 0.1506,
-     "rev_fc": 433641.8,
-     "rev_act": 478834.0,
-     "rev_err": -0.0944,
-     "gm_fc": 0.4621,
-     "gm_act": 0.4879,
-     "gm_err_pts": -0.0258
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T17:27:12Z",
-   "mark": {
-    "price": 351.34,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-K",
-    "filed": "2026-11-03",
-    "accession": "0000320193-26-000026",
-    "period": "2026-09-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
-   }
-  },
-  {
-   "ticker": "MVST",
-   "name": "Microvast Holdings, Inc.",
-   "cik": 1760689,
-   "sector": "Industrials",
-   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-   "exchange": "Nasdaq",
-   "sic": "3690",
-   "city": "Stafford",
-   "state": "TX",
-   "website": "https://www.microvast.com",
-   "generated_at": "2026-12-01T17:25:41Z",
-   "version": 1,
-   "price": 0.27,
-   "price_date": "2026-12-01",
-   "target": 0.31,
-   "upside": 0.1364,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 0.27,
-    "base": 0.31,
-    "bull": 0.35
-   },
-   "model_scenarios": {
-    "base": -2.05,
-    "bull": -2.33,
-    "bear": -1.8
-   },
-   "dcf_value": -5.26984733811734,
-   "comps_value": 0.304125787203192,
-   "exit_value": 0,
-   "model_value": -2.0471137778063,
-   "peer_avg_upside": 0.28643579707034206,
-   "anchor_peers": [
-    "CHPT",
-    "NRGV",
-    "NOVT",
-    "BYRN"
-   ],
-   "wacc": 0.1173,
-   "peers": [
-    "CHPT",
-    "NRGV",
-    "ULBI",
-    "NOVT",
-    "BYRN"
-   ],
-   "peer_matches": {
-    "CHPT": "Same SEC industry code and sector",
-    "NRGV": "Same SEC industry code",
-    "ULBI": "Same SEC industry code",
-    "NOVT": "Same SEC industry code",
-    "BYRN": "Same SEC industry code"
-   },
-   "consensus": {
-    "target_mean": 3.0,
-    "target_median": 3.0,
-    "analysts": 2
-   },
-   "beta_source": "1Y daily regression vs SPY",
-   "fiscal_year": "FY2025",
-   "sector_check": null,
-   "pe_ttm": null,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-11-09",
-    "accession": "0001628280-26-072316",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930.htm"
-   },
-   "ev_ebitda": 15.0844939567521,
-   "ebitda_margin": 0.0163338915970397,
-   "growth_next": 0.12,
-   "quality": {
-    "grade": "Medium",
-    "score": 1.5,
-    "reasons": [
-     "gaps in depreciation & amortization",
-     "few same-industry peers",
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": 0.2387,
-     "rev_fc": 343.4,
-     "rev_act": 379.8,
-     "rev_err": -0.0958,
-     "gm_fc": 0.0444,
-     "gm_act": 0.3148,
-     "gm_err_pts": -0.2704
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.12,
-     "growth_act": 0.1256,
-     "rev_fc": 425.4,
-     "rev_act": 427.5,
-     "rev_err": -0.005,
-     "gm_fc": 0.1866,
-     "gm_act": null,
-     "gm_err_pts": null
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/MVST_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/MVST_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/MVST_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T17:25:41Z",
-   "mark": {
-    "price": 0.32,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-11-09",
-    "accession": "0001628280-26-072316",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930.htm"
-   }
-  },
-  {
-   "ticker": "CAT",
-   "name": "Caterpillar Inc",
-   "cik": 18230,
-   "sector": "Industrials",
-   "industry": "Construction Machinery & Equip",
-   "exchange": "NYSE",
-   "sic": "3531",
-   "city": "Irving",
-   "state": "TX",
-   "website": "https://www.caterpillar.com",
-   "generated_at": "2026-12-01T17:11:49Z",
-   "version": 1,
-   "price": 589.15,
-   "price_date": "2026-12-01",
-   "target": 705.27,
-   "upside": 0.1971,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 618.73,
-    "base": 705.27,
-    "bull": 812.99
-   },
-   "model_scenarios": {
-    "base": 455.26,
-    "bull": 524.8,
-    "bear": 399.4
-   },
-   "dcf_value": 142.840433986918,
-   "comps_value": 1092.14236958604,
-   "exit_value": 449.24551445018,
-   "model_value": 455.262853292047,
-   "peer_avg_upside": 0.3470644788996542,
-   "anchor_peers": [
-    "DE",
-    "CNH",
-    "TEX",
-    "HY",
-    "MTW"
-   ],
-   "wacc": 0.1286,
-   "peers": [
-    "DE",
-    "CNH",
-    "TEX",
-    "HY",
-    "MTW"
-   ],
-   "peer_matches": {
-    "DE": "Same industry (Yahoo Finance)",
-    "CNH": "Same industry (Yahoo Finance)",
-    "TEX": "Same industry (Yahoo Finance)",
-    "HY": "Same industry (Yahoo Finance)",
-    "MTW": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 807.2604,
-    "target_median": 792.5,
-    "analysts": 26
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "sector_check": null,
-   "pe_ttm": 23.12,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-11-04",
-    "accession": "0000018230-26-000057",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm"
-   },
-   "ev_ebitda": 22.0548011262208,
-   "ebitda_margin": 0.198449451833878,
-   "growth_next": 0.0039,
-   "quality": {
-    "grade": "High",
-    "score": 3.0,
-    "reasons": [
-     "clean 10-K data, same-industry peers and a business that fits the DCF"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": -0.0336,
-     "rev_fc": 75107.2,
-     "rev_act": 64809.0,
-     "rev_err": 0.1589,
-     "gm_fc": 0.3042,
-     "gm_act": 0.3797,
-     "gm_err_pts": -0.0755
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.0443,
-     "growth_act": 0.0429,
-     "rev_fc": 67680.1,
-     "rev_act": 67589.0,
-     "rev_err": 0.0013,
-     "gm_fc": 0.3623,
-     "gm_act": 0.3379,
-     "gm_err_pts": 0.0244
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T17:11:49Z",
-   "mark": {
-    "price": 594.54,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-11-04",
-    "accession": "0000018230-26-000057",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm"
-   }
-  },
-  {
-   "ticker": "LNG",
-   "name": "Cheniere Energy, Inc.",
-   "cik": 3570,
-   "sector": "Utilities",
-   "industry": "Natural Gas Distribution",
-   "exchange": "NYSE",
-   "sic": "4924",
-   "city": "Houston",
-   "state": "TX",
-   "website": "https://www.cheniere.com",
-   "generated_at": "2026-12-01T17:11:19Z",
-   "version": 12,
-   "price": 321.32,
-   "price_date": "2026-12-01",
-   "target": 338.03,
-   "upside": 0.052,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 283.71,
-    "base": 338.03,
-    "bull": 396.71
-   },
-   "model_scenarios": {
-    "base": 306.68,
-    "bull": 359.92,
-    "bear": 257.4
-   },
-   "dcf_value": 271.279188587234,
-   "comps_value": 502.223314585786,
-   "exit_value": 244.315290989049,
-   "model_value": 306.68245474767,
-   "peer_avg_upside": 0.2020186661407392,
-   "anchor_peers": [
-    "TRGP",
-    "KMI",
-    "VG",
-    "WMB",
-    "OKE"
-   ],
-   "wacc": 0.089,
-   "peers": [
-    "TRGP",
-    "KMI",
-    "VG",
-    "WMB",
-    "OKE"
-   ],
-   "peer_matches": {
-    "TRGP": "Same industry (Yahoo Finance)",
-    "KMI": "Same industry (Yahoo Finance)",
-    "VG": "Same industry (Yahoo Finance)",
-    "WMB": "Same industry (Yahoo Finance)",
-    "OKE": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 340.8,
-    "target_median": 347.0,
-    "analysts": 20
-   },
-   "beta_source": "default 1.0",
-   "fiscal_year": "FY2025",
-   "sector_check": null,
-   "pe_ttm": 22.87,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0000003570-26-000038",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm"
-   },
-   "ev_ebitda": 8.36402923857868,
-   "ebitda_margin": 0.522677212655186,
-   "growth_next": -0.0103,
-   "quality": {
-    "grade": "High",
-    "score": 3.0,
-    "reasons": [
-     "clean 10-K data, same-industry peers and a business that fits the DCF"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": -0.23,
-     "rev_fc": 22841.3,
-     "rev_act": 15703.0,
-     "rev_err": 0.4546,
-     "gm_fc": null,
-     "gm_act": null,
-     "gm_err_pts": null
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": -0.05,
-     "growth_act": 0.2721,
-     "rev_fc": 14917.8,
-     "rev_act": 19976.0,
-     "rev_err": -0.2532,
-     "gm_fc": null,
-     "gm_act": null,
-     "gm_err_pts": null
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_v12.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_tearsheet_v12.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_report_v12.pdf"
-   },
-   "times_generated": 2,
-   "first_generated_at": "2026-11-24T03:10:47Z",
-   "mark": {
-    "price": 328.31,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0000003570-26-000038",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm"
-   }
-  },
-  {
-   "ticker": "PEP",
-   "name": "Pepsico Inc",
-   "cik": 77476,
-   "sector": "Consumer Staples",
-   "industry": "Beverages",
-   "exchange": "Nasdaq",
-   "sic": "2080",
-   "city": "Purchase",
-   "state": "NY",
-   "website": "https://www.pepsico.com",
-   "generated_at": "2026-11-25T15:01:00Z",
-   "version": 3,
-   "price": 144.1,
-   "price_date": "2026-11-25",
-   "target": 152.1,
-   "upside": 0.0555,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 115.05,
-    "base": 152.1,
-    "bull": 202.84
-   },
-   "model_scenarios": {
-    "base": 151.33,
-    "bull": 201.82,
-    "bear": 114.47
-   },
-   "dcf_value": 153.526286717037,
-   "comps_value": 136.768883356439,
-   "exit_value": 156.419476037647,
-   "model_value": 151.332081773161,
-   "peer_avg_upside": 0.14665088487232786,
-   "anchor_peers": [
-    "KO",
-    "KDP",
-    "MNST",
-    "PRMB"
-   ],
-   "wacc": 0.0605,
-   "peers": [
-    "KO",
-    "KDP",
-    "MNST",
-    "COKE",
-    "PRMB"
-   ],
-   "peer_matches": {
-    "KO": "Same industry (Yahoo Finance)",
-    "KDP": "Same industry (Yahoo Finance)",
-    "MNST": "Same industry (Yahoo Finance)",
-    "COKE": "Same industry (Yahoo Finance)",
-    "PRMB": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 141.13635,
-    "target_median": 140.5,
-    "analysts": 22
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "sector_check": null,
-   "pe_ttm": 18.13,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-10-08",
-    "accession": "0000077476-26-000048",
-    "period": "2026-09-05",
-    "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm"
-   },
-   "ev_ebitda": 15.8133639775236,
-   "ebitda_margin": 0.159158903380357,
-   "growth_next": 0.0133,
-   "quality": {
-    "grade": "High",
-    "score": 3.0,
-    "reasons": [
-     "clean 10-K data, same-industry peers and a business that fits the DCF"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.0728,
-     "growth_act": 0.0042,
-     "rev_fc": 98132.4,
-     "rev_act": 91854.0,
-     "rev_err": 0.0684,
-     "gm_fc": 0.5335,
-     "gm_act": 0.5455,
-     "gm_err_pts": -0.012
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.0311,
-     "growth_act": 0.0225,
-     "rev_fc": 94713.2,
-     "rev_act": 93925.0,
-     "rev_err": 0.0084,
-     "gm_fc": 0.5421,
-     "gm_act": 0.5415,
-     "gm_err_pts": 0.0007
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_v3.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_tearsheet_v3.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_report_v3.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-11-25T01:52:47Z",
-   "mark": {
-    "price": 142.94,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-08",
-    "accession": "0000077476-26-000048",
-    "period": "2026-09-05",
-    "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm"
-   }
-  },
-  {
-   "ticker": "GOOGL",
+   "ticker": "GOOG",
    "name": "Alphabet Inc.",
    "cik": 1652044,
    "sector": "Information Technology",
@@ -1896,35 +49,35 @@
    "city": "Mountain View",
    "state": "CA",
    "website": "https://abc.xyz",
-   "generated_at": "2026-11-25T15:00:46Z",
-   "version": 3,
-   "price": 267.33,
-   "price_date": "2026-11-25",
-   "target": 319.35,
-   "upside": 0.1946,
-   "rating": "Buy",
+   "generated_at": "2026-12-02T23:35:28Z",
+   "version": 11,
+   "price": 288.49,
+   "price_date": "2026-12-02",
+   "target": 315.87,
+   "upside": 0.0949,
+   "rating": "Hold",
    "scenarios": {
-    "bear": 279.36,
-    "base": 319.35,
-    "bull": 368.03
+    "bear": 263.62,
+    "base": 315.87,
+    "bull": 379.68
    },
    "model_scenarios": {
-    "base": 207.86,
-    "bull": 239.54,
-    "bear": 181.83
+    "base": 285.73,
+    "bull": 343.46,
+    "bear": 238.47
    },
-   "dcf_value": 82.4556421508235,
-   "comps_value": 354.985075305905,
-   "exit_value": 259.703909559996,
-   "model_value": 207.860835745509,
-   "peer_avg_upside": 0.34457259684756925,
+   "dcf_value": 139.655404064065,
+   "comps_value": 258.373466957591,
+   "exit_value": 445.479101418768,
+   "model_value": 285.728495584651,
+   "peer_avg_upside": 0.15877203340730522,
    "anchor_peers": [
     "META",
     "SNAP",
     "APP",
     "PINS"
    ],
-   "wacc": 0.1145,
+   "wacc": 0.1074,
    "peers": [
     "META",
     "SNAP",
@@ -1938,14 +91,15 @@
     "PINS": "Same industry (Yahoo Finance)"
    },
    "consensus": {
-    "target_mean": 395.47815,
-    "target_median": 390.0,
-    "analysts": 54
+    "target_mean": 389.2,
+    "target_median": 380.0,
+    "analysts": 15
    },
    "beta_source": "Yahoo Finance",
    "fiscal_year": "FY2025",
+   "listing": null,
    "sector_check": null,
-   "pe_ttm": 13.96,
+   "pe_ttm": 15.06,
    "last_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
@@ -1953,9 +107,9 @@
     "period": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
    },
-   "ev_ebitda": 21.8896680539371,
+   "ev_ebitda": 23.6129029465623,
    "ebitda_margin": 0.372794387790565,
-   "growth_next": 0.12,
+   "growth_next": 0.2403,
    "quality": {
     "grade": "High",
     "score": 3.0,
@@ -1990,292 +144,247 @@
     }
    ],
    "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_v3.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_tearsheet_v3.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_report_v3.pdf"
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOG/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOG/GOOG_v11.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOG/GOOG_tearsheet_v11.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOG/GOOG_report_v11.pdf"
    },
    "times_generated": 1,
-   "first_generated_at": "2026-11-24T22:03:48Z",
-   "mark": {
-    "price": 293.02,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-29",
-    "accession": "0001652044-26-000084",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
-   }
+   "first_generated_at": "2026-11-24T17:39:09Z"
   },
   {
-   "ticker": "SN",
-   "name": "SharkNinja, Inc.",
-   "cik": 1957132,
-   "sector": "Consumer Discretionary",
-   "industry": "Household Appliances",
+   "ticker": "BE",
+   "name": "Bloom Energy Corp",
+   "cik": 1664703,
+   "sector": "Industrials",
+   "industry": "Electrical Industrial Apparatus",
    "exchange": "NYSE",
-   "sic": "3630",
-   "city": "Needham",
-   "state": "MA",
-   "website": "https://www.sharkninja.com",
-   "generated_at": "2026-11-25T15:00:36Z",
-   "version": 11,
-   "price": 222.0,
-   "price_date": "2026-11-25",
-   "target": 252.57,
-   "upside": 0.1377,
-   "rating": "Hold",
+   "sic": "3620",
+   "city": "San Jose",
+   "state": "CA",
+   "website": "https://www.bloomenergy.com",
+   "generated_at": "2026-12-02T23:35:16Z",
+   "version": 12,
+   "price": 225.79,
+   "price_date": "2026-12-02",
+   "target": 8.21,
+   "upside": -0.9637,
+   "rating": "Sell",
    "scenarios": {
-    "bear": 199.06,
-    "base": 252.57,
-    "bull": 320.39
+    "bear": 6.72,
+    "base": 8.21,
+    "bull": 10.54
    },
    "model_scenarios": {
-    "base": 103.53,
-    "bull": 131.34,
-    "bear": 81.6
+    "base": 7.46,
+    "bull": 9.58,
+    "bear": 6.1
    },
-   "dcf_value": 56.6039507708368,
-   "comps_value": 45.9827818099044,
-   "exit_value": 179.237932506363,
-   "model_value": 103.533309672861,
-   "peer_avg_upside": 0.28769651567610666,
+   "dcf_value": -17.7385577645795,
+   "comps_value": 59.9484799862333,
+   "exit_value": 6.40319930706148,
+   "model_value": 7.45555261423944,
+   "peer_avg_upside": 0.4943191966638786,
    "anchor_peers": [
-    "WHR",
-    "AOS",
-    "COOK",
-    "VIOT"
+    "FPS",
+    "PLUG",
+    "EAF",
+    "VRT",
+    "WWD"
    ],
-   "wacc": 0.1108,
+   "wacc": 0.0985,
    "peers": [
-    "WHR",
-    "AOS",
-    "HBB",
-    "COOK",
-    "VIOT"
+    "FPS",
+    "PLUG",
+    "EAF",
+    "VRT",
+    "WWD"
    ],
    "peer_matches": {
-    "WHR": "Same industry (Yahoo Finance)",
-    "AOS": "Same SEC industry code",
-    "HBB": "Same industry (Yahoo Finance)",
-    "COOK": "Same industry (Yahoo Finance)",
-    "VIOT": "Same industry (Yahoo Finance)"
+    "FPS": "Same industry (Yahoo Finance)",
+    "PLUG": "Same industry (Yahoo Finance)",
+    "EAF": "Same industry (Yahoo Finance)",
+    "VRT": "Same industry (Yahoo Finance)",
+    "WWD": "Same SEC industry code and sector"
    },
    "consensus": {
-    "target_mean": 249.58214,
-    "target_median": 250.0,
-    "analysts": 14
+    "target_mean": 278.73077,
+    "target_median": 290.5,
+    "analysts": 26
    },
-   "beta_source": "Yahoo Finance",
+   "beta_source": "default 1.0",
    "fiscal_year": "FY2025",
+   "listing": null,
    "sector_check": null,
-   "pe_ttm": 37.25,
+   "pe_ttm": 136.84,
    "last_filing": {
     "form": "10-Q",
-    "filed": "2026-11-04",
-    "accession": "0001957132-26-000056",
+    "filed": "2026-10-22",
+    "accession": "0001628280-26-066931",
     "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
    },
-   "ev_ebitda": 29.4753847489226,
-   "ebitda_margin": 0.16563226459357,
-   "growth_next": 0.12,
+   "ev_ebitda": 542.443462080929,
+   "ebitda_margin": 0.0609527498599304,
+   "growth_next": 0.5,
    "quality": {
     "grade": "High",
     "score": 2.5,
     "reasons": [
-     "model value far from the street before anchoring"
+     "model value far from the street's target"
     ]
    },
    "backtest": [
     {
      "year": "FY2024",
      "from": "FY2023",
-     "growth_fc": 0.0683,
-     "growth_act": 0.2997,
-     "rev_fc": 4544.4,
-     "rev_act": 5528.6,
-     "rev_err": -0.178,
-     "gm_fc": 0.3859,
-     "gm_act": 0.4815,
-     "gm_err_pts": -0.0956
+     "growth_fc": 0.12,
+     "growth_act": 0.1053,
+     "rev_fc": 1493.5,
+     "rev_act": 1473.9,
+     "rev_err": 0.0133,
+     "gm_fc": 0.1483,
+     "gm_act": 0.2746,
+     "gm_err_pts": -0.1262
     },
     {
      "year": "FY2025",
      "from": "FY2024",
-     "growth_fc": 0.12,
-     "growth_act": 0.1575,
-     "rev_fc": 6192.1,
-     "rev_act": 6399.2,
-     "rev_err": -0.0324,
-     "gm_fc": 0.4485,
-     "gm_act": 0.4901,
-     "gm_err_pts": -0.0416
+     "growth_fc": 0.1087,
+     "growth_act": 0.3733,
+     "rev_fc": 1634.0,
+     "rev_act": 2024.0,
+     "rev_err": -0.1927,
+     "gm_fc": 0.1483,
+     "gm_act": 0.2902,
+     "gm_err_pts": -0.1419
     }
    ],
    "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_v11.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_tearsheet_v11.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_report_v11.pdf"
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_v12.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_tearsheet_v12.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v12.pdf"
    },
    "times_generated": 1,
-   "first_generated_at": "2026-11-24T16:42:38Z",
-   "mark": {
-    "price": 252.08,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-11-04",
-    "accession": "0001957132-26-000056",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm"
-   }
+   "first_generated_at": "2026-11-24T02:49:22Z"
   },
   {
-   "ticker": "CB",
-   "name": "Chubb Ltd",
-   "cik": 896159,
-   "sector": "Financials",
-   "industry": "Fire, Marine & Casualty Insurance",
+   "ticker": "KO",
+   "name": "COCA COLA Co",
+   "cik": 21344,
+   "sector": "Consumer Staples",
+   "industry": "Beverages",
    "exchange": "NYSE",
-   "sic": "6331",
-   "city": "Zurich",
-   "state": "V8",
-   "website": "https://www.chubb.com",
-   "generated_at": "2026-11-25T15:00:14Z",
-   "version": 11,
-   "price": 379.63,
-   "price_date": "2026-11-25",
-   "target": 436.27,
-   "upside": 0.1492,
-   "rating": "Hold",
+   "sic": "2080",
+   "city": "Atlanta",
+   "state": "GA",
+   "website": "https://www.coca-colacompany.com",
+   "generated_at": "2026-12-02T23:34:59Z",
+   "version": 17,
+   "price": 94.58,
+   "price_date": "2026-12-02",
+   "target": 53.43,
+   "upside": -0.435,
+   "rating": "Sell",
    "scenarios": {
-    "bear": 341.74,
-    "base": 436.27,
-    "bull": 557.07
+    "bear": 42.96,
+    "base": 53.43,
+    "bull": 67.1
    },
    "model_scenarios": {
-    "base": 1560.77,
-    "bull": 1992.92,
-    "bear": 1222.59
+    "base": 50.45,
+    "bull": 63.35,
+    "bear": 40.56
    },
-   "dcf_value": 2991.59411857729,
-   "comps_value": 0,
-   "exit_value": 910.338605075071,
-   "model_value": 1560.77308946095,
-   "peer_avg_upside": -0.0008369618213334151,
+   "dcf_value": 38.6599341377194,
+   "comps_value": 50.7661156365175,
+   "exit_value": 62.0763397799917,
+   "model_value": 50.4477326943879,
+   "peer_avg_upside": 0.12437958564729075,
    "anchor_peers": [
-    "ALL",
-    "TRV",
-    "PGR",
-    "MKL"
+    "PEP",
+    "KDP",
+    "MNST",
+    "PRMB",
+    "DEO"
    ],
-   "wacc": 0.0613,
+   "wacc": 0.077,
    "peers": [
-    "ALL",
-    "TRV",
-    "PGR",
-    "L",
-    "MKL"
+    "PEP",
+    "KDP",
+    "MNST",
+    "PRMB",
+    "DEO"
    ],
    "peer_matches": {
-    "ALL": "Same industry (Yahoo Finance)",
-    "TRV": "Same industry (Yahoo Finance)",
-    "PGR": "Same industry (Yahoo Finance)",
-    "L": "Same industry (Yahoo Finance)",
-    "MKL": "Same industry (Yahoo Finance)"
+    "PEP": "Same industry (Yahoo Finance)",
+    "KDP": "Same industry (Yahoo Finance)",
+    "MNST": "Same industry (Yahoo Finance)",
+    "PRMB": "Same industry (Yahoo Finance)",
+    "DEO": "Same SEC industry code and sector"
    },
    "consensus": {
-    "target_mean": 375.6087,
-    "target_median": 379.0,
-    "analysts": 23
+    "target_mean": 99.84,
+    "target_median": 100.0,
+    "analysts": 25
    },
    "beta_source": "Yahoo Finance",
    "fiscal_year": "FY2025",
-   "sector_check": {
-    "kind": "insurer",
-    "metric": "P/B",
-    "bvps": 193.0412,
-    "tbvps": 123.8199,
-    "pb": 1.9666,
-    "ptbv": 3.066,
-    "roe": 0.1497,
-    "peer_multiple": 2.2043,
-    "implied_value": 425.5178,
-    "note": "Banks, insurers and other financials are valued on book value and returns on equity: debt is their raw material, so EV/EBITDA and unlevered free cash flow don't apply. Read the DCF here as a rough cross-check and lean on P/B, P/TBV and ROE."
-   },
-   "pe_ttm": 13.31,
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 27.9,
    "last_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "0000896159-26-000021",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/cb-20260930.htm"
+    "accession": "0001628280-26-067844",
+    "period": "2026-10-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm"
    },
-   "ev_ebitda": 0,
-   "ebitda_margin": 0,
-   "growth_next": 0.0929,
+   "ev_ebitda": 29.7424312152309,
+   "ebitda_margin": 0.30896310047767,
+   "growth_next": 0.0495,
    "quality": {
-    "grade": "Low",
-    "score": 0.0,
+    "grade": "High",
+    "score": 3.0,
     "reasons": [
-     "gaps in operating income, capital expenditures, depreciation & amortization",
-     "business model doesn't fit EV/EBITDA and free cash flow",
-     "model value far from the street before anchoring"
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
     ]
    },
    "backtest": [
     {
      "year": "FY2024",
      "from": "FY2023",
-     "growth_fc": 0.1031,
-     "growth_act": 0.121,
-     "rev_fc": 54865.1,
-     "rev_act": 55753.0,
-     "rev_err": -0.0159,
-     "gm_fc": null,
-     "gm_act": null,
-     "gm_err_pts": null
+     "growth_fc": 0.088,
+     "growth_act": 0.0286,
+     "rev_fc": 49778.4,
+     "rev_act": 47061.0,
+     "rev_err": 0.0577,
+     "gm_fc": 0.5952,
+     "gm_act": 0.6106,
+     "gm_err_pts": -0.0154
     },
     {
      "year": "FY2025",
      "from": "FY2024",
-     "growth_fc": 0.12,
-     "growth_act": 0.0654,
-     "rev_fc": 62443.4,
-     "rev_act": 59402.0,
-     "rev_err": 0.0512,
-     "gm_fc": null,
-     "gm_act": null,
-     "gm_err_pts": null
+     "growth_fc": 0.0461,
+     "growth_act": 0.0187,
+     "rev_fc": 49230.8,
+     "rev_act": 47941.0,
+     "rev_err": 0.0269,
+     "gm_fc": 0.5952,
+     "gm_act": 0.6163,
+     "gm_err_pts": -0.021
     }
    ],
    "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_v11.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_tearsheet_v11.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_report_v11.pdf"
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_v17.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_tearsheet_v17.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_report_v17.pdf"
    },
-   "times_generated": 1,
-   "first_generated_at": "2026-11-24T16:21:42Z",
-   "mark": {
-    "price": 376.55,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-28",
-    "accession": "0000896159-26-000021",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/cb-20260930.htm"
-   }
+   "times_generated": 6,
+   "first_generated_at": "2026-11-24T02:12:39Z"
   },
   {
    "ticker": "A",
@@ -2288,28 +397,28 @@
    "city": "Santa Clara",
    "state": "CA",
    "website": "https://www.agilent.com",
-   "generated_at": "2026-11-25T14:59:59Z",
-   "version": 11,
-   "price": 178.85,
-   "price_date": "2026-11-25",
-   "target": 185.5,
-   "upside": 0.0372,
-   "rating": "Hold",
+   "generated_at": "2026-12-02T23:34:43Z",
+   "version": 12,
+   "price": 183.92,
+   "price_date": "2026-12-02",
+   "target": 116.31,
+   "upside": -0.3676,
+   "rating": "Sell",
    "scenarios": {
-    "bear": 159.35,
-    "base": 185.5,
-    "bull": 217.95
+    "bear": 99.58,
+    "base": 116.31,
+    "bull": 137.36
    },
    "model_scenarios": {
-    "base": 110.88,
-    "bull": 130.28,
-    "bear": 95.25
+    "base": 105.42,
+    "bull": 124.5,
+    "bear": 90.26
    },
-   "dcf_value": 45.7315349251098,
-   "comps_value": 193.892918208391,
-   "exit_value": 134.520633729501,
-   "model_value": 110.879451103523,
-   "peer_avg_upside": 0.18723628342083282,
+   "dcf_value": 52.9329354585302,
+   "comps_value": 185.457526784212,
+   "exit_value": 117.896629634137,
+   "model_value": 105.423331393909,
+   "peer_avg_upside": 0.1219821866575225,
    "anchor_peers": [
     "ILMN",
     "MTD",
@@ -2317,7 +426,7 @@
     "RVTY",
     "DHR"
    ],
-   "wacc": 0.1117,
+   "wacc": 0.1049,
    "peers": [
     "ILMN",
     "MTD",
@@ -2333,14 +442,15 @@
     "DHR": "Same industry (Yahoo Finance)"
    },
    "consensus": {
-    "target_mean": 198.587,
+    "target_mean": 199.337,
     "target_median": 205.0,
     "analysts": 20
    },
    "beta_source": "Yahoo Finance",
    "fiscal_year": "FY2025",
+   "listing": null,
    "sector_check": null,
-   "pe_ttm": 35.28,
+   "pe_ttm": 36.28,
    "last_filing": {
     "form": "10-Q",
     "filed": "2026-09-01",
@@ -2348,7 +458,7 @@
     "period": "2026-07-31",
     "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm"
    },
-   "ev_ebitda": 29.4216194963214,
+   "ev_ebitda": 30.2305499037917,
    "ebitda_margin": 0.254317789291883,
    "growth_next": 0.0084,
    "quality": {
@@ -2386,99 +496,215 @@
    ],
    "files": {
     "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_v11.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_tearsheet_v11.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_report_v11.pdf"
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_v12.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_tearsheet_v12.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_report_v12.pdf"
    },
    "times_generated": 1,
-   "first_generated_at": "2026-11-24T16:20:37Z",
-   "mark": {
-    "price": 184.76,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-09-01",
-    "accession": "0001090872-26-000064",
-    "period": "2026-07-31",
-    "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm"
-   }
+   "first_generated_at": "2026-11-24T16:20:37Z"
   },
   {
-   "ticker": "KO",
-   "name": "COCA COLA Co",
-   "cik": 21344,
-   "sector": "Consumer Staples",
-   "industry": "Beverages",
+   "ticker": "CB",
+   "name": "Chubb Ltd",
+   "cik": 896159,
+   "sector": "Financials",
+   "industry": "Fire, Marine & Casualty Insurance",
    "exchange": "NYSE",
-   "sic": "2080",
-   "city": "Atlanta",
-   "state": "GA",
-   "website": "https://www.coca-colacompany.com",
-   "generated_at": "2026-11-25T14:59:27Z",
-   "version": 16,
-   "price": 97.53,
-   "price_date": "2026-11-25",
-   "target": 93.95,
-   "upside": -0.0367,
+   "sic": "6331",
+   "city": "Zurich",
+   "state": "V8",
+   "website": "https://www.chubb.com",
+   "generated_at": "2026-12-02T23:34:27Z",
+   "version": 12,
+   "price": 376.83,
+   "price_date": "2026-12-02",
+   "target": 407.13,
+   "upside": 0.0804,
    "rating": "Hold",
    "scenarios": {
-    "bear": 74.11,
-    "base": 93.95,
-    "bull": 120.1
+    "bear": 314.22,
+    "base": 407.13,
+    "bull": 505.52
    },
    "model_scenarios": {
-    "base": 68.47,
-    "bull": 87.53,
-    "bear": 54.01
+    "base": 380.38,
+    "bull": 472.31,
+    "bear": 293.58
    },
-   "dcf_value": 59.969989319933,
-   "comps_value": 45.4783070026181,
-   "exit_value": 88.4585131894742,
-   "model_value": 68.4670624042865,
-   "peer_avg_upside": 0.11329798100744945,
+   "dcf_value": 411.050326437705,
+   "comps_value": 349.522487615202,
+   "exit_value": 365.143180958471,
+   "model_value": 380.381900481511,
+   "peer_avg_upside": 0.014432055096401553,
    "anchor_peers": [
-    "PEP",
-    "KDP",
-    "MNST",
-    "PRMB",
-    "TAP"
+    "ALL",
+    "TRV",
+    "PGR",
+    "MKL"
    ],
-   "wacc": 0.0608,
+   "wacc": 0.0765,
    "peers": [
-    "PEP",
-    "KDP",
-    "MNST",
-    "PRMB",
-    "TAP"
+    "ALL",
+    "TRV",
+    "PGR",
+    "L",
+    "MKL"
    ],
    "peer_matches": {
-    "PEP": "Same industry (Yahoo Finance)",
-    "KDP": "Same industry (Yahoo Finance)",
-    "MNST": "Same industry (Yahoo Finance)",
-    "PRMB": "Same industry (Yahoo Finance)",
-    "TAP": "Related SEC industry code, same sector"
+    "ALL": "Same industry (Yahoo Finance)",
+    "TRV": "Same industry (Yahoo Finance)",
+    "PGR": "Same industry (Yahoo Finance)",
+    "L": "Same industry (Yahoo Finance)",
+    "MKL": "Same industry (Yahoo Finance)"
    },
    "consensus": {
-    "target_mean": 99.64,
-    "target_median": 100.0,
-    "analysts": 25
+    "target_mean": 375.6087,
+    "target_median": 379.0,
+    "analysts": 23
    },
    "beta_source": "Yahoo Finance",
    "fiscal_year": "FY2025",
-   "sector_check": null,
-   "pe_ttm": 28.77,
+   "listing": null,
+   "sector_check": {
+    "kind": "insurer",
+    "metric": "P/B",
+    "bvps": 193.0412,
+    "tbvps": 123.8199,
+    "pb": 1.9521,
+    "ptbv": 3.0434,
+    "roe": 0.1497,
+    "peer_multiple": 2.1498,
+    "implied_value": 414.9921,
+    "note": "Banks, insurers and other financials are valued on book value and returns on equity: debt is their raw material, so EV/EBITDA and unlevered free cash flow don't apply. Read the DCF here as a rough cross-check and lean on P/B, P/TBV and ROE."
+   },
+   "pe_ttm": 13.21,
    "last_filing": {
     "form": "10-Q",
     "filed": "2026-10-28",
-    "accession": "0001628280-26-067844",
-    "period": "2026-10-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm"
+    "accession": "0000896159-26-000021",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/cb-20260930.htm"
    },
-   "ev_ebitda": 30.5992102389954,
-   "ebitda_margin": 0.30896310047767,
-   "growth_next": 0.0236,
+   "ev_ebitda": 11.4959320372248,
+   "ebitda_margin": 0.232450085855695,
+   "growth_next": 0.0336,
+   "quality": {
+    "grade": "Low",
+    "score": 1.0,
+    "reasons": [
+     "gaps in capital expenditures, depreciation & amortization",
+     "business model doesn't fit EV/EBITDA and free cash flow"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.1031,
+     "growth_act": 0.121,
+     "rev_fc": 54865.1,
+     "rev_act": 55753.0,
+     "rev_err": -0.0159,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.12,
+     "growth_act": 0.0654,
+     "rev_fc": 62443.4,
+     "rev_act": 59402.0,
+     "rev_err": 0.0512,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_v12.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_tearsheet_v12.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_report_v12.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-11-24T16:21:42Z"
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja, Inc.",
+   "cik": 1957132,
+   "sector": "Consumer Discretionary",
+   "industry": "Household Appliances",
+   "exchange": "NYSE",
+   "sic": "3630",
+   "city": "Needham",
+   "state": "MA",
+   "website": "https://www.sharkninja.com",
+   "generated_at": "2026-12-02T23:34:12Z",
+   "version": 12,
+   "price": 256.05,
+   "price_date": "2026-12-02",
+   "target": 144.7,
+   "upside": -0.4349,
+   "rating": "Sell",
+   "scenarios": {
+    "bear": 115.97,
+    "base": 144.7,
+    "bull": 181.39
+   },
+   "model_scenarios": {
+    "base": 130.78,
+    "bull": 163.93,
+    "bear": 104.81
+   },
+   "dcf_value": 77.1462664592307,
+   "comps_value": 109.768575027401,
+   "exit_value": 194.910856798807,
+   "model_value": 130.776564308695,
+   "peer_avg_upside": 0.15766246780760276,
+   "anchor_peers": [
+    "WHR",
+    "AOS",
+    "COOK",
+    "VIOT"
+   ],
+   "wacc": 0.1051,
+   "peers": [
+    "WHR",
+    "AOS",
+    "HBB",
+    "COOK",
+    "VIOT"
+   ],
+   "peer_matches": {
+    "WHR": "Same industry (Yahoo Finance)",
+    "AOS": "Same SEC industry code",
+    "HBB": "Same industry (Yahoo Finance)",
+    "COOK": "Same industry (Yahoo Finance)",
+    "VIOT": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 249.58214,
+    "target_median": 250.0,
+    "analysts": 14
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 42.96,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-04",
+    "accession": "0001957132-26-000056",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm"
+   },
+   "ev_ebitda": 34.0022262225543,
+   "ebitda_margin": 0.16563226459357,
+   "growth_next": 0.1937,
    "quality": {
     "grade": "High",
     "score": 3.0,
@@ -2490,178 +716,39 @@
     {
      "year": "FY2024",
      "from": "FY2023",
-     "growth_fc": 0.088,
-     "growth_act": 0.0286,
-     "rev_fc": 49778.4,
-     "rev_act": 47061.0,
-     "rev_err": 0.0577,
-     "gm_fc": 0.5952,
-     "gm_act": 0.6106,
-     "gm_err_pts": -0.0154
+     "growth_fc": 0.0683,
+     "growth_act": 0.2997,
+     "rev_fc": 4544.4,
+     "rev_act": 5528.6,
+     "rev_err": -0.178,
+     "gm_fc": 0.3859,
+     "gm_act": 0.4815,
+     "gm_err_pts": -0.0956
     },
     {
      "year": "FY2025",
      "from": "FY2024",
-     "growth_fc": 0.0461,
-     "growth_act": 0.0187,
-     "rev_fc": 49230.8,
-     "rev_act": 47941.0,
-     "rev_err": 0.0269,
-     "gm_fc": 0.5952,
-     "gm_act": 0.6163,
-     "gm_err_pts": -0.021
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_v16.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_tearsheet_v16.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_report_v16.pdf"
-   },
-   "times_generated": 6,
-   "first_generated_at": "2026-11-24T02:12:39Z",
-   "mark": {
-    "price": 95.36,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-28",
-    "accession": "0001628280-26-067844",
-    "period": "2026-10-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm"
-   }
-  },
-  {
-   "ticker": "BE",
-   "name": "Bloom Energy Corp",
-   "cik": 1664703,
-   "sector": "Industrials",
-   "industry": "Electrical Industrial Apparatus",
-   "exchange": "NYSE",
-   "sic": "3620",
-   "city": "San Jose",
-   "state": "CA",
-   "website": "https://www.bloomenergy.com",
-   "generated_at": "2026-11-25T14:59:15Z",
-   "version": 11,
-   "price": 143.82,
-   "price_date": "2026-11-25",
-   "target": 187.47,
-   "upside": 0.3035,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 144.76,
-    "base": 187.47,
-    "bull": 250.16
-   },
-   "model_scenarios": {
-    "base": 4.04,
-    "bull": 5.39,
-    "bear": 3.12
-   },
-   "dcf_value": -2.07111534258822,
-   "comps_value": 12.167095551532,
-   "exit_value": 6.0875011557017,
-   "model_value": 4.0399734355518,
-   "peer_avg_upside": 0.4534509955822895,
-   "anchor_peers": [
-    "EAF",
-    "VRT",
-    "WWD",
-    "FELE"
-   ],
-   "wacc": 0.0994,
-   "peers": [
-    "PLUG",
-    "EAF",
-    "VRT",
-    "WWD",
-    "FELE"
-   ],
-   "peer_matches": {
-    "PLUG": "Same industry (Yahoo Finance)",
-    "EAF": "Same industry (Yahoo Finance)",
-    "VRT": "Same industry (Yahoo Finance)",
-    "WWD": "Same SEC industry code and sector",
-    "FELE": "Related SEC industry code, same sector"
-   },
-   "consensus": {
-    "target_mean": 282.69232,
-    "target_median": 295.0,
-    "analysts": 26
-   },
-   "beta_source": "default 1.0",
-   "fiscal_year": "FY2025",
-   "sector_check": null,
-   "pe_ttm": 87.16,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-10-22",
-    "accession": "0001628280-26-066931",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
-   },
-   "ev_ebitda": 345.998644218922,
-   "ebitda_margin": 0.0609527498599304,
-   "growth_next": 0.12,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
      "growth_fc": 0.12,
-     "growth_act": 0.1053,
-     "rev_fc": 1493.5,
-     "rev_act": 1473.9,
-     "rev_err": 0.0133,
-     "gm_fc": 0.1483,
-     "gm_act": 0.2746,
-     "gm_err_pts": -0.1262
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.1087,
-     "growth_act": 0.3733,
-     "rev_fc": 1634.0,
-     "rev_act": 2024.0,
-     "rev_err": -0.1927,
-     "gm_fc": 0.1483,
-     "gm_act": 0.2902,
-     "gm_err_pts": -0.1419
+     "growth_act": 0.1575,
+     "rev_fc": 6192.1,
+     "rev_act": 6399.2,
+     "rev_err": -0.0324,
+     "gm_fc": 0.4485,
+     "gm_act": 0.4901,
+     "gm_err_pts": -0.0416
     }
    ],
    "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_v11.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_tearsheet_v11.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v11.pdf"
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_v12.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_tearsheet_v12.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_report_v12.pdf"
    },
    "times_generated": 1,
-   "first_generated_at": "2026-11-24T02:49:22Z",
-   "mark": {
-    "price": 224.85,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-22",
-    "accession": "0001628280-26-066931",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
-   }
+   "first_generated_at": "2026-11-24T16:42:38Z"
   },
   {
-   "ticker": "GOOG",
+   "ticker": "GOOGL",
    "name": "Alphabet Inc.",
    "cik": 1652044,
    "sector": "Information Technology",
@@ -2671,35 +758,35 @@
    "city": "Mountain View",
    "state": "CA",
    "website": "https://abc.xyz",
-   "generated_at": "2026-11-25T14:59:02Z",
-   "version": 10,
-   "price": 265.89,
-   "price_date": "2026-11-25",
-   "target": 315.82,
-   "upside": 0.1878,
-   "rating": "Buy",
+   "generated_at": "2026-12-02T23:33:57Z",
+   "version": 4,
+   "price": 291.63,
+   "price_date": "2026-12-02",
+   "target": 317.85,
+   "upside": 0.0899,
+   "rating": "Hold",
    "scenarios": {
-    "bear": 276.44,
-    "base": 315.82,
-    "bull": 363.76
+    "bear": 265.17,
+    "base": 317.85,
+    "bull": 382.19
    },
    "model_scenarios": {
-    "base": 207.83,
-    "bull": 239.38,
-    "bear": 181.91
+    "base": 287.51,
+    "bull": 345.71,
+    "bear": 239.86
    },
-   "dcf_value": 82.4418639467647,
-   "comps_value": 357.419520857319,
-   "exit_value": 258.42687393838,
-   "model_value": 207.831399325522,
-   "peer_avg_upside": 0.33784040274360966,
+   "dcf_value": 139.636678555751,
+   "comps_value": 258.373466957591,
+   "exit_value": 449.959931892855,
+   "model_value": 287.513337570961,
+   "peer_avg_upside": 0.15877203340730522,
    "anchor_peers": [
     "META",
     "SNAP",
     "APP",
     "PINS"
    ],
-   "wacc": 0.1145,
+   "wacc": 0.1074,
    "peers": [
     "META",
     "SNAP",
@@ -2713,14 +800,15 @@
     "PINS": "Same industry (Yahoo Finance)"
    },
    "consensus": {
-    "target_mean": 389.0,
-    "target_median": 380.0,
-    "analysts": 15
+    "target_mean": 394.38742,
+    "target_median": 390.0,
+    "analysts": 54
    },
    "beta_source": "Yahoo Finance",
    "fiscal_year": "FY2025",
+   "listing": null,
    "sector_check": null,
-   "pe_ttm": 13.88,
+   "pe_ttm": 15.23,
    "last_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
@@ -2728,9 +816,9 @@
     "period": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
    },
-   "ev_ebitda": 21.772396870318,
+   "ev_ebitda": 23.8686192775096,
    "ebitda_margin": 0.372794387790565,
-   "growth_next": 0.12,
+   "growth_next": 0.2403,
    "quality": {
     "grade": "High",
     "score": 3.0,
@@ -2765,25 +853,1734 @@
     }
    ],
    "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOG/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOG/GOOG_v10.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOG/GOOG_tearsheet_v10.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOG/GOOG_report_v10.pdf"
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_v4.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_tearsheet_v4.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_report_v4.pdf"
    },
    "times_generated": 1,
-   "first_generated_at": "2026-11-24T17:39:09Z",
-   "mark": {
-    "price": 289.76,
-    "date": "2026-12-02"
+   "first_generated_at": "2026-11-24T22:03:48Z"
+  },
+  {
+   "ticker": "PEP",
+   "name": "Pepsico Inc",
+   "cik": 77476,
+   "sector": "Consumer Staples",
+   "industry": "Beverages",
+   "exchange": "Nasdaq",
+   "sic": "2080",
+   "city": "Purchase",
+   "state": "NY",
+   "website": "https://www.pepsico.com",
+   "generated_at": "2026-12-02T23:33:40Z",
+   "version": 4,
+   "price": 141.37,
+   "price_date": "2026-12-02",
+   "target": 151.21,
+   "upside": 0.0696,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 115.37,
+    "base": 151.21,
+    "bull": 199.96
    },
-   "track": null,
-   "latest_filing_seen": {
+   "model_scenarios": {
+    "base": 145.24,
+    "bull": 192.07,
+    "bear": 110.81
+   },
+   "dcf_value": 127.72520210129,
+   "comps_value": 163.121729022697,
+   "exit_value": 153.819021320246,
+   "model_value": 145.242035173154,
+   "peer_avg_upside": 0.06422747502288124,
+   "anchor_peers": [
+    "KO",
+    "CCEP",
+    "KDP",
+    "KOF",
+    "DEO"
+   ],
+   "wacc": 0.0727,
+   "peers": [
+    "KO",
+    "CCEP",
+    "KDP",
+    "KOF",
+    "DEO"
+   ],
+   "peer_matches": {
+    "KO": "Same industry (Yahoo Finance)",
+    "CCEP": "Same industry (Yahoo Finance)",
+    "KDP": "Same industry (Yahoo Finance)",
+    "KOF": "Same industry (Yahoo Finance)",
+    "DEO": "Same SEC industry code and sector"
+   },
+   "consensus": {
+    "target_mean": 141.27274,
+    "target_median": 140.5,
+    "analysts": 22
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 17.78,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-08",
+    "accession": "0000077476-26-000048",
+    "period": "2026-09-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm"
+   },
+   "ev_ebitda": 15.5644989745133,
+   "ebitda_margin": 0.159158903380357,
+   "growth_next": 0.0577,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.0728,
+     "growth_act": 0.0042,
+     "rev_fc": 98132.4,
+     "rev_act": 91854.0,
+     "rev_err": 0.0684,
+     "gm_fc": 0.5335,
+     "gm_act": 0.5455,
+     "gm_err_pts": -0.012
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.0311,
+     "growth_act": 0.0225,
+     "rev_fc": 94713.2,
+     "rev_act": 93925.0,
+     "rev_err": 0.0084,
+     "gm_fc": 0.5421,
+     "gm_act": 0.5415,
+     "gm_err_pts": 0.0007
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_v4.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_tearsheet_v4.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_report_v4.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-11-25T01:52:47Z"
+  },
+  {
+   "ticker": "LNG",
+   "name": "Cheniere Energy, Inc.",
+   "cik": 3570,
+   "sector": "Utilities",
+   "industry": "Natural Gas Distribution",
+   "exchange": "NYSE",
+   "sic": "4924",
+   "city": "Houston",
+   "state": "TX",
+   "website": "https://www.cheniere.com",
+   "generated_at": "2026-12-02T23:33:27Z",
+   "version": 13,
+   "price": 326.09,
+   "price_date": "2026-12-02",
+   "target": 408.45,
+   "upside": 0.2526,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 335.06,
+    "base": 408.45,
+    "bull": 491.26
+   },
+   "model_scenarios": {
+    "base": 373.36,
+    "bull": 449.05,
+    "bear": 306.28
+   },
+   "dcf_value": 372.825070695439,
+   "comps_value": 506.362980268314,
+   "exit_value": 307.381899226348,
+   "model_value": 373.355384022378,
+   "peer_avg_upside": 0.17496297760434007,
+   "anchor_peers": [
+    "TRGP",
+    "KMI",
+    "VG",
+    "WMB",
+    "OKE"
+   ],
+   "wacc": 0.0857,
+   "peers": [
+    "TRGP",
+    "KMI",
+    "VG",
+    "WMB",
+    "OKE"
+   ],
+   "peer_matches": {
+    "TRGP": "Same industry (Yahoo Finance)",
+    "KMI": "Same industry (Yahoo Finance)",
+    "VG": "Same industry (Yahoo Finance)",
+    "WMB": "Same industry (Yahoo Finance)",
+    "OKE": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 340.8,
+    "target_median": 347.0,
+    "analysts": 20
+   },
+   "beta_source": "default 1.0",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 23.21,
+   "last_filing": {
     "form": "10-Q",
     "filed": "2026-10-29",
-    "accession": "0001652044-26-000084",
+    "accession": "0000003570-26-000038",
     "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
-   }
+    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm"
+   },
+   "ev_ebitda": 8.45732040609137,
+   "ebitda_margin": 0.522677212655186,
+   "growth_next": 0.2041,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": -0.23,
+     "rev_fc": 22841.3,
+     "rev_act": 15703.0,
+     "rev_err": 0.4546,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.05,
+     "growth_act": 0.2721,
+     "rev_fc": 14917.8,
+     "rev_act": 19976.0,
+     "rev_err": -0.2532,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_v13.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_tearsheet_v13.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_report_v13.pdf"
+   },
+   "times_generated": 2,
+   "first_generated_at": "2026-11-24T03:10:47Z"
+  },
+  {
+   "ticker": "CAT",
+   "name": "Caterpillar Inc",
+   "cik": 18230,
+   "sector": "Industrials",
+   "industry": "Construction Machinery & Equip",
+   "exchange": "NYSE",
+   "sic": "3531",
+   "city": "Irving",
+   "state": "TX",
+   "website": "https://www.caterpillar.com",
+   "generated_at": "2026-12-02T23:33:13Z",
+   "version": 2,
+   "price": 586.16,
+   "price_date": "2026-12-02",
+   "target": 543.74,
+   "upside": -0.0724,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 438.79,
+    "base": 543.74,
+    "bull": 675.17
+   },
+   "model_scenarios": {
+    "base": 489.0,
+    "bull": 607.19,
+    "bear": 394.62
+   },
+   "dcf_value": 289.873435699602,
+   "comps_value": 434.811946977556,
+   "exit_value": 715.222108971065,
+   "model_value": 489.000607263778,
+   "peer_avg_upside": 0.3697477349189455,
+   "anchor_peers": [
+    "DE",
+    "CNH",
+    "TEX",
+    "HY",
+    "MTW"
+   ],
+   "wacc": 0.1123,
+   "peers": [
+    "DE",
+    "CNH",
+    "TEX",
+    "HY",
+    "MTW"
+   ],
+   "peer_matches": {
+    "DE": "Same industry (Yahoo Finance)",
+    "CNH": "Same industry (Yahoo Finance)",
+    "TEX": "Same industry (Yahoo Finance)",
+    "HY": "Same industry (Yahoo Finance)",
+    "MTW": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 807.2604,
+    "target_median": 792.5,
+    "analysts": 26
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 23.0,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-04",
+    "accession": "0000018230-26-000057",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm"
+   },
+   "ev_ebitda": 21.9528292730933,
+   "ebitda_margin": 0.198449451833878,
+   "growth_next": 0.1742,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": -0.0336,
+     "rev_fc": 75107.2,
+     "rev_act": 64809.0,
+     "rev_err": 0.1589,
+     "gm_fc": 0.3042,
+     "gm_act": 0.3797,
+     "gm_err_pts": -0.0755
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.0443,
+     "growth_act": 0.0429,
+     "rev_fc": 67680.1,
+     "rev_act": 67589.0,
+     "rev_err": 0.0013,
+     "gm_fc": 0.3623,
+     "gm_act": 0.3379,
+     "gm_err_pts": 0.0244
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T17:11:49Z"
+  },
+  {
+   "ticker": "MVST",
+   "name": "Microvast Holdings, Inc.",
+   "cik": 1760689,
+   "sector": "Industrials",
+   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "exchange": "Nasdaq",
+   "sic": "3690",
+   "city": "Stafford",
+   "state": "TX",
+   "website": "https://www.microvast.com",
+   "generated_at": "2026-12-02T23:33:00Z",
+   "version": 2,
+   "price": 0.33,
+   "price_date": "2026-12-02",
+   "target": 1.2,
+   "upside": 2.6938,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 0.99,
+    "base": 1.2,
+    "bull": 1.47
+   },
+   "model_scenarios": {
+    "base": -3.44,
+    "bull": -4.2,
+    "bear": -2.81
+   },
+   "dcf_value": -9.19362278190925,
+   "comps_value": 1.20271595017166,
+   "exit_value": 0,
+   "model_value": -3.43690592272937,
+   "peer_avg_upside": 0.29216065030728516,
+   "anchor_peers": [
+    "CHPT",
+    "NRGV",
+    "NOVT",
+    "BYRN"
+   ],
+   "wacc": 0.1013,
+   "peers": [
+    "CHPT",
+    "NRGV",
+    "ULBI",
+    "NOVT",
+    "BYRN"
+   ],
+   "peer_matches": {
+    "CHPT": "Same SEC industry code and sector",
+    "NRGV": "Same SEC industry code",
+    "ULBI": "Same SEC industry code",
+    "NOVT": "Same SEC industry code",
+    "BYRN": "Same SEC industry code"
+   },
+   "consensus": {
+    "target_mean": 3.0,
+    "target_median": 3.0,
+    "analysts": 2
+   },
+   "beta_source": "1Y daily regression vs SPY",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": null,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-09",
+    "accession": "0001628280-26-072316",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930.htm"
+   },
+   "ev_ebitda": 18.1453233280825,
+   "ebitda_margin": 0.0163338915970397,
+   "growth_next": -0.3,
+   "quality": {
+    "grade": "Medium",
+    "score": 1.5,
+    "reasons": [
+     "gaps in depreciation & amortization",
+     "few same-industry peers",
+     "model value far from the street's target"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.2387,
+     "rev_fc": 343.4,
+     "rev_act": 379.8,
+     "rev_err": -0.0958,
+     "gm_fc": 0.0444,
+     "gm_act": 0.3148,
+     "gm_err_pts": -0.2704
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.12,
+     "growth_act": 0.1256,
+     "rev_fc": 425.4,
+     "rev_act": 427.5,
+     "rev_err": -0.005,
+     "gm_fc": 0.1866,
+     "gm_act": null,
+     "gm_err_pts": null
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/MVST_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/MVST_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/MVST/MVST_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T17:25:41Z"
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "cik": 320193,
+   "sector": "Information Technology",
+   "industry": "Electronic Computers",
+   "exchange": "Nasdaq",
+   "sic": "3571",
+   "city": "Cupertino",
+   "state": "CA",
+   "website": "https://www.apple.com",
+   "generated_at": "2026-12-02T23:32:48Z",
+   "version": 2,
+   "price": 350.95,
+   "price_date": "2026-12-02",
+   "target": 232.64,
+   "upside": -0.3371,
+   "rating": "Sell",
+   "scenarios": {
+    "bear": 190.44,
+    "base": 232.64,
+    "bull": 285.46
+   },
+   "model_scenarios": {
+    "base": 211.37,
+    "bull": 259.35,
+    "bear": 173.02
+   },
+   "dcf_value": 154.235102738967,
+   "comps_value": 176.335192612854,
+   "exit_value": 286.01592536593,
+   "model_value": 211.36744976453,
+   "peer_avg_upside": 0.28199686426166515,
+   "anchor_peers": [
+    "DELL",
+    "SMCI",
+    "IBM",
+    "CSCO",
+    "HPQ"
+   ],
+   "wacc": 0.1028,
+   "peers": [
+    "DELL",
+    "SMCI",
+    "IBM",
+    "CSCO",
+    "HPQ"
+   ],
+   "peer_matches": {
+    "DELL": "Same SEC industry code and sector",
+    "SMCI": "Same SEC industry code and sector",
+    "IBM": "Related SEC industry code, same sector",
+    "CSCO": "Related SEC industry code, same sector",
+    "HPQ": "Related SEC industry code, same sector"
+   },
+   "consensus": {
+    "target_mean": 347.35843,
+    "target_median": 356.5,
+    "analysts": 38
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 39.08,
+   "last_filing": {
+    "form": "10-K",
+    "filed": "2026-11-03",
+    "accession": "0000320193-26-000026",
+    "period": "2026-09-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+   },
+   "ev_ebitda": 29.984245203107,
+   "ebitda_margin": 0.358132463442446,
+   "growth_next": 0.1032,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "few same-industry peers"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.0042,
+     "growth_act": 0.0643,
+     "rev_fc": 389398.8,
+     "rev_act": 416161.0,
+     "rev_err": -0.0643,
+     "gm_fc": 0.4413,
+     "gm_act": 0.4691,
+     "gm_err_pts": -0.0277
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.042,
+     "growth_act": 0.1506,
+     "rev_fc": 433641.8,
+     "rev_act": 478834.0,
+     "rev_err": -0.0944,
+     "gm_fc": 0.4621,
+     "gm_act": 0.4879,
+     "gm_err_pts": -0.0258
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T17:27:12Z"
+  },
+  {
+   "ticker": "F",
+   "name": "FORD Motor Co",
+   "cik": 37996,
+   "sector": "Consumer Discretionary",
+   "industry": "Motor Vehicles & Passenger Car Bodies",
+   "exchange": "NYSE",
+   "sic": "3711",
+   "city": "Dearborn",
+   "state": "MI",
+   "website": "https://www.ford.com",
+   "generated_at": "2026-12-02T23:32:33Z",
+   "version": 2,
+   "price": 11.47,
+   "price_date": "2026-12-02",
+   "target": 22.4,
+   "upside": 0.9526,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 18.74,
+    "base": 22.4,
+    "bull": 27.22
+   },
+   "model_scenarios": {
+    "base": 21.1,
+    "bull": 25.65,
+    "bear": 17.66
+   },
+   "dcf_value": 20.8450975015744,
+   "comps_value": 17.8758598678495,
+   "exit_value": 22.9730030199414,
+   "model_value": 21.1024121821762,
+   "peer_avg_upside": 0.20895046647464777,
+   "anchor_peers": [
+    "GM",
+    "STLA",
+    "HMC",
+    "TM",
+    "TSLA"
+   ],
+   "wacc": 0.1312,
+   "peers": [
+    "GM",
+    "STLA",
+    "HMC",
+    "TM",
+    "TSLA"
+   ],
+   "peer_matches": {
+    "GM": "Same industry (Yahoo Finance)",
+    "STLA": "Same industry (Yahoo Finance)",
+    "HMC": "Same industry (Yahoo Finance)",
+    "TM": "Same industry (Yahoo Finance)",
+    "TSLA": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 14.96368,
+    "target_median": 14.0,
+    "analysts": 19
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": null,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-29",
+    "accession": "0000037996-26-000191",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm"
+   },
+   "ev_ebitda": 2.85033203673769,
+   "ebitda_margin": 0.036338489963528,
+   "growth_next": 0.018,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street's target"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.05,
+     "rev_fc": 197333.9,
+     "rev_act": 184992.0,
+     "rev_err": 0.0667,
+     "gm_fc": 0.1497,
+     "gm_act": 0.1436,
+     "gm_err_pts": 0.0061
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.0819,
+     "growth_act": 0.0123,
+     "rev_fc": 200134.8,
+     "rev_act": 187267.0,
+     "rev_err": 0.0687,
+     "gm_fc": 0.1455,
+     "gm_act": 0.0684,
+     "gm_err_pts": 0.0772
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T17:44:38Z"
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology Inc",
+   "cik": 723125,
+   "sector": "Information Technology",
+   "industry": "Semiconductors & Related Devices",
+   "exchange": "Nasdaq",
+   "sic": "3674",
+   "city": "Boise",
+   "state": "ID",
+   "website": "https://www.micron.com",
+   "generated_at": "2026-12-02T23:32:16Z",
+   "version": 2,
+   "price": 719.51,
+   "price_date": "2026-12-02",
+   "target": 941.86,
+   "upside": 0.309,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 899.62,
+    "base": 941.86,
+    "bull": 992.6
+   },
+   "model_scenarios": {
+    "base": 821.27,
+    "bull": 865.51,
+    "bear": 784.43
+   },
+   "dcf_value": 95.0912085517911,
+   "comps_value": 3015.77834710914,
+   "exit_value": 450.186543892558,
+   "model_value": 821.266770399568,
+   "peer_avg_upside": 0.5038719496885797,
+   "anchor_peers": [
+    "NVDA",
+    "AVGO",
+    "INTC",
+    "AMD",
+    "ASX"
+   ],
+   "wacc": 0.1472,
+   "peers": [
+    "NVDA",
+    "AVGO",
+    "INTC",
+    "AMD",
+    "ASX"
+   ],
+   "peer_matches": {
+    "NVDA": "Same industry (Yahoo Finance)",
+    "AVGO": "Same industry (Yahoo Finance)",
+    "INTC": "Same industry (Yahoo Finance)",
+    "AMD": "Same industry (Yahoo Finance)",
+    "ASX": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 1503.0222,
+    "target_median": 1520.0,
+    "analysts": 45
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 9.68,
+   "last_filing": {
+    "form": "10-K",
+    "filed": "2026-10-09",
+    "accession": "0000723125-26-000023",
+    "period": "2026-09-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+   },
+   "ev_ebitda": 7.15699827026083,
+   "ebitda_margin": 0.817213262456077,
+   "growth_next": 0.5,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.05,
+     "growth_act": 0.4885,
+     "rev_fc": 23855.4,
+     "rev_act": 37378.0,
+     "rev_err": -0.3618,
+     "gm_fc": 0.2235,
+     "gm_act": 0.3979,
+     "gm_err_pts": -0.1744
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.12,
+     "growth_act": 2.5633,
+     "rev_fc": 41863.4,
+     "rev_act": 133188.0,
+     "rev_err": -0.6857,
+     "gm_fc": 0.2235,
+     "gm_act": 0.8072,
+     "gm_err_pts": -0.5836
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T19:18:23Z"
+  },
+  {
+   "ticker": "AB",
+   "name": "Alliancebernstein Holding L.P.",
+   "cik": 825313,
+   "sector": "Financials",
+   "industry": "Investment Advice",
+   "exchange": "NYSE",
+   "sic": "6282",
+   "city": "Nashville",
+   "state": "TN",
+   "website": "https://www.alliancebernstein.com/corporate/en/home.html",
+   "generated_at": "2026-12-02T23:32:03Z",
+   "version": 2,
+   "price": 31.49,
+   "price_date": "2026-12-02",
+   "target": 14.71,
+   "upside": -0.5328,
+   "rating": "Sell",
+   "scenarios": {
+    "bear": 14.71,
+    "base": 14.71,
+    "bull": 14.71
+   },
+   "model_scenarios": {
+    "base": 13.49,
+    "bull": 13.49,
+    "bear": 13.49
+   },
+   "dcf_value": 13.488834016817,
+   "comps_value": 0,
+   "exit_value": 13.488834016817,
+   "model_value": 13.488834016817,
+   "peer_avg_upside": null,
+   "anchor_peers": [],
+   "wacc": 0.0907,
+   "peers": [],
+   "peer_matches": {},
+   "consensus": {
+    "target_mean": 36.71429,
+    "target_median": 37.0,
+    "analysts": 7
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": {
+    "kind": "financial",
+    "metric": "P/B",
+    "bvps": null,
+    "tbvps": null,
+    "pb": null,
+    "ptbv": null,
+    "roe": null,
+    "peer_multiple": null,
+    "implied_value": null,
+    "note": "Banks, insurers and other financials are valued on book value and returns on equity: debt is their raw material, so EV/EBITDA and unlevered free cash flow don't apply. Read the DCF here as a rough cross-check and lean on P/B, P/TBV and ROE."
+   },
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-29",
+    "accession": "0000825313-26-000083",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/825313/000082531326000083/ab-20260930.htm"
+   },
+   "ev_ebitda": 0,
+   "ebitda_margin": 0,
+   "growth_next": 0.0309,
+   "quality": {
+    "grade": "Low",
+    "score": -1.0,
+    "reasons": [
+     "gaps in revenue, operating income, capital expenditures",
+     "only 0 usable peers",
+     "business model doesn't fit EV/EBITDA and free cash flow",
+     "model value far from the street's target"
+    ]
+   },
+   "backtest": [],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T20:21:06Z"
+  },
+  {
+   "ticker": "TXRH",
+   "name": "Texas Roadhouse, Inc.",
+   "cik": 1289460,
+   "sector": "Consumer Discretionary",
+   "industry": "Retail-Eating  Places",
+   "exchange": "Nasdaq",
+   "sic": "5812",
+   "city": "Louisville",
+   "state": "KY",
+   "website": "https://www.texasroadhouse.com",
+   "generated_at": "2026-12-02T23:31:46Z",
+   "version": 2,
+   "price": 191.7,
+   "price_date": "2026-12-02",
+   "target": 154.88,
+   "upside": -0.1921,
+   "rating": "Sell",
+   "scenarios": {
+    "bear": 119.0,
+    "base": 154.88,
+    "bull": 183.16
+   },
+   "model_scenarios": {
+    "base": 143.37,
+    "bull": 169.55,
+    "bear": 110.15
+   },
+   "dcf_value": 93.3614090367942,
+   "comps_value": 111.176984371333,
+   "exit_value": 209.48353376666,
+   "model_value": 143.373373995649,
+   "peer_avg_upside": 0.18494400218229373,
+   "anchor_peers": [
+    "EAT",
+    "ARCO",
+    "YUM",
+    "BLMN",
+    "CAKE"
+   ],
+   "wacc": 0.0946,
+   "peers": [
+    "EAT",
+    "ARCO",
+    "YUM",
+    "BLMN",
+    "CAKE"
+   ],
+   "peer_matches": {
+    "EAT": "Same industry (Yahoo Finance)",
+    "ARCO": "Same industry (Yahoo Finance)",
+    "YUM": "Same industry (Yahoo Finance)",
+    "BLMN": "Same industry (Yahoo Finance)",
+    "CAKE": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 211.8,
+    "target_median": 215.0,
+    "analysts": 25
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 30.14,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-06",
+    "accession": "0001628280-26-071362",
+    "period": "2026-09-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1289460/000162828026071362/txrh-20260929.htm"
+   },
+   "ev_ebitda": 18.2652902932285,
+   "ebitda_margin": 0.115918902021495,
+   "growth_next": 0.1034,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.1601,
+     "rev_fc": 5187.5,
+     "rev_act": 5373.3,
+     "rev_err": -0.0346,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.12,
+     "growth_act": 0.0939,
+     "rev_fc": 6018.1,
+     "rev_act": 5878.1,
+     "rev_err": 0.0238,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T22:51:32Z"
+  },
+  {
+   "ticker": "STGW",
+   "name": "Stagwell Inc",
+   "cik": 876883,
+   "sector": "Industrials",
+   "industry": "Services-Advertising Agencies",
+   "exchange": "Nasdaq",
+   "sic": "7311",
+   "city": "New York",
+   "state": "NY",
+   "website": "https://www.stagwellglobal.com",
+   "generated_at": "2026-12-02T23:31:30Z",
+   "version": 2,
+   "price": 11.75,
+   "price_date": "2026-12-02",
+   "target": 5.02,
+   "upside": -0.5724,
+   "rating": "Sell",
+   "scenarios": {
+    "bear": 2.2,
+    "base": 5.02,
+    "bull": 8.95
+   },
+   "model_scenarios": {
+    "base": 4.53,
+    "bull": 8.07,
+    "bear": 1.99
+   },
+   "dcf_value": 3.39764418278186,
+   "comps_value": 8.45727305247169,
+   "exit_value": 3.71110620498206,
+   "model_value": 4.5349547655999,
+   "peer_avg_upside": 0.1417975589583224,
+   "anchor_peers": [
+    "CRTO",
+    "OMC",
+    "WPP",
+    "ANGI"
+   ],
+   "wacc": 0.0868,
+   "peers": [
+    "CRTO",
+    "OMC",
+    "WPP",
+    "ANGI"
+   ],
+   "peer_matches": {
+    "CRTO": "Same industry (Yahoo Finance)",
+    "OMC": "Same industry (Yahoo Finance)",
+    "WPP": "Same industry (Yahoo Finance)",
+    "ANGI": "Related SEC industry code, same sector"
+   },
+   "consensus": {
+    "target_mean": 13.125,
+    "target_median": 12.5,
+    "analysts": 8
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": null,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-29",
+    "accession": "0000876883-26-000033",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000033/stgw-20260930.htm"
+   },
+   "ev_ebitda": 12.5212982588948,
+   "ebitda_margin": 0.113526985218288,
+   "growth_next": 0.1107,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street's target"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.1243,
+     "rev_fc": 2830.4,
+     "rev_act": 2841.2,
+     "rev_err": -0.0038,
+     "gm_fc": 0.3773,
+     "gm_act": 0.3513,
+     "gm_err_pts": 0.026
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.0281,
+     "growth_act": 0.0239,
+     "rev_fc": 2921.2,
+     "rev_act": 2909.0,
+     "rev_err": 0.0042,
+     "gm_fc": 0.3585,
+     "gm_act": 0.3654,
+     "gm_err_pts": -0.0069
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T22:59:12Z"
+  },
+  {
+   "ticker": "VSXY",
+   "name": "Victoria's Secret & Co.",
+   "cik": 1856437,
+   "sector": "Consumer Discretionary",
+   "industry": "Retail-Women'S Clothing Stores",
+   "exchange": "NYSE",
+   "sic": "5621",
+   "city": "Reynoldsburg",
+   "state": "OH",
+   "website": "https://www.victoriassecretandco.com",
+   "generated_at": "2026-12-02T23:31:14Z",
+   "version": 2,
+   "price": 96.63,
+   "price_date": "2026-12-02",
+   "target": 51.82,
+   "upside": -0.4637,
+   "rating": "Sell",
+   "scenarios": {
+    "bear": 37.78,
+    "base": 51.82,
+    "bull": 70.41
+   },
+   "model_scenarios": {
+    "base": 45.51,
+    "bull": 61.84,
+    "bear": 33.18
+   },
+   "dcf_value": 27.1504339257247,
+   "comps_value": 48.663958930685,
+   "exit_value": 62.3025698493248,
+   "model_value": 45.5139932961568,
+   "peer_avg_upside": 0.09306783144771862,
+   "anchor_peers": [
+    "URBN",
+    "AEO",
+    "ANF",
+    "GAP",
+    "GCO"
+   ],
+   "wacc": 0.1303,
+   "peers": [
+    "URBN",
+    "AEO",
+    "ANF",
+    "GAP",
+    "GCO"
+   ],
+   "peer_matches": {
+    "URBN": "Same industry (Yahoo Finance)",
+    "AEO": "Same industry (Yahoo Finance)",
+    "ANF": "Same industry (Yahoo Finance)",
+    "GAP": "Same industry (Yahoo Finance)",
+    "GCO": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 103.5,
+    "target_median": 105.5,
+    "analysts": 12
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 21.57,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-09-04",
+    "accession": "0001856437-26-000021",
+    "period": "2026-08-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000021/vsco-20260801.htm"
+   },
+   "ev_ebitda": 16.0404623182711,
+   "ebitda_margin": 0.0776743476270411,
+   "growth_next": 0.0993,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street's target"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.0455,
+     "growth_act": 0.0078,
+     "rev_fc": 5900.9,
+     "rev_act": 6230.0,
+     "rev_err": -0.0528,
+     "gm_fc": 0.3627,
+     "gm_act": 0.3666,
+     "gm_err_pts": -0.0039
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": -0.009,
+     "growth_act": 0.0518,
+     "rev_fc": 6173.8,
+     "rev_act": 6553.0,
+     "rev_err": -0.0579,
+     "gm_fc": 0.3627,
+     "gm_act": 0.3638,
+     "gm_err_pts": -0.0011
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-01T23:06:17Z"
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab Corp",
+   "cik": 1819994,
+   "sector": "Industrials",
+   "industry": "Guided Missiles & Space Vehicles & Parts",
+   "exchange": "Nasdaq",
+   "sic": "3760",
+   "city": "Long Beach",
+   "state": "CA",
+   "website": "https://rocketlabcorp.com",
+   "generated_at": "2026-12-02T23:31:02Z",
+   "version": 2,
+   "price": 58.56,
+   "price_date": "2026-12-02",
+   "target": 2.12,
+   "upside": -0.9638,
+   "rating": "Sell",
+   "scenarios": {
+    "bear": 1.73,
+    "base": 2.12,
+    "bull": 2.58
+   },
+   "model_scenarios": {
+    "base": -4.31,
+    "bull": -5.25,
+    "bear": -3.52
+   },
+   "dcf_value": -11.837755831283,
+   "comps_value": 2.12073700781355,
+   "exit_value": 0,
+   "model_value": -4.31095493095051,
+   "peer_avg_upside": 0.5834795177216442,
+   "anchor_peers": [
+    "LOAR",
+    "KRMN",
+    "DCO",
+    "ATRO",
+    "RDW"
+   ],
+   "wacc": 0.1508,
+   "peers": [
+    "LOAR",
+    "KRMN",
+    "DCO",
+    "ATRO",
+    "RDW"
+   ],
+   "peer_matches": {
+    "LOAR": "Same industry (Yahoo Finance)",
+    "KRMN": "Same industry (Yahoo Finance)",
+    "DCO": "Same industry (Yahoo Finance)",
+    "ATRO": "Same industry (Yahoo Finance)",
+    "RDW": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 90.31818,
+    "target_median": 95.0,
+    "analysts": 22
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": null,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-09",
+    "accession": "0001819994-26-000074",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+   },
+   "ev_ebitda": -195.692907957145,
+   "ebitda_margin": -0.307250427468308,
+   "growth_next": 0.5,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street's target"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.7834,
+     "rev_fc": 273.9,
+     "rev_act": 436.2,
+     "rev_err": -0.372,
+     "gm_fc": 0.09,
+     "gm_act": 0.2663,
+     "gm_err_pts": -0.1763
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.12,
+     "growth_act": 0.3796,
+     "rev_fc": 488.6,
+     "rev_act": 601.8,
+     "rev_err": -0.1882,
+     "gm_fc": 0.2102,
+     "gm_act": 0.3443,
+     "gm_err_pts": -0.1341
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-02T19:21:45Z"
+  },
+  {
+   "ticker": "SHLS",
+   "name": "Shoals Technologies Group, Inc.",
+   "cik": 1831651,
+   "sector": "Information Technology",
+   "industry": "Semiconductors & Related Devices",
+   "exchange": "Nasdaq",
+   "sic": "3674",
+   "city": "Portland",
+   "state": "TN",
+   "website": "https://www.shoals.com",
+   "generated_at": "2026-12-02T23:30:43Z",
+   "version": 2,
+   "price": 7.63,
+   "price_date": "2026-12-02",
+   "target": 6.01,
+   "upside": -0.2127,
+   "rating": "Sell",
+   "scenarios": {
+    "bear": 4.89,
+    "base": 6.01,
+    "bull": 7.43
+   },
+   "model_scenarios": {
+    "base": 5.32,
+    "bull": 6.58,
+    "bear": 4.33
+   },
+   "dcf_value": 3.28092607448945,
+   "comps_value": 3.25845136422675,
+   "exit_value": 8.39717387614725,
+   "model_value": 5.32293025310003,
+   "peer_avg_upside": 0.31941797009138556,
+   "anchor_peers": [
+    "SEDG",
+    "ARRY",
+    "ENPH"
+   ],
+   "wacc": 0.1292,
+   "peers": [
+    "TOYO",
+    "SEDG",
+    "ARRY",
+    "ENPH",
+    "TYGO"
+   ],
+   "peer_matches": {
+    "TOYO": "Same industry (Yahoo Finance)",
+    "SEDG": "Same industry (Yahoo Finance)",
+    "ARRY": "Same industry (Yahoo Finance)",
+    "ENPH": "Same industry (Yahoo Finance)",
+    "TYGO": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 11.41786,
+    "target_median": 11.925,
+    "analysts": 14
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 34.7,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-04",
+    "accession": "0001831651-26-000123",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000123/shls-20260930.htm"
+   },
+   "ev_ebitda": 18.2081141562918,
+   "ebitda_margin": 0.147690767065476,
+   "growth_next": 0.421,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street's target"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": -0.1835,
+     "rev_fc": 547.6,
+     "rev_act": 399.2,
+     "rev_err": 0.3717,
+     "gm_fc": 0.3876,
+     "gm_act": 0.3557,
+     "gm_err_pts": 0.0319
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.105,
+     "growth_act": 0.1907,
+     "rev_fc": 441.1,
+     "rev_act": 475.3,
+     "rev_err": -0.072,
+     "gm_fc": 0.3557,
+     "gm_act": 0.3503,
+     "gm_err_pts": 0.0054
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-02T20:24:22Z"
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "cik": 1318605,
+   "sector": "Consumer Discretionary",
+   "industry": "Motor Vehicles & Passenger Car Bodies",
+   "exchange": "Nasdaq",
+   "sic": "3711",
+   "city": "Austin",
+   "state": "TX",
+   "website": "https://www.tesla.com",
+   "generated_at": "2026-12-02T23:30:23Z",
+   "version": 2,
+   "price": 424.59,
+   "price_date": "2026-12-02",
+   "target": 35.53,
+   "upside": -0.9163,
+   "rating": "Sell",
+   "scenarios": {
+    "bear": 28.29,
+    "base": 35.53,
+    "bull": 44.86
+   },
+   "model_scenarios": {
+    "base": 31.57,
+    "bull": 39.85,
+    "bear": 25.13
+   },
+   "dcf_value": 0.803471611597676,
+   "comps_value": 12.3387217000177,
+   "exit_value": 71.9459099095811,
+   "model_value": 31.5674969484751,
+   "peer_avg_upside": 0.40544107494847753,
+   "anchor_peers": [
+    "STLA",
+    "GM",
+    "F",
+    "LI",
+    "NIO"
+   ],
+   "wacc": 0.1252,
+   "peers": [
+    "STLA",
+    "GM",
+    "F",
+    "LI",
+    "NIO"
+   ],
+   "peer_matches": {
+    "STLA": "Same industry (Yahoo Finance)",
+    "GM": "Same industry (Yahoo Finance)",
+    "F": "Same industry (Yahoo Finance)",
+    "LI": "Same industry (Yahoo Finance)",
+    "NIO": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 421.97684,
+    "target_median": 443.5,
+    "analysts": 41
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 466.58,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-22",
+    "accession": "0001628280-26-066775",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+   },
+   "ev_ebitda": 177.937295601492,
+   "ebitda_margin": 0.0989697027217986,
+   "growth_next": 0.13,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street's target"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.0095,
+     "rev_fc": 108385.8,
+     "rev_act": 97690.0,
+     "rev_err": 0.1095,
+     "gm_fc": 0.2528,
+     "gm_act": 0.1786,
+     "gm_err_pts": 0.0742
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.0951,
+     "growth_act": -0.0293,
+     "rev_fc": 106978.8,
+     "rev_act": 94827.0,
+     "rev_err": 0.1281,
+     "gm_fc": 0.1825,
+     "gm_act": 0.1803,
+     "gm_err_pts": 0.0022
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_report_v2.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-02T20:35:14Z"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia Corp",
+   "cik": 1045810,
+   "sector": "Information Technology",
+   "industry": "Semiconductors & Related Devices",
+   "exchange": "Nasdaq",
+   "sic": "3674",
+   "city": "Santa Clara",
+   "state": "CA",
+   "website": "https://www.nvidia.com",
+   "generated_at": "2026-12-02T23:30:07Z",
+   "version": 3,
+   "price": 151.72,
+   "price_date": "2026-12-02",
+   "target": 259.52,
+   "upside": 0.7105,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 221.28,
+    "base": 259.52,
+    "bull": 304.97
+   },
+   "model_scenarios": {
+    "base": 227.2,
+    "bull": 266.98,
+    "bear": 193.72
+   },
+   "dcf_value": 130.403428735381,
+   "comps_value": 215.531797565813,
+   "exit_value": 329.826336079112,
+   "model_value": 227.19826543896,
+   "peer_avg_upside": 0.5952626083060959,
+   "anchor_peers": [
+    "MU",
+    "TSM",
+    "AVGO",
+    "INTC",
+    "AMD"
+   ],
+   "wacc": 0.1423,
+   "peers": [
+    "MU",
+    "TSM",
+    "AVGO",
+    "INTC",
+    "AMD"
+   ],
+   "peer_matches": {
+    "MU": "Same industry (Yahoo Finance)",
+    "TSM": "Same industry (Yahoo Finance)",
+    "AVGO": "Same industry (Yahoo Finance)",
+    "INTC": "Same industry (Yahoo Finance)",
+    "AMD": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 239.10759,
+    "target_median": 235.0,
+    "analysts": 58
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 19.18,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-08-26",
+    "accession": "0001045810-26-000075",
+    "period": "2026-07-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+   },
+   "ev_ebitda": 27.4286196802522,
+   "ebitda_margin": 0.616982652428012,
+   "growth_next": 0.5,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.12,
+     "growth_act": 1.142,
+     "rev_fc": 68232.6,
+     "rev_act": 130497.0,
+     "rev_err": -0.4771,
+     "gm_fc": 0.6493,
+     "gm_act": 0.7499,
+     "gm_err_pts": -0.1006
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.12,
+     "growth_act": 0.6547,
+     "rev_fc": 146156.6,
+     "rev_act": 215938.0,
+     "rev_err": -0.3232,
+     "gm_fc": 0.7272,
+     "gm_act": 0.7107,
+     "gm_err_pts": 0.0165
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_v3.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_tearsheet_v3.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v3.pdf"
+   },
+   "times_generated": 2,
+   "first_generated_at": "2026-12-01T17:27:42Z"
   }
  ]
 }
