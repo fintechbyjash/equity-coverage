@@ -1,0 +1,999 @@
+{
+ "ticker": "DIS",
+ "name": "Walt Disney Co",
+ "cik": 1744489,
+ "sector": "Consumer Discretionary",
+ "industry": "Services-Miscellaneous Amusement & Recreation",
+ "exchange": "NYSE",
+ "sic": "7990",
+ "city": "Burbank",
+ "state": "CA",
+ "website": "https://thewaltdisneycompany.com",
+ "generated_at": "2026-12-02T23:23:00Z",
+ "version": 1,
+ "price": 131.35,
+ "price_date": "2026-12-02",
+ "target": 138.34,
+ "upside": 0.0532,
+ "rating": "Hold",
+ "scenarios": {
+  "bear": 115.97,
+  "base": 138.34,
+  "bull": 159.93
+ },
+ "model_scenarios": {
+  "base": 125.38,
+  "bull": 144.95,
+  "bear": 105.12
+ },
+ "dcf_value": 83.8043136526084,
+ "comps_value": 222.703966201528,
+ "exit_value": 118.30411480932,
+ "model_value": 125.384164625077,
+ "peer_avg_upside": 0.3577521311586435,
+ "anchor_peers": [
+  "NFLX",
+  "STUB",
+  "MSGK",
+  "MSGE",
+  "DKNG"
+ ],
+ "wacc": 0.1023,
+ "peers": [
+  "NFLX",
+  "STUB",
+  "MSGK",
+  "MSGE",
+  "DKNG"
+ ],
+ "peer_matches": {
+  "NFLX": "Same industry (Yahoo Finance)",
+  "STUB": "Same SEC industry code and sector",
+  "MSGK": "Same industry (Yahoo Finance)",
+  "MSGE": "Same industry (Yahoo Finance)",
+  "DKNG": "Same SEC industry code"
+ },
+ "consensus": {
+  "target_mean": 131.34355,
+  "target_median": 135.0,
+  "analysts": 31
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2026",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 25947.0,
+    "prior": 22464.0,
+    "chg": 0.15504807692307687
+   },
+   "operating_income": {
+    "cur": 4970.0,
+    "prior": 3480.0,
+    "chg": 0.42816091954022983
+   },
+   "net_income": {
+    "cur": 2612.0,
+    "prior": 1313.0,
+    "chg": 0.9893373952779894
+   },
+   "eps_diluted": {
+    "cur": 1.51,
+    "prior": 0.73,
+    "chg": 1.0684931506849327
+   },
+   "cfo": {
+    "cur": 6755.0,
+    "prior": 4474.0,
+    "chg": 0.5098345999105947
+   },
+   "capex": {
+    "cur": 1918.0,
+    "prior": 1916.0,
+    "chg": 0.0010438413361169019
+   }
+  },
+  "ttm": {
+   "revenue": 102344.0,
+   "operating_income": 19728.0,
+   "net_income": 9899.0,
+   "eps_diluted": 5.63,
+   "cfo": 19270.0,
+   "capex": 8698.0
+  },
+  "fy": {
+   "revenue": 102344.0,
+   "operating_income": 19728.0,
+   "net_income": 9899.0,
+   "eps_diluted": 5.63,
+   "cfo": 19270.0,
+   "capex": 8698.0
+  },
+  "as_of": "2026-10-03",
+  "is_10q": false,
+  "label": "Quarter ended Oct 03, 2026"
+ },
+ "pe_ttm": 23.33,
+ "guidance": {
+  "filed": "2026-11-17",
+  "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+  "sentences": [
+   "We continue to expect double-digit growth in adjusted EPS in fiscal 2027, excluding the impact of the 53 rd week.",
+   "Notably, adjusted EPS growth excluding the 53 rd week exceeded our prior guidance of approximately 12%.",
+   "Adjusted EPS: We continue to expect double-digit growth in adjusted EPS, excluding the impact of the 53 rd week.",
+   "Total Segment Operating Income: We expect total segment operating income growth of approximately 8%, excluding the impact of the 53 rd week and giving effect to the reporting changes."
+  ],
+  "revenue_growth_range": null
+ },
+ "last_filing": {
+  "form": "10-K",
+  "filed": "2026-11-17",
+  "accession": "0001744489-26-000066",
+  "period": "2026-10-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm"
+ },
+ "ev_ebitda": 10.3479153870446,
+ "ebitda_margin": 0.247527944969905,
+ "growth_next": 0.042,
+ "quality": {
+  "grade": "High",
+  "score": 3.0,
+  "reasons": [
+   "clean 10-K data, same-industry peers and a business that fits the DCF"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2024A",
+   "FY2025A",
+   "FY2026A",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E",
+   "FY2031E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    91361,
+    94425,
+    102344,
+    106642.448,
+    111569.3290976,
+    116366.810248797,
+    120986.572615674,
+    125402.582516146
+   ],
+   "growth": [
+    null,
+    0.0335372861505456,
+    0.0838655017209427,
+    0.042,
+    0.0462,
+    0.0429999999999999,
+    0.0397000000000001,
+    0.0365
+   ],
+   "gross": [
+    91361,
+    94425,
+    102344,
+    106642.448,
+    111569.3290976,
+    116366.810248797,
+    120986.572615674,
+    125402.582516146
+   ],
+   "gm": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ebit": [
+    15601,
+    17551,
+    19728,
+    19824.8310832,
+    20740.7382792438,
+    21632.5900252513,
+    22491.4038492538,
+    23312.3400897516
+   ],
+   "ebit_m": [
+    0.170762141395125,
+    0.185872385491131,
+    0.192761666536387,
+    0.1859,
+    0.1859,
+    0.1859,
+    0.1859,
+    0.1859
+   ],
+   "ebitda": [
+    20591,
+    22877,
+    25333,
+    26036.8200832,
+    27340.3982122158,
+    28624.1492784034,
+    29877.0214084914,
+    31091.8286162588
+   ],
+   "ebitda_m": [
+    0.225380632873983,
+    0.24227693936987,
+    0.247527944969905,
+    0.244150622678879,
+    0.245052994701605,
+    0.245982073558636,
+    0.246944935810346,
+    0.247936110982846
+   ],
+   "ni": [
+    4972,
+    12404,
+    9899,
+    13425.2197284749,
+    13876.0878733187,
+    14361.9148687907,
+    14833.4399572489,
+    15288.4473556731
+   ],
+   "eps": [
+    2.71545603495358,
+    6.8492545554942,
+    5.62762933484935,
+    7.78726894215638,
+    8.21221713098439,
+    8.6723209289705,
+    9.13891171211089,
+    9.61049145057774
+   ]
+  },
+  "bs": {
+   "cash": [
+    6002,
+    5695,
+    6679
+   ],
+   "ta": [
+    196219,
+    197514,
+    206138
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    45815,
+    42026,
+    44473
+   ],
+   "tl": [
+    90697,
+    82902,
+    87433
+   ],
+   "equity": [
+    105522,
+    114612,
+    118705
+   ]
+  },
+  "cf": {
+   "cfo": [
+    13971,
+    18101,
+    19270
+   ],
+   "capex": [
+    -5412,
+    -8024,
+    -8698
+   ],
+   "div": [
+    -1366,
+    -1803,
+    -2634
+   ],
+   "buyback": [
+    -2992,
+    -3500,
+    -9000
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-11-17",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/0001744489-26-000066-index.htm"
+   },
+   {
+    "filed": "2026-11-17",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/0001744489-26-000066-index.htm"
+   },
+   {
+    "filed": "2026-11-17",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/0001744489-26-000066-index.htm"
+   }
+  ],
+  "fcf": [
+   12348.8251035334,
+   13059.2323284887,
+   13700.9102833207,
+   14331.1391648502,
+   14947.9870197154
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.072,
+     0.0762,
+     0.073,
+     0.0697,
+     0.0665
+    ],
+    "growth_delta": [
+     0.029999999999999992,
+     0.030000000000000006,
+     0.03,
+     0.03,
+     0.030000000000000006
+    ],
+    "cogs": 0,
+    "margin_delta": 0,
+    "tg": 0.035,
+    "exit_factor": 1.1,
+    "model": 144.953031801211,
+    "target": 159.92528880113,
+    "upside": 0.217550733164291
+   },
+   "base": {
+    "growth": [
+     0.042,
+     0.0462,
+     0.043,
+     0.0397,
+     0.0365
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0,
+    "margin_delta": 0,
+    "tg": 0.03,
+    "exit_factor": 1,
+    "model": 125.384164625077,
+    "target": 138.335145457691,
+    "upside": 0.0531796380486571
+   },
+   "bear": {
+    "growth": [
+     0.012,
+     0.0162,
+     0.013,
+     0.0097,
+     0.0065
+    ],
+    "growth_delta": [
+     -0.030000000000000002,
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.01,
+    "margin_delta": -0.01,
+    "tg": 0.025,
+    "exit_factor": 0.9,
+    "model": 105.115520642846,
+    "target": 115.972945080185,
+    "upside": -0.117069318003917
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 102344,
+   "rev": [
+    106642.448,
+    111569.3290976,
+    116366.810248797,
+    120986.572615674,
+    125402.582516146
+   ],
+   "ebit": [
+    19824.8310832,
+    20740.7382792438,
+    21632.5900252513,
+    22491.4038492538,
+    23312.3400897516
+   ],
+   "da": [
+    6211.989,
+    6599.659932972,
+    6991.55925315203,
+    7385.61755923765,
+    7779.48852650721
+   ],
+   "capex": [
+    -9064.60808,
+    -9483.392973296,
+    -9891.17887114773,
+    -10283.8586723323,
+    -10659.2195138724
+   ],
+   "nwc": [
+    348.680735999998,
+    404.004250003196,
+    393.393454398138,
+    378.820514083935,
+    362.11281183871
+   ],
+   "tax": [
+    0.2508,
+    0.2508,
+    0.2508,
+    0.2508,
+    0.2508
+   ],
+   "wacc": 0.102292368593482,
+   "g": 0.03,
+   "ev_ebitda_now": 10.3479153870446,
+   "debt": -44473,
+   "cash": 10494,
+   "nci_ratio": -0.07029999999999949,
+   "shares": 1708.03,
+   "comps_value": 222.703966201528,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 138.335145457691,
+   "fade_index": [
+    1.0351999999999946,
+    1.0702932799999987,
+    1.1051848409279952,
+    1.1397771264490422,
+    1.1739704402425157
+   ],
+   "base_model": 125.384164625077,
+   "price": 131.35,
+   "check": {
+    "dcf": 83.8043136526084,
+    "exit": 118.30411480932,
+    "model": 125.384164625077,
+    "target": 138.335145457691
+   }
+  },
+  "valuation": {
+   "dcf": 83.8043136526084,
+   "exit": 118.30411480932,
+   "comps": 222.703966201528,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 125.384164625077,
+   "anchor": {
+    "street": 135,
+    "vs_street": 0.0247047811680823,
+    "upside": 0.0531796380486571,
+    "method": "independent"
+   },
+   "target": 138.335145457691
+  },
+  "comps": [
+   {
+    "name": "Netflix Inc",
+    "ticker": "NFLX",
+    "price": 60.2,
+    "mcap": 247201.066,
+    "ev": 252630.266,
+    "ebitda": 13660,
+    "ev_ebitda": 18.4941629575403,
+    "pe": 23.7944664031621,
+    "fwd_pe": 15.9681697612732
+   },
+   {
+    "name": "StubHub Holdings, Inc.",
+    "ticker": "STUB",
+    "price": 5.08,
+    "mcap": 1621.6884,
+    "ev": 1887.0884,
+    "ebitda": -1318.4,
+    "ev_ebitda": null,
+    "pe": null,
+    "fwd_pe": 8.91228070175439
+   },
+   {
+    "name": "MSG Knickerbockers Corp.",
+    "ticker": "MSGK",
+    "price": 324.23,
+    "mcap": 7862.5775,
+    "ev": 7956.5775,
+    "ebitda": 32,
+    "ev_ebitda": 248.643046875,
+    "pe": 1013.21875,
+    "fwd_pe": null
+   },
+   {
+    "name": "Madison Square Garden Entertainment Corp",
+    "ticker": "MSGE",
+    "price": 81.45,
+    "mcap": 3909.6,
+    "ev": 4186.8,
+    "ebitda": 197.6,
+    "ev_ebitda": 21.1882591093117,
+    "pe": 59.0217391304348,
+    "fwd_pe": 30.7358490566038
+   },
+   {
+    "name": "DraftKings Inc.",
+    "ticker": "DKNG",
+    "price": 17.13,
+    "mcap": 8494.767,
+    "ev": 7367.267,
+    "ebitda": 259.7,
+    "ev_ebitda": 28.3683750481325,
+    "pe": null,
+    "fwd_pe": 13.0763358778626
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 24.7783170787221,
+   "pe": 59.0217391304348,
+   "fwd_pe": 14.5222528195679
+  },
+  "comps_self": {
+   "ev_ebitda": 10.3479153870446,
+   "pe": 23.3402010304071,
+   "fwd_pe": 15.3446261682243,
+   "fwd_eps": 8.56
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 1.28542,
+   "erp": 0.05,
+   "ke": 0.115031,
+   "kd_at": 0.0380307120743034,
+   "we": 0.834563847101321,
+   "wd": 0.165436152898679,
+   "wacc": 0.102292368593482
+  },
+  "sens": {
+   "g": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+   ],
+   "wacc": [
+    0.0922923685934821,
+    0.0972923685934821,
+    0.102292368593482,
+    0.107292368593482,
+    0.112292368593482
+   ],
+   "grid": [
+    [
+     90.3199400127676,
+     94.7555040189482,
+     99.9031237883519,
+     105.949226182192,
+     113.151539808466
+    ],
+    [
+     83.2887050193985,
+     86.9948884923566,
+     91.2518303277298,
+     96.1921531183454,
+     101.994776231308
+    ],
+    [
+     77.1214286627613,
+     80.2467151156506,
+     83.8043136526084,
+     87.8905900487823,
+     92.6328499126648
+    ],
+    [
+     71.6690278542164,
+     74.3258385635494,
+     77.3263844640378,
+     80.7419874388574,
+     84.6651669853168
+    ],
+    [
+     66.8147677303372,
+     69.0895745791551,
+     71.6408112947636,
+     74.5221241565731,
+     77.802000921858
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-03",
+    105.74
+   ],
+   [
+    "2025-12-10",
+    108.83
+   ],
+   [
+    "2025-12-17",
+    110.63
+   ],
+   [
+    "2025-12-24",
+    114.48
+   ],
+   [
+    "2026-01-02",
+    111.85
+   ],
+   [
+    "2026-01-09",
+    115.88
+   ],
+   [
+    "2026-01-16",
+    111.2
+   ],
+   [
+    "2026-01-26",
+    111.31
+   ],
+   [
+    "2026-02-02",
+    104.45
+   ],
+   [
+    "2026-02-09",
+    107.13
+   ],
+   [
+    "2026-02-17",
+    105.44
+   ],
+   [
+    "2026-02-24",
+    106.05
+   ],
+   [
+    "2026-03-03",
+    103.3
+   ],
+   [
+    "2026-03-10",
+    101.32
+   ],
+   [
+    "2026-03-17",
+    100.3
+   ],
+   [
+    "2026-03-24",
+    96.39
+   ],
+   [
+    "2026-03-31",
+    96.38
+   ],
+   [
+    "2026-04-08",
+    99.18
+   ],
+   [
+    "2026-04-15",
+    103.04
+   ],
+   [
+    "2026-04-22",
+    104.82
+   ],
+   [
+    "2026-04-29",
+    101.3
+   ],
+   [
+    "2026-05-06",
+    108.06
+   ],
+   [
+    "2026-05-13",
+    104.9
+   ],
+   [
+    "2026-05-20",
+    104.08
+   ],
+   [
+    "2026-05-28",
+    103.73
+   ],
+   [
+    "2026-06-04",
+    99.34
+   ],
+   [
+    "2026-06-11",
+    100.34
+   ],
+   [
+    "2026-06-18",
+    103.89
+   ],
+   [
+    "2026-06-26",
+    98.79
+   ],
+   [
+    "2026-07-06",
+    97.41
+   ],
+   [
+    "2026-07-13",
+    96.0
+   ],
+   [
+    "2026-07-20",
+    96.41
+   ],
+   [
+    "2026-07-27",
+    96.65
+   ],
+   [
+    "2026-08-03",
+    98.14
+   ],
+   [
+    "2026-08-10",
+    103.18
+   ],
+   [
+    "2026-08-17",
+    103.5
+   ],
+   [
+    "2026-08-24",
+    110.61
+   ],
+   [
+    "2026-08-31",
+    107.55
+   ],
+   [
+    "2026-09-08",
+    105.06
+   ],
+   [
+    "2026-09-15",
+    106.42
+   ],
+   [
+    "2026-09-22",
+    103.82
+   ],
+   [
+    "2026-09-29",
+    105.41
+   ],
+   [
+    "2026-10-06",
+    104.03
+   ],
+   [
+    "2026-10-13",
+    108.58
+   ],
+   [
+    "2026-10-20",
+    111.67
+   ],
+   [
+    "2026-10-27",
+    110.23
+   ],
+   [
+    "2026-11-03",
+    114.18
+   ],
+   [
+    "2026-11-10",
+    119.21
+   ],
+   [
+    "2026-11-17",
+    116.94
+   ],
+   [
+    "2026-11-24",
+    122.51
+   ],
+   [
+    "2026-12-02",
+    131.35
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-11-17",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:23:00Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1744489&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.0509,
+   "growth_act": 0.0335,
+   "rev_fc": 96013.2,
+   "rev_act": 94425.0,
+   "rev_err": 0.0168,
+   "gm_fc": null,
+   "gm_act": null,
+   "gm_err_pts": null
+  },
+  {
+   "year": "FY2026",
+   "from": "FY2025",
+   "growth_fc": 0.0306,
+   "growth_act": 0.0839,
+   "rev_fc": 97316.1,
+   "rev_act": 102344.0,
+   "rev_err": -0.0491,
+   "gm_fc": null,
+   "gm_act": null,
+   "gm_err_pts": null
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2026",
+   "made": "2026-12-02",
+   "version": 1,
+   "years": [
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030",
+    "FY2031"
+   ],
+   "revenue": [
+    106642.448,
+    111569.3291,
+    116366.8102,
+    120986.5726,
+    125402.5825
+   ],
+   "gm": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ebit_m": [
+    0.1859,
+    0.1859,
+    0.1859,
+    0.1859,
+    0.1859
+   ],
+   "eps": [
+    7.7873,
+    8.2122,
+    8.6723,
+    9.1389,
+    9.6105
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Walt Disney (DIS) Integrates Hulu And Live TV Into Disney+",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/media-advertising/articles/walt-disney-dis-integrates-hulu-221547490.html",
+    "published": "2026-12-02T22:15:47Z",
+    "tickers": [
+     "DIS"
+    ]
+   },
+   {
+    "title": "Walt Disney Insider Sold Shares Worth $315,612, According to a Recent SEC Filing",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-insider-sold-shares-214155018.html",
+    "published": "2026-12-02T21:41:55Z",
+    "tickers": [
+     "DIS"
+    ]
+   },
+   {
+    "title": "Walt Disney vs. Netflix: Netflix Is Growing Faster, but Disney Is Cheaper. Which Stock Wins in 2027?",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-vs-netflix-netflix-173502700.html",
+    "published": "2026-12-02T17:35:02Z",
+    "tickers": [
+     "DIS",
+     "NFLX"
+    ]
+   },
+   {
+    "title": "Walt Disney Shares Rise on Record Guests and Expanding Broadcasts",
+    "publisher": "FX Empire",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-shares-rise-record-120129872.html",
+    "published": "2026-12-02T12:01:29Z",
+    "tickers": [
+     "DIS"
+    ]
+   },
+   {
+    "title": "Walt Disney Adds Hulu + Live TV, Premium Add-Ons to Disney+ App",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/media-advertising/articles/walt-disney-adds-hulu-live-164245822.html",
+    "published": "2026-12-01T16:42:45Z",
+    "tickers": [
+     "DIS"
+    ]
+   },
+   {
+    "title": "Daiwa Securities Adjusts Price Target on Walt Disney to $145 From $133",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/daiwa-securities-adjusts-price-target-102942451.html",
+    "published": "2026-12-01T10:29:42Z",
+    "tickers": [
+     "DIS"
+    ]
+   },
+   {
+    "title": "What Walt Disney Holders Bought Into",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-holders-bought-051002327.html",
+    "published": "2026-12-01T05:10:02Z",
+    "tickers": [
+     "DIS"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:23:10Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-02",
+   "version": 1,
+   "price": 131.35,
+   "target": 138.34,
+   "rating": "Hold"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/DIS/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/DIS/DIS_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/DIS/DIS_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/DIS/DIS_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-02T23:23:00Z"
+}
