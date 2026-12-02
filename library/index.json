@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T19:22:04Z",
- "count": 20,
+ "updated_at": "2026-12-02T20:24:40Z",
+ "count": 21,
  "sectors": {
   "Consumer Discretionary": [
    "F",
@@ -29,13 +29,129 @@
    "GOOG",
    "GOOGL",
    "MU",
-   "NVDA"
+   "NVDA",
+   "SHLS"
   ],
   "Utilities": [
    "LNG"
   ]
  },
  "models": [
+  {
+   "ticker": "SHLS",
+   "name": "Shoals Technologies Group, Inc.",
+   "cik": 1831651,
+   "sector": "Information Technology",
+   "industry": "Semiconductors & Related Devices",
+   "exchange": "Nasdaq",
+   "sic": "3674",
+   "city": "Portland",
+   "state": "TN",
+   "website": "https://www.shoals.com",
+   "generated_at": "2026-12-02T20:24:22Z",
+   "version": 1,
+   "price": 7.79,
+   "price_date": "2026-12-02",
+   "target": 9.15,
+   "upside": 0.1744,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 7.77,
+    "base": 9.15,
+    "bull": 10.92
+   },
+   "model_scenarios": {
+    "base": 3.39,
+    "bull": 4.05,
+    "bear": 2.88
+   },
+   "dcf_value": 1.88624810000759,
+   "comps_value": 3.42775923799358,
+   "exit_value": 4.88259763472339,
+   "model_value": 3.39309014149111,
+   "peer_avg_upside": 0.3244171900903077,
+   "anchor_peers": [
+    "SEDG",
+    "ARRY",
+    "ENPH"
+   ],
+   "wacc": 0.1525,
+   "peers": [
+    "TOYO",
+    "SEDG",
+    "ARRY",
+    "ENPH",
+    "TYGO"
+   ],
+   "peer_matches": {
+    "TOYO": "Same industry (Yahoo Finance)",
+    "SEDG": "Same industry (Yahoo Finance)",
+    "ARRY": "Same industry (Yahoo Finance)",
+    "ENPH": "Same industry (Yahoo Finance)",
+    "TYGO": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 11.41786,
+    "target_median": 11.925,
+    "analysts": 14
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 35.43,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-04",
+    "accession": "0001831651-26-000123",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000123/shls-20260930.htm"
+   },
+   "ev_ebitda": 18.5918707444232,
+   "ebitda_margin": 0.147690767065476,
+   "growth_next": -0.014,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": -0.1835,
+     "rev_fc": 547.6,
+     "rev_act": 399.2,
+     "rev_err": 0.3717,
+     "gm_fc": 0.3876,
+     "gm_act": 0.3557,
+     "gm_err_pts": 0.0319
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.105,
+     "growth_act": 0.1907,
+     "rev_fc": 441.1,
+     "rev_act": 475.3,
+     "rev_err": -0.072,
+     "gm_fc": 0.3557,
+     "gm_act": 0.3503,
+     "gm_err_pts": 0.0054
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-02T20:24:22Z"
+  },
   {
    "ticker": "RKLB",
    "name": "Rocket Lab Corp",
