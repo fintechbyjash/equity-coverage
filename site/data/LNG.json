@@ -18,20 +18,20 @@
   "Global LNG oversupply later this decade pressuring spot cargo margins",
   "Large noncontrolling interest in CQP dilutes value attributable to LNG holders"
  ],
- "price": 328.05,
+ "price": 326.09,
  "price_date": "2026-12-02",
  "price_source": "Yahoo Finance",
  "currency": "USD",
- "target": 345.22,
+ "target": 344.44,
  "target_cell": "'LNG Comps & Target Price'!E38",
  "target_stale": false,
- "upside": 0.0523,
+ "upside": 0.0563,
  "rating": "Hold",
  "published_target": 316.32,
  "scenarios": {
-  "base": 345.22,
-  "bear": 224.02,
-  "bull": 443.35
+  "base": 344.44,
+  "bear": 223.38,
+  "bull": 442.4
  },
  "consensus": {
   "target_mean": 340.8,
@@ -46,21 +46,38 @@
   "revenue": 22671.998976,
   "website": "https://www.cheniere.com",
   "source": "Yahoo Finance",
-  "market_cap": 66989.092864,
+  "market_cap": 66588.85632,
   "quote_currency": "USD",
-  "country": "United States"
+  "country": "United States",
+  "forward_eps": 23.00554,
+  "forward_pe": 14.174411,
+  "revenue_growth_est": [
+   {
+    "period": "0y",
+    "end": "2026-12-31",
+    "growth": 0.2041,
+    "analysts": 11
+   },
+   {
+    "period": "+1y",
+    "end": "2027-12-31",
+    "growth": -0.0066000004,
+    "analysts": 11
+   }
+  ]
  },
  "wacc": {
-  "risk_free": 0.05072,
+  "risk_free": 0.05076,
   "beta": 1.0,
-  "erp": 0.055,
-  "cost_of_equity": 0.10572000000000001,
-  "pre_tax_cost_of_debt": 0.05072,
+  "beta_adj": 1.0,
+  "erp": 0.05,
+  "cost_of_equity": 0.10076,
+  "pre_tax_cost_of_debt": 0.05076,
   "tax_rate": 0.17966674716252112,
-  "after_tax_cost_of_debt": 0.041607302583916934,
-  "weight_equity": 0.7459636866932833,
-  "weight_debt": 0.2540363133067167,
-  "wacc": 0.0894330467122692,
+  "after_tax_cost_of_debt": 0.04164011591403043,
+  "weight_equity": 0.7448264008580938,
+  "weight_debt": 0.25517359914190624,
+  "wacc": 0.08567416639693085,
   "beta_source": "default 1.0; 1Y regression -0.34 not meaningful"
  },
  "peers": {
@@ -68,131 +85,131 @@
    {
     "ticker": "LNG",
     "name": "Cheniere Energy, Inc.",
-    "price": 328.05,
+    "price": 326.09,
     "self": true,
-    "market_cap": 66989.122,
-    "pe": 13.5951,
-    "ev_ebitda": 13.61895790554415,
-    "ev_sales": 4.4405,
+    "market_cap": 66588.882,
+    "pe": 13.5139,
+    "ev_ebitda": 13.567592402464065,
+    "ev_sales": 4.4204,
     "op_margin": 0.4561,
     "rev_growth": 0.2721,
     "roe": 0.6734,
     "net_debt_ebitda": 2.0797,
     "street_mean": 340.8,
     "street_median": 347.0,
-    "street_upside": 0.05776558451455571,
-    "model_target": 345.21937817997554
+    "street_upside": 0.06412340151491924,
+    "model_target": 344.43730479454763
    },
    {
     "ticker": "VG",
     "name": "Venture Global, Inc.",
-    "price": 13.07,
-    "market_cap": 34452.625,
-    "pe": 15.2035,
-    "ev_ebitda": 10.8746,
-    "ev_sales": 4.8154,
+    "price": 13.04,
+    "market_cap": 34360.4,
+    "pe": 15.1628,
+    "ev_ebitda": 10.8595,
+    "ev_sales": 4.8087,
     "op_margin": 0.3745,
     "rev_growth": 1.7693,
     "roe": 0.4053,
     "net_debt_ebitda": 5.2239,
     "street_mean": 17.42105,
     "street_median": 18.0,
-    "street_upside": 0.37667304015296366,
+    "street_upside": 0.3803680981595092,
     "status": "ok"
    },
    {
     "ticker": "WMB",
     "name": "Williams Companies, Inc.",
-    "price": 72.6,
-    "market_cap": 88801.924,
-    "pe": 33.9252,
-    "ev_ebitda": 17.9428,
-    "ev_sales": 9.8243,
+    "price": 72.29,
+    "market_cap": 88422.742,
+    "pe": 33.7804,
+    "ev_ebitda": 17.8849,
+    "ev_sales": 9.7925,
     "op_margin": 0.3511,
     "rev_growth": 0.1378,
     "roe": 0.2044,
     "net_debt_ebitda": 4.3708,
     "street_mean": 85.41667,
     "street_median": 85.0,
-    "street_upside": 0.17079889807162552,
+    "street_upside": 0.17581961543781977,
     "status": "ok"
    },
    {
     "ticker": "KMI",
     "name": "Kinder Morgan, Inc.",
-    "price": 33.62,
-    "market_cap": 74906.917,
-    "pe": 24.5438,
-    "ev_ebitda": 14.8874,
-    "ev_sales": 6.3085,
+    "price": 33.5,
+    "market_cap": 74628.452,
+    "pe": 24.4526,
+    "ev_ebitda": 14.8486,
+    "ev_sales": 6.2921,
     "op_margin": 0.2789,
     "rev_growth": 0.1217,
     "roe": 0.0981,
     "net_debt_ebitda": 4.4503,
     "street_mean": 37.36364,
     "street_median": 38.0,
-    "street_upside": 0.13011152416356886,
+    "street_upside": 0.13432835820895517,
     "status": "ok"
    },
    {
     "ticker": "TRGP",
     "name": "Targa Resources Corp.",
-    "price": 309.86,
-    "market_cap": 66481.702,
-    "pe": 36.4971,
-    "ev_ebitda": 17.2801,
-    "ev_sales": 4.9182,
+    "price": 307.45,
+    "market_cap": 65964.627,
+    "pe": 36.2132,
+    "ev_ebitda": 17.1734,
+    "ev_sales": 4.8878,
     "op_margin": 0.1956,
     "rev_growth": 0.0395,
     "roe": 0.6268,
     "net_debt_ebitda": 3.5627,
-    "street_mean": 335.33334,
-    "street_median": 334.0,
-    "street_upside": 0.07790615116504229,
+    "street_mean": 335.72223,
+    "street_median": 335.0,
+    "street_upside": 0.08960806635225249,
     "status": "ok"
    },
    {
     "ticker": "OKE",
     "name": "Oneok Inc",
-    "price": 91.75,
-    "market_cap": 57843.788,
-    "pe": 16.928,
-    "ev_ebitda": 12.3724,
-    "ev_sales": 2.6692,
+    "price": 91.35,
+    "market_cap": 57591.607,
+    "pe": 16.8542,
+    "ev_ebitda": 12.3376,
+    "ev_sales": 2.6617,
     "op_margin": 0.1707,
     "rev_growth": 0.5499,
     "roe": 0.1509,
     "net_debt_ebitda": 4.3994,
     "street_mean": 102.42857,
     "street_median": 100.0,
-    "street_upside": 0.0899182561307903,
+    "street_upside": 0.09469074986316373,
     "status": "ok"
    }
   ],
   "medians": {
-   "pe": 24.5438,
-   "ev_ebitda": 14.8874,
-   "ev_sales": 4.9182,
+   "pe": 24.4526,
+   "ev_ebitda": 14.8486,
+   "ev_sales": 4.8878,
    "op_margin": 0.2789,
    "rev_growth": 0.1378,
    "roe": 0.2044,
    "net_debt_ebitda": 4.3994,
-   "street_upside": 0.13011152416356886
+   "street_upside": 0.13432835820895517
   },
   "implied": {
    "ev_ebitda": {
-    "median": 376.4511116334645,
-    "low": 280.4839415486474,
-    "high": 467.75156803980326
+    "median": 374.9705843176431,
+    "low": 279.1560459148695,
+    "high": 463.6801179212944
    },
    "pe": {
     "median": null,
     "low": null,
     "high": null
    },
-   "average": 376.4511116334645
+   "average": 374.9705843176431
   },
-  "peer_avg_street_upside": 0.16908157393679812,
+  "peer_avg_street_upside": 0.17496297760434007,
   "peer_street_median_count": 5,
   "basis": "model-adjusted EBITDA / net debt incl. minority interest"
  },
@@ -211,15 +228,15 @@
   },
   {
    "label": "Peer EV/EBITDA (25th\u201375th pct)",
-   "low": 280.48,
-   "high": 467.75,
-   "mid": 376.45
+   "low": 279.16,
+   "high": 463.68,
+   "mid": 374.97
   },
   {
    "label": "DCF: bear \u2192 bull",
-   "low": 224.02,
-   "high": 443.35,
-   "mid": 345.22
+   "low": 223.38,
+   "high": 442.4,
+   "mid": 344.44
   }
  ],
  "ratios": [
@@ -228,32 +245,32 @@
    "items": [
     {
      "label": "P/E",
-     "value": 13.5951,
+     "value": 13.5139,
      "unit": "x"
     },
     {
      "label": "EV / EBITDA",
-     "value": 8.4957,
+     "value": 8.4573,
      "unit": "x"
     },
     {
      "label": "EV / Sales",
-     "value": 4.4405,
+     "value": 4.4204,
      "unit": "x"
     },
     {
      "label": "P / Book",
-     "value": 8.4636,
+     "value": 8.413,
      "unit": "x"
     },
     {
      "label": "FCF yield",
-     "value": 0.0367,
+     "value": 0.037,
      "unit": "%"
     },
     {
      "label": "Dividend yield",
-     "value": 0.0067,
+     "value": 0.0068,
      "unit": "%"
     }
    ]
@@ -350,8 +367,8 @@
   }
  ],
  "snapshot": {
-  "market_cap": 66989.122,
-  "enterprise_value": 88703.122,
+  "market_cap": 66588.882,
+  "enterprise_value": 88302.882,
   "net_debt": 21714.0,
   "ebitda": 10441.0,
   "fcf": 2461.0,
@@ -844,10 +861,6 @@
  "needs_review": false,
  "new_filings": [],
  "price_history": [
-  [
-   "2025-12-02",
-   209.28
-  ],
   [
    "2025-12-03",
    208.46
@@ -1850,7 +1863,7 @@
   ],
   [
    "2026-12-02",
-   328.05
+   326.09
   ]
  ],
  "target_history": [
@@ -1898,10 +1911,10 @@
   },
   {
    "date": "2026-12-02",
-   "price": 328.05,
-   "target": 345.22,
+   "price": 326.09,
+   "target": 344.44,
    "rating": "Hold",
-   "spy": 738.44
+   "spy": 738.86
   }
  ],
  "track_record": {
@@ -1909,8 +1922,8 @@
    {
     "date": "2026-12-02",
     "rating": "Hold",
-    "target": 345.22,
-    "price": 328.05,
+    "target": 344.44,
+    "price": 326.09,
     "return": 0.0,
     "spy_return": 0.0,
     "alpha": 0.0,
@@ -1923,9 +1936,9 @@
     "rating": "Hold",
     "target": 343.28,
     "price": 320.22,
-    "return": 0.024451939291736835,
-    "spy_return": -0.0008253839388402406,
-    "alpha": 0.025277323230577076,
+    "return": 0.01833114733620622,
+    "spy_return": -0.00025708680062230815,
+    "alpha": 0.01858823413682853,
     "days": 1,
     "hit": null,
     "target_reached": false
@@ -1935,9 +1948,9 @@
     "rating": "Hold",
     "target": 344.94,
     "price": 311.16,
-    "return": 0.05428075588121861,
-    "spy_return": 0.007531517764558293,
-    "alpha": 0.04674923811666032,
+    "return": 0.04798174572567149,
+    "spy_return": 0.008104568029252857,
+    "alpha": 0.03987717769641863,
     "days": 2,
     "hit": null,
     "target_reached": false
@@ -1947,9 +1960,9 @@
     "rating": "Hold",
     "target": 342.47,
     "price": 305.04,
-    "return": 0.07543273013375296,
-    "spy_return": 0.013894991212653807,
-    "alpha": 0.06153773892109915,
+    "return": 0.0690073432992393,
+    "spy_return": 0.014471660808435871,
+    "alpha": 0.05453568249080343,
     "days": 5,
     "hit": null,
     "target_reached": false
@@ -1959,9 +1972,9 @@
     "rating": "Hold",
     "target": 344.63,
     "price": 301.99,
-    "return": 0.0862942481539124,
-    "spy_return": 0.030333472861727273,
-    "alpha": 0.05596077529218513,
+    "return": 0.07980396701877535,
+    "spy_return": 0.030919492116645797,
+    "alpha": 0.04888447490212955,
     "days": 7,
     "hit": null,
     "target_reached": false
@@ -1971,9 +1984,9 @@
     "rating": "Buy",
     "target": 340.65,
     "price": 296.01,
-    "return": 0.10823958650045618,
-    "spy_return": 0.02735190183366276,
-    "alpha": 0.08088768466679341,
+    "return": 0.10161818857471028,
+    "spy_return": 0.02793622527059747,
+    "alpha": 0.07368196330411281,
     "days": 8,
     "hit": null,
     "target_reached": false
@@ -1983,9 +1996,9 @@
     "rating": "Buy",
     "target": 339.97,
     "price": 295.46,
-    "return": 0.1103025790293104,
-    "spy_return": 0.02235944011408164,
-    "alpha": 0.08794313891522876,
+    "return": 0.10366885534420911,
+    "spy_return": 0.022940924005593333,
+    "alpha": 0.08072793133861578,
     "days": 9,
     "hit": null,
     "target_reached": false
@@ -1994,16 +2007,16 @@
   "hit_rate": null,
   "judged": 0,
   "since": "2026-11-23",
-  "since_return": 0.1103025790293104,
-  "since_spy": 0.02235944011408164
+  "since_return": 0.10366885534420911,
+  "since_spy": 0.022940924005593333
  },
  "model_outputs": {
-  "DCF - perpetuity growth": 343.0065154038697,
-  "DCF - exit multiple": 356.7783836571369,
+  "DCF - perpetuity growth": 342.84720655063705,
+  "DCF - exit multiple": 354.9825090467998,
   "Trading comps (EV/EBITDA)": 326.5270927778646,
-  "WACC": 0.08162691282818937,
+  "WACC": 0.08164335025598754,
   "Terminal growth": 0.0275,
-  "Exit EV/EBITDA": 13.618957931211497,
+  "Exit EV/EBITDA": 13.567592448665298,
   "Monte Carlo mean (50k trials)": 302.48
  },
  "linked_inputs": [
@@ -2029,6 +2042,6 @@
  "model_file": "LNG_Final_1.xlsx",
  "model_built": false,
  "model_updated": "2026-11-23",
- "refreshed_at": "2026-12-02 17:02 UTC",
+ "refreshed_at": "2026-12-02 23:32 UTC",
  "status": "ok"
 }
