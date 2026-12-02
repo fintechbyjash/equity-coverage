@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ticker: [NVDA, AAPL, KO, LNG, CAT, TXRH, GOOGL, MSFT, JPM, SAP, PEP, AMZN, META, UNH, HD, COST, AVGO, PG, CRM, WMT, V, ORCL, MCD, NKE, DIS]
+        ticker: [NVDA, AAPL, KO, LNG, CAT, TXRH, GOOGL, MSFT, JPM, SAP, PEP, AMZN, META, UNH, HD, COST, AVGO, PG, CRM, WMT, V, ORCL, MCD, NKE, DIS, XOM]
     steps:
       - uses: actions/checkout@v5
       - name: Generate ${{ matrix.ticker }}

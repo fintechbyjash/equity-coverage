@@ -164,6 +164,7 @@ def pick_peers(me: dict, uni: list[dict], my_rev: float | None, n: int = 5) -> l
         q = sources.quote_summary(p["c"]["ticker"])
         peers.append({"ticker": p["c"]["ticker"], "name": clean_name(p["c"]["name"]), "price": px, "shares": shares,
                       "street_median": q.get("target_median"), "street_mean": q.get("target_mean"),
+                      "forward_eps": q.get("forward_eps"),
                       "net_debt": last("short_term_debt") + last("long_term_debt") - last("cash"),
                       "ebitda": last("operating_income") + last("d_and_a"), "eps": last("eps_diluted"),
                       "revenue": p["rev"], "equity": last("equity"), "ni": last("net_income"),
@@ -227,13 +228,14 @@ def read_model(path: Path, T: str) -> dict:
     for r in range(5, 60):
         b = co[f"B{r}"].value
         if b == "Peer median":
-            m["comps_median"] = {"ev_ebitda": co[f"K{r}"].value, "pe": co[f"L{r}"].value}
-            m["comps_self"] = {"ev_ebitda": co[f"K{r + 1}"].value, "pe": co[f"L{r + 1}"].value}
+            m["comps_median"] = {"ev_ebitda": co[f"K{r}"].value, "pe": co[f"L{r}"].value, "fwd_pe": co[f"N{r}"].value}
+            m["comps_self"] = {"ev_ebitda": co[f"K{r + 1}"].value, "pe": co[f"L{r + 1}"].value, "fwd_pe": co[f"N{r + 1}"].value,
+                               "fwd_eps": co[f"M{r + 1}"].value}
             break
         if b and co[f"C{r}"].value:
             rows.append({"name": b, "ticker": co[f"C{r}"].value, "price": co[f"D{r}"].value, "mcap": co[f"F{r}"].value,
                          "ev": co[f"H{r}"].value, "ebitda": co[f"I{r}"].value, "ev_ebitda": co[f"K{r}"].value,
-                         "pe": co[f"L{r}"].value})
+                         "pe": co[f"L{r}"].value, "fwd_pe": co[f"N{r}"].value})
     m["comps"] = rows
     return m
 
@@ -504,9 +506,25 @@ def update_index():
          "sectors": {k: sorted(v) for k, v in sorted(by_sector.items())}, "models": entries}, indent=1))
 
 
+def _settings() -> dict:
+    try:
+        import yaml
+        return yaml.safe_load((ROOT / "config.yml").read_text()) or {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
 def market_inputs(T: str, me: dict, now) -> dict:
     """Latest 10-K financials, price, consensus, rates and the Live_Data payload for one company."""
     facts = sources.company_facts(me["cik"])
+    # a new holding company (e.g. after a reorganization) has no XBRL history yet: use its predecessor's filings
+    try:
+        fundamentals.build(facts, years=2)
+    except ValueError:
+        pred = (_settings().get("predecessor_ciks") or {}).get(T)
+        if pred:
+            print(f"  {T}: no annual XBRL under CIK {me['cik']} yet; using predecessor CIK {pred}")
+            facts = sources.company_facts(int(pred))
     subs = sources.submissions(me["cik"])
     mkt = sources.price_history(T)
     qs = sources.quote_summary(T)
@@ -586,6 +604,7 @@ def generate(ticker: str, allow_any: bool = False, rebuild: bool = False, reason
     label = f"{T}_v{n}"
     work = Path(tempfile.mkdtemp())
     built = work / f"{label}.xlsx"
+    live["forward_eps"] = qs.get("forward_eps")
     builder.build(T, built, {"live": live, "fin": fin, "peers": peers, "anchor": anchor,
                                   "sector": me.get("sector"),
                                   "exchange": me.get("exchange", "NYSE"),
@@ -622,7 +641,7 @@ def generate(ticker: str, allow_any: bool = False, rebuild: bool = False, reason
         "listing": ({"currency": (fin.get("fx") or {}).get("currency") or fin.get("currency"),
                      "fx_rate": (fin.get("fx") or {}).get("rate"), "fx_date": (fin.get("fx") or {}).get("as_of"),
                      "adr_ratio": fin.get("adr_ratio"), "annual_form": fin.get("annual_form"),
-                     "note": listing.note(fin)} if fin.get("foreign") or fin.get("fx") else None),
+                     "note": listing.note(fin)} if fin.get("foreign") or fin.get("fx") or fin.get("share_note") else None),
     }
     rec["sector_check"] = sector_check(me, fin, facts, price, shares, peers)
     try:

@@ -648,13 +648,13 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
 
     # --------------------------------------------------------- Comps
     peers = [p for p in (ctx.get("peers") or []) if p.get("price") and p.get("shares")]
-    for col, w in zip("DEFGHIJKL", (10, 11, 12, 12, 12, 12, 10, 11, 10)):
+    for col, w in zip("DEFGHIJKLMN", (10, 11, 12, 12, 12, 12, 10, 11, 10, 11, 10)):
         CO.ws.column_dimensions[col].width = w
     CO.ws.column_dimensions["C"].width = 9
     heads = ["Ticker", "Price", "Shares (mm)", "Market cap", "Net debt", "Enterprise value", "EBITDA (10-K)",
-             "Diluted EPS", "EV / EBITDA", "P / E"]
+             "Diluted EPS", "EV / EBITDA", "P / E", "Forward EPS (consensus)", "Forward P / E"]
     CO.put("B3", "Company ($ in millions, except per-share data)", bold=True)
-    for col, h in zip("CDEFGHIJKL", heads):
+    for col, h in zip("CDEFGHIJKLMN", heads):
         CO.put(f"{col}3", h, bold=True)
         CO.ws[f"{col}3"].alignment = Alignment(horizontal="right", wrap_text=True)
     first = 5
@@ -671,6 +671,8 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
         CO.put(f"J{r}", round(p.get("eps") or 0, 2), PS, note="SEC 10-K diluted EPS")
         CO.put(f"K{r}", f'=IF(I{r}>0,H{r}/I{r},"")', MULT)
         CO.put(f"L{r}", f'=IF(J{r}>0,D{r}/J{r},"")', MULT)
+        CO.put(f"M{r}", round(p.get("forward_eps") or 0, 2), PS, note="Yahoo Finance consensus EPS, next fiscal year")
+        CO.put(f"N{r}", f'=IF(M{r}>0,D{r}/M{r},"")', MULT)
         for col in "FH":
             CO.ws[f"{col}{r}"].number_format = NUM
     last = first + max(len(peers), 1) - 1
@@ -678,13 +680,17 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     CO.put(f"B{rm}", "Peer median")
     CO.put(f"K{rm}", f'=IFERROR(MEDIAN(K{first}:K{last}),0)', MULT)
     CO.put(f"L{rm}", f'=IFERROR(MEDIAN(L{first}:L{last}),0)', MULT)
+    CO.put(f"N{rm}", f'=IFERROR(MEDIAN(N{first}:N{last}),0)', MULT)
     rs = rm + 1
     CO.put(f"B{rs}", f"{live['company']} ({T}) at current price")
     CO.put(f"K{rs}", f"=IFERROR((Live_Data!$B$9+{BS.ref('F13')}+{BS.ref('F14')}-{BS.ref('F5')})/{IS.ref('F14')},0)", MULT)
     CO.put(f"L{rs}", f"=IFERROR(Live_Data!$B$6/{IS.ref('F25')},0)", MULT)
+    fwd = live.get("forward_eps")
+    CO.put(f"M{rs}", round(fwd, 2) if fwd else 0, PS, note="Yahoo Finance consensus EPS, next fiscal year")
+    CO.put(f"N{rs}", f'=IF(M{rs}>0,Live_Data!$B$6/M{rs},"")', MULT)
     r0 = rs + 2
-    CO.section(r0, "Comps-implied value (peer median EV / EBITDA)")
-    CO.line(r0 + 1, "Peer median EV / EBITDA", {"D": f"=K{rm}"}, MULT)
+    CO.section(r0, "Comps-implied value (peer median EV / EBITDA and forward P / E)")
+    CO.line(r0 + 1, f"Peer median EV / EBITDA (bounded 4x-{EXIT_CAP}x)", {"D": f"=MIN({EXIT_CAP},MAX(4,K{rm}))"}, MULT)
     CO.line(r0 + 2, "EBITDA, latest fiscal year", {"D": f"={IS.ref('F14')}"})
     CO.line(r0 + 3, "Implied enterprise value", {"D": f"=D{r0 + 1}*D{r0 + 2}"})
     CO.line(r0 + 4, "Less: total debt", {"D": f"=-({BS.ref('F13')}+{BS.ref('F14')})"})
@@ -693,11 +699,16 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     CO.line(r0 + 7, "Less: noncontrolling interests' share", {"D": f"=-D{r0 + 6}*{rb('G29')}"})
     CO.line(r0 + 8, "Implied Equity Value to Common", {"D": f"=D{r0 + 6}+D{r0 + 7}"}, total=True)
     CO.line(r0 + 9, "Shares outstanding (mm)", {"D": "=Live_Data!$B$8"}, '#,##0.0')
-    CO.line(r0 + 10, "Comps-implied value per share", {"D": f"=IFERROR(MAX(0,D{r0 + 8}/D{r0 + 9}),0)"}, PS)
-    CO.put(f"B{r0 + 12}", f"Peers: {len(peers)} NYSE/Nasdaq companies matched on Yahoo Finance industry first, then SEC industry "
+    CO.line(r0 + 10, "Value per share - peer median EV / EBITDA (latest FY)", {"D": f"=IFERROR(MAX(0,D{r0 + 8}/D{r0 + 9}),0)"}, PS)
+    CO.line(r0 + 11, "Value per share - peer median forward P / E x consensus forward EPS",
+            {"D": f'=IF(AND(N{rm}>0,M{rs}>0),N{rm}*M{rs},0)'}, PS,
+            note="Forward multiples price next year's earnings, as most analysts do for growing companies")
+    CO.line(r0 + 12, "Comps-implied value per share (average of the two)",
+            {"D": f"=IF(AND(D{r0 + 10}>0,D{r0 + 11}>0),(D{r0 + 10}+D{r0 + 11})/2,MAX(D{r0 + 10},D{r0 + 11}))"}, PS, total=True)
+    CO.put(f"B{r0 + 14}", f"Peers: {len(peers)} NYSE/Nasdaq companies matched on Yahoo Finance industry first, then SEC industry "
                           "code (" + "; ".join(f"{p['ticker']}: {p.get('match') or 'same SEC industry code'}" for p in peers)
                           + "). Inputs are hardcoded at generation (blue).")
-    comps_ref = CO.ref(f"$D${r0 + 10}")
+    comps_ref = CO.ref(f"$D${r0 + 12}")
 
     # --------------------------------------------------------- Valuation Summary
     VS.section(4, "Blended price target")
@@ -1127,7 +1138,7 @@ def _cover(wb, T, label, live, ctx, VS, WA, RB, IS, BS, CF):
     import listing as _listing
     _note = _listing.note(ctx.get("fin") or {})
     if _note:
-        CV.put("C8", "Foreign filer: " + _note)
+        CV.put("C8", ("Foreign filer: " if (ctx.get("fin") or {}).get("foreign") else "Data note: ") + _note)
 
     band(9, "COMPANY SNAPSHOT")
     kv(10, "C", "Company:", live["company"]); kv(10, "F", "Ticker:", T); kv(10, "I", "Exchange:", ctx.get("exchange") or "NYSE")
@@ -1166,26 +1177,36 @@ def _cover(wb, T, label, live, ctx, VS, WA, RB, IS, BS, CF):
         CV.put(f"{col}30", t)
     banner(ws, 30, "C", "J", NAVY2)
     CV.put("C31", "Current share price"); CV.put("F31", "=D17", PS)
-    rows = [  # (label, value, weight, contribution)
-        ("DCF - perpetuity growth", "$D$5", "$D$8", None),
-        ("DCF - exit EV/EBITDA multiple", "$D$7", "$D$10", None),
-        ("Trading comps (peer median EV/EBITDA)", "$D$6", "$D$9", None),
-        ("Model value (step 1 blend)", "$D$13", "$D$33", "$D$36"),
-        ("Street median price target", "$D$30", "$D$34", "$D$37"),
-        ("Peer-relative value (peer avg analyst upside)", "$D$32", "$D$35", "$D$38"),
-        ("Anchored value (step 2 blend)", "$D$39", None, None),
+    dcf_ = lambda c: f"'{T} DCF'!{c}"  # noqa: E731
+    wacc_txt = f'="WACC: "&TEXT({wa("$D$23")},"0.00%")'
+    rows = [  # (label formula, WACC note, value, weight)
+        (f'="DCF - perpetuity growth (g = "&TEXT({dcf_("$D$19")},"0.0%")&")"', wacc_txt, "$D$5", "$D$8"),
+        (f'="DCF - exit EV/EBITDA multiple ("&TEXT({dcf_("$D$46")},"0.0")&"x)"', wacc_txt, "$D$7", "$D$10"),
+        ("Trading comps (EV/EBITDA LTM + forward P/E)", None, "$D$6", "$D$9"),
     ]
-    for i, (lab, v, w, contrib) in enumerate(rows):
+    for i, (lab, note, v, w) in enumerate(rows):
         r = 32 + i
-        CV.put(f"C{r}", lab, bold=lab.startswith(("Model value", "Anchored")))
+        CV.put(f"C{r}", lab)
+        if note:
+            CV.put(f"D{r}", note)
+            ws[f"D{r}"].alignment = Alignment(horizontal="right")
         CV.put(f"F{r}", f"={vs(v)}", PS)
         CV.put(f"G{r}", f"=IFERROR(F{r}/$D$17-1,0)", PCT)
-        if w:
-            CV.put(f"I{r}", f"={vs(w)}", PCT)
-            CV.put(f"J{r}", f"={vs(contrib)}" if contrib else f"=F{r}*I{r}", PS)
-    CV.put("C39", "Allowed range (peer avg upside +/-15 pts)")
-    CV.put("F39", f"={vs('$D$41')}", PS); CV.put("G39", f"={vs('$D$42')}", PS)
-    CV.put("I39", "low / high")
+        CV.put(f"I{r}", f"={vs(w)}", PCT)
+        CV.put(f"J{r}", f"=F{r}*I{r}", PS)
+    CV.put("C35", "Model value today (weighted blend)", bold=True)
+    CV.put("F35", f"={vs('$D$13')}", PS, bold=True)
+    CV.put("G35", "=IFERROR(F35/$D$17-1,0)", PCT)
+    CV.put("I35", "=SUM(I32:I34)", PCT)
+    CV.put("J35", "=SUM(J32:J34)", PS, bold=True)
+    CV.put("C36", f'="12-month roll-forward (cost of equity "&TEXT({wa("$D$9")},"0.0%")&" less dividend yield)"')
+    CV.put("I36", f"={vs('$D$16')}", PCT)
+    CV.put("J36", "=C6", PS)
+    CV.put("C38", "Wall Street consensus (median analyst target) - for comparison only")
+    CV.put("F38", f"=IF({vs('$D$30')}>0,{vs('$D$30')},\"n/a\")", PS)
+    CV.put("G38", f"=IFERROR(F38/$D$17-1,\"\")", PCT)
+    CV.put("I38", "Model vs. street")
+    CV.put("J38", f"=IFERROR(IF({vs('$D$30')}>0,C6/{vs('$D$30')}-1,\"\"),\"\")", PCT)
     CV.put("C41", "MODEL TARGET PRICE")
     _big(CV, "F41", "=C6", '$#,##0.00', 16)
     _big(CV, "G41", "=G6", PCT, 16)

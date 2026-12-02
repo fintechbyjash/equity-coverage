@@ -201,6 +201,7 @@ def _quote_summary(ticker: str) -> dict:
         "website": sp.get("website"), "source": "Yahoo Finance",
         "market_cap": (raw(pr, "marketCap") / 1e6) if raw(pr, "marketCap") else None,
         "quote_currency": pr.get("currency"), "country": sp.get("country"),
+        "forward_eps": raw(ks, "forwardEps"), "forward_pe": raw(ks, "forwardPE"),
         # analysts' consensus revenue growth for the current and next fiscal year, with each year's end date
         "revenue_growth_est": [{"period": t.get("period"), "end": t.get("endDate"),
                                 "growth": raw(t.get("revenueEstimate") or {}, "growth"),

@@ -114,7 +114,8 @@ for stance in ("Balanced", "Bearish"):
         problems.append(f"[{stance}] scenario targets wrong {fin3}")
     if not vsh["D6"].value or vsh["D6"].value <= 0:
         problems.append(f"[{stance}] comps value missing: {vsh['D6'].value}")
-    print(f"   comps median EV/EBITDA {wb['MSFT Comps']['D' + str(next(r for r in range(5, 40) if wb['MSFT Comps'][f'B{r}'].value == 'Peer median EV / EBITDA'))].value:.1f}x"
+    _r = next(r for r in range(5, 40) if str(wb['MSFT Comps'][f'B{r}'].value or '').startswith('Peer median EV / EBITDA ('))
+    print(f"   comps median EV/EBITDA {wb['MSFT Comps'][f'D{_r}'].value:.1f}x"
           f" | DCF {vsh['D5'].value:.2f} | comps {vsh['D6'].value:.2f} | blend {res['target']:.2f}"
           f" | scenario row {vsh['D23'].value:.2f}/{vsh['E23'].value:.2f}/{vsh['F23'].value:.2f}")
     if abs(wb["MSFT Income Statement"]["F23"].value - 101832) > 0.5:

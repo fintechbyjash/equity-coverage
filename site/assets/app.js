@@ -1370,7 +1370,7 @@
           <div><div class="note">Peer median P/FFO</div><b>${mult(chk.peer_multiple)}</b></div><div><div class="note">Implied value</div><b>${usd(chk.implied_value)}</b></div>`}</div></div>` : ""}
 
       <div id="stale-slot">${staleBanner(m, null)}</div>
-      ${m.listing?.note ? `<div class="note section fx-note"><b>Foreign filer.</b> ${esc(m.listing.note)}</div>` : ""}
+      ${m.listing?.note ? `<div class="note section fx-note"><b>${m.listing.annual_form && /20-F|40-F/.test(m.listing.annual_form) ? "Foreign filer." : "Data note."}</b> ${esc(m.listing.note)}</div>` : ""}
       ${changesPanel(m)}
       <section class="section card"><div class="card-h"><h2>Valuation range</h2><span class="note">bars show ranges; the dashed line is the target</span></div><div class="chart-wrap" id="ff"></div></section>
 
@@ -1419,10 +1419,10 @@
         </tbody></table></div></section>
 
       <section class="section card"><div class="card-h"><h2>Peers</h2><span class="note">NYSE and Nasdaq · matched on Yahoo Finance industry first, then SEC industry code</span></div>
-        <div class="scroll"><table><thead><tr><th>Company</th><th class="hide-sm">Why it's a peer</th><th class="r">Price</th><th class="r">Market cap</th><th class="r">EV / EBITDA</th><th class="r">P / E</th></tr></thead><tbody>
-          ${(d.comps || []).map((p) => `<tr><td><a class="tk" href="#/m/${esc(p.ticker)}">${esc(p.ticker)}</a><span class="co">${esc(p.name)}</span></td><td class="hide-sm note">${esc((m.peer_matches || {})[p.ticker] || "Same SEC industry code")}</td><td class="r num">${usd(p.price)}</td><td class="r num">${big(p.mcap)}</td><td class="r num">${mult(p.ev_ebitda)}</td><td class="r num">${mult(p.pe)}</td></tr>`).join("")}
-          <tr class="tot"><td>Peer median</td><td class="hide-sm"></td><td></td><td></td><td class="r num">${mult(d.comps_median?.ev_ebitda)}</td><td class="r num">${mult(d.comps_median?.pe)}</td></tr>
-          <tr class="tot"><td>${esc(m.ticker)}</td><td class="hide-sm"></td><td class="r num">${usd(m.price)}</td><td></td><td class="r num">${mult(d.comps_self?.ev_ebitda)}</td><td class="r num">${mult(d.comps_self?.pe)}</td></tr>
+        <div class="scroll"><table><thead><tr><th>Company</th><th class="hide-sm">Why it's a peer</th><th class="r">Price</th><th class="r">Market cap</th><th class="r">EV / EBITDA</th><th class="r">P / E</th><th class="r">Fwd P / E</th></tr></thead><tbody>
+          ${(d.comps || []).map((p) => `<tr><td><a class="tk" href="#/m/${esc(p.ticker)}">${esc(p.ticker)}</a><span class="co">${esc(p.name)}</span></td><td class="hide-sm note">${esc((m.peer_matches || {})[p.ticker] || "Same SEC industry code")}</td><td class="r num">${usd(p.price)}</td><td class="r num">${big(p.mcap)}</td><td class="r num">${mult(p.ev_ebitda)}</td><td class="r num">${mult(p.pe)}</td><td class="r num">${mult(p.fwd_pe)}</td></tr>`).join("")}
+          <tr class="tot"><td>Peer median</td><td class="hide-sm"></td><td></td><td></td><td class="r num">${mult(d.comps_median?.ev_ebitda)}</td><td class="r num">${mult(d.comps_median?.pe)}</td><td class="r num">${mult(d.comps_median?.fwd_pe)}</td></tr>
+          <tr class="tot"><td>${esc(m.ticker)}</td><td class="hide-sm"></td><td class="r num">${usd(m.price)}</td><td></td><td class="r num">${mult(d.comps_self?.ev_ebitda)}</td><td class="r num">${mult(d.comps_self?.pe)}</td><td class="r num">${mult(d.comps_self?.fwd_pe)}</td></tr>
         </tbody></table></div></section>
 
       <section class="section card"><div class="card-h"><h2>Historical financials</h2><span class="note">$mm except per share · straight from the Excel model · <a href="${esc(d.filings_index)}" target="_blank" rel="noopener">all 10-K filings ↗</a></span></div>
@@ -2026,7 +2026,7 @@ ${esc(g.ex.ua || "")}</pre></details></td><td class="r num">${g.n}</td><td class
       <ol class="steps">
         <li><b>WACC.</b> CAPM cost of equity: the live 10-year Treasury yield plus an adjusted beta (0.67 × raw + 0.33, kept within 0.6–2.0) times a 5% equity risk premium, blended with the after-tax cost of debt at market weights.</li>
         <li><b>DCF.</b> Five years forecast in full through the three statements, then five more years where cash flow growth fades to the 3% terminal rate, then a perpetuity, with cash flows discounted mid-year. A second DCF sells the business at the end of year 5 at today's EV/EBITDA (bounded at 4–30×).</li>
-        <li><b>Price target.</b> 40% perpetuity DCF, 40% exit-multiple DCF and 20% trading comps (peer median EV/EBITDA). The blend is rolled forward 12 months at the cost of equity less the dividend yield, since a price target is next year's value. The target is the model's own number. Wall Street's consensus is shown beside it for comparison, never blended in. If the model value isn't positive (negative cash flows), the comps value is used instead.</li>
+        <li><b>Price target.</b> 40% perpetuity DCF, 40% exit-multiple DCF and 20% trading comps (the average of peer median EV/EBITDA on the latest year and peer median forward P/E on consensus next-year EPS). The blend is rolled forward 12 months at the cost of equity less the dividend yield, since a price target is next year's value. The target is the model's own number. Wall Street's consensus is shown beside it for comparison, never blended in. If the model value isn't positive (negative cash flows), the comps value is used instead.</li>
         <li><b>Rating.</b> Buy at 15%+ upside, Sell at 10%+ downside, otherwise Hold.</li>
       </ol>
       <h2>5. Current data, guidance and checks</h2>
