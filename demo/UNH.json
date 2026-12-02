@@ -1,0 +1,1014 @@
+{
+ "ticker": "UNH",
+ "name": "Unitedhealth Group Inc",
+ "cik": 731766,
+ "sector": "Financials",
+ "industry": "Hospital & Medical Service Plans",
+ "exchange": "NYSE",
+ "sic": "6324",
+ "city": "Eden Prairie",
+ "state": "MN",
+ "website": "https://www.unitedhealthgroup.com",
+ "generated_at": "2026-12-02T23:23:05Z",
+ "version": 1,
+ "price": 359.25,
+ "price_date": "2026-12-02",
+ "target": 597.55,
+ "upside": 0.6633,
+ "rating": "Buy",
+ "scenarios": {
+  "bear": 410.57,
+  "base": 597.55,
+  "bull": 857.94
+ },
+ "model_scenarios": {
+  "base": 563.68,
+  "bull": 809.31,
+  "bear": 387.3
+ },
+ "dcf_value": 671.525261353163,
+ "comps_value": 259.061784122607,
+ "exit_value": 608.137083502587,
+ "model_value": 563.677294766821,
+ "peer_avg_upside": 0.19819198199019855,
+ "anchor_peers": [
+  "CI",
+  "ELV",
+  "CNC",
+  "HUM",
+  "MOH"
+ ],
+ "wacc": 0.0768,
+ "peers": [
+  "CI",
+  "ELV",
+  "CNC",
+  "HUM",
+  "MOH"
+ ],
+ "peer_matches": {
+  "CI": "Same industry (Yahoo Finance)",
+  "ELV": "Same industry (Yahoo Finance)",
+  "CNC": "Same industry (Yahoo Finance)",
+  "HUM": "Same industry (Yahoo Finance)",
+  "MOH": "Same industry (Yahoo Finance)"
+ },
+ "consensus": {
+  "target_mean": 473.69345,
+  "target_median": 488.5,
+  "analysts": 26
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2025",
+ "listing": null,
+ "sector_check": {
+  "kind": "insurer",
+  "metric": "P/B",
+  "bvps": 111.7047,
+  "tbvps": -34.4667,
+  "pb": 3.2161,
+  "ptbv": null,
+  "roe": 0.1216,
+  "peer_multiple": 1.8912,
+  "implied_value": 211.2605,
+  "note": "Banks, insurers and other financials are valued on book value and returns on equity: debt is their raw material, so EV/EBITDA and unlevered free cash flow don't apply. Read the DCF here as a rough cross-check and lean on P/B, P/TBV and ROE."
+ },
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 112694.0,
+    "prior": 113161.0,
+    "chg": -0.004126863495373834
+   },
+   "operating_income": {
+    "cur": 6563.0,
+    "prior": 4315.0,
+    "chg": 0.5209733487833139
+   },
+   "net_income": {
+    "cur": 4110.0,
+    "prior": 2348.0,
+    "chg": 0.7504258943781943
+   },
+   "eps_diluted": {
+    "cur": 4.56,
+    "prior": 2.59,
+    "chg": 0.7606177606177607
+   }
+  },
+  "ttm": {
+   "revenue": 449662.0,
+   "operating_income": 23924.0,
+   "net_income": 15884.0,
+   "eps_diluted": 17.52,
+   "cfo": 26195.0,
+   "capex": 3369.0
+  },
+  "fy": {
+   "revenue": 447567.0,
+   "operating_income": 18964.0,
+   "net_income": 12056.0,
+   "eps_diluted": 13.23,
+   "cfo": 19697.0,
+   "capex": 3622.0
+  },
+  "as_of": "2026-09-30",
+  "is_10q": true,
+  "label": "Quarter ended Sep 30, 2026"
+ },
+ "pe_ttm": 20.51,
+ "guidance": {
+  "filed": "2026-10-13",
+  "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm",
+  "sentences": [
+   "Adjusted earnings per share for the projected year ended December 31, 2026 excludes the net expected decrease in loss contract reserves. 15."
+  ],
+  "revenue_growth_range": null
+ },
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-11-03",
+  "accession": "0000731766-26-000266",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000266/unh-20260930.htm"
+ },
+ "ev_ebitda": 16.116624340836,
+ "ebitda_margin": 0.0521151023198761,
+ "growth_next": 0.0032,
+ "quality": {
+  "grade": "Medium",
+  "score": 2.0,
+  "reasons": [
+   "business model doesn't fit EV/EBITDA and free cash flow"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    371622,
+    400278,
+    447567,
+    448999.2144,
+    463142.6896536,
+    477592.741570792,
+    492350.35728533,
+    507416.278218261
+   ],
+   "growth": [
+    null,
+    0.0771106123964673,
+    0.118140392427263,
+    0.00320000000000009,
+    0.0315000000000001,
+    0.0311999999999999,
+    0.0308999999999999,
+    0.0306
+   ],
+   "gross": [
+    332852,
+    353584,
+    396912,
+    398172.50332992,
+    410714.937184813,
+    423529.243224979,
+    436616.296840631,
+    449976.755523954
+   ],
+   "gm": [
+    0.895673560768738,
+    0.883346074478238,
+    0.886821414447446,
+    0.8868,
+    0.8868,
+    0.8868,
+    0.8868,
+    0.8868
+   ],
+   "ebit": [
+    32358,
+    32287,
+    18964,
+    35111.73856608,
+    36217.7583309115,
+    37347.752390836,
+    38501.7979397128,
+    39679.952956668
+   ],
+   "ebit_m": [
+    0.0870723477081551,
+    0.0806614402989922,
+    0.0423713097703808,
+    0.0782,
+    0.0782,
+    0.0782,
+    0.0781999999999999,
+    0.0782
+   ],
+   "ebitda": [
+    36330,
+    36386,
+    23325,
+    39558.59696608,
+    40441.2551759252,
+    41491.0242059643,
+    42649.9393319385,
+    43884.0030840096
+   ],
+   "ebitda_m": [
+    0.0977606277346336,
+    0.0909018232328532,
+    0.0521151023198761,
+    0.088103933586927,
+    0.0873192130187191,
+    0.0868753240878436,
+    0.0866251820494195,
+    0.0864852094183964
+   ],
+   "ni": [
+    22381,
+    14405,
+    12056,
+    26506.2627844753,
+    27563.94766887,
+    28444.4222668711,
+    29343.9188928024,
+    30266.1738426592
+   ],
+   "eps": [
+    23.8603411513859,
+    15.5059203444564,
+    13.2338090010977,
+    29.5238842296452,
+    31.1537106915251,
+    32.6218701308092,
+    34.1486250571596,
+    35.7401196581762
+   ]
+  },
+  "bs": {
+   "cash": [
+    25427,
+    25312,
+    24365
+   ],
+   "ta": [
+    273720,
+    298278,
+    309581
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    62537,
+    76904,
+    78389
+   ],
+   "tl": [
+    174801,
+    195687,
+    207883
+   ],
+   "equity": [
+    98919,
+    102591,
+    101698
+   ]
+  },
+  "cf": {
+   "cfo": [
+    29068,
+    24204,
+    19697
+   ],
+   "capex": [
+    -3386,
+    -3499,
+    -3622
+   ],
+   "div": [
+    -6761,
+    -7533,
+    -7916
+   ],
+   "buyback": [
+    -8000,
+    -9000,
+    -5545
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-03-02",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/0000731766-26-000062-index.htm"
+   },
+   {
+    "filed": "2026-03-02",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/0000731766-26-000062-index.htm"
+   },
+   {
+    "filed": "2026-03-02",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/0000731766-26-000062-index.htm"
+   }
+  ],
+  "fcf": [
+   31315.5593535221,
+   33102.1832462518,
+   33910.1363445454,
+   34821.5607861044,
+   35802.4217781916
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.0332,
+     0.0615,
+     0.0612,
+     0.0609,
+     0.0606
+    ],
+    "growth_delta": [
+     0.03,
+     0.03,
+     0.03,
+     0.030000000000000002,
+     0.030000000000000002
+    ],
+    "cogs": 0.1032,
+    "margin_delta": 0.009999999999999995,
+    "tg": 0.035,
+    "exit_factor": 1.1,
+    "model": 809.312459554784,
+    "target": 857.942609893669,
+    "upside": 1.38814922726143
+   },
+   "base": {
+    "growth": [
+     0.0032,
+     0.0315,
+     0.0312,
+     0.0309,
+     0.0306
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.1132,
+    "margin_delta": -0.0,
+    "tg": 0.03,
+    "exit_factor": 1,
+    "model": 563.677294766821,
+    "target": 597.547663699738,
+    "upside": 0.663319871119659
+   },
+   "bear": {
+    "growth": [
+     -0.0268,
+     0.0015,
+     0.0012,
+     0.0009,
+     0.0006
+    ],
+    "growth_delta": [
+     -0.030000000000000002,
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.1232,
+    "margin_delta": -0.010000000000000009,
+    "tg": 0.025,
+    "exit_factor": 0.9,
+    "model": 387.297807820961,
+    "target": 410.569846201063,
+    "upside": 0.142852738207552
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 447567,
+   "rev": [
+    448999.2144,
+    463142.6896536,
+    477592.741570792,
+    492350.35728533,
+    507416.278218261
+   ],
+   "ebit": [
+    35111.73856608,
+    36217.7583309115,
+    37347.752390836,
+    38501.7979397128,
+    39679.952956668
+   ],
+   "da": [
+    4446.8584,
+    4223.4968450137,
+    4143.27181512838,
+    4148.14139222568,
+    4204.05012734163
+   ],
+   "capex": [
+    -3906.29316528,
+    -4029.34139998632,
+    -4155.05685166589,
+    -4283.44810838237,
+    -4414.52162049887
+   ],
+   "nwc": [
+    178.625132319998,
+    1347.8731916681,
+    1377.08994770842,
+    1406.40077759542,
+    1435.78226490832
+   ],
+   "tax": [
+    0.1286,
+    0.1286,
+    0.1286,
+    0.1286,
+    0.1286
+   ],
+   "wacc": 0.0768090422093514,
+   "g": 0.03,
+   "ev_ebitda_now": 16.116624340836,
+   "debt": -78389,
+   "cash": 28165,
+   "nci_ratio": -0.05860000000000002,
+   "shares": 896.023,
+   "comps_value": 259.061784122607,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 597.547663699738,
+   "fade_index": [
+    1.0304799999999976,
+    1.0617653727999987,
+    1.0938731576734713,
+    1.1268206171825965,
+    1.1606252356980744
+   ],
+   "base_model": 563.677294766821,
+   "price": 359.25,
+   "check": {
+    "dcf": 671.525261353163,
+    "exit": 608.137083502587,
+    "model": 563.677294766821,
+    "target": 597.547663699738
+   }
+  },
+  "valuation": {
+   "dcf": 671.525261353163,
+   "exit": 608.137083502587,
+   "comps": 259.061784122607,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 563.677294766821,
+   "anchor": {
+    "street": 488.5,
+    "vs_street": 0.223229608392503,
+    "upside": 0.663319871119659,
+    "method": "independent"
+   },
+   "target": 597.547663699738
+  },
+  "comps": [
+   {
+    "name": "Cigna Group",
+    "ticker": "CI",
+    "price": 269.59,
+    "mcap": 71036.965,
+    "ev": 94823.965,
+    "ebitda": 11975,
+    "ev_ebitda": 7.91849394572025,
+    "pe": 12.1546438232642,
+    "fwd_pe": 8.10066105769231
+   },
+   {
+    "name": "Elevance Health, Inc.",
+    "ticker": "ELV",
+    "price": 384.12,
+    "mcap": 82992.9672,
+    "ev": 105397.9672,
+    "ebitda": 8745,
+    "ev_ebitda": 12.0523690337336,
+    "pe": 15.2368107893693,
+    "fwd_pe": 12.6814130075933
+   },
+   {
+    "name": "Centene Corp",
+    "ticker": "CNC",
+    "price": 64.65,
+    "mcap": 32006.2755,
+    "ev": 31519.2755,
+    "ebitda": -6348,
+    "ev_ebitda": null,
+    "pe": null,
+    "fwd_pe": 11.6068222621185
+   },
+   {
+    "name": "Humana Inc",
+    "ticker": "HUM",
+    "price": 432.21,
+    "mcap": 51908.421,
+    "ev": 60077.421,
+    "ebitda": 3402,
+    "ev_ebitda": 17.6594417989418,
+    "pe": 43.9237804878049,
+    "fwd_pe": 23.2121374865736
+   },
+   {
+    "name": "Molina Healthcare, INC.",
+    "ticker": "MOH",
+    "price": 206.95,
+    "mcap": 10802.79,
+    "ev": 10320.79,
+    "ebitda": 976,
+    "ev_ebitda": 10.5745799180328,
+    "pe": 23.2006726457399,
+    "fwd_pe": 21.4233954451346
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 11.3134744758832,
+   "pe": 19.2187417175546,
+   "fwd_pe": 12.6814130075933
+  },
+  "comps_self": {
+   "ev_ebitda": 16.116624340836,
+   "pe": 27.1463793961513,
+   "fwd_pe": 15.3067746058798,
+   "fwd_eps": 23.47
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 0.6784,
+   "erp": 0.05,
+   "ke": 0.08468,
+   "kd_at": 0.0444877739564997,
+   "we": 0.804167159536527,
+   "wd": 0.195832840463473,
+   "wacc": 0.0768090422093514
+  },
+  "sens": {
+   "g": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+   ],
+   "wacc": [
+    0.0668090422093514,
+    0.0718090422093514,
+    0.0768090422093514,
+    0.0818090422093514,
+    0.0868090422093514
+   ],
+   "grid": [
+    [
+     723.3230690254,
+     785.646203599482,
+     864.900812298757,
+     969.071169223855,
+     1112.09795231727
+    ],
+    [
+     648.637045393871,
+     696.858175758914,
+     756.612966743013,
+     832.601483843712,
+     932.478968301737
+    ],
+    [
+     587.179359892283,
+     625.282272948602,
+     671.525261353164,
+     728.828773022766,
+     801.700065930383
+    ],
+    [
+     535.73411200166,
+     566.368168513748,
+     602.915103397203,
+     647.269703885094,
+     702.233157899405
+    ],
+    [
+     492.048493400565,
+     517.0383064582,
+     546.427034210708,
+     581.488271335952,
+     624.039778603541
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-03",
+    339.71
+   ],
+   [
+    "2025-12-10",
+    328.37
+   ],
+   [
+    "2025-12-17",
+    331.63
+   ],
+   [
+    "2025-12-24",
+    327.58
+   ],
+   [
+    "2026-01-02",
+    336.4
+   ],
+   [
+    "2026-01-09",
+    343.98
+   ],
+   [
+    "2026-01-16",
+    331.02
+   ],
+   [
+    "2026-01-26",
+    351.64
+   ],
+   [
+    "2026-02-02",
+    285.59
+   ],
+   [
+    "2026-02-09",
+    275.7
+   ],
+   [
+    "2026-02-17",
+    289.09
+   ],
+   [
+    "2026-02-24",
+    273.95
+   ],
+   [
+    "2026-03-03",
+    289.21
+   ],
+   [
+    "2026-03-10",
+    282.34
+   ],
+   [
+    "2026-03-17",
+    287.57
+   ],
+   [
+    "2026-03-24",
+    272.28
+   ],
+   [
+    "2026-03-31",
+    270.59
+   ],
+   [
+    "2026-04-08",
+    305.98
+   ],
+   [
+    "2026-04-15",
+    314.05
+   ],
+   [
+    "2026-04-22",
+    353.52
+   ],
+   [
+    "2026-04-29",
+    370.74
+   ],
+   [
+    "2026-05-06",
+    367.28
+   ],
+   [
+    "2026-05-13",
+    401.16
+   ],
+   [
+    "2026-05-20",
+    383.3
+   ],
+   [
+    "2026-05-28",
+    382.53
+   ],
+   [
+    "2026-06-04",
+    396.47
+   ],
+   [
+    "2026-06-11",
+    405.55
+   ],
+   [
+    "2026-06-18",
+    400.96
+   ],
+   [
+    "2026-06-26",
+    427.89
+   ],
+   [
+    "2026-07-06",
+    417.99
+   ],
+   [
+    "2026-07-13",
+    429.09
+   ],
+   [
+    "2026-07-20",
+    421.55
+   ],
+   [
+    "2026-07-27",
+    417.64
+   ],
+   [
+    "2026-08-03",
+    415.36
+   ],
+   [
+    "2026-08-10",
+    408.74
+   ],
+   [
+    "2026-08-17",
+    395.62
+   ],
+   [
+    "2026-08-24",
+    398.76
+   ],
+   [
+    "2026-08-31",
+    389.41
+   ],
+   [
+    "2026-09-08",
+    400.84
+   ],
+   [
+    "2026-09-15",
+    375.93
+   ],
+   [
+    "2026-09-22",
+    372.95
+   ],
+   [
+    "2026-09-29",
+    374.94
+   ],
+   [
+    "2026-10-06",
+    376.32
+   ],
+   [
+    "2026-10-13",
+    377.76
+   ],
+   [
+    "2026-10-20",
+    419.26
+   ],
+   [
+    "2026-10-27",
+    410.39
+   ],
+   [
+    "2026-11-03",
+    404.44
+   ],
+   [
+    "2026-11-10",
+    405.12
+   ],
+   [
+    "2026-11-17",
+    389.68
+   ],
+   [
+    "2026-11-24",
+    341.88
+   ],
+   [
+    "2026-12-02",
+    359.25
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-03-02",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:23:05Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=731766&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": 0.12,
+   "growth_act": 0.0771,
+   "rev_fc": 416216.6,
+   "rev_act": 400278.0,
+   "rev_err": 0.0398,
+   "gm_fc": 0.8957,
+   "gm_act": 0.8833,
+   "gm_err_pts": 0.0123
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.1112,
+   "growth_act": 0.1181,
+   "rev_fc": 444796.7,
+   "rev_act": 447567.0,
+   "rev_err": -0.0062,
+   "gm_fc": 0.8957,
+   "gm_act": 0.8868,
+   "gm_err_pts": 0.0089
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-02",
+   "version": 1,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    448999.2144,
+    463142.6897,
+    477592.7416,
+    492350.3573,
+    507416.2782
+   ],
+   "gm": [
+    0.8868,
+    0.8868,
+    0.8868,
+    0.8868,
+    0.8868
+   ],
+   "ebit_m": [
+    0.0782,
+    0.0782,
+    0.0782,
+    0.0782,
+    0.0782
+   ],
+   "eps": [
+    29.5239,
+    31.1537,
+    32.6219,
+    34.1486,
+    35.7401
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Patria expands in Colombia and Chile with $1 billion UnitedHealth deal - Bloomberg",
+    "publisher": "Investing.com",
+    "url": "https://finance.yahoo.com/healthcare/articles/patria-expands-colombia-chile-1-225442388.html",
+    "published": "2026-12-02T22:54:42Z",
+    "tickers": [
+     "PAX",
+     "UNH"
+    ]
+   },
+   {
+    "title": "UnitedHealth Group (UNH) Rises As Market Takes a Dip: Key Facts",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-rises-market-214502267.html",
+    "published": "2026-12-02T21:45:02Z",
+    "tickers": [
+     "UNH",
+     "^GSPC",
+     "^DJI",
+     "^IXIC"
+    ]
+   },
+   {
+    "title": "UnitedHealth Gets Booted Off Goldman Conviction List. 5 Stocks It Added.",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/c479df99-4e86-3fe1-9d8d-8b2a44ceb356/unitedhealth-gets-booted-off.html",
+    "published": "2026-12-02T18:07:00Z",
+    "tickers": [
+     "UNH",
+     "CLS",
+     "EL",
+     "TLN",
+     "WMB"
+    ]
+   },
+   {
+    "title": "UnitedHealth Group Expands Commitment to Continue to Build Georgia\u2019s Healthcare Workforce",
+    "publisher": "Business Wire",
+    "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-expands-commitment-continue-180000034.html",
+    "published": "2026-12-02T18:00:00Z",
+    "tickers": [
+     "UNH"
+    ]
+   },
+   {
+    "title": "What Will Decide UnitedHealth Stock Over The Next Six Months?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/healthcare/articles/decide-unitedhealth-stock-over-next-131214215.html",
+    "published": "2026-12-01T13:12:14Z",
+    "tickers": [
+     "UNH",
+     "^GSPC"
+    ]
+   },
+   {
+    "title": "UnitedHealth Group Incorporated (UNH) is Officially the #22 Stock Among Hedge Funds",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-incorporated-unh-officially-224916867.html",
+    "published": "2026-11-30T22:49:16Z",
+    "tickers": [
+     "UNH"
+    ]
+   },
+   {
+    "title": "What Could UnitedHealth Group (UNH) Gain From Pharmacy Based Rural Care?",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/healthcare/articles/could-unitedhealth-group-unh-gain-220621801.html",
+    "published": "2026-11-30T22:06:21Z",
+    "tickers": [
+     "UNH"
+    ]
+   },
+   {
+    "title": "Jim Simons\u2019 Renaissance Bet Big on UnitedHealth (UNH). Is the Turnaround Real?",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jim-simons-renaissance-bet-big-211018074.html",
+    "published": "2026-11-30T21:10:18Z",
+    "tickers": [
+     "UNH"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:23:19Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-02",
+   "version": 1,
+   "price": 359.25,
+   "target": 597.55,
+   "rating": "Buy"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/UNH/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/UNH/UNH_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/UNH/UNH_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/UNH/UNH_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-02T23:23:05Z"
+}
