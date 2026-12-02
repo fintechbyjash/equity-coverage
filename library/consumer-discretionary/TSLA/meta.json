@@ -9,13 +9,13 @@
  "city": "Austin",
  "state": "TX",
  "website": "https://www.tesla.com",
- "generated_at": "2026-12-02T23:30:23Z",
- "version": 2,
+ "generated_at": "2026-12-02T23:44:44Z",
+ "version": 3,
  "price": 424.59,
  "price_date": "2026-12-02",
  "target": 35.53,
  "upside": -0.9163,
- "rating": "Sell",
+ "rating": "Not rated",
  "scenarios": {
   "bear": 28.29,
   "base": 35.53,
@@ -488,8 +488,8 @@
     "ticker": "STLA",
     "price": 3.64,
     "mcap": 10546.8272,
-    "ev": 12368.3272,
-    "ebitda": -20895.8,
+    "ev": 12368.8272,
+    "ebitda": -20901.6,
     "ev_ebitda": null,
     "pe": null,
     "fwd_pe": 3.03333333333333
@@ -822,15 +822,13 @@
   "dates": {
    "tenk_filed": "2026-04-30",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:30:23Z"
+   "generated_at": "2026-12-02T23:44:44Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605&type=10-K"
  },
  "changes": [
-  "Target fell from $532.96 to $35.53 (-93.3%) since v1 on 2026-12-02.",
-  "Model value (DCF, exit multiple and comps) moved +11.5% to $31.57.",
-  "WACC moved from 14.61% to 12.52%.",
-  "Rating changed from Buy to Sell."
+  "Target unchanged at $35.53 since v2 on 2026-12-02.",
+  "Rating changed from Sell to Not rated."
  ],
  "backtest": [
   {
@@ -863,7 +861,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 2,
+   "version": 3,
    "years": [
     "FY2026",
     "FY2027",
@@ -993,7 +991,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:30:42Z"
+  "fetched_at": "2026-12-02T23:44:59Z"
  },
  "history": [
   {
@@ -1009,13 +1007,20 @@
    "price": 424.59,
    "target": 35.53,
    "rating": "Sell"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 3,
+   "price": 424.59,
+   "target": 35.53,
+   "rating": "Not rated"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_v2.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_tearsheet_v2.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_report_v2.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-02T20:35:14Z"

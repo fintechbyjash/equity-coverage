@@ -9,8 +9,8 @@
  "city": "Santa Clara",
  "state": "CA",
  "website": "https://www.nvidia.com",
- "generated_at": "2026-12-02T23:30:07Z",
- "version": 3,
+ "generated_at": "2026-12-02T23:45:00Z",
+ "version": 4,
  "price": 151.72,
  "price_date": "2026-12-02",
  "target": 259.52,
@@ -815,15 +815,12 @@
   "dates": {
    "tenk_filed": "2026-02-25",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:30:07Z"
+   "generated_at": "2026-12-02T23:45:00Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-K"
  },
  "changes": [
-  "Target rose from $217.97 to $259.52 (+19.1%) since v2 on 2026-12-02.",
-  "Model value (DCF, exit multiple and comps) moved +111.0% to $227.20.",
-  "Peers' average analyst upside went from 58.0% to 59.5%.",
-  "WACC moved from 17.40% to 14.23%."
+  "Target unchanged at $259.52 since v3 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -856,7 +853,7 @@
   {
    "base_fy": "FY2026",
    "made": "2026-12-02",
-   "version": 3,
+   "version": 4,
    "years": [
     "FY2027",
     "FY2028",
@@ -900,7 +897,7 @@
     "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
     "publisher": "Investor's Business Daily",
     "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html",
-    "published": "2026-12-02T23:17:11Z",
+    "published": "2026-12-02T23:40:01Z",
     "tickers": [
      "CRM",
      "^DJI",
@@ -931,6 +928,17 @@
     "published": "2026-12-02T23:07:00Z",
     "tickers": [
      "NVDA"
+    ]
+   },
+   {
+    "title": "China\u2019s tech giants look to ditch Nvidia chips in wake of US restrictions: report",
+    "publisher": "NY Post",
+    "url": "https://finance.yahoo.com/technology/ai/articles/china-tech-giants-look-ditch-230602056.html",
+    "published": "2026-12-02T23:06:02Z",
+    "tickers": [
+     "NVDA",
+     "BABA",
+     "0700.HK"
     ]
    },
    {
@@ -976,19 +984,10 @@
      "^DJI",
      "^IXIC"
     ]
-   },
-   {
-    "title": "Nvidia Falls As Jensen Huang Makes Surprise Appearance At Event",
-    "publisher": "Investor's Business Daily",
-    "url": "https://finance.yahoo.com/m/63d5b39a-aba9-32b4-98e7-c32a6a7a031e/nvidia-falls-as-jensen-huang.html",
-    "published": "2026-12-02T22:09:19Z",
-    "tickers": [
-     "NVDA"
-    ]
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:30:22Z"
+  "fetched_at": "2026-12-02T23:45:20Z"
  },
  "history": [
   {
@@ -1011,13 +1010,20 @@
    "price": 151.72,
    "target": 259.52,
    "rating": "Buy"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 4,
+   "price": 151.72,
+   "target": 259.52,
+   "rating": "Buy"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_v3.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_tearsheet_v3.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v3.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_v4.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_tearsheet_v4.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v4.pdf"
  },
  "times_generated": 2,
  "first_generated_at": "2026-12-01T17:27:42Z"

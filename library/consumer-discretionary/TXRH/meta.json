@@ -9,8 +9,8 @@
  "city": "Louisville",
  "state": "KY",
  "website": "https://www.texasroadhouse.com",
- "generated_at": "2026-12-02T23:31:46Z",
- "version": 2,
+ "generated_at": "2026-12-02T23:43:33Z",
+ "version": 3,
  "price": 191.7,
  "price_date": "2026-12-02",
  "target": 154.88,
@@ -815,15 +815,12 @@
   "dates": {
    "tenk_filed": "2026-02-27",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:31:46Z"
+   "generated_at": "2026-12-02T23:43:33Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1289460&type=10-K"
  },
  "changes": [
-  "Target fell from $193.51 to $154.88 (-20.0%) since v1 on 2026-12-01.",
-  "Share price moved +2.6% ($186.84 to $191.70), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved +7.1% to $143.37.",
-  "Rating changed from Hold to Sell."
+  "Target unchanged at $154.88 since v2 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -856,7 +853,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 2,
+   "version": 3,
    "years": [
     "FY2026",
     "FY2027",
@@ -907,7 +904,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:32:02Z"
+  "fetched_at": "2026-12-02T23:43:46Z"
  },
  "history": [
   {
@@ -923,13 +920,20 @@
    "price": 191.7,
    "target": 154.88,
    "rating": "Sell"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 3,
+   "price": 191.7,
+   "target": 154.88,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_v2.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_tearsheet_v2.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_report_v2.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TXRH/TXRH_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-01T22:51:32Z"

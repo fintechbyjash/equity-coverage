@@ -9,8 +9,8 @@
  "city": "New York",
  "state": "NY",
  "website": "https://www.stagwellglobal.com",
- "generated_at": "2026-12-02T23:31:30Z",
- "version": 2,
+ "generated_at": "2026-12-02T23:43:47Z",
+ "version": 3,
  "price": 11.75,
  "price_date": "2026-12-02",
  "target": 5.02,
@@ -22,14 +22,14 @@
   "bull": 8.95
  },
  "model_scenarios": {
-  "base": 4.53,
+  "base": 4.54,
   "bull": 8.07,
   "bear": 1.99
  },
  "dcf_value": 3.39764418278186,
- "comps_value": 8.45727305247169,
+ "comps_value": 8.4575285102276,
  "exit_value": 3.71110620498206,
- "model_value": 4.5349547655999,
+ "model_value": 4.53500585715109,
  "peer_avg_upside": 0.1417975589583224,
  "anchor_peers": [
   "CRTO",
@@ -340,9 +340,9 @@
     "margin_delta": 0.010000000000000009,
     "tg": 0.035,
     "exit_factor": 1.1,
-    "model": 8.07387756815838,
-    "target": 8.94582405000921,
-    "upside": -0.238653272339642
+    "model": 8.07392865970956,
+    "target": 8.94588065924355,
+    "upside": -0.238648454532464
    },
    "base": {
     "growth": [
@@ -363,9 +363,9 @@
     "margin_delta": -0.0,
     "tg": 0.03,
     "exit_factor": 1,
-    "model": 4.5349547655999,
-    "target": 5.02471174046563,
-    "upside": -0.572364958258244
+    "model": 4.53500585715109,
+    "target": 5.02476834969997,
+    "upside": -0.572360140451066
    },
    "bear": {
     "growth": [
@@ -386,9 +386,9 @@
     "margin_delta": -0.010000000000000009,
     "tg": 0.025,
     "exit_factor": 0.9,
-    "model": 1.98512686187012,
-    "target": 2.19951262244465,
-    "upside": -0.81280743638769
+    "model": 1.9851779534213,
+    "target": 2.19956923167899,
+    "upside": -0.812802618580512
    }
   },
   "dcf_inputs": {
@@ -442,11 +442,11 @@
    "cash": 104.537,
    "nci_ratio": -0.04630000000000006,
    "shares": 247.973,
-   "comps_value": 8.45727305247169,
+   "comps_value": 8.4575285102276,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 5.02471174046563,
+   "anchored_base": 5.02476834969997,
    "fade_index": [
     1.0304799999999996,
     1.0617653728,
@@ -454,30 +454,30 @@
     1.1268206171826012,
     1.160625235698079
    ],
-   "base_model": 4.5349547655999,
+   "base_model": 4.53500585715109,
    "price": 11.75,
    "check": {
     "dcf": 3.39764418278186,
     "exit": 3.71110620498206,
-    "model": 4.5349547655999,
-    "target": 5.02471174046563
+    "model": 4.53500585715109,
+    "target": 5.02476834969997
    }
   },
   "valuation": {
    "dcf": 3.39764418278186,
    "exit": 3.71110620498206,
-   "comps": 8.45727305247169,
+   "comps": 8.4575285102276,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 4.5349547655999,
+   "model_value": 4.53500585715109,
    "anchor": {
     "street": 12.5,
-    "vs_street": -0.59802306076275,
-    "upside": -0.572364958258244,
+    "vs_street": -0.598018532024002,
+    "upside": -0.572360140451066,
     "method": "independent"
    },
-   "target": 5.02471174046563
+   "target": 5.02476834969997
   },
   "comps": [
    {
@@ -507,9 +507,9 @@
     "ticker": "WPP",
     "price": 26.59,
     "mcap": 5737.0584,
-    "ev": 8655.0584,
+    "ev": 8655.4584,
     "ebitda": 497.2,
-    "ev_ebitda": 17.4075993563958,
+    "ev_ebitda": 17.4084038616251,
     "pe": null,
     "fwd_pe": 7.14784946236559
    },
@@ -526,7 +526,7 @@
    }
   ],
   "comps_median": {
-   "ev_ebitda": 10.7423407802756,
+   "ev_ebitda": 10.7427430328902,
    "pe": 6.82938426821406,
    "fwd_pe": 6.37447117927023
   },
@@ -808,17 +808,12 @@
   "dates": {
    "tenk_filed": "2026-03-13",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:31:30Z"
+   "generated_at": "2026-12-02T23:43:47Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=876883&type=10-K"
  },
  "changes": [
-  "Target fell from $12.08 to $5.02 (-58.4%) since v1 on 2026-12-01.",
-  "Share price moved -1.7% ($11.95 to $11.75), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved +11.8% to $4.53.",
-  "Peers' average analyst upside went from 16.1% to 14.2%.",
-  "WACC moved from 9.35% to 8.68%.",
-  "Rating changed from Hold to Sell."
+  "Target unchanged at $5.02 since v2 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -851,7 +846,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 2,
+   "version": 3,
    "years": [
     "FY2026",
     "FY2027",
@@ -976,7 +971,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:31:45Z"
+  "fetched_at": "2026-12-02T23:44:01Z"
  },
  "history": [
   {
@@ -992,13 +987,20 @@
    "price": 11.75,
    "target": 5.02,
    "rating": "Sell"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 3,
+   "price": 11.75,
+   "target": 5.02,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_v2.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_tearsheet_v2.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_report_v2.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-01T22:59:12Z"

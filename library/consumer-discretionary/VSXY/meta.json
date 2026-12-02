@@ -9,8 +9,8 @@
  "city": "Reynoldsburg",
  "state": "OH",
  "website": "https://www.victoriassecretandco.com",
- "generated_at": "2026-12-02T23:31:14Z",
- "version": 2,
+ "generated_at": "2026-12-02T23:44:02Z",
+ "version": 3,
  "price": 96.63,
  "price_date": "2026-12-02",
  "target": 51.82,
@@ -831,17 +831,12 @@
   "dates": {
    "tenk_filed": "2026-03-20",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:31:14Z"
+   "generated_at": "2026-12-02T23:44:02Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1856437&type=10-K"
  },
  "changes": [
-  "Target fell from $90.97 to $51.82 (-43.0%) since v1 on 2026-12-01.",
-  "Share price moved -2.5% ($99.06 to $96.63), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved +32.9% to $45.51.",
-  "Peers' average analyst upside went from 6.8% to 9.3%.",
-  "WACC moved from 15.63% to 13.03%.",
-  "Rating changed from Hold to Sell."
+  "Target unchanged at $51.82 since v2 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -874,7 +869,7 @@
   {
    "base_fy": "FY2026",
    "made": "2026-12-02",
-   "version": 2,
+   "version": 3,
    "years": [
     "FY2027",
     "FY2028",
@@ -973,7 +968,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:31:28Z"
+  "fetched_at": "2026-12-02T23:44:14Z"
  },
  "history": [
   {
@@ -989,13 +984,20 @@
    "price": 96.63,
    "target": 51.82,
    "rating": "Sell"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 3,
+   "price": 96.63,
+   "target": 51.82,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_v2.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_tearsheet_v2.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_report_v2.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-01T23:06:17Z"

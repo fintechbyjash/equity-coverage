@@ -9,8 +9,8 @@
  "city": "Boise",
  "state": "ID",
  "website": "https://www.micron.com",
- "generated_at": "2026-12-02T23:32:16Z",
- "version": 2,
+ "generated_at": "2026-12-02T23:43:02Z",
+ "version": 3,
  "price": 719.51,
  "price_date": "2026-12-02",
  "target": 941.86,
@@ -825,16 +825,12 @@
   "dates": {
    "tenk_filed": "2026-10-09",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:32:16Z"
+   "generated_at": "2026-12-02T23:43:02Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125&type=10-K"
  },
  "changes": [
-  "Target fell from $1,134.17 to $941.86 (-17.0%) since v1 on 2026-12-01.",
-  "Share price moved -1.0% ($727.12 to $719.51), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved -15.6% to $821.27.",
-  "Peers' average analyst upside went from 47.2% to 50.4%.",
-  "WACC moved from 18.19% to 14.72%."
+  "Target unchanged at $941.86 since v2 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -867,7 +863,7 @@
   {
    "base_fy": "FY2026",
    "made": "2026-12-02",
-   "version": 2,
+   "version": 3,
    "years": [
     "FY2027",
     "FY2028",
@@ -974,7 +970,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:32:32Z"
+  "fetched_at": "2026-12-02T23:43:17Z"
  },
  "history": [
   {
@@ -990,13 +986,20 @@
    "price": 719.51,
    "target": 941.86,
    "rating": "Buy"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 3,
+   "price": 719.51,
+   "target": 941.86,
+   "rating": "Buy"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_v2.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_tearsheet_v2.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_report_v2.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-01T19:18:23Z"

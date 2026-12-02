@@ -9,8 +9,8 @@
  "city": "Irving",
  "state": "TX",
  "website": "https://www.caterpillar.com",
- "generated_at": "2026-12-02T23:33:13Z",
- "version": 2,
+ "generated_at": "2026-12-02T23:42:07Z",
+ "version": 3,
  "price": 586.16,
  "price_date": "2026-12-02",
  "target": 543.74,
@@ -815,17 +815,12 @@
   "dates": {
    "tenk_filed": "2026-02-13",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:33:13Z"
+   "generated_at": "2026-12-02T23:42:07Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=18230&type=10-K"
  },
  "changes": [
-  "Target fell from $705.27 to $543.74 (-22.9%) since v1 on 2026-12-01.",
-  "Share price moved -0.5% ($589.15 to $586.16), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved +7.4% to $489.00.",
-  "Peers' average analyst upside went from 34.7% to 37.0%.",
-  "WACC moved from 12.86% to 11.23%.",
-  "Rating changed from Buy to Hold."
+  "Target unchanged at $543.74 since v2 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -858,7 +853,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 2,
+   "version": 3,
    "years": [
     "FY2026",
     "FY2027",
@@ -965,7 +960,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:33:26Z"
+  "fetched_at": "2026-12-02T23:42:19Z"
  },
  "history": [
   {
@@ -981,13 +976,20 @@
    "price": 586.16,
    "target": 543.74,
    "rating": "Hold"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 3,
+   "price": 586.16,
+   "target": 543.74,
+   "rating": "Hold"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_v2.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_tearsheet_v2.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_report_v2.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-01T17:11:49Z"

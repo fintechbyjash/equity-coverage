@@ -9,13 +9,13 @@
  "city": "Portland",
  "state": "TN",
  "website": "https://www.shoals.com",
- "generated_at": "2026-12-02T23:30:43Z",
- "version": 2,
+ "generated_at": "2026-12-02T23:44:28Z",
+ "version": 3,
  "price": 7.63,
  "price_date": "2026-12-02",
  "target": 6.01,
  "upside": -0.2127,
- "rating": "Sell",
+ "rating": "Not rated",
  "scenarios": {
   "bear": 4.89,
   "base": 6.01,
@@ -813,16 +813,13 @@
   "dates": {
    "tenk_filed": "2026-02-24",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:30:43Z"
+   "generated_at": "2026-12-02T23:44:28Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1831651&type=10-K"
  },
  "changes": [
-  "Target fell from $9.15 to $6.01 (-34.3%) since v1 on 2026-12-02.",
-  "Share price moved -2.1% ($7.79 to $7.63), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved +56.9% to $5.32.",
-  "WACC moved from 15.25% to 12.92%.",
-  "Rating changed from Buy to Sell."
+  "Target unchanged at $6.01 since v2 on 2026-12-02.",
+  "Rating changed from Sell to Not rated."
  ],
  "backtest": [
   {
@@ -855,7 +852,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 2,
+   "version": 3,
    "years": [
     "FY2026",
     "FY2027",
@@ -971,7 +968,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:31:00Z"
+  "fetched_at": "2026-12-02T23:44:43Z"
  },
  "history": [
   {
@@ -987,13 +984,20 @@
    "price": 7.63,
    "target": 6.01,
    "rating": "Sell"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 3,
+   "price": 7.63,
+   "target": 6.01,
+   "rating": "Not rated"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_v2.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_tearsheet_v2.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_report_v2.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-02T20:24:22Z"

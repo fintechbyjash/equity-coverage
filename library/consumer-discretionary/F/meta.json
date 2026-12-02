@@ -9,8 +9,8 @@
  "city": "Dearborn",
  "state": "MI",
  "website": "https://www.ford.com",
- "generated_at": "2026-12-02T23:32:33Z",
- "version": 2,
+ "generated_at": "2026-12-02T23:42:48Z",
+ "version": 3,
  "price": 11.47,
  "price_date": "2026-12-02",
  "target": 22.4,
@@ -822,16 +822,12 @@
   "dates": {
    "tenk_filed": "2026-02-11",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:32:33Z"
+   "generated_at": "2026-12-02T23:42:48Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=37996&type=10-K"
  },
  "changes": [
-  "Target rose from $16.35 to $22.40 (+37.0%) since v1 on 2026-12-01.",
-  "Share price moved -6.1% ($12.22 to $11.47), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved +7.1% to $21.10.",
-  "Peers' average analyst upside went from 18.7% to 20.9%.",
-  "WACC moved from 15.55% to 13.12%."
+  "Target unchanged at $22.40 since v2 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -864,7 +860,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 2,
+   "version": 3,
    "years": [
     "FY2026",
     "FY2027",
@@ -982,7 +978,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:32:47Z"
+  "fetched_at": "2026-12-02T23:43:01Z"
  },
  "history": [
   {
@@ -998,13 +994,20 @@
    "price": 11.47,
    "target": 22.4,
    "rating": "Buy"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 3,
+   "price": 11.47,
+   "target": 22.4,
+   "rating": "Buy"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_v2.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_tearsheet_v2.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_report_v2.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/F/F_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-01T17:44:38Z"

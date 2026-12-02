@@ -9,8 +9,8 @@
  "city": "Mountain View",
  "state": "CA",
  "website": "https://abc.xyz",
- "generated_at": "2026-12-02T23:33:57Z",
- "version": 4,
+ "generated_at": "2026-12-02T23:41:26Z",
+ "version": 5,
  "price": 291.63,
  "price_date": "2026-12-02",
  "target": 317.85,
@@ -801,17 +801,12 @@
   "dates": {
    "tenk_filed": "2026-02-05",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:33:57Z"
+   "generated_at": "2026-12-02T23:41:26Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-K"
  },
  "changes": [
-  "Target fell from $319.35 to $317.85 (-0.5%) since v3 on 2026-11-25.",
-  "Share price moved +9.1% ($267.33 to $291.63), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved +38.3% to $287.51.",
-  "Peers' average analyst upside went from 34.5% to 15.9%.",
-  "WACC moved from 11.45% to 10.74%.",
-  "Rating changed from Buy to Hold."
+  "Target unchanged at $317.85 since v4 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -844,7 +839,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 4,
+   "version": 5,
    "years": [
     "FY2026",
     "FY2027",
@@ -904,7 +899,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:34:11Z"
+  "fetched_at": "2026-12-02T23:41:38Z"
  },
  "history": [
   {
@@ -934,13 +929,20 @@
    "price": 291.63,
    "target": 317.85,
    "rating": "Hold"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 5,
+   "price": 291.63,
+   "target": 317.85,
+   "rating": "Hold"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_v4.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_tearsheet_v4.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_report_v4.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_v5.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_tearsheet_v5.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/GOOGL/GOOGL_report_v5.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-11-24T22:03:48Z"

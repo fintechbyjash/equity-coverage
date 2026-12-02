@@ -9,8 +9,8 @@
  "city": "Nashville",
  "state": "TN",
  "website": "https://www.alliancebernstein.com/corporate/en/home.html",
- "generated_at": "2026-12-02T23:32:03Z",
- "version": 2,
+ "generated_at": "2026-12-02T23:43:18Z",
+ "version": 3,
  "price": 31.49,
  "price_date": "2026-12-02",
  "target": 14.71,
@@ -700,15 +700,12 @@
   "dates": {
    "tenk_filed": "2026-02-12",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:32:03Z"
+   "generated_at": "2026-12-02T23:43:18Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=825313&type=10-K"
  },
  "changes": [
-  "Target fell from $32.31 to $14.71 (-54.5%) since v1 on 2026-12-01.",
-  "Share price moved +0.8% ($31.25 to $31.49), which moves the peer-relative value and the anchoring band with it.",
-  "WACC moved from 8.90% to 9.07%.",
-  "Rating changed from Hold to Sell."
+  "Target unchanged at $14.71 since v2 on 2026-12-02."
  ],
  "backtest": [],
  "forecast_check": [],
@@ -716,7 +713,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 2,
+   "version": 3,
    "years": [
     "FY2026",
     "FY2027",
@@ -849,7 +846,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:32:15Z"
+  "fetched_at": "2026-12-02T23:43:31Z"
  },
  "history": [
   {
@@ -865,13 +862,20 @@
    "price": 31.49,
    "target": 14.71,
    "rating": "Sell"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 3,
+   "price": 31.49,
+   "target": 14.71,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_v2.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_tearsheet_v2.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_report_v2.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-01T20:21:06Z"

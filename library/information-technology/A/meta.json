@@ -9,8 +9,8 @@
  "city": "Santa Clara",
  "state": "CA",
  "website": "https://www.agilent.com",
- "generated_at": "2026-12-02T23:34:43Z",
- "version": 12,
+ "generated_at": "2026-12-02T23:40:47Z",
+ "version": 13,
  "price": 183.92,
  "price_date": "2026-12-02",
  "target": 116.31,
@@ -831,17 +831,12 @@
   "dates": {
    "tenk_filed": "2025-12-22",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:34:43Z"
+   "generated_at": "2026-12-02T23:40:47Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1090872&type=10-K"
  },
  "changes": [
-  "Target fell from $185.50 to $116.31 (-37.3%) since v11 on 2026-11-25.",
-  "Share price moved +2.8% ($178.85 to $183.92), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved -4.9% to $105.42.",
-  "Peers' average analyst upside went from 18.7% to 12.2%.",
-  "WACC moved from 11.17% to 10.49%.",
-  "Rating changed from Hold to Sell."
+  "Target unchanged at $116.31 since v12 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -874,7 +869,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 12,
+   "version": 13,
    "years": [
     "FY2026",
     "FY2027",
@@ -1015,7 +1010,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:34:57Z"
+  "fetched_at": "2026-12-02T23:40:59Z"
  },
  "history": [
   {
@@ -1094,13 +1089,20 @@
    "price": 183.92,
    "target": 116.31,
    "rating": "Sell"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 13,
+   "price": 183.92,
+   "target": 116.31,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_v12.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_tearsheet_v12.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_report_v12.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_v13.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_tearsheet_v13.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_report_v13.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-11-24T16:20:37Z"

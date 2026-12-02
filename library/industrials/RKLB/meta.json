@@ -9,13 +9,13 @@
  "city": "Long Beach",
  "state": "CA",
  "website": "https://rocketlabcorp.com",
- "generated_at": "2026-12-02T23:31:02Z",
- "version": 2,
+ "generated_at": "2026-12-02T23:44:15Z",
+ "version": 3,
  "price": 58.56,
  "price_date": "2026-12-02",
  "target": 2.12,
  "upside": -0.9638,
- "rating": "Sell",
+ "rating": "Not rated",
  "scenarios": {
   "bear": 1.73,
   "base": 2.12,
@@ -815,15 +815,13 @@
   "dates": {
    "tenk_filed": "2026-02-26",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:31:02Z"
+   "generated_at": "2026-12-02T23:44:15Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1819994&type=10-K"
  },
  "changes": [
-  "Target fell from $84.12 to $2.12 (-97.5%) since v1 on 2026-12-02.",
-  "Model value (DCF, exit multiple and comps) moved +545.1% to $-4.31.",
-  "WACC moved from 22.54% to 15.08%.",
-  "Rating changed from Buy to Sell."
+  "Target unchanged at $2.12 since v2 on 2026-12-02.",
+  "Rating changed from Sell to Not rated."
  ],
  "backtest": [
   {
@@ -856,7 +854,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 2,
+   "version": 3,
    "years": [
     "FY2026",
     "FY2027",
@@ -993,7 +991,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:31:13Z"
+  "fetched_at": "2026-12-02T23:44:27Z"
  },
  "history": [
   {
@@ -1009,13 +1007,20 @@
    "price": 58.56,
    "target": 2.12,
    "rating": "Sell"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 3,
+   "price": 58.56,
+   "target": 2.12,
+   "rating": "Not rated"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_v2.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_tearsheet_v2.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_report_v2.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_v3.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_tearsheet_v3.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_report_v3.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-02T19:21:45Z"

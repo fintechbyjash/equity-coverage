@@ -9,8 +9,8 @@
  "city": "Purchase",
  "state": "NY",
  "website": "https://www.pepsico.com",
- "generated_at": "2026-12-02T23:33:40Z",
- "version": 4,
+ "generated_at": "2026-12-02T23:41:39Z",
+ "version": 5,
  "price": 141.37,
  "price_date": "2026-12-02",
  "target": 151.21,
@@ -23,14 +23,14 @@
  },
  "model_scenarios": {
   "base": 145.24,
-  "bull": 192.07,
+  "bull": 192.06,
   "bear": 110.81
  },
  "dcf_value": 127.72520210129,
- "comps_value": 163.121729022697,
+ "comps_value": 163.1122515549,
  "exit_value": 153.819021320246,
- "model_value": 145.242035173154,
- "peer_avg_upside": 0.06422747502288124,
+ "model_value": 145.240139679594,
+ "peer_avg_upside": 0.06424866708704333,
  "anchor_peers": [
   "KO",
   "CCEP",
@@ -344,9 +344,9 @@
     "margin_delta": 0.009999999999999953,
     "tg": 0.035,
     "exit_factor": 1.1,
-    "model": 192.066757876409,
-    "target": 199.963220537366,
-    "upside": 0.414467146759326
+    "model": 192.06486238285,
+    "target": 199.961247114162,
+    "upside": 0.414453187480811
    },
    "base": {
     "growth": [
@@ -367,9 +367,9 @@
     "margin_delta": -0.0,
     "tg": 0.03,
     "exit_factor": 1,
-    "model": 145.242035173154,
-    "target": 151.213387635323,
-    "upside": 0.0696285466175495
+    "model": 145.240139679594,
+    "target": 151.211414212119,
+    "upside": 0.0696145873390348
    },
    "bear": {
     "growth": [
@@ -390,9 +390,9 @@
     "margin_delta": -0.010000000000000009,
     "tg": 0.025,
     "exit_factor": 0.9,
-    "model": 110.811746184406,
-    "target": 115.367562223658,
-    "upside": -0.183931794414244
+    "model": 110.809850690847,
+    "target": 115.365588800455,
+    "upside": -0.183945753692759
    }
   },
   "dcf_inputs": {
@@ -446,11 +446,11 @@
    "cash": 11197,
    "nci_ratio": -0.00659999999999998,
    "shares": 1362.741,
-   "comps_value": 163.121729022697,
+   "comps_value": 163.1122515549,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 151.213387635323,
+   "anchored_base": 151.211414212119,
    "fade_index": [
     1.0285599999999981,
     1.0583059551999974,
@@ -458,30 +458,30 @@
     1.1215798026400157,
     1.1552271967192236
    ],
-   "base_model": 145.242035173154,
+   "base_model": 145.240139679594,
    "price": 141.37,
    "check": {
     "dcf": 127.72520210129,
     "exit": 153.819021320246,
-    "model": 145.242035173154,
-    "target": 151.213387635323
+    "model": 145.240139679594,
+    "target": 151.211414212119
    }
   },
   "valuation": {
    "dcf": 127.72520210129,
    "exit": 153.819021320246,
-   "comps": 163.121729022697,
+   "comps": 163.1122515549,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 145.242035173154,
+   "model_value": 145.240139679594,
    "anchor": {
     "street": 140.5,
-    "vs_street": 0.0762518692905549,
-    "upside": 0.0696285466175495,
+    "vs_street": 0.0762378235738033,
+    "upside": 0.0696145873390348,
     "method": "independent"
    },
-   "target": 151.213387635323
+   "target": 151.211414212119
   },
   "comps": [
    {
@@ -500,9 +500,9 @@
     "ticker": "CCEP",
     "price": 118.45,
     "mcap": 53194.7105,
-    "ev": 63286.1105,
-    "ebitda": 3028.7,
-    "ev_ebitda": 20.8954701687193,
+    "ev": 63287.1105,
+    "ebitda": 3029,
+    "ev_ebitda": 20.8937307692308,
     "pe": 25.6385281385281,
     "fwd_pe": 21.3808664259928
    },
@@ -522,9 +522,9 @@
     "ticker": "KOF",
     "price": 115.67,
     "mcap": 194406.569,
-    "ev": 196405.769,
-    "ebitda": 2866,
-    "ev_ebitda": 68.5295774598744,
+    "ev": 196401.869,
+    "ebitda": 2860.4,
+    "ev_ebitda": 68.6623790378968,
     "pe": 160.652777777778,
     "fwd_pe": 14.8676092544987
    },
@@ -541,7 +541,7 @@
    }
   ],
   "comps_median": {
-   "ev_ebitda": 20.8954701687193,
+   "ev_ebitda": 20.8937307692308,
    "pe": 25.6385281385281,
    "fwd_pe": 14.8676092544987
   },
@@ -823,17 +823,12 @@
   "dates": {
    "tenk_filed": "2026-02-03",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:33:40Z"
+   "generated_at": "2026-12-02T23:41:39Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=77476&type=10-K"
  },
  "changes": [
-  "Target fell from $152.10 to $151.21 (-0.6%) since v3 on 2026-11-25.",
-  "Share price moved -1.9% ($144.10 to $141.37), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved -4.0% to $145.24.",
-  "Peer set changed: added CCEP, DEO, KOF; removed COKE, MNST, PRMB.",
-  "Peers' average analyst upside went from 14.7% to 6.4%.",
-  "WACC moved from 6.05% to 7.27%."
+  "Target unchanged at $151.21 since v4 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -866,7 +861,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 4,
+   "version": 5,
    "years": [
     "FY2026",
     "FY2027",
@@ -949,7 +944,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:33:56Z"
+  "fetched_at": "2026-12-02T23:41:54Z"
  },
  "history": [
   {
@@ -979,13 +974,20 @@
    "price": 141.37,
    "target": 151.21,
    "rating": "Hold"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 5,
+   "price": 141.37,
+   "target": 151.21,
+   "rating": "Hold"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_v4.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_tearsheet_v4.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_report_v4.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_v5.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_tearsheet_v5.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/PEP/PEP_report_v5.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-11-25T01:52:47Z"

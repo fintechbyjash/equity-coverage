@@ -9,13 +9,13 @@
  "city": "San Jose",
  "state": "CA",
  "website": "https://www.bloomenergy.com",
- "generated_at": "2026-12-02T23:35:16Z",
- "version": 12,
+ "generated_at": "2026-12-02T23:40:19Z",
+ "version": 13,
  "price": 225.79,
  "price_date": "2026-12-02",
  "target": 8.21,
  "upside": -0.9637,
- "rating": "Sell",
+ "rating": "Not rated",
  "scenarios": {
   "bear": 6.72,
   "base": 8.21,
@@ -828,18 +828,13 @@
   "dates": {
    "tenk_filed": "2026-02-09",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:35:16Z"
+   "generated_at": "2026-12-02T23:40:19Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1664703&type=10-K"
  },
  "changes": [
-  "Target fell from $187.47 to $8.21 (-95.6%) since v11 on 2026-11-25.",
-  "Share price moved +57.0% ($143.82 to $225.79), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved +84.5% to $7.46.",
-  "Street median target moved -1.5% to $290.50.",
-  "Peer set changed: added FPS; removed FELE.",
-  "Peers' average analyst upside went from 45.3% to 49.4%.",
-  "Rating changed from Buy to Sell."
+  "Target unchanged at $8.21 since v12 on 2026-12-02.",
+  "Rating changed from Sell to Not rated."
  ],
  "backtest": [
   {
@@ -872,7 +867,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 12,
+   "version": 13,
    "years": [
     "FY2026",
     "FY2027",
@@ -1013,7 +1008,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:35:27Z"
+  "fetched_at": "2026-12-02T23:40:30Z"
  },
  "history": [
   {
@@ -1092,13 +1087,20 @@
    "price": 225.79,
    "target": 8.21,
    "rating": "Sell"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 13,
+   "price": 225.79,
+   "target": 8.21,
+   "rating": "Not rated"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_v12.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_tearsheet_v12.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v12.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_v13.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_tearsheet_v13.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v13.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-11-24T02:49:22Z"

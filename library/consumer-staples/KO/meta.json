@@ -9,8 +9,8 @@
  "city": "Atlanta",
  "state": "GA",
  "website": "https://www.coca-colacompany.com",
- "generated_at": "2026-12-02T23:34:59Z",
- "version": 17,
+ "generated_at": "2026-12-02T23:40:31Z",
+ "version": 18,
  "price": 94.58,
  "price_date": "2026-12-02",
  "target": 53.43,
@@ -820,18 +820,12 @@
   "dates": {
    "tenk_filed": "2026-02-20",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T23:34:59Z"
+   "generated_at": "2026-12-02T23:40:31Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=21344&type=10-K"
  },
  "changes": [
-  "Target fell from $93.95 to $53.43 (-43.1%) since v16 on 2026-11-25.",
-  "Share price moved -3.0% ($97.53 to $94.58), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved -26.3% to $50.45.",
-  "Peer set changed: added DEO; removed TAP.",
-  "Peers' average analyst upside went from 11.3% to 12.4%.",
-  "WACC moved from 6.08% to 7.70%.",
-  "Rating changed from Hold to Sell."
+  "Target unchanged at $53.43 since v17 on 2026-12-02."
  ],
  "backtest": [
   {
@@ -864,7 +858,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 17,
+   "version": 18,
    "years": [
     "FY2026",
     "FY2027",
@@ -958,7 +952,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T23:35:15Z"
+  "fetched_at": "2026-12-02T23:40:46Z"
  },
  "history": [
   {
@@ -1037,13 +1031,20 @@
    "price": 94.58,
    "target": 53.43,
    "rating": "Sell"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 18,
+   "price": 94.58,
+   "target": 53.43,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_v17.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_tearsheet_v17.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_report_v17.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_v18.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_tearsheet_v18.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_report_v18.pdf"
  },
  "times_generated": 6,
  "first_generated_at": "2026-11-24T02:12:39Z"
