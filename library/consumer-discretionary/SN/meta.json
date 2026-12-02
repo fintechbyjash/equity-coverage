@@ -9,35 +9,35 @@
  "city": "Needham",
  "state": "MA",
  "website": "https://www.sharkninja.com",
- "generated_at": "2026-11-25T15:00:36Z",
- "version": 11,
- "price": 222.0,
- "price_date": "2026-11-25",
- "target": 252.57,
- "upside": 0.1377,
- "rating": "Hold",
+ "generated_at": "2026-12-02T23:34:12Z",
+ "version": 12,
+ "price": 256.05,
+ "price_date": "2026-12-02",
+ "target": 144.7,
+ "upside": -0.4349,
+ "rating": "Sell",
  "scenarios": {
-  "bear": 199.06,
-  "base": 252.57,
-  "bull": 320.39
+  "bear": 115.97,
+  "base": 144.7,
+  "bull": 181.39
  },
  "model_scenarios": {
-  "base": 103.53,
-  "bull": 131.34,
-  "bear": 81.6
+  "base": 130.78,
+  "bull": 163.93,
+  "bear": 104.81
  },
- "dcf_value": 56.6039507708368,
- "comps_value": 45.9827818099044,
- "exit_value": 179.237932506363,
- "model_value": 103.533309672861,
- "peer_avg_upside": 0.28769651567610666,
+ "dcf_value": 77.1462664592307,
+ "comps_value": 109.768575027401,
+ "exit_value": 194.910856798807,
+ "model_value": 130.776564308695,
+ "peer_avg_upside": 0.15766246780760276,
  "anchor_peers": [
   "WHR",
   "AOS",
   "COOK",
   "VIOT"
  ],
- "wacc": 0.1108,
+ "wacc": 0.1051,
  "peers": [
   "WHR",
   "AOS",
@@ -59,6 +59,7 @@
  },
  "beta_source": "Yahoo Finance",
  "fiscal_year": "FY2025",
+ "listing": null,
  "sector_check": null,
  "latest_quarter": {
   "quarter": {
@@ -103,7 +104,7 @@
   "is_10q": true,
   "label": "Quarter ended Sep 30, 2026"
  },
- "pe_ttm": 37.25,
+ "pe_ttm": 42.96,
  "guidance": null,
  "last_filing": {
   "form": "10-Q",
@@ -112,14 +113,14 @@
   "period": "2026-09-30",
   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm"
  },
- "ev_ebitda": 29.4753847489226,
+ "ev_ebitda": 34.0022262225543,
  "ebitda_margin": 0.16563226459357,
- "growth_next": 0.12,
+ "growth_next": 0.1937,
  "quality": {
   "grade": "High",
-  "score": 2.5,
+  "score": 3.0,
   "reasons": [
-   "model value far from the street before anchoring"
+   "clean 10-K data, same-industry peers and a business that fits the DCF"
   ]
  },
  "detail": {
@@ -139,31 +140,31 @@
     4253.71,
     5528.639,
     6399.188,
-    7167.09056,
-    7865.8818896,
-    8455.82303132,
-    8899.7537404643,
-    9166.74635267823
+    7638.7107156,
+    8737.92118757484,
+    9796.08344339015,
+    10759.0384458754,
+    11572.4217523836
    ],
    "growth": [
     null,
     0.299721654743741,
     0.157461718878733,
-    0.12,
-    0.0974999999999999,
-    0.075,
-    0.0525,
-    0.03
+    0.1937,
+    0.1439,
+    0.1211,
+    0.0983000000000001,
+    0.0756000000000001
    ],
    "gross": [
     1907.852,
     2661.991,
     3136.49,
-    3450.95410464,
-    3787.4221298424,
-    4071.47878958058,
-    4285.23142603356,
-    4413.78836881457
+    3678.0392095614,
+    4207.30905181729,
+    4716.81417799236,
+    5180.47701168901,
+    5572.1210737727
    ],
    "gm": [
     0.448514825881407,
@@ -179,11 +180,11 @@
     373.564,
     644.162,
     920.281,
-    865.784539648,
-    950.19853226368,
-    1021.46342218346,
-    1075.09025184809,
-    1107.34295940353
+    922.75625444448,
+    1055.54087945904,
+    1183.36687996153,
+    1299.69184426175,
+    1397.94854768794
    ],
    "ebit_m": [
     0.0878207494163918,
@@ -199,41 +200,41 @@
     477.385,
     767.271,
     1059.912,
-    981.897539648,
-    1097.48530973568,
-    1193.03704044498,
-    1266.15205771878,
-    1313.67579640766
+    1038.86925444448,
+    1208.69932786826,
+    1368.73322295145,
+    1514.33625462691,
+    1639.22078152167
    ],
    "ebitda_m": [
     0.112227913985674,
     0.13878117200273,
     0.16563226459357,
-    0.137000855706782,
-    0.139524763419946,
-    0.141090587637184,
-    0.142268212654244,
-    0.143308841094293
+    0.136000601819214,
+    0.138328018978588,
+    0.13972249530755,
+    0.140750148095944,
+    0.141648897404213
    ],
    "ni": [
     167.078,
     438.705,
     701.374,
-    692.227231954541,
-    769.039740735281,
-    840.118578019424,
-    902.187629244599,
-    952.52006208817
+    738.188418188218,
+    847.008292954896,
+    958.971298563929,
+    1067.34003243979,
+    1167.70356136905
    ],
    "eps": [
     1.19837899870894,
     3.10953049247257,
     4.93612499120276,
-    4.82590582620528,
-    5.31095500538801,
-    5.74722373906274,
-    6.11375541378748,
-    6.3940937699597
+    5.14632713612418,
+    5.84940243630712,
+    6.56029131647058,
+    7.23292549150186,
+    7.83858142634947
    ]
   },
   "bs": {
@@ -308,43 +309,43 @@
    }
   ],
   "fcf": [
-   479.867312631756,
-   571.603765349354,
-   655.434894743115,
-   730.749064046073,
-   794.915722454156
+   431.439129007614,
+   569.00182989267,
+   681.506909652878,
+   793.802303999982,
+   902.440055314296
   ],
   "cases": {
    "bull": {
     "growth": [
-     0.15,
-     0.1275,
-     0.105,
-     0.0825,
-     0.06
+     0.2237,
+     0.1739,
+     0.1511,
+     0.1283,
+     0.1056
     ],
     "growth_delta": [
      0.03,
      0.03,
+     0.030000000000000013,
      0.03,
-     0.030000000000000006,
      0.03
     ],
     "cogs": 0.5085,
     "margin_delta": 0.010000000000000009,
-    "tg": 0.03,
+    "tg": 0.035,
     "exit_factor": 1.1,
-    "model": 131.33625395662,
-    "target": 320.394653323504,
-    "upside": 0.443219159114884
+    "model": 163.933656818559,
+    "target": 181.390706032682,
+    "upside": -0.291580917661855
    },
    "base": {
     "growth": [
-     0.12,
-     0.0975,
-     0.075,
-     0.0525,
-     0.03
+     0.1937,
+     0.1439,
+     0.1211,
+     0.0983,
+     0.0756
     ],
     "growth_delta": [
      0.0,
@@ -355,19 +356,19 @@
     ],
     "cogs": 0.5185,
     "margin_delta": -0.0,
-    "tg": 0.025,
+    "tg": 0.03,
     "exit_factor": 1,
-    "model": 103.533309672861,
-    "target": 252.5694,
-    "upside": 0.1377
+    "model": 130.776564308695,
+    "target": 144.702764477082,
+    "upside": -0.434865204151213
    },
    "bear": {
     "growth": [
-     0.09,
-     0.0675,
-     0.045,
-     0.0225,
-     0
+     0.1637,
+     0.1139,
+     0.0911,
+     0.0683,
+     0.0456
     ],
     "growth_delta": [
      -0.03,
@@ -378,49 +379,49 @@
     ],
     "cogs": 0.5285,
     "margin_delta": -0.010000000000000009,
-    "tg": 0.02,
+    "tg": 0.025,
     "exit_factor": 0.9,
-    "model": 81.5991127922093,
-    "target": 199.060949790761,
-    "upside": -0.103329054996573
+    "model": 104.806440532885,
+    "target": 115.967121175571,
+    "upside": -0.547091891522864
    }
   },
   "dcf_inputs": {
    "rev0": 6399.188,
    "rev": [
-    7167.09056,
-    7865.8818896,
-    8455.82303132,
-    8899.7537404643,
-    9166.74635267823
+    7638.7107156,
+    8737.92118757484,
+    9796.08344339015,
+    10759.0384458754,
+    11572.4217523836
    ],
    "ebit": [
-    865.784539648,
-    950.19853226368,
-    1021.46342218346,
-    1075.09025184809,
-    1107.34295940353
+    922.75625444448,
+    1055.54087945904,
+    1183.36687996153,
+    1299.69184426175,
+    1397.94854768794
    ],
    "da": [
     116.113,
-    147.286777472,
-    171.57361826152,
-    191.061805870694,
-    206.332837004128
+    153.15844840922,
+    185.366342989917,
+    214.644410365166,
+    241.272233833732
    ],
    "capex": [
-    -178.460554944,
-    -195.86045905104,
-    -210.549993479868,
-    -221.603868137561,
-    -228.251984181688
+    -190.20389681844,
+    -217.574237570613,
+    -243.922477740415,
+    -267.900057302298,
+    -288.153301634351
    ],
    "nwc": [
-    -132.317867264001,
-    -120.12222955824,
-    -101.410882261668,
-    -76.3116889019057,
-    -45.8960300395743
+    -213.389372011641,
+    -188.954280132475,
+    -181.898091774653,
+    -165.531964927215,
+    -139.820590388757
    ],
    "tax": [
     0.2209,
@@ -429,178 +430,182 @@
     0.2209,
     0.2209
    ],
-   "wacc": 0.110839635442243,
-   "g": 0.025,
-   "ev_ebitda_now": 29.4753847489226,
+   "wacc": 0.105149988557609,
+   "g": 0.03,
+   "ev_ebitda_now": 34.0022262225543,
    "debt": -736.139,
    "cash": 777.289,
    "nci_ratio": 0.0,
    "shares": 140.912,
-   "comps_value": 45.9827818099044,
+   "comps_value": 109.768575027401,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 252.5694,
-   "base_model": 103.533309672861,
-   "price": 222.0,
+   "anchored_base": 144.702764477082,
+   "fade_index": [
+    1.0664799999999994,
+    1.1276532927999998,
+    1.182051287644669,
+    1.2282931340173306,
+    1.265141928037847
+   ],
+   "base_model": 130.776564308695,
+   "price": 256.05,
    "check": {
-    "dcf": 56.6039507708368,
-    "exit": 179.237932506363,
-    "model": 103.533309672861,
-    "target": 252.5694
+    "dcf": 77.1462664592307,
+    "exit": 194.910856798807,
+    "model": 130.776564308695,
+    "target": 144.702764477082
    }
   },
   "valuation": {
-   "dcf": 56.6039507708368,
-   "exit": 179.237932506363,
-   "comps": 45.9827818099044,
+   "dcf": 77.1462664592307,
+   "exit": 194.910856798807,
+   "comps": 109.768575027401,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 103.533309672861,
+   "model_value": 130.776564308695,
    "anchor": {
     "street": 250,
-    "peer_up": 0.2877,
-    "peer_value": 285.8694,
-    "w_model": 0.5,
-    "w_street": 0.25,
-    "w_peer": 0.25,
-    "anchored": 185.73400483643,
-    "band": 0.15,
-    "lo": 252.5694,
-    "hi": 319.1694,
-    "upside": 0.1377
+    "vs_street": -0.421188942091672,
+    "upside": -0.434865204151213,
+    "method": "independent"
    },
-   "target": 252.5694
+   "target": 144.702764477082
   },
   "comps": [
    {
     "name": "Whirlpool Corp",
     "ticker": "WHR",
-    "price": 25.46,
-    "mcap": 1673.7404,
-    "ev": 7173.7404,
+    "price": 26.82,
+    "mcap": 1763.1468,
+    "ev": 7263.1468,
     "ebitda": 1176,
-    "ev_ebitda": 6.1001193877551,
-    "pe": 4.4982332155477
+    "ev_ebitda": 6.17614523809524,
+    "pe": 4.73851590106007,
+    "fwd_pe": 60.9545454545455
    },
    {
     "name": "Smith A O Corp",
     "ticker": "AOS",
-    "price": 65.25,
-    "mcap": 4941.3825,
-    "ev": 4921.8825,
+    "price": 65.03,
+    "mcap": 8735.4799,
+    "ev": 8715.9799,
     "ebitda": 813.7,
-    "ev_ebitda": 6.04876797345459,
-    "pe": 16.9480519480519
+    "ev_ebitda": 10.7115397566671,
+    "pe": 16.8909090909091,
+    "fwd_pe": 17.2037037037037
    },
    {
     "name": "Hamilton Beach Brands Holding Co",
     "ticker": "HBB",
-    "price": 29.38,
-    "mcap": 398.6866,
-    "ev": 401.3866,
+    "price": 30.47,
+    "mcap": 413.4779,
+    "ev": 416.1779,
     "ebitda": 42.5,
-    "ev_ebitda": 9.44439058823529,
-    "pe": 15.0666666666667
+    "ev_ebitda": 9.79242117647059,
+    "pe": 15.625641025641,
+    "fwd_pe": 19.04375
    },
    {
     "name": "Traeger, Inc.",
     "ticker": "COOK",
-    "price": 54.7,
-    "mcap": 153.16,
-    "ev": 533.36,
+    "price": 58.67,
+    "mcap": 164.276,
+    "ev": 544.476,
     "ebitda": -62.5,
     "ev_ebitda": null,
-    "pe": null
+    "pe": null,
+    "fwd_pe": 21.2572463768116
    },
    {
     "name": "Viomi Technology Co., Ltd",
     "ticker": "VIOT",
-    "price": 1.05,
-    "mcap": 221.466,
-    "ev": 117.066,
-    "ebitda": 24.4,
-    "ev_ebitda": 4.7977868852459,
-    "pe": 10.5
+    "price": 1.3,
+    "mcap": 91.403,
+    "ev": -18.397,
+    "ebitda": 25.7,
+    "ev_ebitda": -0.715836575875486,
+    "pe": 4.33333333333333,
+    "fwd_pe": null
    }
   ],
   "comps_median": {
-   "ev_ebitda": 6.07444368060485,
-   "pe": 12.7833333333333
+   "ev_ebitda": 7.98428320728291,
+   "pe": 10.1820784633505,
+   "fwd_pe": 20.1504981884058
   },
   "comps_self": {
-   "ev_ebitda": 29.4753847489226,
-   "pe": 44.974549954803
+   "ev_ebitda": 34.0022262225543,
+   "pe": 51.8726734951681,
+   "fwd_pe": 32.4113924050633,
+   "fwd_eps": 7.9
   },
   "wacc": {
-   "rf": 0.04816,
-   "beta": 1.171,
-   "erp": 0.055,
-   "ke": 0.112565,
-   "kd_at": 0.0375197126221012,
-   "we": 0.977009021911418,
-   "wd": 0.0229909780885818,
-   "wacc": 0.110839635442243
+   "rf": 0.05076,
+   "beta": 1.11457,
+   "erp": 0.05,
+   "ke": 0.1064885,
+   "kd_at": 0.0395452785028625,
+   "we": 0.980005272939423,
+   "wd": 0.0199947270605772,
+   "wacc": 0.105149988557609
   },
   "sens": {
    "g": [
-    0.015,
     0.02,
     0.025,
     0.03,
-    0.035
+    0.035,
+    0.04
    ],
    "wacc": [
-    0.100839635442243,
-    0.105839635442243,
-    0.110839635442243,
-    0.115839635442243,
-    0.120839635442243
+    0.095149988557609,
+    0.100149988557609,
+    0.105149988557609,
+    0.110149988557609,
+    0.115149988557609
    ],
    "grid": [
     [
-     58.5003103058816,
-     61.2681100830265,
-     64.4008641167426,
-     67.9758499623757,
-     72.0938196537757
+     82.2829924509762,
+     85.6742493304396,
+     89.5860369044656,
+     94.1481633510052,
+     99.5375114463352
     ],
     [
-     55.1228856010773,
-     57.541748524644,
-     60.2598288940011,
-     63.3363076593298,
-     66.8470741995918
+     76.8124018269931,
+     79.6613212560662,
+     82.9163589878861,
+     86.6710188691315,
+     91.0498949757299
     ],
     [
-     52.1006119730256,
-     54.2283448662449,
-     56.6039507708368,
-     59.2734231546127,
-     62.2948846227517
+     71.9974772891903,
+     74.4112733119805,
+     77.1462664592307,
+     80.2711375242804,
+     83.875651200823
     ],
     [
-     49.3806018854128,
-     51.2632083991149,
-     53.3530599666457,
-     55.6863715112331,
-     58.3083176509449
+     67.7284849590145,
+     69.7890884855907,
+     72.1067854395846,
+     74.7328918821864,
+     77.7333542579249
     ],
     [
-     46.9199632349994,
-     48.5944803441057,
-     50.443718183459,
-     52.496527715978,
-     54.7884819654966
+     63.9187939078806,
+     65.6897413114576,
+     67.6686684732913,
+     69.8944986225672,
+     72.4165138002107
     ]
    ]
   },
   "price_history": [
-   [
-    "2025-11-25",
-    93.31
-   ],
    [
     "2025-12-03",
     107.44
@@ -802,22 +807,24 @@
     228.93
    ],
    [
-    "2026-11-25",
-    222.0
+    "2026-12-02",
+    256.05
    ]
   ],
   "dates": {
    "tenk_filed": "2026-03-02",
-   "price_date": "2026-11-25",
-   "generated_at": "2026-11-25T15:00:36Z"
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:34:12Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1957132&type=10-K"
  },
  "changes": [
-  "Target rose from $248.71 to $252.57 (+1.6%) since v10 on 2026-11-25.",
-  "Share price moved -3.0% ($228.93 to $222.00), which moves the peer-relative value and the anchoring band with it.",
-  "Peers' average analyst upside went from 23.6% to 28.8%.",
-  "WACC moved from 11.18% to 11.08%."
+  "Target fell from $252.57 to $144.70 (-42.7%) since v11 on 2026-11-25.",
+  "Share price moved +15.3% ($222.00 to $256.05), which moves the peer-relative value and the anchoring band with it.",
+  "Model value (DCF, exit multiple and comps) moved +26.3% to $130.78.",
+  "Peers' average analyst upside went from 28.8% to 15.8%.",
+  "WACC moved from 11.08% to 10.51%.",
+  "Rating changed from Hold to Sell."
  ],
  "backtest": [
   {
@@ -849,8 +856,8 @@
  "forecasts": [
   {
    "base_fy": "FY2025",
-   "made": "2026-11-25",
-   "version": 11,
+   "made": "2026-12-02",
+   "version": 12,
    "years": [
     "FY2026",
     "FY2027",
@@ -859,11 +866,11 @@
     "FY2030"
    ],
    "revenue": [
-    7167.0906,
-    7865.8819,
-    8455.823,
-    8899.7537,
-    9166.7464
+    7638.7107,
+    8737.9212,
+    9796.0834,
+    10759.0384,
+    11572.4218
    ],
    "gm": [
     0.4815,
@@ -880,14 +887,117 @@
     0.1208
    ],
    "eps": [
-    4.8259,
-    5.311,
-    5.7472,
-    6.1138,
-    6.3941
+    5.1463,
+    5.8494,
+    6.5603,
+    7.2329,
+    7.8386
    ]
   }
  ],
+ "news": {
+  "items": [
+   {
+    "title": "Why Is Everybody Paying A Premium For SharkNinja Stock?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-everybody-paying-premium-sharkninja-140124707.html",
+    "published": "2026-12-02T14:01:24Z",
+    "tickers": [
+     "SN",
+     "^GSPC"
+    ]
+   },
+   {
+    "title": "Jim Cramer\u2019s SharkNinja Pick Faces a Holiday Test After Tariff Refunds",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sharkninja-pick-faces-165935353.html",
+    "published": "2026-12-01T16:59:35Z",
+    "tickers": [
+     "SN",
+     "^GSPC",
+     "^IXIC",
+     "^RUT"
+    ]
+   },
+   {
+    "title": "SharkNinja's Growing Portfolio Sets the Stage for Further Share Gains",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sharkninjas-growing-portfolio-sets-stage-130400545.html",
+    "published": "2026-12-01T13:04:00Z",
+    "tickers": [
+     "SN",
+     "ACCO",
+     "REAL",
+     "ALH"
+    ]
+   },
+   {
+    "title": "Why Is SharkNinja Stock Going Up?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-sharkninja-stock-going-220513179.html",
+    "published": "2026-11-25T22:05:13Z",
+    "tickers": [
+     "^GSPC",
+     "PAYC",
+     "SN",
+     "AES",
+     "BSET",
+     "HOFT",
+     "KEQU",
+     "LOVE"
+    ]
+   },
+   {
+    "title": "SharkNinja Set to Join the S&P 500 Index",
+    "publisher": "Business Wire",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-set-join-p-500-133000127.html",
+    "published": "2026-11-25T13:30:00Z",
+    "tickers": [
+     "^GSPC",
+     "^SP400",
+     "SN"
+    ]
+   },
+   {
+    "title": "SharkNinja (SN) Joins The S&P 500 As Fair Value Debate Heats Up",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-sn-joins-p-500-221420996.html",
+    "published": "2026-11-24T22:14:20Z",
+    "tickers": [
+     "SN",
+     "^GSPC",
+     "^SP400"
+    ]
+   },
+   {
+    "title": "S&P 500 Addition Might Change The Case For Investing In SharkNinja (SN)",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-addition-might-change-211144322.html",
+    "published": "2026-11-24T21:11:44Z",
+    "tickers": [
+     "SN"
+    ]
+   },
+   {
+    "title": "SharkNinja to join S&P 500",
+    "publisher": "Proactive",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-join-p-500-174400156.html",
+    "published": "2026-11-24T17:44:00Z",
+    "tickers": [
+     "PAYC",
+     "AES",
+     "SN",
+     "^GSPC",
+     "GRDN",
+     "^SP400",
+     "RIG",
+     "^SP600"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:34:26Z"
+ },
  "history": [
   {
    "date": "2026-11-24",
@@ -958,26 +1068,21 @@
    "price": 222.0,
    "target": 252.57,
    "rating": "Hold"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 12,
+   "price": 256.05,
+   "target": 144.7,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_v11.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_tearsheet_v11.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_report_v11.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_v12.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_tearsheet_v12.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/SN/SN_report_v12.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-11-24T16:42:38Z",
- "mark": {
-  "price": 252.08,
-  "date": "2026-12-02"
- },
- "track": null,
- "latest_filing_seen": {
-  "form": "10-Q",
-  "filed": "2026-11-04",
-  "accession": "0001957132-26-000056",
-  "period": "2026-09-30",
-  "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm"
- }
+ "first_generated_at": "2026-11-24T16:42:38Z"
 }

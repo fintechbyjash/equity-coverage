@@ -9,56 +9,58 @@
  "city": "San Jose",
  "state": "CA",
  "website": "https://www.bloomenergy.com",
- "generated_at": "2026-11-25T14:59:15Z",
- "version": 11,
- "price": 143.82,
- "price_date": "2026-11-25",
- "target": 187.47,
- "upside": 0.3035,
- "rating": "Buy",
+ "generated_at": "2026-12-02T23:35:16Z",
+ "version": 12,
+ "price": 225.79,
+ "price_date": "2026-12-02",
+ "target": 8.21,
+ "upside": -0.9637,
+ "rating": "Sell",
  "scenarios": {
-  "bear": 144.76,
-  "base": 187.47,
-  "bull": 250.16
+  "bear": 6.72,
+  "base": 8.21,
+  "bull": 10.54
  },
  "model_scenarios": {
-  "base": 4.04,
-  "bull": 5.39,
-  "bear": 3.12
+  "base": 7.46,
+  "bull": 9.58,
+  "bear": 6.1
  },
- "dcf_value": -2.07111534258822,
- "comps_value": 12.167095551532,
- "exit_value": 6.0875011557017,
- "model_value": 4.0399734355518,
- "peer_avg_upside": 0.4534509955822895,
+ "dcf_value": -17.7385577645795,
+ "comps_value": 59.9484799862333,
+ "exit_value": 6.40319930706148,
+ "model_value": 7.45555261423944,
+ "peer_avg_upside": 0.4943191966638786,
  "anchor_peers": [
-  "EAF",
-  "VRT",
-  "WWD",
-  "FELE"
- ],
- "wacc": 0.0994,
- "peers": [
+  "FPS",
   "PLUG",
   "EAF",
   "VRT",
-  "WWD",
-  "FELE"
+  "WWD"
+ ],
+ "wacc": 0.0985,
+ "peers": [
+  "FPS",
+  "PLUG",
+  "EAF",
+  "VRT",
+  "WWD"
  ],
  "peer_matches": {
+  "FPS": "Same industry (Yahoo Finance)",
   "PLUG": "Same industry (Yahoo Finance)",
   "EAF": "Same industry (Yahoo Finance)",
   "VRT": "Same industry (Yahoo Finance)",
-  "WWD": "Same SEC industry code and sector",
-  "FELE": "Related SEC industry code, same sector"
+  "WWD": "Same SEC industry code and sector"
  },
  "consensus": {
-  "target_mean": 282.69232,
-  "target_median": 295.0,
+  "target_mean": 278.73077,
+  "target_median": 290.5,
   "analysts": 26
  },
  "beta_source": "default 1.0",
  "fiscal_year": "FY2025",
+ "listing": null,
  "sector_check": null,
  "latest_quarter": {
   "quarter": {
@@ -103,7 +105,7 @@
   "is_10q": true,
   "label": "Quarter ended Sep 30, 2026"
  },
- "pe_ttm": 87.16,
+ "pe_ttm": 136.84,
  "guidance": {
   "filed": "2026-10-22",
   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
@@ -114,8 +116,8 @@
    1.22,
    1.22
   ],
-  "model_growth": 0.12,
-  "gap": -1.1,
+  "model_growth": 0.5,
+  "gap": -0.72,
   "flag": true
  },
  "last_filing": {
@@ -125,14 +127,14 @@
   "period": "2026-09-30",
   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
  },
- "ev_ebitda": 345.998644218922,
+ "ev_ebitda": 542.443462080929,
  "ebitda_margin": 0.0609527498599304,
- "growth_next": 0.12,
+ "growth_next": 0.5,
  "quality": {
   "grade": "High",
   "score": 2.5,
   "reasons": [
-   "model value far from the street before anchoring"
+   "model value far from the street's target"
   ]
  },
  "detail": {
@@ -152,31 +154,31 @@
     1333.47,
     1473.856,
     2023.994,
-    2266.87328,
-    2487.8934248,
-    2674.48543166,
-    2814.89591682215,
-    2899.34279432681
+    3035.991,
+    4553.9865,
+    6208.44979545,
+    7615.90536407852,
+    8301.33684684558
    ],
    "growth": [
     null,
     0.105278708932334,
     0.37326441660515,
-    0.12,
-    0.0974999999999999,
-    0.075,
-    0.0525,
-    0.03
+    0.5,
+    0.5,
+    0.3633,
+    0.2267,
+    0.0900000000000001
    ],
    "gross": [
     197.794,
     404.648,
     587.4,
-    622.483402688,
-    683.17553445008,
-    734.413699533836,
-    772.970418759362,
-    796.159531322143
+    833.6831286,
+    1250.5246929,
+    1704.84031383057,
+    2091.32761297596,
+    2279.5470981438
    ],
    "gm": [
     0.148330296144645,
@@ -192,61 +194,61 @@
     -208.907,
     22.909,
     72.802,
-    35.363223168,
-    38.8111374268798,
-    41.7219727338959,
-    43.9123763024254,
-    45.2297475914984
+    47.3614595999997,
+    71.0421893999999,
+    96.8518168090195,
+    118.808123679624,
+    129.500854810791
    ],
    "ebit_m": [
     -0.156664191920328,
     0.0155435809197099,
     0.035969474217809,
-    0.0156,
     0.0155999999999999,
     0.0156,
-    0.0156,
+    0.0155999999999999,
+    0.0155999999999999,
     0.0156
    ],
    "ebitda": [
     -146.298,
     75.957,
     123.368,
-    85.296150268,
-    93.8206337184114,
-    102.276927680583,
-    110.250805075314,
-    117.328958928419
+    97.2943866999997,
+    129.89686665914,
+    171.099521894744,
+    214.791549816966,
+    251.533048043673
    ],
    "ebitda_m": [
     -0.109712254493914,
     0.0515362423466065,
     0.0609527498599304,
-    0.0376272246978005,
-    0.0377108732967344,
-    0.0382417217420034,
-    0.0391669206724279,
-    0.04046743253609
+    0.0320469944410243,
+    0.0285237706917093,
+    0.0275591375515573,
+    0.0282030224311952,
+    0.0303003061656573
    ],
    "ni": [
     -307.937,
     -27.203,
     -87.14,
-    78.256313568,
-    78.176189179295,
-    77.8562623752158,
-    77.4668422736585,
-    77.2110111898228
+    96.5370664799997,
+    98.0415833826166,
+    87.3991811999758,
+    79.6843532524064,
+    64.3160338463701
    ],
    "eps": [
     -1.44788203929829,
     -0.119644624282541,
     -0.362476185722249,
-    0.316041478290853,
-    0.306522225738845,
-    0.296376524076713,
-    0.286304964197774,
-    0.27704801334234
+    0.38986908287841,
+    0.384412756222703,
+    0.332703686780698,
+    0.294500527392873,
+    0.230778345324199
    ]
   },
   "bs": {
@@ -321,43 +323,43 @@
    }
   ],
   "fcf": [
-   -83.9724729640002,
-   -77.1673509187085,
-   -64.9841472687207,
-   -47.6267444410073,
-   -25.7578303154844
+   -352.2407337,
+   -544.39673444086,
+   -613.490964317235,
+   -545.80240622972,
+   -302.112808303379
   ],
   "cases": {
    "bull": {
     "growth": [
-     0.15,
-     0.1275,
-     0.105,
-     0.0825,
-     0.06
+     0.53,
+     0.53,
+     0.3933,
+     0.2567,
+     0.12
     ],
     "growth_delta": [
-     0.03,
-     0.03,
-     0.03,
-     0.030000000000000006,
+     0.030000000000000027,
+     0.030000000000000027,
+     0.02999999999999997,
+     0.02999999999999997,
      0.03
     ],
     "cogs": 0.7154,
     "margin_delta": 0.010000000000000009,
-    "tg": 0.03,
+    "tg": 0.035,
     "exit_factor": 1.1,
-    "model": 5.39089632014302,
-    "target": 250.157074791382,
-    "upside": 0.739376128434031
+    "model": 9.57882633681612,
+    "target": 10.5438529941737,
+    "upside": -0.953302391628621
    },
    "base": {
     "growth": [
-     0.12,
-     0.0975,
-     0.075,
-     0.0525,
-     0.03
+     0.5,
+     0.5,
+     0.3633,
+     0.2267,
+     0.09
     ],
     "growth_delta": [
      0.0,
@@ -368,72 +370,72 @@
     ],
     "cogs": 0.7254,
     "margin_delta": -0.0,
-    "tg": 0.025,
+    "tg": 0.03,
     "exit_factor": 1,
-    "model": 4.0399734355518,
-    "target": 187.46937,
-    "upside": 0.3035
+    "model": 7.45555261423944,
+    "target": 8.20666833187389,
+    "upside": -0.963653535002109
    },
    "bear": {
     "growth": [
-     0.09,
-     0.0675,
-     0.045,
-     0.0225,
-     0
+     0.47,
+     0.47,
+     0.3333,
+     0.1967,
+     0.06
     ],
     "growth_delta": [
-     -0.03,
-     -0.03,
-     -0.03,
+     -0.030000000000000027,
+     -0.030000000000000027,
+     -0.030000000000000027,
      -0.03,
      -0.03
     ],
     "cogs": 0.7354,
     "margin_delta": -0.010000000000000009,
-    "tg": 0.02,
+    "tg": 0.025,
     "exit_factor": 0.9,
-    "model": 3.11964611719741,
-    "target": 144.762855881022,
-    "upside": 0.00655580504117959
+    "model": 6.10088037144977,
+    "target": 6.71551853115524,
+    "upside": -0.970257679564395
    }
   },
   "dcf_inputs": {
    "rev0": 2023.994,
    "rev": [
-    2266.87328,
-    2487.8934248,
-    2674.48543166,
-    2814.89591682215,
-    2899.34279432681
+    3035.991,
+    4553.9865,
+    6208.44979545,
+    7615.90536407852,
+    8301.33684684558
    ],
    "ebit": [
-    35.363223168,
-    38.8111374268798,
-    41.7219727338959,
-    43.9123763024254,
-    45.2297475914984
+    47.3614595999997,
+    71.0421893999999,
+    96.8518168090195,
+    118.808123679624,
+    129.500854810791
    ],
    "da": [
     49.9329271,
-    55.0094962915316,
-    60.5549549466875,
-    66.3384287728888,
-    72.0992113369207
+    58.85467725914,
+    74.2477050857248,
+    95.9834261373418,
+    122.032193232883
    ],
    "capex": [
-    -90.448243872,
-    -99.26694764952,
-    -106.711968723234,
-    -112.314347081204,
-    -115.68377749364
+    -121.1360409,
+    -181.70406135,
+    -247.717146838455,
+    -303.874624026733,
+    -331.223340189139
    ],
    "nwc": [
-    -78.8203793600002,
-    -71.7210369875999,
-    -60.5491062260701,
-    -45.5632024351178,
-    -27.4030117502635
+    -328.3990795,
+    -492.58953975,
+    -536.873339373525,
+    -456.719332019953,
+    -222.422516157913
    ],
    "tax": [
     0,
@@ -442,178 +444,182 @@
     0,
     0
    ],
-   "wacc": 0.0994232104994885,
-   "g": 0.025,
-   "ev_ebitda_now": 345.998644218922,
+   "wacc": 0.0984709743129167,
+   "g": 0.03,
+   "ev_ebitda_now": 542.443462080929,
    "debt": -2617.879,
    "cash": 2464.145,
    "nci_ratio": -0.0,
    "shares": 295.657,
-   "comps_value": 12.167095551532,
+   "comps_value": 59.9484799862333,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 187.46937,
-   "base_model": 4.0399734355518,
-   "price": 143.82,
+   "anchored_base": 8.20666833187389,
+   "fade_index": [
+    1.0779999999999983,
+    1.1491479999999987,
+    1.2112019920000008,
+    1.262072475664,
+    1.2999346499339184
+   ],
+   "base_model": 7.45555261423944,
+   "price": 225.79,
    "check": {
-    "dcf": -2.07111534258822,
-    "exit": 6.0875011557017,
-    "model": 4.0399734355518,
-    "target": 187.46937
+    "dcf": -17.7385577645795,
+    "exit": 6.40319930706148,
+    "model": 7.45555261423944,
+    "target": 8.20666833187389
    }
   },
   "valuation": {
-   "dcf": -2.07111534258822,
-   "exit": 6.0875011557017,
-   "comps": 12.167095551532,
+   "dcf": -17.7385577645795,
+   "exit": 6.40319930706148,
+   "comps": 59.9484799862333,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 4.0399734355518,
+   "model_value": 7.45555261423944,
    "anchor": {
-    "street": 295,
-    "peer_up": 0.4535,
-    "peer_value": 209.04237,
-    "w_model": 0.5,
-    "w_street": 0.25,
-    "w_peer": 0.25,
-    "anchored": 128.030579217776,
-    "band": 0.15,
-    "lo": 187.46937,
-    "hi": 230.61537,
-    "upside": 0.3035
+    "street": 290.5,
+    "vs_street": -0.971749850836923,
+    "upside": -0.963653535002109,
+    "method": "independent"
    },
-   "target": 187.46937
+   "target": 8.20666833187389
   },
   "comps": [
    {
+    "name": "Forgent Power Solutions, Inc.",
+    "ticker": "FPS",
+    "price": 22.83,
+    "mcap": 6950.1369,
+    "ev": 7434.8369,
+    "ebitda": 249.4,
+    "ev_ebitda": 29.810893744988,
+    "pe": null,
+    "fwd_pe": 11.0825242718447
+   },
+   {
     "name": "PLUG Power Inc",
     "ticker": "PLUG",
-    "price": 0.88,
-    "mcap": 1231.0056,
-    "ev": 862.5056,
+    "price": 1.22,
+    "mcap": 1706.6214,
+    "ev": 1338.1214,
     "ebitda": -1429.8,
     "ev_ebitda": null,
-    "pe": null
+    "pe": null,
+    "fwd_pe": null
    },
    {
     "name": "Graftech International Ltd",
     "ticker": "EAF",
-    "price": 7.46,
-    "mcap": 200.674,
-    "ev": 1156.974,
+    "price": 8.1,
+    "mcap": 217.89,
+    "ev": 1174.19,
     "ebitda": -15.4,
     "ev_ebitda": null,
-    "pe": null
+    "pe": null,
+    "fwd_pe": null
    },
    {
     "name": "Vertiv Holdings Co",
     "ticker": "VRT",
-    "price": 166.22,
-    "mcap": 64004.6732,
-    "ev": 65189.2732,
+    "price": 202.97,
+    "mcap": 78155.6282,
+    "ev": 79340.2282,
     "ebitda": 2138.3,
-    "ev_ebitda": 30.486495440303,
-    "pe": 48.7448680351906
+    "ev_ebitda": 37.1043484076135,
+    "pe": 59.5219941348974,
+    "fwd_pe": 20.564336372847
    },
    {
     "name": "Woodward, Inc.",
     "ticker": "WWD",
-    "price": 330.76,
-    "mcap": 19296.5384,
-    "ev": 19928.1384,
-    "ebitda": 121.9,
-    "ev_ebitda": 163.479396226415,
-    "pe": 34.8535300316122
-   },
-   {
-    "name": "Franklin Electric Co Inc",
-    "ticker": "FELE",
-    "price": 96.11,
-    "mcap": 4245.1787,
-    "ev": 4312.4787,
-    "ebitda": 331.9,
-    "ev_ebitda": 12.9933073214824,
-    "pe": 29.8478260869565
+    "price": 365.06,
+    "mcap": 21297.6004,
+    "ev": 21929.2004,
+    "ebitda": 918.8,
+    "ev_ebitda": 23.8672185459295,
+    "pe": 38.4678609062171,
+    "fwd_pe": 28.1682098765432
    }
   ],
   "comps_median": {
-   "ev_ebitda": 30.486495440303,
-   "pe": 34.8535300316122
+   "ev_ebitda": 29.810893744988,
+   "pe": 48.9949275205572,
+   "fwd_pe": 20.564336372847
   },
   "comps_self": {
-   "ev_ebitda": 345.998644218922,
-   "pe": -396.770893275189
+   "ev_ebitda": 542.443462080929,
+   "pe": -622.909887307781,
+   "fwd_pe": 42.203738317757,
+   "fwd_eps": 5.35
   },
   "wacc": {
-   "rf": 0.0482,
+   "rf": 0.05076,
    "beta": 1,
-   "erp": 0.055,
-   "ke": 0.1032,
-   "kd_at": 0.038078,
-   "we": 0.942004399427052,
-   "wd": 0.0579956005729481,
-   "wacc": 0.0994232104994885
+   "erp": 0.05,
+   "ke": 0.10076,
+   "kd_at": 0.0401004,
+   "we": 0.962264411781758,
+   "wd": 0.0377355882182424,
+   "wacc": 0.0984709743129167
   },
   "sens": {
    "g": [
-    0.015,
     0.02,
     0.025,
     0.03,
-    0.035
+    0.035,
+    0.04
    ],
    "wacc": [
-    0.0894232104994885,
-    0.0944232104994885,
-    0.0994232104994885,
-    0.104423210499488,
-    0.109423210499488
+    0.0884709743129167,
+    0.0934709743129167,
+    0.0984709743129167,
+    0.103470974312917,
+    0.108470974312917
    ],
    "grid": [
     [
-     -2.11599559033076,
-     -2.1758493625227,
-     -2.24499385023904,
-     -2.32577427736949,
-     -2.42139771475035
+     -18.7528652737809,
+     -19.4654543359309,
+     -20.2999139621555,
+     -21.2904320176395,
+     -22.4853028986082
     ],
     [
-     -2.04195347383381,
-     -2.09332164418409,
-     -2.15208909353353,
-     -2.21997863550981,
-     -2.29929292909503
+     -17.6447091870477,
+     -18.235433512698,
+     -18.9192278332627,
+     -19.7199680964253,
+     -20.670460682872
     ],
     [
-     -1.97620987308046,
-     -2.02067527362464,
-     -2.07111534258822,
-     -2.1288210030738,
-     -2.19548394154013
+     -16.676887465461,
+     -17.1715971141321,
+     -17.7385577645795,
+     -18.3948443875025,
+     -19.1633724482731
     ],
     [
-     -1.91738358401791,
-     -1.95616618160181,
-     -1.99983180989424,
-     -2.04936464386073,
-     -2.10603238755123
+     -15.8241339719057,
+     -16.2421373032628,
+     -16.7170343038908,
+     -17.2612887228108,
+     -17.8912916944844
     ],
     [
-     -1.86438566052292,
-     -1.89844005049783,
-     -1.93652821149061,
-     -1.97941196822339,
-     -2.02805787314152
+     -15.0668995982032,
+     -15.4228727751198,
+     -15.8242096269535,
+     -16.2801717039985,
+     -16.8027258051268
     ]
    ]
   },
   "price_history": [
-   [
-    "2025-11-25",
-    94.29
-   ],
    [
     "2025-12-03",
     102.5
@@ -815,23 +821,25 @@
     156.41
    ],
    [
-    "2026-11-25",
-    143.82
+    "2026-12-02",
+    225.79
    ]
   ],
   "dates": {
    "tenk_filed": "2026-02-09",
-   "price_date": "2026-11-25",
-   "generated_at": "2026-11-25T14:59:15Z"
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:35:16Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1664703&type=10-K"
  },
  "changes": [
-  "Target fell from $195.73 to $187.47 (-4.2%) since v10 on 2026-11-25.",
-  "Share price moved -8.0% ($156.41 to $143.82), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved -2.6% to $4.04.",
-  "Peers' average analyst upside went from 40.1% to 45.3%.",
-  "WACC moved from 10.05% to 9.94%."
+  "Target fell from $187.47 to $8.21 (-95.6%) since v11 on 2026-11-25.",
+  "Share price moved +57.0% ($143.82 to $225.79), which moves the peer-relative value and the anchoring band with it.",
+  "Model value (DCF, exit multiple and comps) moved +84.5% to $7.46.",
+  "Street median target moved -1.5% to $290.50.",
+  "Peer set changed: added FPS; removed FELE.",
+  "Peers' average analyst upside went from 45.3% to 49.4%.",
+  "Rating changed from Buy to Sell."
  ],
  "backtest": [
   {
@@ -863,8 +871,8 @@
  "forecasts": [
   {
    "base_fy": "FY2025",
-   "made": "2026-11-25",
-   "version": 11,
+   "made": "2026-12-02",
+   "version": 12,
    "years": [
     "FY2026",
     "FY2027",
@@ -873,11 +881,11 @@
     "FY2030"
    ],
    "revenue": [
-    2266.8733,
-    2487.8934,
-    2674.4854,
-    2814.8959,
-    2899.3428
+    3035.991,
+    4553.9865,
+    6208.4498,
+    7615.9054,
+    8301.3368
    ],
    "gm": [
     0.2746,
@@ -894,14 +902,119 @@
     0.0156
    ],
    "eps": [
-    0.316,
-    0.3065,
-    0.2964,
-    0.2863,
-    0.277
+    0.3899,
+    0.3844,
+    0.3327,
+    0.2945,
+    0.2308
    ]
   }
  ],
+ "news": {
+  "items": [
+   {
+    "title": "If You\u2019d Invested $1,000 in Bloom Energy 8 Years Ago, Here\u2019s What You\u2019d Have Today",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/d-invested-1-000-bloom-191502867.html",
+    "published": "2026-12-02T19:15:02Z",
+    "tickers": [
+     "BE",
+     "NVDA"
+    ]
+   },
+   {
+    "title": "What Triggered Bloom Energy Stock's Move?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/triggered-bloom-energy-stocks-move-174727047.html",
+    "published": "2026-12-02T17:47:27Z",
+    "tickers": [
+     "BE",
+     "SPCX",
+     "^GSPC"
+    ]
+   },
+   {
+    "title": "Bloom Energy\u2019s 138% Growth Attacks the Real AI Bottleneck\u2014While Vertiv Just Cools What Already Has Power",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-138-growth-attacks-174516374.html",
+    "published": "2026-12-02T17:45:16Z",
+    "tickers": [
+     "BE",
+     "VRT",
+     "ORCL",
+     "NVDA"
+    ]
+   },
+   {
+    "title": "Bloom Energy\u2019s 2027 Bull Case: A 4.3GW SpaceX Catalyst Could Turn Today\u2019s ~$220 Price Into $350",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-2027-bull-case-174510833.html",
+    "published": "2026-12-02T17:45:10Z",
+    "tickers": [
+     "BE",
+     "SPCX",
+     "ORCL",
+     "AEP",
+     "GOOGN"
+    ]
+   },
+   {
+    "title": "Bloom Energy Just Gained 43% in a Week. Is SpaceX\u2019s 4.3GW Plan Really That Good?",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-just-gained-43-152038160.html",
+    "published": "2026-12-02T15:20:38Z",
+    "tickers": [
+     "BE",
+     "SPCX",
+     "ORCL",
+     "GEV"
+    ]
+   },
+   {
+    "title": "Is Bloom Energy Stock Still A Buy Today?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-still-buy-151203761.html",
+    "published": "2026-12-02T15:12:03Z",
+    "tickers": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Bloom Energy Is Down 53% From Its High. Here\u2019s What It Takes to Get Back to the Peak.",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-down-53-high-150501338.html",
+    "published": "2026-12-02T15:05:01Z",
+    "tickers": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-just-rallied-45-150500394.html",
+    "published": "2026-12-02T15:05:00Z",
+    "tickers": [
+     "BE",
+     "SPCX",
+     "FCEL",
+     "ORCL",
+     "PLUG",
+     "^NDX"
+    ]
+   },
+   {
+    "title": "SpaceX Taps Bloom Energy for $24 Billion Texas Data Center, Shares Soar",
+    "publisher": "Benzinga",
+    "url": "https://finance.yahoo.com/technology/articles/spacex-taps-bloom-energy-24-143006352.html",
+    "published": "2026-12-02T14:30:00Z",
+    "tickers": [
+     "BE"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:35:27Z"
+ },
  "history": [
   {
    "date": "2026-11-24",
@@ -972,26 +1085,21 @@
    "price": 143.82,
    "target": 187.47,
    "rating": "Buy"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 12,
+   "price": 225.79,
+   "target": 8.21,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_v11.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_tearsheet_v11.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v11.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_v12.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_tearsheet_v12.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v12.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-11-24T02:49:22Z",
- "mark": {
-  "price": 224.85,
-  "date": "2026-12-02"
- },
- "track": null,
- "latest_filing_seen": {
-  "form": "10-Q",
-  "filed": "2026-10-22",
-  "accession": "0001628280-26-066931",
-  "period": "2026-09-30",
-  "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
- }
+ "first_generated_at": "2026-11-24T02:49:22Z"
 }

@@ -9,28 +9,28 @@
  "city": "Austin",
  "state": "TX",
  "website": "https://www.tesla.com",
- "generated_at": "2026-12-02T20:35:14Z",
- "version": 1,
- "price": 426.61,
+ "generated_at": "2026-12-02T23:30:23Z",
+ "version": 2,
+ "price": 424.59,
  "price_date": "2026-12-02",
- "target": 532.96,
- "upside": 0.2493,
- "rating": "Buy",
+ "target": 35.53,
+ "upside": -0.9163,
+ "rating": "Sell",
  "scenarios": {
-  "bear": 438.92,
-  "base": 532.96,
-  "bull": 653.79
+  "bear": 28.29,
+  "base": 35.53,
+  "bull": 44.86
  },
  "model_scenarios": {
-  "base": 28.32,
-  "bull": 34.73,
-  "bear": 23.32
+  "base": 31.57,
+  "bull": 39.85,
+  "bear": 25.13
  },
- "dcf_value": 7.05644642034166,
- "comps_value": 9.71535641235648,
- "exit_value": 58.8741260083473,
- "model_value": 28.3153002539469,
- "peer_avg_upside": 0.39929948156276257,
+ "dcf_value": 0.803471611597676,
+ "comps_value": 12.3387217000177,
+ "exit_value": 71.9459099095811,
+ "model_value": 31.5674969484751,
+ "peer_avg_upside": 0.40544107494847753,
  "anchor_peers": [
   "STLA",
   "GM",
@@ -38,7 +38,7 @@
   "LI",
   "NIO"
  ],
- "wacc": 0.1461,
+ "wacc": 0.1252,
  "peers": [
   "STLA",
   "GM",
@@ -105,7 +105,7 @@
   "is_10q": true,
   "label": "Quarter ended Sep 30, 2026"
  },
- "pe_ttm": 468.8,
+ "pe_ttm": 466.58,
  "guidance": {
   "filed": "2026-10-21",
   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
@@ -121,14 +121,14 @@
   "period": "2026-09-30",
   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
  },
- "ev_ebitda": 178.788075693127,
+ "ev_ebitda": 177.937295601492,
  "ebitda_margin": 0.0989697027217986,
- "growth_next": -0.0101,
+ "growth_next": 0.13,
  "quality": {
   "grade": "High",
   "score": 2.5,
   "reasons": [
-   "model value far from the street before anchoring"
+   "model value far from the street's target"
   ]
  },
  "detail": {
@@ -148,31 +148,31 @@
     96773,
     97690,
     94827,
-    93869.2473,
-    93859.86037527,
-    94789.0729929852,
-    96684.8544528449,
-    99585.4000864302
+    107154.51,
+    122306.157714,
+    136872.821097737,
+    150122.110179998,
+    161321.219599426
    ],
    "growth": [
     null,
     0.0094757835346635,
     -0.0293069915037363,
-    -0.0101,
-    -9.9999999999989e-05,
-    0.00990000000000002,
-    0.02,
-    0.03
+    0.13,
+    0.1414,
+    0.1191,
+    0.0968,
+    0.0746
    ],
    "gross": [
     17660,
     17450,
     17094,
-    16924.62528819,
-    16922.9328256612,
-    17090.4698606352,
-    17432.2792578479,
-    17955.2476355834
+    19319.958153,
+    22051.8002358342,
+    24678.1696439221,
+    27067.0164654537,
+    29086.2158937766
    ],
    "gm": [
     0.182488917363314,
@@ -188,61 +188,61 @@
     8891,
     7076,
     4355,
-    6955.71122493,
-    6955.0156538075,
-    7023.87030878021,
-    7164.3477149558,
-    7379.27814640449
+    7940.149191,
+    9062.88628660741,
+    10142.2760433423,
+    11124.0483643379,
+    11953.9023723175
    ],
    "ebit_m": [
     0.0918747997891974,
     0.0724332070836319,
     0.0459257384500195,
     0.0741,
+    0.0741000000000001,
     0.0741,
     0.0741,
-    0.0740999999999999,
     0.0741000000000001
    ],
    "ebitda": [
     12221,
     11196,
     9385,
-    12661.98842493,
-    13072.6218284521,
-    13494.933621,
-    13951.2452361758,
-    14462.1541836417
+    13646.426391,
+    15352.0955424954,
+    17128.2844976639,
+    18897.1800872279,
+    20574.7836740868
    ],
    "ebitda_m": [
     0.126285224184432,
     0.114607431671614,
     0.0989697027217986,
-    0.13488963413612,
-    0.13927808731214,
-    0.142368030353021,
-    0.144296077344565,
-    0.145223638917853
+    0.127352795425969,
+    0.125521852942144,
+    0.125140143677122,
+    0.125878726754973,
+    0.127539227171575
    ],
    "ni": [
     14997,
     7091,
     3794,
-    5355.40002546054,
-    5462.13762476587,
-    5619.26465781467,
-    5825.15001261098,
-    6078.44626435619
+    6063.07278672947,
+    6700.45102326467,
+    7252.31472976687,
+    7750.69931059379,
+    8165.93993837341
    ],
    "eps": [
     4.30329985652798,
     2.02715837621498,
     1.07539682539683,
-    1.50861710272178,
-    1.52920403766027,
-    1.56350030997022,
-    1.61079875633089,
-    1.67048446168216
+    1.7079686405537,
+    1.87588769504144,
+    2.01787903195181,
+    2.14326099468178,
+    2.24417148541288
    ]
   },
   "bs": {
@@ -317,43 +317,43 @@
    }
   ],
   "fcf": [
-   2375.86640294887,
-   2564.61834281322,
-   2665.31198561187,
-   2685.28834016646,
-   2638.49750955435
+   -1206.8681688936,
+   -1855.57705016715,
+   -1574.92523696339,
+   -984.282697625529,
+   -85.4941720606221
   ],
   "cases": {
    "bull": {
     "growth": [
-     0.0199,
-     0.0299,
-     0.0399,
-     0.05,
-     0.06
+     0.16,
+     0.1714,
+     0.1491,
+     0.1268,
+     0.1046
     ],
     "growth_delta": [
      0.03,
      0.03,
+     0.030000000000000013,
      0.03,
-     0.030000000000000002,
      0.03
     ],
     "cogs": 0.8097,
     "margin_delta": 0.010000000000000009,
-    "tg": 0.03,
+    "tg": 0.035,
     "exit_factor": 1.1,
-    "model": 34.7343292578926,
-    "target": 653.785850099303,
-    "upside": 0.532514123202229
+    "model": 39.8485296654075,
+    "target": 44.8555173421308,
+    "upside": -0.894355690567063
    },
    "base": {
     "growth": [
-     -0.0101,
-     -0.0001,
-     0.0099,
-     0.02,
-     0.03
+     0.13,
+     0.1414,
+     0.1191,
+     0.0968,
+     0.0746
     ],
     "growth_delta": [
      0.0,
@@ -364,19 +364,19 @@
     ],
     "cogs": 0.8197,
     "margin_delta": -0.0,
-    "tg": 0.025,
+    "tg": 0.03,
     "exit_factor": 1,
-    "model": 28.3153002539469,
-    "target": 532.963873,
-    "upside": 0.2493
+    "model": 31.5674969484751,
+    "target": 35.5339687237994,
+    "upside": -0.916309925519208
    },
    "bear": {
     "growth": [
-     -0.0401,
-     -0.0301,
-     -0.0201,
-     -0.01,
-     0
+     0.1,
+     0.1114,
+     0.0891,
+     0.0668,
+     0.0446
     ],
     "growth_delta": [
      -0.03,
@@ -387,49 +387,49 @@
     ],
     "cogs": 0.8297,
     "margin_delta": -0.010000000000000009,
-    "tg": 0.02,
+    "tg": 0.025,
     "exit_factor": 0.9,
-    "model": 23.3186947195335,
-    "target": 438.915418150824,
-    "upside": 0.0288446547216989
+    "model": 25.1307300192033,
+    "target": 28.2884188114812,
+    "upside": -0.93337474078174
    }
   },
   "dcf_inputs": {
    "rev0": 94827,
    "rev": [
-    93869.2473,
-    93859.86037527,
-    94789.0729929852,
-    96684.8544528449,
-    99585.4000864302
+    107154.51,
+    122306.157714,
+    136872.821097737,
+    150122.110179998,
+    161321.219599426
    ],
    "ebit": [
-    6955.71122493,
-    6955.0156538075,
-    7023.87030878021,
-    7164.3477149558,
-    7379.27814640449
+    7940.149191,
+    9062.88628660741,
+    10142.2760433423,
+    11124.0483643379,
+    11953.9023723175
    ],
    "da": [
     5706.2772,
-    6117.60617464464,
-    6471.06331221982,
-    6786.89752121995,
-    7082.87603723717
+    6289.209255888,
+    6986.00845432152,
+    7773.13172289003,
+    8620.88130176928
    ],
    "capex": [
-    -8635.9707516,
-    -8635.10715452484,
-    -8720.59471535464,
-    -8895.00660966173,
-    -9161.85680795158
+    -9858.21492,
+    -11252.166509688,
+    -12592.2995409918,
+    -13811.2341365599,
+    -14841.5522031472
    ],
    "nwc": [
-    225.108475860001,
-    2.17588915241504,
-    -215.391484786378,
-    -439.442142395477,
-    -672.346477865081
+    -2854.415418,
+    -3512.1519401052,
+    -3376.55257235032,
+    -3071.1852092681,
+    -2595.95356342338
    ],
    "tax": [
     0.2696,
@@ -438,49 +438,49 @@
     0.2696,
     0.2696
    ],
-   "wacc": 0.146097884967223,
-   "g": 0.025,
-   "ev_ebitda_now": 178.788075693127,
+   "wacc": 0.125222288500708,
+   "g": 0.03,
+   "ev_ebitda_now": 177.937295601492,
    "debt": -8153,
    "cash": 16513,
-   "nci_ratio": -0.015800000000000012,
+   "nci_ratio": -0.015800000000000015,
    "shares": 3952.758,
-   "comps_value": 9.71535641235648,
+   "comps_value": 12.3387217000177,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 532.963873,
-   "base_model": 28.3153002539469,
-   "price": 426.61,
+   "anchored_base": 35.5339687237994,
+   "fade_index": [
+    1.0656799999999993,
+    1.1261679967999996,
+    1.1800438737669072,
+    1.2259711813339165,
+    1.2627503167739365
+   ],
+   "base_model": 31.5674969484751,
+   "price": 424.59,
    "check": {
-    "dcf": 7.05644642034166,
-    "exit": 58.8741260083473,
-    "model": 28.3153002539469,
-    "target": 532.963873
+    "dcf": 0.803471611597676,
+    "exit": 71.9459099095811,
+    "model": 31.5674969484751,
+    "target": 35.5339687237994
    }
   },
   "valuation": {
-   "dcf": 7.05644642034166,
-   "exit": 58.8741260083473,
-   "comps": 9.71535641235648,
+   "dcf": 0.803471611597676,
+   "exit": 71.9459099095811,
+   "comps": 12.3387217000177,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 28.3153002539469,
+   "model_value": 31.5674969484751,
    "anchor": {
     "street": 443.5,
-    "peer_up": 0.3993,
-    "peer_value": 596.955373,
-    "w_model": 0.5,
-    "w_street": 0.25,
-    "w_peer": 0.25,
-    "anchored": 274.271493376973,
-    "band": 0.15,
-    "lo": 532.963873,
-    "hi": 660.946873,
-    "upside": 0.2493
+    "vs_street": -0.919878311783992,
+    "upside": -0.916309925519208,
+    "method": "independent"
    },
-   "target": 532.963873
+   "target": 35.5339687237994
   },
   "comps": [
    {
@@ -491,338 +491,347 @@
     "ev": 12368.3272,
     "ebitda": -20895.8,
     "ev_ebitda": null,
-    "pe": null
+    "pe": null,
+    "fwd_pe": 3.03333333333333
    },
    {
     "name": "General Motors Co",
     "ticker": "GM",
-    "price": 82.49,
-    "mcap": 69584.4395,
-    "ev": 48639.4395,
+    "price": 81.86,
+    "mcap": 69053.003,
+    "ev": 48108.003,
     "ebitda": 14889,
-    "ev_ebitda": 3.26680364698771,
-    "pe": 25.2262996941896
+    "ev_ebitda": 3.23111041708644,
+    "pe": 25.0336391437309,
+    "fwd_pe": 5.55359565807327
    },
    {
     "name": "FORD Motor Co",
     "ticker": "F",
-    "price": 11.65,
-    "mcap": 43423.3945,
-    "ev": 20067.3945,
+    "price": 11.47,
+    "mcap": 42752.4751,
+    "ev": 19396.4751,
     "ebitda": 6805,
-    "ev_ebitda": 2.94891910360029,
-    "pe": null
+    "ev_ebitda": 2.85032698016165,
+    "pe": null,
+    "fwd_pe": 6.13368983957219
    },
    {
     "name": "Li Auto Inc.",
     "ticker": "LI",
-    "price": 11.79,
-    "mcap": 12631.3344,
-    "ev": 5550.4344,
-    "ebitda": 617.5,
-    "ev_ebitda": 8.98855773279352,
-    "pe": 73.6875
+    "price": 11.77,
+    "mcap": 12609.9072,
+    "ev": 5514.8072,
+    "ebitda": 618.7,
+    "ev_ebitda": 8.91354000323258,
+    "pe": 73.5625,
+    "fwd_pe": 30.1794871794872
    },
    {
     "name": "NIO Inc.",
     "ticker": "NIO",
     "price": 2.52,
     "mcap": 5727.0528,
-    "ev": 5428.0528,
-    "ebitda": -1034.9,
+    "ev": 5427.4528,
+    "ebitda": -1036.9,
     "ev_ebitda": null,
-    "pe": null
+    "pe": null,
+    "fwd_pe": 21
    }
   ],
   "comps_median": {
-   "ev_ebitda": 3.26680364698771,
-   "pe": 49.4568998470948
+   "ev_ebitda": 3.23111041708644,
+   "pe": 49.2980695718654,
+   "fwd_pe": 6.13368983957219
   },
   "comps_self": {
-   "ev_ebitda": 178.788075693127,
-   "pe": 396.700073800738
+   "ev_ebitda": 177.937295601492,
+   "pe": 394.821697416974,
+   "fwd_pe": 196.569444444444,
+   "fwd_eps": 2.16
   },
   "wacc": {
    "rf": 0.05076,
-   "beta": 1.743,
-   "erp": 0.055,
-   "ke": 0.146625,
+   "beta": 1.49781,
+   "erp": 0.05,
+   "ke": 0.1256505,
    "kd_at": 0.0370746115953013,
-   "we": 0.995188378238977,
-   "wd": 0.00481162176102275,
-   "wacc": 0.146097884967223
+   "we": 0.995165597466707,
+   "wd": 0.00483440253329265,
+   "wacc": 0.125222288500708
   },
   "sens": {
    "g": [
-    0.015,
     0.02,
     0.025,
     0.03,
-    0.035
+    0.035,
+    0.04
    ],
    "wacc": [
-    0.136097884967223,
-    0.141097884967223,
-    0.146097884967223,
-    0.151097884967223,
-    0.156097884967223
+    0.115222288500708,
+    0.120222288500708,
+    0.125222288500708,
+    0.130222288500708,
+    0.135222288500708
    ],
    "grid": [
     [
-     7.20732711285938,
-     7.34757165081041,
-     7.5004396998204,
-     7.66771595772703,
-     7.85153818570621
+     0.773831504378022,
+     0.767968749759919,
+     0.761418058368321,
+     0.754050799472351,
+     0.745704142176943
     ],
     [
-     7.00423265305675,
-     7.13110701331696,
-     7.26890959679984,
-     7.41911588927533,
-     7.58347951321148
+     0.793907913601937,
+     0.788838399663814,
+     0.783206994199509,
+     0.776914798516663,
+     0.769838257759593
     ],
     [
-     6.81660690634976,
-     6.93177163684281,
-     7.05644642034166,
-     7.19185996824902,
-     7.33946218635
+     0.812749429374952,
+     0.808341951486246,
+     0.803471611597676,
+     0.79806145610816,
+     0.792016471915415
     ],
     [
-     6.64274575120856,
-     6.74760669018218,
-     6.86078346561896,
-     6.98330613305602,
-     7.11638219407744
+     0.830510443125965,
+     0.826659605904543,
+     0.822424539059249,
+     0.817744716378743,
+     0.812546194521096
     ],
     [
-     6.4811865933021,
-     6.57694116559662,
-     6.67999978954067,
-     6.79123132010968,
-     6.91164810858794
+     0.847318858449927,
+     0.843939198295973,
+     0.840238345721469,
+     0.836168228721868,
+     0.831670678495898
     ]
    ]
   },
   "price_history": [
    [
-    "2025-12-02",
-    429.24
+    "2025-12-03",
+    446.74
    ],
    [
-    "2025-12-09",
-    445.17
+    "2025-12-10",
+    451.45
    ],
    [
-    "2025-12-16",
-    489.88
+    "2025-12-17",
+    467.26
    ],
    [
-    "2025-12-23",
-    485.56
+    "2025-12-24",
+    485.4
    ],
    [
-    "2025-12-31",
-    449.72
+    "2026-01-02",
+    438.07
    ],
    [
-    "2026-01-08",
-    435.8
+    "2026-01-09",
+    445.01
    ],
    [
-    "2026-01-15",
-    438.57
+    "2026-01-16",
+    437.5
    ],
    [
-    "2026-01-23",
-    449.06
+    "2026-01-26",
+    435.2
    ],
    [
-    "2026-01-30",
-    430.41
+    "2026-02-02",
+    421.81
    ],
    [
-    "2026-02-06",
-    411.11
+    "2026-02-09",
+    417.32
    ],
    [
-    "2026-02-13",
-    417.44
+    "2026-02-17",
+    410.63
    ],
    [
-    "2026-02-23",
-    399.83
+    "2026-02-24",
+    409.38
    ],
    [
-    "2026-03-02",
-    403.32
+    "2026-03-03",
+    392.43
    ],
    [
-    "2026-03-09",
-    398.68
+    "2026-03-10",
+    399.24
    ],
    [
-    "2026-03-16",
-    395.56
+    "2026-03-17",
+    399.27
    ],
    [
-    "2026-03-23",
-    380.85
+    "2026-03-24",
+    383.03
    ],
    [
-    "2026-03-30",
-    355.28
+    "2026-03-31",
+    371.75
    ],
    [
-    "2026-04-07",
-    346.65
+    "2026-04-08",
+    343.25
    ],
    [
-    "2026-04-14",
-    364.2
+    "2026-04-15",
+    391.95
    ],
    [
-    "2026-04-21",
-    386.42
+    "2026-04-22",
+    387.51
    ],
    [
-    "2026-04-28",
-    376.02
+    "2026-04-29",
+    372.8
    ],
    [
-    "2026-05-05",
-    389.37
+    "2026-05-06",
+    398.73
    ],
    [
-    "2026-05-12",
-    433.45
+    "2026-05-13",
+    445.27
    ],
    [
-    "2026-05-19",
-    404.11
+    "2026-05-20",
+    417.26
    ],
    [
-    "2026-05-27",
-    440.36
+    "2026-05-28",
+    442.1
    ],
    [
-    "2026-06-03",
-    423.7
+    "2026-06-04",
+    418.45
    ],
    [
-    "2026-06-10",
-    381.59
+    "2026-06-11",
+    399.15
    ],
    [
-    "2026-06-17",
-    396.38
+    "2026-06-18",
+    400.49
    ],
    [
-    "2026-06-25",
-    375.12
+    "2026-06-26",
+    379.71
    ],
    [
-    "2026-07-02",
-    393.45
+    "2026-07-06",
+    419.77
    ],
    [
-    "2026-07-10",
-    407.76
+    "2026-07-13",
+    394.76
    ],
    [
-    "2026-07-17",
-    380.84
+    "2026-07-20",
+    369.57
    ],
    [
-    "2026-07-24",
-    313.03
+    "2026-07-27",
+    309.22
    ],
    [
-    "2026-07-31",
-    311.21
+    "2026-08-03",
+    322.08
    ],
    [
-    "2026-08-07",
-    328.58
+    "2026-08-10",
+    330.88
    ],
    [
-    "2026-08-14",
-    342.27
+    "2026-08-17",
+    339.3
    ],
    [
-    "2026-08-21",
-    362.86
+    "2026-08-24",
+    348.95
    ],
    [
-    "2026-08-28",
-    348.75
+    "2026-08-31",
+    367.95
    ],
    [
-    "2026-09-04",
-    354.08
+    "2026-09-08",
+    368.16
    ],
    [
-    "2026-09-14",
-    358.97
+    "2026-09-15",
+    356.58
    ],
    [
-    "2026-09-21",
-    375.3
+    "2026-09-22",
+    378.9
    ],
    [
-    "2026-09-28",
-    357.45
+    "2026-09-29",
+    352.84
    ],
    [
-    "2026-10-05",
-    378.73
+    "2026-10-06",
+    380.68
    ],
    [
-    "2026-10-12",
-    378.03
+    "2026-10-13",
+    375.23
    ],
    [
-    "2026-10-19",
-    368.06
+    "2026-10-20",
+    373.71
    ],
    [
-    "2026-10-26",
-    391.62
+    "2026-10-27",
+    407.46
    ],
    [
-    "2026-11-02",
-    403.82
+    "2026-11-03",
+    398.5
    ],
    [
-    "2026-11-09",
-    378.05
+    "2026-11-10",
+    379.78
    ],
    [
-    "2026-11-16",
-    379.74
+    "2026-11-17",
+    380.11
    ],
    [
-    "2026-11-23",
-    385.46
-   ],
-   [
-    "2026-12-01",
-    424.46
+    "2026-11-24",
+    384.68
    ],
    [
     "2026-12-02",
-    426.61
+    424.59
    ]
   ],
   "dates": {
    "tenk_filed": "2026-04-30",
    "price_date": "2026-12-02",
-   "generated_at": "2026-12-02T20:35:14Z"
+   "generated_at": "2026-12-02T23:30:23Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605&type=10-K"
  },
- "changes": [],
+ "changes": [
+  "Target fell from $532.96 to $35.53 (-93.3%) since v1 on 2026-12-02.",
+  "Model value (DCF, exit multiple and comps) moved +11.5% to $31.57.",
+  "WACC moved from 14.61% to 12.52%.",
+  "Rating changed from Buy to Sell."
+ ],
  "backtest": [
   {
    "year": "FY2024",
@@ -854,7 +863,7 @@
   {
    "base_fy": "FY2025",
    "made": "2026-12-02",
-   "version": 1,
+   "version": 2,
    "years": [
     "FY2026",
     "FY2027",
@@ -863,11 +872,11 @@
     "FY2030"
    ],
    "revenue": [
-    93869.2473,
-    93859.8604,
-    94789.073,
-    96684.8545,
-    99585.4001
+    107154.51,
+    122306.1577,
+    136872.8211,
+    150122.1102,
+    161321.2196
    ],
    "gm": [
     0.1803,
@@ -884,16 +893,73 @@
     0.0741
    ],
    "eps": [
-    1.5086,
-    1.5292,
-    1.5635,
-    1.6108,
-    1.6705
+    1.708,
+    1.8759,
+    2.0179,
+    2.1433,
+    2.2442
    ]
   }
  ],
  "news": {
   "items": [
+   {
+    "title": "SpaceX and Tesla Could Announce a Merger Soon. Here\u2019s What I\u2019m Doing With SpaceX's Stock.",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-could-announce-merger-230601743.html",
+    "published": "2026-12-02T23:06:01Z",
+    "tickers": [
+     "SPCX",
+     "TSLA",
+     "NVDA"
+    ]
+   },
+   {
+    "title": "Tesla To Release Cybercab In Miami",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/665f45de-4996-36cc-b628-79b65241baf7/tesla-to-release-cybercab-in.html",
+    "published": "2026-12-02T21:02:01Z",
+    "tickers": [
+     "TSLA"
+    ]
+   },
+   {
+    "title": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/technology/articles/market-chatter-tesla-spacex-joint-204242146.html",
+    "published": "2026-12-02T20:42:42Z",
+    "tickers": [
+     "TSM",
+     "SPCX",
+     "TSLA",
+     "INTC",
+     "0981.HK",
+     "ASML"
+    ]
+   },
+   {
+    "title": "Kimbal Musk Sees Tesla-SpaceX Combine Among 'Few Winners' In AI, Backs Space Data Centers: 'If Anyone Can Do It, My Brother Can'",
+    "publisher": "Benzinga",
+    "url": "https://finance.yahoo.com/technology/ai/articles/kimbal-musk-sees-tesla-spacex-203006361.html",
+    "published": "2026-12-02T20:30:06Z",
+    "tickers": [
+     "TSLA",
+     "SPCX"
+    ]
+   },
+   {
+    "title": "Plot Twist: Tesla Weighs Intel to Make Its AI Chips as Musk\u2019s Terafab Slips",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/technology/ai/articles/plot-twist-tesla-weighs-intel-202233430.html",
+    "published": "2026-12-02T20:22:33Z",
+    "tickers": [
+     "TSLA",
+     "INTC",
+     "SPCX",
+     "ASML",
+     "TSM"
+    ]
+   },
    {
     "title": "Tesla Could Use Intel AI Chips for Its Self-Driving Cars and Robots",
     "publisher": "BeInCrypto",
@@ -916,15 +982,6 @@
     ]
    },
    {
-    "title": "Tesla To Release Cybercab In Miami; Stock Inches Up",
-    "publisher": "Investor's Business Daily",
-    "url": "https://finance.yahoo.com/m/665f45de-4996-36cc-b628-79b65241baf7/tesla-to-release-cybercab-in.html",
-    "published": "2026-12-02T18:09:29Z",
-    "tickers": [
-     "TSLA"
-    ]
-   },
-   {
     "title": "Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced",
     "publisher": "Motley Fool",
     "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-tesla-stock-day-spacex-172502389.html",
@@ -933,70 +990,10 @@
      "TSLA",
      "SPCX"
     ]
-   },
-   {
-    "title": "Should Tesla Stock Holders Sell Over One Worrying Number?",
-    "publisher": "Trefis",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-holders-sell-over-163716598.html",
-    "published": "2026-12-02T16:37:16Z",
-    "tickers": [
-     "TSLA"
-    ]
-   },
-   {
-    "title": "Elon Musk Says Tesla Will \u2018Probably Rent\u2019 Optimus Robots 5x More Productive Than Humans Since They Never Take Vacations, Bathroom Breaks, or Eat",
-    "publisher": "Benzinga",
-    "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-tesla-probably-160010540.html",
-    "published": "2026-12-02T16:00:00Z",
-    "tickers": [
-     "TSLA",
-     "SOFI"
-    ]
-   },
-   {
-    "title": "Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady",
-    "publisher": "24/7 Wall St.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nio-slides-5-citi-cuts-155712042.html",
-    "published": "2026-12-02T15:57:12Z",
-    "tickers": [
-     "NIO",
-     "XPEV",
-     "LI",
-     "TSLA",
-     "RIVN",
-     "LI",
-     "XPEV"
-    ]
-   },
-   {
-    "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-    "publisher": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
-    "published": "2026-12-02T15:53:38Z",
-    "tickers": [
-     "TSLA",
-     "INTC",
-     "SPCX",
-     "NVDA",
-     "ASML"
-    ]
-   },
-   {
-    "title": "Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
-    "publisher": "MT Newswires",
-    "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-151944533.html",
-    "published": "2026-12-02T15:19:44Z",
-    "tickers": [
-     "TSM",
-     "SPCX",
-     "TSLA",
-     "INTC",
-     "ASML"
-    ]
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T20:35:25Z"
+  "fetched_at": "2026-12-02T23:30:42Z"
  },
  "history": [
   {
@@ -1005,13 +1002,20 @@
    "price": 426.61,
    "target": 532.96,
    "rating": "Buy"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 2,
+   "price": 424.59,
+   "target": 35.53,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_v1.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_tearsheet_v1.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_report_v1.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_v2.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_tearsheet_v2.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_report_v2.pdf"
  },
  "times_generated": 1,
  "first_generated_at": "2026-12-02T20:35:14Z"

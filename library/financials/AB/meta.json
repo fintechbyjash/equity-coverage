@@ -9,17 +9,17 @@
  "city": "Nashville",
  "state": "TN",
  "website": "https://www.alliancebernstein.com/corporate/en/home.html",
- "generated_at": "2026-12-01T20:21:06Z",
- "version": 1,
- "price": 31.25,
- "price_date": "2026-12-01",
- "target": 32.31,
- "upside": 0.034,
- "rating": "Hold",
+ "generated_at": "2026-12-02T23:32:03Z",
+ "version": 2,
+ "price": 31.49,
+ "price_date": "2026-12-02",
+ "target": 14.71,
+ "upside": -0.5328,
+ "rating": "Sell",
  "scenarios": {
-  "bear": 32.31,
-  "base": 32.31,
-  "bull": 32.31
+  "bear": 14.71,
+  "base": 14.71,
+  "bull": 14.71
  },
  "model_scenarios": {
   "base": 13.49,
@@ -32,7 +32,7 @@
  "model_value": 13.488834016817,
  "peer_avg_upside": null,
  "anchor_peers": [],
- "wacc": 0.089,
+ "wacc": 0.0907,
  "peers": [],
  "peer_matches": {},
  "consensus": {
@@ -66,7 +66,7 @@
  },
  "ev_ebitda": 0,
  "ebitda_margin": 0,
- "growth_next": 0.03,
+ "growth_next": 0.0309,
  "quality": {
   "grade": "Low",
   "score": -1.0,
@@ -74,7 +74,7 @@
    "gaps in revenue, operating income, capital expenditures",
    "only 0 usable peers",
    "business model doesn't fit EV/EBITDA and free cash flow",
-   "model value far from the street before anchoring"
+   "model value far from the street's target"
   ]
  },
  "detail": {
@@ -260,34 +260,34 @@
   "cases": {
    "bull": {
     "growth": [
-     0.06,
-     0.06,
-     0.06,
-     0.06,
-     0.06
+     0.0609,
+     0.0894,
+     0.0835,
+     0.0776,
+     0.0718
     ],
     "growth_delta": [
+     0.030000000000000002,
+     0.029999999999999992,
+     0.030000000000000006,
      0.03,
-     0.03,
-     0.03,
-     0.03,
-     0.03
+     0.030000000000000006
     ],
     "cogs": 0,
     "margin_delta": 0,
-    "tg": 0.03,
+    "tg": 0.035,
     "exit_factor": 1.1,
     "model": 13.488834016817,
-    "target": 32.3125,
-    "upside": 0.034
+    "target": 14.7119542745429,
+    "upside": -0.532805516845257
    },
    "base": {
     "growth": [
-     0.03,
-     0.03,
-     0.03,
-     0.03,
-     0.03
+     0.0309,
+     0.0594,
+     0.0535,
+     0.0476,
+     0.0418
     ],
     "growth_delta": [
      0.0,
@@ -298,34 +298,34 @@
     ],
     "cogs": 0,
     "margin_delta": 0,
-    "tg": 0.025,
+    "tg": 0.03,
     "exit_factor": 1,
     "model": 13.488834016817,
-    "target": 32.3125,
-    "upside": 0.034
+    "target": 14.7119542745429,
+    "upside": -0.532805516845257
    },
    "bear": {
     "growth": [
-     0,
-     0,
-     0,
-     0,
-     0
+     0.0009,
+     0.0294,
+     0.0235,
+     0.0176,
+     0.0118
     ],
     "growth_delta": [
      -0.03,
+     -0.030000000000000002,
      -0.03,
-     -0.03,
-     -0.03,
+     -0.030000000000000002,
      -0.03
     ],
     "cogs": 0.01,
     "margin_delta": -0.01,
-    "tg": 0.02,
+    "tg": 0.025,
     "exit_factor": 0.9,
     "model": 13.488834016817,
-    "target": 32.3125,
-    "upside": 0.034
+    "target": 14.7119542745429,
+    "upside": -0.532805516845257
    }
   },
   "dcf_inputs": {
@@ -372,8 +372,8 @@
     0.21,
     0.21
    ],
-   "wacc": 0.088985,
-   "g": 0.025,
+   "wacc": 0.0906765,
+   "g": 0.03,
    "ev_ebitda_now": 0,
    "debt": 0,
    "cash": 1240.042,
@@ -383,14 +383,21 @@
    "w_dcf": 0.5,
    "w_exit": 0.5,
    "w_comps": 0,
-   "anchored_base": 32.3125,
+   "anchored_base": 14.7119542745429,
+   "fade_index": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "base_model": 13.488834016817,
-   "price": 31.25,
+   "price": 31.49,
    "check": {
     "dcf": 13.488834016817,
     "exit": 13.488834016817,
     "model": 13.488834016817,
-    "target": 32.3125
+    "target": 14.7119542745429
    }
   },
   "valuation": {
@@ -403,52 +410,48 @@
    "model_value": 13.488834016817,
    "anchor": {
     "street": 37,
-    "peer_up": 0,
-    "peer_value": 31.25,
-    "w_model": 0.6667,
-    "w_street": 0.3333,
-    "w_peer": 0,
-    "anchored": 21.3251056390119,
-    "band": 0.15,
-    "lo": 32.3125,
-    "hi": 41.6875,
-    "upside": 0.034
+    "vs_street": -0.602379614201544,
+    "upside": -0.532805516845257,
+    "method": "independent"
    },
-   "target": 32.3125
+   "target": 14.7119542745429
   },
   "comps": [],
   "comps_median": {
    "ev_ebitda": 0,
-   "pe": 0
+   "pe": 0,
+   "fwd_pe": 0
   },
   "comps_self": {
    "ev_ebitda": 0,
-   "pe": 0
+   "pe": 0,
+   "fwd_pe": 8.51081081081081,
+   "fwd_eps": 3.7
   },
   "wacc": {
-   "rf": 0.05054,
-   "beta": 0.699,
-   "erp": 0.055,
-   "ke": 0.088985,
-   "kd_at": 0.0517766,
+   "rf": 0.05076,
+   "beta": 0.79833,
+   "erp": 0.05,
+   "ke": 0.0906765,
+   "kd_at": 0.0519504,
    "we": 1,
    "wd": 0,
-   "wacc": 0.088985
+   "wacc": 0.0906765
   },
   "sens": {
    "g": [
-    0.015,
     0.02,
     0.025,
     0.03,
-    0.035
+    0.035,
+    0.04
    ],
    "wacc": [
-    0.078985,
-    0.083985,
-    0.088985,
-    0.093985,
-    0.098985
+    0.0806765,
+    0.0856765,
+    0.0906765,
+    0.0956765,
+    0.1006765
    ],
    "grid": [
     [
@@ -490,229 +493,230 @@
   },
   "price_history": [
    [
-    "2025-12-01",
-    41.43
+    "2025-12-03",
+    41.01
    ],
    [
-    "2025-12-08",
+    "2025-12-10",
+    41.11
+   ],
+   [
+    "2025-12-17",
+    39.36
+   ],
+   [
+    "2025-12-24",
+    39.02
+   ],
+   [
+    "2026-01-02",
+    38.64
+   ],
+   [
+    "2026-01-09",
+    38.31
+   ],
+   [
+    "2026-01-16",
+    40.17
+   ],
+   [
+    "2026-01-26",
     41.88
    ],
    [
-    "2025-12-15",
-    39.92
+    "2026-02-02",
+    41.88
    ],
    [
-    "2025-12-22",
-    39.07
+    "2026-02-09",
+    39.71
    ],
    [
-    "2025-12-30",
-    39.04
+    "2026-02-17",
+    41.43
    ],
    [
-    "2026-01-07",
-    38.96
+    "2026-02-24",
+    38.51
    ],
    [
-    "2026-01-14",
-    38.91
+    "2026-03-03",
+    39.12
    ],
    [
-    "2026-01-22",
-    39.73
+    "2026-03-10",
+    38.8
    ],
    [
-    "2026-01-29",
-    41.29
+    "2026-03-17",
+    38.06
    ],
    [
-    "2026-02-05",
-    42.36
+    "2026-03-24",
+    36.55
    ],
    [
-    "2026-02-12",
-    40.52
+    "2026-03-31",
+    37.44
    ],
    [
-    "2026-02-20",
-    39.67
+    "2026-04-08",
+    38.38
    ],
    [
-    "2026-02-27",
-    39.26
+    "2026-04-15",
+    38.77
    ],
    [
-    "2026-03-06",
-    37.91
+    "2026-04-22",
+    39.06
    ],
    [
-    "2026-03-13",
-    38.09
+    "2026-04-29",
+    39.33
    ],
    [
-    "2026-03-20",
-    37.1
+    "2026-05-06",
+    40.02
    ],
    [
-    "2026-03-27",
-    35.66
+    "2026-05-13",
+    38.51
    ],
    [
-    "2026-04-06",
-    38.14
-   ],
-   [
-    "2026-04-13",
+    "2026-05-20",
     38.67
    ],
    [
-    "2026-04-20",
-    38.85
+    "2026-05-28",
+    36.99
    ],
    [
-    "2026-04-27",
-    38.07
+    "2026-06-04",
+    37.19
    ],
    [
-    "2026-05-04",
-    39.42
+    "2026-06-11",
+    36.4
    ],
    [
-    "2026-05-11",
-    38.42
+    "2026-06-18",
+    35.95
    ],
    [
-    "2026-05-18",
-    38.41
+    "2026-06-26",
+    35.86
    ],
    [
-    "2026-05-26",
-    37.64
+    "2026-07-06",
+    36.83
    ],
    [
-    "2026-06-02",
-    37.03
+    "2026-07-13",
+    37.35
    ],
    [
-    "2026-06-09",
+    "2026-07-20",
+    37.96
+   ],
+   [
+    "2026-07-27",
+    37.9
+   ],
+   [
+    "2026-08-03",
+    36.99
+   ],
+   [
+    "2026-08-10",
     36.98
    ],
    [
-    "2026-06-16",
-    36.45
+    "2026-08-17",
+    36.19
    ],
    [
-    "2026-06-24",
-    35.16
+    "2026-08-24",
+    36.36
    ],
    [
-    "2026-07-01",
-    35.96
-   ],
-   [
-    "2026-07-09",
-    36.74
-   ],
-   [
-    "2026-07-16",
-    38.35
-   ],
-   [
-    "2026-07-23",
-    37.15
-   ],
-   [
-    "2026-07-30",
+    "2026-08-31",
     36.72
    ],
    [
-    "2026-08-06",
-    37.13
+    "2026-09-08",
+    36.72
    ],
    [
-    "2026-08-13",
-    36.59
+    "2026-09-15",
+    36.07
    ],
    [
-    "2026-08-20",
-    36.02
+    "2026-09-22",
+    36.19
    ],
    [
-    "2026-08-27",
-    36.59
+    "2026-09-29",
+    35.51
    ],
    [
-    "2026-09-03",
-    37.02
-   ],
-   [
-    "2026-09-11",
-    36.09
-   ],
-   [
-    "2026-09-18",
-    36.31
-   ],
-   [
-    "2026-09-25",
-    35.76
-   ],
-   [
-    "2026-10-02",
-    35.0
-   ],
-   [
-    "2026-10-09",
-    34.9
-   ],
-   [
-    "2026-10-16",
-    34.86
-   ],
-   [
-    "2026-10-23",
-    34.93
-   ],
-   [
-    "2026-10-30",
+    "2026-10-06",
     35.09
    ],
    [
-    "2026-11-06",
-    34.09
+    "2026-10-13",
+    34.19
    ],
    [
-    "2026-11-13",
-    33.49
+    "2026-10-20",
+    34.87
    ],
    [
-    "2026-11-20",
-    30.92
+    "2026-10-27",
+    35.29
    ],
    [
-    "2026-11-30",
-    31.23
+    "2026-11-03",
+    35.05
    ],
    [
-    "2026-12-01",
-    31.25
+    "2026-11-10",
+    34.0
+   ],
+   [
+    "2026-11-17",
+    32.23
+   ],
+   [
+    "2026-11-24",
+    31.51
+   ],
+   [
+    "2026-12-02",
+    31.49
    ]
   ],
   "dates": {
    "tenk_filed": "2026-02-12",
-   "price_date": "2026-12-01",
-   "generated_at": "2026-12-01T20:21:06Z"
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:32:03Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=825313&type=10-K"
  },
- "changes": [],
+ "changes": [
+  "Target fell from $32.31 to $14.71 (-54.5%) since v1 on 2026-12-01.",
+  "Share price moved +0.8% ($31.25 to $31.49), which moves the peer-relative value and the anchoring band with it.",
+  "WACC moved from 8.90% to 9.07%.",
+  "Rating changed from Hold to Sell."
+ ],
  "backtest": [],
  "forecast_check": [],
  "forecasts": [
   {
    "base_fy": "FY2025",
-   "made": "2026-12-01",
-   "version": 1,
+   "made": "2026-12-02",
+   "version": 2,
    "years": [
     "FY2026",
     "FY2027",
@@ -845,7 +849,7 @@
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-01T20:21:23Z"
+  "fetched_at": "2026-12-02T23:32:15Z"
  },
  "history": [
   {
@@ -854,26 +858,21 @@
    "price": 31.25,
    "target": 32.31,
    "rating": "Hold"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 2,
+   "price": 31.49,
+   "target": 14.71,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_v1.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_tearsheet_v1.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_report_v1.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_v2.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_tearsheet_v2.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/AB/AB_report_v2.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-01T20:21:06Z",
- "mark": {
-  "price": 31.65,
-  "date": "2026-12-02"
- },
- "track": null,
- "latest_filing_seen": {
-  "form": "10-Q",
-  "filed": "2026-10-29",
-  "accession": "0000825313-26-000083",
-  "period": "2026-09-30",
-  "url": "https://www.sec.gov/Archives/edgar/data/825313/000082531326000083/ab-20260930.htm"
- }
+ "first_generated_at": "2026-12-01T20:21:06Z"
 }

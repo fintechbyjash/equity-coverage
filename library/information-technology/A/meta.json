@@ -9,28 +9,28 @@
  "city": "Santa Clara",
  "state": "CA",
  "website": "https://www.agilent.com",
- "generated_at": "2026-11-25T14:59:59Z",
- "version": 11,
- "price": 178.85,
- "price_date": "2026-11-25",
- "target": 185.5,
- "upside": 0.0372,
- "rating": "Hold",
+ "generated_at": "2026-12-02T23:34:43Z",
+ "version": 12,
+ "price": 183.92,
+ "price_date": "2026-12-02",
+ "target": 116.31,
+ "upside": -0.3676,
+ "rating": "Sell",
  "scenarios": {
-  "bear": 159.35,
-  "base": 185.5,
-  "bull": 217.95
+  "bear": 99.58,
+  "base": 116.31,
+  "bull": 137.36
  },
  "model_scenarios": {
-  "base": 110.88,
-  "bull": 130.28,
-  "bear": 95.25
+  "base": 105.42,
+  "bull": 124.5,
+  "bear": 90.26
  },
- "dcf_value": 45.7315349251098,
- "comps_value": 193.892918208391,
- "exit_value": 134.520633729501,
- "model_value": 110.879451103523,
- "peer_avg_upside": 0.18723628342083282,
+ "dcf_value": 52.9329354585302,
+ "comps_value": 185.457526784212,
+ "exit_value": 117.896629634137,
+ "model_value": 105.423331393909,
+ "peer_avg_upside": 0.1219821866575225,
  "anchor_peers": [
   "ILMN",
   "MTD",
@@ -38,7 +38,7 @@
   "RVTY",
   "DHR"
  ],
- "wacc": 0.1117,
+ "wacc": 0.1049,
  "peers": [
   "ILMN",
   "MTD",
@@ -54,12 +54,13 @@
   "DHR": "Same industry (Yahoo Finance)"
  },
  "consensus": {
-  "target_mean": 198.587,
+  "target_mean": 199.337,
   "target_median": 205.0,
   "analysts": 20
  },
  "beta_source": "Yahoo Finance",
  "fiscal_year": "FY2025",
+ "listing": null,
  "sector_check": null,
  "latest_quarter": {
   "quarter": {
@@ -104,7 +105,7 @@
   "is_10q": true,
   "label": "Quarter ended Jul 31, 2026"
  },
- "pe_ttm": 35.28,
+ "pe_ttm": 36.28,
  "guidance": {
   "filed": "2026-11-23",
   "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000082/exhibit991-q426pressrelease.htm",
@@ -129,7 +130,7 @@
   "period": "2026-07-31",
   "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm"
  },
- "ev_ebitda": 29.4216194963214,
+ "ev_ebitda": 30.2305499037917,
  "ebitda_margin": 0.254317789291883,
  "growth_next": 0.0084,
  "quality": {
@@ -157,30 +158,30 @@
     6510,
     6948,
     7006.3632,
-    7103.05101216,
-    7239.42959159347,
-    7417.51955954667,
-    7640.04514633307
+    7065.21665088,
+    7154.94490234618,
+    7276.57896568606,
+    7432.29775555174
    ],
    "growth": [
     null,
     -0.0472705985657838,
     0.0672811059907834,
     0.00839999999999996,
-    0.0138,
-    0.0192000000000001,
-    0.0246,
-    0.03
+    0.00839999999999996,
+    0.0126999999999999,
+    0.0169999999999999,
+    0.0214000000000001
    ],
    "gross": [
     3465,
     3535,
     3643,
     3673.43622576,
-    3724.12964567549,
-    3795.63293487246,
-    3889.00550507032,
-    4005.67567022243
+    3704.29309005638,
+    3751.3376123001,
+    3815.1103517092,
+    3896.75371323578
    ],
    "gm": [
     0.507097907214986,
@@ -197,10 +198,10 @@
     1488,
     1479,
     1490.95408896,
-    1511.52925538765,
-    1540.55061709109,
-    1578.44816227153,
-    1625.80160713968
+    1503.47810330726,
+    1522.57227521927,
+    1548.45600389799,
+    1581.59296238141
    ],
    "ebit_m": [
     0.197570613200644,
@@ -217,40 +218,40 @@
     1745,
     1767,
     1818.68008896,
-    1852.10893509869,
-    1892.81172542559,
-    1941.78193025784,
-    2000.09048231057
+    1844.0577830183,
+    1874.47727897853,
+    1910.69616945812,
+    1953.63883766163
    ],
    "ebitda_m": [
     0.237231084443144,
     0.268049155145929,
     0.254317789291883,
     0.259575479752463,
-    0.260748364601069,
-    0.261458682825447,
-    0.261783189740118,
-    0.261790400973028
+    0.261005128949389,
+    0.261983468015787,
+    0.262581658011042,
+    0.262857988460205
    ],
    "ni": [
     1240,
     1289,
     1303,
-    1330.97462877568,
-    1370.69438996218,
-    1418.11172841073,
-    1473.66113166217,
-    1537.9276940069
+    1335.13312349568,
+    1368.80997249803,
+    1410.09029735198,
+    1457.90063892315,
+    1512.71977557466
    ],
    "eps": [
     4.18918918918919,
     4.42955326460481,
     4.5719298245614,
-    4.75956626249161,
-    4.9955199327746,
-    5.26735962179459,
-    5.57856645306049,
-    5.93339634597328
+    4.77443704270346,
+    4.98865214001731,
+    5.23756524013807,
+    5.51890486995392,
+    5.83614302795431
    ]
   },
   "bs": {
@@ -326,42 +327,42 @@
   ],
   "fcf": [
    1267.84456781568,
-   1289.75432680258,
-   1315.50947921778,
-   1346.07034343473,
-   1382.2190545813
+   1288.79248653637,
+   1308.85514164621,
+   1332.12572244476,
+   1359.23343427672
   ],
   "cases": {
    "bull": {
     "growth": [
      0.0384,
-     0.0438,
-     0.0492,
-     0.0546,
-     0.06
+     0.0384,
+     0.0427,
+     0.047,
+     0.0514
     ],
     "growth_delta": [
      0.03,
      0.03,
      0.030000000000000002,
-     0.030000000000000002,
-     0.03
+     0.03,
+     0.030000000000000002
     ],
     "cogs": 0.4657,
     "margin_delta": 0.010000000000000009,
-    "tg": 0.03,
+    "tg": 0.035,
     "exit_factor": 1.1,
-    "model": 130.276434790251,
-    "target": 217.954705792585,
-    "upside": 0.218645265823793
+    "model": 124.503448367704,
+    "target": 137.359796975326,
+    "upside": -0.253154648894487
    },
    "base": {
     "growth": [
      0.0084,
-     0.0138,
-     0.0192,
-     0.0246,
-     0.03
+     0.0084,
+     0.0127,
+     0.017,
+     0.0214
     ],
     "growth_delta": [
      0.0,
@@ -372,19 +373,19 @@
     ],
     "cogs": 0.4757,
     "margin_delta": -0.0,
-    "tg": 0.025,
+    "tg": 0.03,
     "exit_factor": 1,
-    "model": 110.879451103523,
-    "target": 185.50322,
-    "upside": 0.0372000000000001
+    "model": 105.423331393909,
+    "target": 116.309448345257,
+    "upside": -0.367608480071458
    },
    "bear": {
     "growth": [
      -0.0216,
-     -0.0162,
-     -0.0108,
-     -0.0054,
-     0
+     -0.0216,
+     -0.0173,
+     -0.013,
+     -0.0086
     ],
     "growth_delta": [
      -0.03,
@@ -395,49 +396,49 @@
     ],
     "cogs": 0.4857,
     "margin_delta": -0.010000000000000009,
-    "tg": 0.02,
+    "tg": 0.025,
     "exit_factor": 0.9,
-    "model": 95.2466196478138,
-    "target": 159.349225333813,
-    "upside": -0.109034244708902
+    "model": 90.2576241827451,
+    "target": 99.5777152822468,
+    "upside": -0.458581365364034
    }
   },
   "dcf_inputs": {
    "rev0": 6948,
    "rev": [
     7006.3632,
-    7103.05101216,
-    7239.42959159347,
-    7417.51955954667,
-    7640.04514633307
+    7065.21665088,
+    7154.94490234618,
+    7276.57896568606,
+    7432.29775555174
    ],
    "ebit": [
     1490.95408896,
-    1511.52925538765,
-    1540.55061709109,
-    1578.44816227153,
-    1625.80160713968
+    1503.47810330726,
+    1522.57227521927,
+    1548.45600389799,
+    1581.59296238141
    ],
    "da": [
     327.726,
     340.57967971104,
-    352.261108334504,
-    363.33376798631,
-    374.288875170893
+    351.905003759264,
+    362.240165560126,
+    372.045875280216
    ],
    "capex": [
     -407.06970192,
-    -412.687263806496,
-    -420.610859271581,
-    -430.957886409662,
-    -443.886623001952
+    -410.489087416128,
+    -415.702298826313,
+    -422.76923790636,
+    -431.816499597556
    ],
    "nwc": [
     -6.59804303999999,
-    -10.6066529939521,
-    -14.9607301638516,
-    -19.5364694844661,
-    -24.4110568704682
+    -6.45622356153581,
+    -9.84318918583949,
+    -13.3432567483856,
+    -17.0823512482652
    ],
    "tax": [
     0.092,
@@ -446,178 +447,182 @@
     0.092,
     0.092
    ],
-   "wacc": 0.111715221897795,
-   "g": 0.025,
-   "ev_ebitda_now": 29.4216194963214,
+   "wacc": 0.104895779932123,
+   "g": 0.03,
+   "ev_ebitda_now": 30.2305499037917,
    "debt": -3354,
    "cash": 1789,
    "nci_ratio": 0.0,
    "shares": 281.929,
-   "comps_value": 193.892918208391,
+   "comps_value": 185.457526784212,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 185.50322,
-   "base_model": 110.879451103523,
-   "price": 178.85,
+   "anchored_base": 116.309448345257,
+   "fade_index": [
+    1.0231199999999945,
+    1.0485343007999977,
+    1.0763833718292448,
+    1.1068234935845758,
+    1.1400281983921103
+   ],
+   "base_model": 105.423331393909,
+   "price": 183.92,
    "check": {
-    "dcf": 45.7315349251098,
-    "exit": 134.520633729501,
-    "model": 110.879451103523,
-    "target": 185.50322
+    "dcf": 52.9329354585302,
+    "exit": 117.896629634137,
+    "model": 105.423331393909,
+    "target": 116.309448345257
    }
   },
   "valuation": {
-   "dcf": 45.7315349251098,
-   "exit": 134.520633729501,
-   "comps": 193.892918208391,
+   "dcf": 52.9329354585302,
+   "exit": 117.896629634137,
+   "comps": 185.457526784212,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 110.879451103523,
+   "model_value": 105.423331393909,
    "anchor": {
     "street": 205,
-    "peer_up": 0.1872,
-    "peer_value": 212.33072,
-    "w_model": 0.5,
-    "w_street": 0.25,
-    "w_peer": 0.25,
-    "anchored": 159.772405551761,
-    "band": 0.15,
-    "lo": 185.50322,
-    "hi": 239.15822,
-    "upside": 0.0372000000000001
+    "vs_street": -0.432636837340207,
+    "upside": -0.367608480071458,
+    "method": "independent"
    },
-   "target": 185.50322
+   "target": 116.309448345257
   },
   "comps": [
    {
     "name": "Illumina, INC.",
     "ticker": "ILMN",
-    "price": 199.05,
-    "mcap": 30096.36,
-    "ev": 28678.36,
+    "price": 215.53,
+    "mcap": 32588.136,
+    "ev": 32660.136,
     "ebitda": 1077,
-    "ev_ebitda": 26.6280037140204,
-    "pe": 36.5229357798165
+    "ev_ebitda": 30.3251030640669,
+    "pe": 39.5467889908257,
+    "fwd_pe": 34.8754045307443
    },
    {
     "name": "Mettler Toledo International INC/",
     "ticker": "MTD",
-    "price": 1660.83,
-    "mcap": 33033.9087,
-    "ev": 35119.2087,
-    "ebitda": 51.1,
-    "ev_ebitda": 687.264358121331,
-    "pe": 39.4965517241379
+    "price": 1692.98,
+    "mcap": 33673.3722,
+    "ev": 35758.6722,
+    "ebitda": 1168.6,
+    "ev_ebitda": 30.5995825774431,
+    "pe": 40.2611177170036,
+    "fwd_pe": 31.8109733183014
    },
    {
     "name": "Waters Corp",
     "ticker": "WAT",
-    "price": 449.27,
-    "mcap": 44158.7483,
-    "ev": 44518.3483,
+    "price": 480.6,
+    "mcap": 94452.318,
+    "ev": 94811.918,
     "ebitda": 890.7,
-    "ev_ebitda": 49.9813049287078,
-    "pe": 41.753717472119
+    "ev_ebitda": 106.44652295947,
+    "pe": 44.6654275092937,
+    "fwd_pe": 29.1096305269534
    },
    {
     "name": "Revvity, INC.",
     "ticker": "RVTY",
-    "price": 149.16,
-    "mcap": 16652.2224,
-    "ev": 18952.4224,
+    "price": 156.67,
+    "mcap": 17490.6388,
+    "ev": 19790.8388,
     "ebitda": 762,
-    "ev_ebitda": 24.8719454068241,
-    "pe": 72.0579710144928
+    "ev_ebitda": 25.9722293963255,
+    "pe": 75.6859903381643,
+    "fwd_pe": 26.2869127516779
    },
    {
     "name": "Danaher Corp",
     "ticker": "DHR",
-    "price": 226.44,
-    "mcap": 159307.3332,
-    "ev": 173110.3332,
+    "price": 228.68,
+    "mcap": 160883.2404,
+    "ev": 174686.2404,
     "ebitda": 5440,
-    "ev_ebitda": 31.8217524264706,
-    "pe": 44.839603960396
+    "ev_ebitda": 32.11144125,
+    "pe": 45.2831683168317,
+    "fwd_pe": 24.5364806866953
    }
   ],
   "comps_median": {
-   "ev_ebitda": 31.8217524264706,
-   "pe": 41.753717472119
+   "ev_ebitda": 30.5995825774431,
+   "pe": 44.6654275092937,
+   "fwd_pe": 29.1096305269534
   },
   "comps_self": {
-   "ev_ebitda": 29.4216194963214,
-   "pe": 39.1191481197237
+   "ev_ebitda": 30.2305499037917,
+   "pe": 40.2280890253262,
+   "fwd_pe": 24.3602649006623,
+   "fwd_eps": 7.55
   },
   "wacc": {
-   "rf": 0.0482,
-   "beta": 1.237,
-   "erp": 0.055,
-   "ke": 0.116235,
-   "kd_at": 0.0437662717770035,
-   "we": 0.937631331292343,
-   "wd": 0.0623686687076575,
-   "wacc": 0.111715221897795
+   "rf": 0.05076,
+   "beta": 1.15879,
+   "erp": 0.05,
+   "ke": 0.1086995,
+   "kd_at": 0.046090787456446,
+   "we": 0.939246154195701,
+   "wd": 0.0607538458042991,
+   "wacc": 0.104895779932123
   },
   "sens": {
    "g": [
-    0.015,
     0.02,
     0.025,
     0.03,
-    0.035
+    0.035,
+    0.04
    ],
    "wacc": [
-    0.101715221897795,
-    0.106715221897795,
-    0.111715221897795,
-    0.116715221897795,
-    0.121715221897795
+    0.0948957799321232,
+    0.0998957799321232,
+    0.104895779932123,
+    0.109895779932123,
+    0.114895779932123
    ],
    "grid": [
     [
-     47.4063913230926,
-     49.7545715420999,
-     52.4088422814651,
-     55.4332256230262,
-     58.9109362946223
+     56.5389888385027,
+     58.8605308969335,
+     61.5398068574544,
+     64.6664058119421,
+     68.3625565531707
     ],
     [
-     44.5052893134479,
-     46.5598871896742,
-     48.8659189883093,
-     51.4725471668528,
-     54.442644649341
+     52.7497551123036,
+     54.6991278393117,
+     56.9273976226087,
+     59.4990286823442,
+     62.5000107018051
     ],
     [
-     41.9044090747933,
-     43.7136510984936,
-     45.7315349251098,
-     47.9963597475101,
-     50.5564095287089
+     49.4105684246494,
+     51.0615343857667,
+     52.9329354585302,
+     55.0720781710009,
+     57.5408482821573
     ],
     [
-     39.559470725633,
-     41.1618178360355,
-     42.9388739072021,
-     44.9208600970118,
-     47.145394265494
+     46.4460358027832,
+     47.8549180201056,
+     49.4401402416835,
+     51.2370195450108,
+     53.2909786470144
     ],
     [
-     37.4344932519221,
-     38.8609688700552,
-     40.4349368466964,
-     42.1805195176132,
-     44.1274027944345
+     43.7966750254383,
+     45.0071205452251,
+     46.360146240464,
+     47.8825207669415,
+     49.6081610218561
     ]
    ]
   },
   "price_history": [
-   [
-    "2025-11-25",
-    157.2
-   ],
    [
     "2025-12-03",
     149.26
@@ -819,22 +824,24 @@
     183.52
    ],
    [
-    "2026-11-25",
-    178.85
+    "2026-12-02",
+    183.92
    ]
   ],
   "dates": {
    "tenk_filed": "2025-12-22",
-   "price_date": "2026-11-25",
-   "generated_at": "2026-11-25T14:59:59Z"
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:34:43Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1090872&type=10-K"
  },
  "changes": [
-  "Target rose from $185.19 to $185.50 (+0.2%) since v10 on 2026-11-25.",
-  "Share price moved -2.5% ($183.52 to $178.85), which moves the peer-relative value and the anchoring band with it.",
-  "Peers' average analyst upside went from 15.9% to 18.7%.",
-  "WACC moved from 11.27% to 11.17%."
+  "Target fell from $185.50 to $116.31 (-37.3%) since v11 on 2026-11-25.",
+  "Share price moved +2.8% ($178.85 to $183.92), which moves the peer-relative value and the anchoring band with it.",
+  "Model value (DCF, exit multiple and comps) moved -4.9% to $105.42.",
+  "Peers' average analyst upside went from 18.7% to 12.2%.",
+  "WACC moved from 11.17% to 10.49%.",
+  "Rating changed from Hold to Sell."
  ],
  "backtest": [
   {
@@ -866,8 +873,8 @@
  "forecasts": [
   {
    "base_fy": "FY2025",
-   "made": "2026-11-25",
-   "version": 11,
+   "made": "2026-12-02",
+   "version": 12,
    "years": [
     "FY2026",
     "FY2027",
@@ -877,10 +884,10 @@
    ],
    "revenue": [
     7006.3632,
-    7103.051,
-    7239.4296,
-    7417.5196,
-    7640.0451
+    7065.2167,
+    7154.9449,
+    7276.579,
+    7432.2978
    ],
    "gm": [
     0.5243,
@@ -897,14 +904,119 @@
     0.2128
    ],
    "eps": [
-    4.7596,
-    4.9955,
-    5.2674,
-    5.5786,
-    5.9334
+    4.7744,
+    4.9887,
+    5.2376,
+    5.5189,
+    5.8361
    ]
   }
  ],
+ "news": {
+  "items": [
+   {
+    "title": "Molecular Weight Markers - Global Strategic Business Report 2026: Capitalize on 12.6% CAGR to US$2.2 Billion by 2032 as Thermo Fisher Scientific, Bio-Rad, Merck, Agilent and Qiagen Disrupt the Market",
+    "publisher": "GlobeNewswire",
+    "url": "https://finance.yahoo.com/healthcare/articles/molecular-weight-markers-global-strategic-144600475.html",
+    "published": "2026-12-02T14:46:00Z",
+    "tickers": [
+     "TMO",
+     "BIO",
+     "MRK",
+     "A"
+    ]
+   },
+   {
+    "title": "Global Deoxyribonucleic Acid (DNA) Damage Repair Enzyme Mixes Market Report 2026 | Capitalize on 10% CAGR with Thermo Fisher, Merck, Agilent and QIAGEN Advancing AI-Driven Genomics",
+    "publisher": "GlobeNewswire",
+    "url": "https://finance.yahoo.com/healthcare/articles/global-deoxyribonucleic-acid-dna-damage-154100216.html",
+    "published": "2026-11-30T15:41:00Z",
+    "tickers": [
+     "TMO",
+     "MRK",
+     "A"
+    ]
+   },
+   {
+    "title": "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/valueact-capital-sold-roblox-cbre-185654212.html",
+    "published": "2026-11-28T18:56:54Z",
+    "tickers": [
+     "A",
+     "RBLX",
+     "CBRE",
+     "V",
+     "MDLN"
+    ]
+   },
+   {
+    "title": "Agilent and Chulalongkorn University Open First Experience Center in Thailand",
+    "publisher": "PR Newswire",
+    "url": "https://finance.yahoo.com/healthcare/articles/agilent-chulalongkorn-university-open-first-023000059.html",
+    "published": "2026-11-26T02:30:00Z",
+    "tickers": [
+     "A"
+    ]
+   },
+   {
+    "title": "Deutsche Bank Raises Price Target on Agilent Technologies to $210 From $190, Keeps Buy Rating",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-raises-price-target-125858124.html",
+    "published": "2026-11-25T12:58:58Z",
+    "tickers": [
+     "A"
+    ]
+   },
+   {
+    "title": "HSBC Adjusts Price Target on Agilent Technologies to $205 From $190",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-adjusts-price-target-agilent-123238243.html",
+    "published": "2026-11-25T12:32:38Z",
+    "tickers": [
+     "A"
+    ]
+   },
+   {
+    "title": "Agilent: 3 Key Takeaways for Long-Term Investors",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/agilent-3-key-takeaways-long-064657529.html",
+    "published": "2026-11-25T06:46:57Z",
+    "tickers": [
+     "A"
+    ]
+   },
+   {
+    "title": "Agilent (A) Stock Looks Rich Even After Strong Demand Update",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/agilent-stock-looks-rich-even-190733736.html",
+    "published": "2026-11-24T19:07:33Z",
+    "tickers": [
+     "A"
+    ]
+   },
+   {
+    "title": "Agilent earnings analysis: questions answered and next catalysts",
+    "publisher": "Investing.com",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/agilent-earnings-analysis-questions-answered-182934756.html",
+    "published": "2026-11-24T18:29:34Z",
+    "tickers": [
+     "A"
+    ]
+   },
+   {
+    "title": "Piper Sandler Adjusts Agilent Technologies Price Target to $190 From $160",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-adjusts-agilent-technologies-172958134.html",
+    "published": "2026-11-24T17:29:58Z",
+    "tickers": [
+     "A"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:34:57Z"
+ },
  "history": [
   {
    "date": "2026-11-24",
@@ -975,26 +1087,21 @@
    "price": 178.85,
    "target": 185.5,
    "rating": "Hold"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 12,
+   "price": 183.92,
+   "target": 116.31,
+   "rating": "Sell"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_v11.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_tearsheet_v11.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_report_v11.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_v12.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_tearsheet_v12.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_report_v12.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-11-24T16:20:37Z",
- "mark": {
-  "price": 184.76,
-  "date": "2026-12-02"
- },
- "track": null,
- "latest_filing_seen": {
-  "form": "10-Q",
-  "filed": "2026-09-01",
-  "accession": "0001090872-26-000064",
-  "period": "2026-07-31",
-  "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm"
- }
+ "first_generated_at": "2026-11-24T16:20:37Z"
 }

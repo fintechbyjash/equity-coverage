@@ -9,35 +9,35 @@
  "city": "Zurich",
  "state": "V8",
  "website": "https://www.chubb.com",
- "generated_at": "2026-11-25T15:00:14Z",
- "version": 11,
- "price": 379.63,
- "price_date": "2026-11-25",
- "target": 436.27,
- "upside": 0.1492,
+ "generated_at": "2026-12-02T23:34:27Z",
+ "version": 12,
+ "price": 376.83,
+ "price_date": "2026-12-02",
+ "target": 407.13,
+ "upside": 0.0804,
  "rating": "Hold",
  "scenarios": {
-  "bear": 341.74,
-  "base": 436.27,
-  "bull": 557.07
+  "bear": 314.22,
+  "base": 407.13,
+  "bull": 505.52
  },
  "model_scenarios": {
-  "base": 1560.77,
-  "bull": 1992.92,
-  "bear": 1222.59
+  "base": 380.38,
+  "bull": 472.31,
+  "bear": 293.58
  },
- "dcf_value": 2991.59411857729,
- "comps_value": 0,
- "exit_value": 910.338605075071,
- "model_value": 1560.77308946095,
- "peer_avg_upside": -0.0008369618213334151,
+ "dcf_value": 411.050326437705,
+ "comps_value": 349.522487615202,
+ "exit_value": 365.143180958471,
+ "model_value": 380.381900481511,
+ "peer_avg_upside": 0.014432055096401553,
  "anchor_peers": [
   "ALL",
   "TRV",
   "PGR",
   "MKL"
  ],
- "wacc": 0.0613,
+ "wacc": 0.0765,
  "peers": [
   "ALL",
   "TRV",
@@ -59,16 +59,17 @@
  },
  "beta_source": "Yahoo Finance",
  "fiscal_year": "FY2025",
+ "listing": null,
  "sector_check": {
   "kind": "insurer",
   "metric": "P/B",
   "bvps": 193.0412,
   "tbvps": 123.8199,
-  "pb": 1.9666,
-  "ptbv": 3.066,
+  "pb": 1.9521,
+  "ptbv": 3.0434,
   "roe": 0.1497,
-  "peer_multiple": 2.2043,
-  "implied_value": 425.5178,
+  "peer_multiple": 2.1498,
+  "implied_value": 414.9921,
   "note": "Banks, insurers and other financials are valued on book value and returns on equity: debt is their raw material, so EV/EBITDA and unlevered free cash flow don't apply. Read the DCF here as a rough cross-check and lean on P/B, P/TBV and ROE."
  },
  "latest_quarter": {
@@ -105,7 +106,7 @@
   "is_10q": true,
   "label": "Quarter ended Sep 30, 2026"
  },
- "pe_ttm": 13.31,
+ "pe_ttm": 13.21,
  "guidance": null,
  "last_filing": {
   "form": "10-Q",
@@ -114,16 +115,15 @@
   "period": "2026-09-30",
   "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/cb-20260930.htm"
  },
- "ev_ebitda": 0,
- "ebitda_margin": 0,
- "growth_next": 0.0929,
+ "ev_ebitda": 11.4959320372248,
+ "ebitda_margin": 0.232450085855695,
+ "growth_next": 0.0336,
  "quality": {
   "grade": "Low",
-  "score": 0.0,
+  "score": 1.0,
   "reasons": [
-   "gaps in operating income, capital expenditures, depreciation & amortization",
-   "business model doesn't fit EV/EBITDA and free cash flow",
-   "model value far from the street before anchoring"
+   "gaps in capital expenditures, depreciation & amortization",
+   "business model doesn't fit EV/EBITDA and free cash flow"
   ]
  },
  "detail": {
@@ -143,31 +143,31 @@
     49735,
     55753,
     59402,
-    64920.4458,
-    69932.30421576,
-    74226.1476946077,
-    77618.2826442512,
-    79946.8311235788
+    61397.9072,
+    63952.06013952,
+    66465.3761030031,
+    68924.5950188143,
+    71309.3860064652
    ],
    "growth": [
     null,
     0.121001306926712,
     0.0654493928577835,
-    0.0929,
-    0.0771999999999999,
-    0.0613999999999999,
-    0.0457000000000001,
-    0.03
+    0.0336000000000001,
+    0.0416000000000001,
+    0.0392999999999999,
+    0.0369999999999999,
+    0.0346
    ],
    "gross": [
     49735,
     55753,
     59402,
-    64920.4458,
-    69932.30421576,
-    74226.1476946077,
-    77618.2826442512,
-    79946.8311235788
+    61397.9072,
+    63952.06013952,
+    66465.3761030031,
+    68924.5950188143,
+    71309.3860064652
    ],
    "gm": [
     1,
@@ -180,64 +180,64 @@
     1
    ],
    "ebit": [
-    0,
-    0,
-    0,
-    51936.35664,
-    55945.843372608,
-    59380.9181556861,
-    62094.626115401,
-    63957.464898863
+    10198,
+    12196,
+    13808,
+    13433.86209536,
+    13992.710758527,
+    14542.6242913371,
+    15080.7013901166,
+    15602.4936582146
    ],
    "ebit_m": [
-    0,
-    0,
-    0,
-    0.8,
-    0.8,
-    0.8,
-    0.8,
-    0.8
+    0.205046747763145,
+    0.218750560507955,
+    0.232450085855695,
+    0.2188,
+    0.2188,
+    0.2188,
+    0.2188,
+    0.2188
    ],
    "ebitda": [
-    0,
-    0,
-    0,
-    51936.35664,
-    55945.843372608,
-    59380.9181556861,
-    62094.626115401,
-    63957.464898863
+    10198,
+    12196,
+    13808,
+    13433.86209536,
+    13992.710758527,
+    14542.6242913371,
+    15080.7013901166,
+    15602.4936582146
    ],
    "ebitda_m": [
-    0,
-    0,
-    0,
-    0.8,
-    0.8,
-    0.8,
-    0.8,
-    0.8
+    0.205046747763145,
+    0.218750560507955,
+    0.232450085855695,
+    0.2188,
+    0.2188,
+    0.2188,
+    0.2188,
+    0.2188
    ],
    "ni": [
     9028,
     9272,
     10310,
-    40499.7616469555,
-    43733.4726702772,
-    46732.9938857381,
-    49375.39246703,
-    51580.0652858198
+    10074.0219189243,
+    10180.2875679407,
+    10212.3913484974,
+    10238.7113090093,
+    10258.1152119989
    ],
    "eps": [
     21.7960758372103,
     22.6984523337397,
     25.6778734436992,
-    102.445532595817,
-    112.355591362585,
-    121.939524976217,
-    130.849366306002,
-    138.829934604796
+    25.4825830794418,
+    26.154159733913,
+    26.647001323128,
+    27.1335339251947,
+    27.6101524137038
    ]
   },
   "bs": {
@@ -312,43 +312,43 @@
    }
   ],
   "fcf": [
-   38074.752921952,
-   42060.0850475267,
-   44642.5742694448,
-   46682.7399135585,
-   48083.2221109652
+   6898.29854425165,
+   8196.66136369252,
+   8518.79015528563,
+   8833.9853910312,
+   9139.64128556088
   ],
   "cases": {
    "bull": {
     "growth": [
-     0.1229,
-     0.1072,
-     0.0914,
-     0.0757,
-     0.06
+     0.0636,
+     0.0716,
+     0.0693,
+     0.067,
+     0.0646
     ],
     "growth_delta": [
-     0.03,
-     0.03,
-     0.029999999999999992,
      0.030000000000000006,
-     0.03
+     0.03,
+     0.03,
+     0.030000000000000006,
+     0.030000000000000006
     ],
     "cogs": 0,
     "margin_delta": 0,
-    "tg": 0.03,
+    "tg": 0.035,
     "exit_factor": 1.1,
-    "model": 1992.92281856738,
-    "target": 557.066257929424,
-    "upside": 0.467392613674956
+    "model": 472.308858445046,
+    "target": 505.515512474101,
+    "upside": 0.341494871624078
    },
    "base": {
     "growth": [
-     0.0929,
-     0.0772,
-     0.0614,
-     0.0457,
-     0.03
+     0.0336,
+     0.0416,
+     0.0393,
+     0.037,
+     0.0346
     ],
     "growth_delta": [
      0.0,
@@ -359,51 +359,51 @@
     ],
     "cogs": 0,
     "margin_delta": 0,
-    "tg": 0.025,
+    "tg": 0.03,
     "exit_factor": 1,
-    "model": 1560.77308946095,
-    "target": 436.270796,
-    "upside": 0.1492
+    "model": 380.381900481511,
+    "target": 407.125439041827,
+    "upside": 0.0803955073689118
    },
    "bear": {
     "growth": [
-     0.0629,
-     0.0472,
-     0.0314,
-     0.0157,
-     0
+     0.0036,
+     0.0116,
+     0.0093,
+     0.007,
+     0.0046
     ],
     "growth_delta": [
      -0.03,
-     -0.030000000000000006,
-     -0.030000000000000006,
+     -0.03,
+     -0.030000000000000002,
      -0.03,
      -0.03
     ],
     "cogs": 0.01,
     "margin_delta": -0.01,
-    "tg": 0.02,
+    "tg": 0.025,
     "exit_factor": 0.9,
-    "model": 1222.593311069,
-    "target": 341.742025542332,
-    "upside": -0.0998023719349589
+    "model": 293.575392188698,
+    "target": 314.215819116004,
+    "upside": -0.166160286824287
    }
   },
   "dcf_inputs": {
    "rev0": 59402,
    "rev": [
-    64920.4458,
-    69932.30421576,
-    74226.1476946077,
-    77618.2826442512,
-    79946.8311235788
+    61397.9072,
+    63952.06013952,
+    66465.3761030031,
+    68924.5950188143,
+    71309.3860064652
    ],
    "ebit": [
-    51936.35664,
-    55945.843372608,
-    59380.9181556861,
-    62094.626115401,
-    63957.464898863
+    13433.86209536,
+    13992.710758527,
+    14542.6242913371,
+    15080.7013901166,
+    15602.4936582146
    ],
    "da": [
     0,
@@ -413,11 +413,11 @@
     0
    ],
    "capex": [
-    -3246.02229,
-    -3496.615210788,
-    -3711.30738473038,
-    -3880.91413221256,
-    -3997.34155617894
+    -3069.89536,
+    -3197.603006976,
+    -3323.26880515016,
+    -3446.22975094071,
+    -3565.46930032326
    ],
    "nwc": [
     -971,
@@ -433,178 +433,182 @@
     0.1857,
     0.1857
    ],
-   "wacc": 0.0612708151758577,
-   "g": 0.025,
-   "ev_ebitda_now": 0,
+   "wacc": 0.0765469028439657,
+   "g": 0.03,
+   "ev_ebitda_now": 11.4959320372248,
    "debt": -17227,
    "cash": 2470,
-   "nci_ratio": -0.02940000000000008,
+   "nci_ratio": -0.029399999999999957,
    "shares": 382.079,
-   "comps_value": 0,
+   "comps_value": 349.522487615202,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 436.270796,
-   "base_model": 1560.77308946095,
-   "price": 379.63,
+   "anchored_base": 407.125439041827,
+   "fade_index": [
+    1.03368,
+    1.0675433568000001,
+    1.1015339372805124,
+    1.1355933666212228,
+    1.1696611676198583
+   ],
+   "base_model": 380.381900481511,
+   "price": 376.83,
    "check": {
-    "dcf": 2991.59411857729,
-    "exit": 910.338605075071,
-    "model": 1560.77308946095,
-    "target": 436.270796
+    "dcf": 411.050326437705,
+    "exit": 365.143180958471,
+    "model": 380.381900481511,
+    "target": 407.125439041827
    }
   },
   "valuation": {
-   "dcf": 2991.59411857729,
-   "exit": 910.338605075071,
-   "comps": 0,
+   "dcf": 411.050326437705,
+   "exit": 365.143180958471,
+   "comps": 349.522487615202,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 1560.77308946095,
+   "model_value": 380.381900481511,
    "anchor": {
     "street": 379,
-    "peer_up": -0.0008,
-    "peer_value": 379.326296,
-    "w_model": 0.5,
-    "w_street": 0.25,
-    "w_peer": 0.25,
-    "anchored": 969.968118730473,
-    "band": 0.15,
-    "lo": 322.381796,
-    "hi": 436.270796,
-    "upside": 0.1492
+    "vs_street": 0.074209601693475,
+    "upside": 0.0803955073689118,
+    "method": "independent"
    },
-   "target": 436.270796
+   "target": 407.125439041827
   },
   "comps": [
    {
     "name": "Allstate Corp",
     "ticker": "ALL",
-    "price": 272.68,
-    "mcap": 67474.666,
-    "ev": 74286.666,
-    "ebitda": 482,
-    "ev_ebitda": 154.121713692946,
-    "pe": 7.16447714135575
+    "price": 265.93,
+    "mcap": 65804.3785,
+    "ev": 72616.3785,
+    "ebitda": 13638,
+    "ev_ebitda": 5.32456214254289,
+    "pe": 6.98712559117183,
+    "fwd_pe": 9.32760434935111
    },
    {
     "name": "Travelers Companies, INC.",
     "ticker": "TRV",
-    "price": 404.38,
-    "mcap": 82877.681,
-    "ev": 82335.681,
-    "ebitda": 680,
-    "ev_ebitda": 121.081883823529,
-    "pe": 14.7422530076559
+    "price": 408.04,
+    "mcap": 83627.798,
+    "ev": 83085.798,
+    "ebitda": 8901,
+    "ev_ebitda": 9.33443410852713,
+    "pe": 14.875683558148,
+    "fwd_pe": 13.1076132348217
    },
    {
     "name": "Progressive Corp",
     "ticker": "PGR",
-    "price": 237.95,
-    "mcap": 137858.712,
-    "ev": 137720.712,
-    "ebitda": 313,
-    "ev_ebitda": 440.002274760383,
-    "pe": 12.3738949557982
+    "price": 229.37,
+    "mcap": 132887.8032,
+    "ev": 132749.8032,
+    "ebitda": 14814,
+    "ev_ebitda": 8.96110457675172,
+    "pe": 11.9277171086843,
+    "fwd_pe": 14.3266708307308
    },
    {
     "name": "Loews Corp",
     "ticker": "L",
-    "price": 111.24,
-    "mcap": 22494.9528,
-    "ev": 31488.9528,
-    "ebitda": 607,
-    "ev_ebitda": 51.8763637561779,
-    "pe": 13.9573400250941
+    "price": 109.21,
+    "mcap": 22084.4462,
+    "ev": 31078.4462,
+    "ebitda": 3327,
+    "ev_ebitda": 9.34128229636309,
+    "pe": 13.702634880803,
+    "fwd_pe": 37.6586206896552
    },
    {
     "name": "Markel Group INC.",
     "ticker": "MKL",
-    "price": 1957.27,
-    "mcap": 23937.4121,
-    "ev": 24276.5121,
+    "price": 1953.09,
+    "mcap": 23886.2907,
+    "ev": 24225.3907,
     "ebitda": 3542.8,
-    "ev_ebitda": 6.85235184035226,
-    "pe": 11.5664224086987
+    "ev_ebitda": 6.83792218019645,
+    "pe": 11.5417208367805,
+    "fwd_pe": 16.1800182254991
    }
   ],
   "comps_median": {
-   "ev_ebitda": 121.081883823529,
-   "pe": 12.3738949557982
+   "ev_ebitda": 8.96110457675172,
+   "pe": 11.9277171086843,
+   "fwd_pe": 14.3266708307308
   },
   "comps_self": {
-   "ev_ebitda": 0,
-   "pe": 14.7843239757517
+   "ev_ebitda": 11.4959320372248,
+   "pe": 14.6752806779825,
+   "fwd_pe": 12.7869019341703,
+   "fwd_eps": 29.47
   },
   "wacc": {
-   "rf": 0.04816,
-   "beta": 0.286,
-   "erp": 0.055,
-   "ke": 0.06389,
-   "kd_at": 0.0392176878258203,
-   "we": 0.893841128239156,
-   "wd": 0.106158871760844,
-   "wacc": 0.0612708151758577
+   "rf": 0.05076,
+   "beta": 0.6,
+   "erp": 0.05,
+   "ke": 0.08076,
+   "kd_at": 0.0413349218031279,
+   "we": 0.893136618905462,
+   "wd": 0.106863381094538,
+   "wacc": 0.0765469028439657
   },
   "sens": {
    "g": [
-    0.015,
     0.02,
     0.025,
     0.03,
-    0.035
+    0.035,
+    0.04
    ],
    "wacc": [
-    0.0512708151758577,
-    0.0562708151758578,
-    0.0612708151758577,
-    0.0662708151758577,
-    0.0712708151758578
+    0.0665469028439657,
+    0.0715469028439657,
+    0.0765469028439657,
+    0.0815469028439657,
+    0.0865469028439657
    ],
    "grid": [
     [
-     3103.0760777515,
-     3543.93104111801,
-     4152.5976846381,
-     5047.41539406136,
-     6492.18570251049
+     443.437468423091,
+     482.755998367051,
+     532.832903681922,
+     598.783603506053,
+     689.577389626077
     ],
     [
-     2718.9311747663,
-     3046.68608026053,
-     3479.25274190856,
-     4076.47613717996,
-     4954.47081006052
+     396.504910235261,
+     426.889425473963,
+     464.587245233298,
+     512.599980026687,
+     575.832191366115
     ],
     [
-     2417.85913931374,
-     2669.97234938872,
-     2991.59411857729,
-     3416.06634669375,
-     4002.11415793354
+     357.927628137554,
+     381.912551965775,
+     411.050326437705,
+     447.201325115868,
+     493.243996101397
     ],
     [
-     2175.55480292032,
-     2374.71530975467,
-     2622.13280060684,
-     2937.7642231428,
-     3354.33046965472
+     325.66568472594,
+     344.933083995799,
+     367.938321662698,
+     395.885937073614,
+     430.560315130563
     ],
     [
-     1976.35166392601,
-     2137.08285469085,
-     2332.55110166572,
-     2575.38169080466,
-     2885.16158559378
+     298.292465391895,
+     313.998841409832,
+     332.482801208313,
+     354.552613653349,
+     381.363839833047
     ]
    ]
   },
   "price_history": [
-   [
-    "2025-11-25",
-    297.77
-   ],
    [
     "2025-12-03",
     295.05
@@ -806,22 +810,23 @@
     375.37
    ],
    [
-    "2026-11-25",
-    379.63
+    "2026-12-02",
+    376.83
    ]
   ],
   "dates": {
    "tenk_filed": "2026-02-27",
-   "price_date": "2026-11-25",
-   "generated_at": "2026-11-25T15:00:14Z"
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:34:27Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=896159&type=10-K"
  },
  "changes": [
-  "Target rose from $433.63 to $436.27 (+0.6%) since v10 on 2026-11-25.",
-  "Share price moved +1.1% ($375.37 to $379.63), which moves the peer-relative value and the anchoring band with it.",
-  "Model value (DCF, exit multiple and comps) moved +1.9% to $1,560.77.",
-  "Rating changed from Buy to Hold."
+  "Target fell from $436.27 to $407.13 (-6.7%) since v11 on 2026-11-25.",
+  "Share price moved -0.7% ($379.63 to $376.83), which moves the peer-relative value and the anchoring band with it.",
+  "Model value (DCF, exit multiple and comps) moved -75.6% to $380.38.",
+  "Peers' average analyst upside went from -0.1% to 1.4%.",
+  "WACC moved from 6.13% to 7.65%."
  ],
  "backtest": [
   {
@@ -853,8 +858,8 @@
  "forecasts": [
   {
    "base_fy": "FY2025",
-   "made": "2026-11-25",
-   "version": 11,
+   "made": "2026-12-02",
+   "version": 12,
    "years": [
     "FY2026",
     "FY2027",
@@ -863,11 +868,11 @@
     "FY2030"
    ],
    "revenue": [
-    64920.4458,
-    69932.3042,
-    74226.1477,
-    77618.2826,
-    79946.8311
+    61397.9072,
+    63952.0601,
+    66465.3761,
+    68924.595,
+    71309.386
    ],
    "gm": [
     1,
@@ -877,21 +882,67 @@
     1
    ],
    "ebit_m": [
-    0.8,
-    0.8,
-    0.8,
-    0.8,
-    0.8
+    0.2188,
+    0.2188,
+    0.2188,
+    0.2188,
+    0.2188
    ],
    "eps": [
-    102.4455,
-    112.3556,
-    121.9395,
-    130.8494,
-    138.8299
+    25.4826,
+    26.1542,
+    26.647,
+    27.1335,
+    27.6102
    ]
   }
  ],
+ "news": {
+  "items": [
+   {
+    "title": "Evan Greenberg, Chubb Chairman and Chief Executive Officer, to Participate in a Fireside Chat with John Waldron, President and Chief Operating Officer of Goldman Sachs, at the Goldman Sachs U.S. Financial Services Confer",
+    "publisher": "PR Newswire",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/evan-greenberg-chubb-chairman-chief-211500046.html",
+    "published": "2026-12-02T21:15:00Z",
+    "tickers": [
+     "CB",
+     "GS"
+    ]
+   },
+   {
+    "title": "Chubb Survey Finds Majority of Affluent North Americans Have No Estate-Transfer Plan; Nearly Four in 10 Lack Cyber Insurance",
+    "publisher": "CNW Group",
+    "url": "https://finance.yahoo.com/news/chubb-survey-finds-majority-affluent-140000132.html",
+    "published": "2026-12-02T14:00:00Z",
+    "tickers": [
+     "CB"
+    ]
+   },
+   {
+    "title": "Is Chubb Limited Stock Outperforming the Nasdaq?",
+    "publisher": "Barchart",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/chubb-limited-stock-outperforming-nasdaq-132337817.html",
+    "published": "2026-12-02T13:23:37Z",
+    "tickers": [
+     "CB",
+     "^IXIC"
+    ]
+   },
+   {
+    "title": "CB Partners With Lockton to Expand Specialist Motor Insurance Offerings",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cb-partners-lockton-expand-specialist-160600053.html",
+    "published": "2026-11-27T16:06:00Z",
+    "tickers": [
+     "CB",
+     "ALIZF",
+     "HGTY"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:34:42Z"
+ },
  "history": [
   {
    "date": "2026-11-24",
@@ -962,26 +1013,21 @@
    "price": 379.63,
    "target": 436.27,
    "rating": "Hold"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 12,
+   "price": 376.83,
+   "target": 407.13,
+   "rating": "Hold"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_v11.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_tearsheet_v11.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_report_v11.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_v12.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_tearsheet_v12.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/financials/CB/CB_report_v12.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-11-24T16:21:42Z",
- "mark": {
-  "price": 376.55,
-  "date": "2026-12-02"
- },
- "track": null,
- "latest_filing_seen": {
-  "form": "10-Q",
-  "filed": "2026-10-28",
-  "accession": "0000896159-26-000021",
-  "period": "2026-09-30",
-  "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/cb-20260930.htm"
- }
+ "first_generated_at": "2026-11-24T16:21:42Z"
 }
