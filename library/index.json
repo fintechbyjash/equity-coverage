@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T20:35:27Z",
+ "updated_at": "2026-12-02T20:42:58Z",
  "count": 22,
  "sectors": {
   "Consumer Discretionary": [
@@ -38,6 +38,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia Corp",
+   "cik": 1045810,
+   "sector": "Information Technology",
+   "industry": "Semiconductors & Related Devices",
+   "exchange": "Nasdaq",
+   "sic": "3674",
+   "city": "Santa Clara",
+   "state": "CA",
+   "website": "https://www.nvidia.com",
+   "generated_at": "2026-12-02T20:42:42Z",
+   "version": 2,
+   "price": 152.47,
+   "price_date": "2026-12-02",
+   "target": 217.97,
+   "upside": 0.4296,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 195.1,
+    "base": 217.97,
+    "bull": 245.5
+   },
+   "model_scenarios": {
+    "base": 107.67,
+    "bull": 121.27,
+    "bear": 96.37
+   },
+   "dcf_value": 37.0345933746227,
+   "comps_value": 231.664000001457,
+   "exit_value": 116.312220909274,
+   "model_value": 107.67152571385,
+   "peer_avg_upside": 0.5796319571305169,
+   "anchor_peers": [
+    "MU",
+    "TSM",
+    "AVGO",
+    "INTC",
+    "AMD"
+   ],
+   "wacc": 0.174,
+   "peers": [
+    "MU",
+    "TSM",
+    "AVGO",
+    "INTC",
+    "AMD"
+   ],
+   "peer_matches": {
+    "MU": "Same industry (Yahoo Finance)",
+    "TSM": "Same industry (Yahoo Finance)",
+    "AVGO": "Same industry (Yahoo Finance)",
+    "INTC": "Same industry (Yahoo Finance)",
+    "AMD": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 239.10759,
+    "target_median": 235.0,
+    "analysts": 58
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 19.28,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-08-26",
+    "accession": "0001045810-26-000075",
+    "period": "2026-07-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+   },
+   "ev_ebitda": 27.5642873226751,
+   "ebitda_margin": 0.616982652428012,
+   "growth_next": 0.12,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.12,
+     "growth_act": 1.142,
+     "rev_fc": 68232.6,
+     "rev_act": 130497.0,
+     "rev_err": -0.4771,
+     "gm_fc": 0.6493,
+     "gm_act": 0.7499,
+     "gm_err_pts": -0.1006
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.12,
+     "growth_act": 0.6547,
+     "rev_fc": 146156.6,
+     "rev_act": 215938.0,
+     "rev_err": -0.3232,
+     "gm_fc": 0.7272,
+     "gm_act": 0.7107,
+     "gm_err_pts": 0.0165
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v2.pdf"
+   },
+   "times_generated": 2,
+   "first_generated_at": "2026-12-01T17:27:42Z"
+  },
   {
    "ticker": "TSLA",
    "name": "Tesla, Inc.",
@@ -1126,131 +1243,6 @@
     "accession": "0000037996-26-000191",
     "period": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm"
-   }
-  },
-  {
-   "ticker": "NVDA",
-   "name": "Nvidia Corp",
-   "cik": 1045810,
-   "sector": "Information Technology",
-   "industry": "Semiconductors & Related Devices",
-   "exchange": "Nasdaq",
-   "sic": "3674",
-   "city": "Santa Clara",
-   "state": "CA",
-   "website": "https://www.nvidia.com",
-   "generated_at": "2026-12-01T17:27:42Z",
-   "version": 1,
-   "price": 157.18,
-   "price_date": "2026-12-01",
-   "target": 228.55,
-   "upside": 0.4541,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 206.83,
-    "base": 228.55,
-    "bull": 254.7
-   },
-   "model_scenarios": {
-    "base": 122.02,
-    "bull": 135.98,
-    "bear": 110.42
-   },
-   "dcf_value": 37.1044505818885,
-   "comps_value": 296.881799538773,
-   "exit_value": 119.496006527218,
-   "model_value": 122.016542751397,
-   "peer_avg_upside": 0.6040963332582782,
-   "anchor_peers": [
-    "MU",
-    "AVGO",
-    "INTC",
-    "AMD"
-   ],
-   "wacc": 0.1738,
-   "peers": [
-    "MU",
-    "AVGO",
-    "INTC",
-    "AMD"
-   ],
-   "peer_matches": {
-    "MU": "Same industry (Yahoo Finance)",
-    "AVGO": "Same industry (Yahoo Finance)",
-    "INTC": "Same industry (Yahoo Finance)",
-    "AMD": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 239.10759,
-    "target_median": 235.0,
-    "analysts": 58
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2026",
-   "sector_check": null,
-   "pe_ttm": 19.87,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-08-26",
-    "accession": "0001045810-26-000075",
-    "period": "2026-07-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
-   },
-   "ev_ebitda": 28.4153756661413,
-   "ebitda_margin": 0.616982652428012,
-   "growth_next": 0.12,
-   "quality": {
-    "grade": "High",
-    "score": 3.0,
-    "reasons": [
-     "clean 10-K data, same-industry peers and a business that fits the DCF"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.12,
-     "growth_act": 1.142,
-     "rev_fc": 68232.6,
-     "rev_act": 130497.0,
-     "rev_err": -0.4771,
-     "gm_fc": 0.6493,
-     "gm_act": 0.7499,
-     "gm_err_pts": -0.1006
-    },
-    {
-     "year": "FY2026",
-     "from": "FY2025",
-     "growth_fc": 0.12,
-     "growth_act": 0.6547,
-     "rev_fc": 146156.6,
-     "rev_act": 215938.0,
-     "rev_err": -0.3232,
-     "gm_fc": 0.7272,
-     "gm_act": 0.7107,
-     "gm_err_pts": 0.0165
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T17:27:42Z",
-   "mark": {
-    "price": 151.73,
-    "date": "2026-12-02"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-08-26",
-    "accession": "0001045810-26-000075",
-    "period": "2026-07-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
    }
   },
   {
