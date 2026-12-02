@@ -214,7 +214,7 @@ NOT_RESULTS_6K = re.compile(r"monthly revenue|net sales for (?:january|february|
                             r"form 20-f|annual report on form|update note|outlooks presented may vary|production,? sales,? and export|sales,? production|production results|vehicle sales|monthly (?:sales|operating)|sales volume for|deliveries for (?:january|february|march|april|may|june|july|august|september|october|november|december)", re.I)
 SCAN_6K = 12
 COVER = re.compile(r"report of foreign (?:private )?issuer|pursuant to rule 13a-16|form 6-k|securities exchange act of 1934|"
-                   r"commission file number|indicate by check mark|files annual reports under cover|^6-K\\b", re.I)
+                   r"commission file number|indicate by check mark|files annual reports under cover|^6-K\b", re.I)
 
 
 def is_foreign(rec: dict) -> bool:
