@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import math
+from pathlib import Path
 import statistics as st
 
 import fundamentals
@@ -128,20 +129,39 @@ def peer_analysis(self_row: dict, peers: list[str], snapshot: dict, price: float
 
 
 # --------------------------------------------------------------------- WACC
+BETA_FLOOR, BETA_CAP = 0.6, 2.0
+def _erp() -> float:
+    try:
+        import yaml
+        return float(yaml.safe_load(open(Path(__file__).resolve().parent.parent / "config.yml")).get("equity_risk_premium", 0.05))
+    except Exception:  # noqa: BLE001
+        return 0.05
+
+
+ERP = _erp()  # equity risk premium used for every model (config.yml)
+
+
+def adjusted_beta(raw: float) -> float:
+    """Blume-adjusted beta (what Bloomberg shows as 'adjusted beta'): raw betas drift toward 1 over time,
+    so 0.67 x raw + 0.33, kept within 0.6-2.0 so one noisy estimate can't swing the cost of equity."""
+    return min(BETA_CAP, max(BETA_FLOOR, 0.67 * raw + 0.33))
+
+
 def market_wacc(fin: dict, snapshot: dict, beta, rf: float, erp: float) -> dict:
     it = fin["items"]
     last = lambda k: (it.get(k) or [None])[-1]  # noqa: E731
     debt = (last("short_term_debt") or 0) + (last("long_term_debt") or 0)
     mcap = snapshot.get("market_cap") or 0
     beta = beta if beta and 0.1 < beta < 4 else 1.0
-    ke = rf + beta * erp
+    beta_adj = adjusted_beta(beta)
+    ke = rf + beta_adj * erp
     kd = (last("interest_expense") or 0) / debt if debt else rf + 0.015
     kd = min(max(kd, rf), 0.15)
     tax = (last("income_tax") or 0) / last("pretax_income") if last("pretax_income") else 0.21
     tax = tax if 0 <= tax <= 0.35 else 0.21
     total = mcap + debt
     we, wd = (mcap / total, debt / total) if total else (1, 0)
-    return {"risk_free": rf, "beta": beta, "erp": erp, "cost_of_equity": ke, "pre_tax_cost_of_debt": kd,
+    return {"risk_free": rf, "beta": beta, "beta_adj": beta_adj, "erp": erp, "cost_of_equity": ke, "pre_tax_cost_of_debt": kd,
             "tax_rate": tax, "after_tax_cost_of_debt": kd * (1 - tax), "weight_equity": we, "weight_debt": wd,
             "wacc": we * ke + wd * kd * (1 - tax)}
 

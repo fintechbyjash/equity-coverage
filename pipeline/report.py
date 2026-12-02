@@ -201,10 +201,11 @@ def make(dest, rec, m, fin, rt, mkt, filings, recent, qs, peers, subs):
     an = val.get("anchor") or {}
     th1 = (f"We rate {name} <b>{rec['rating'].upper()}</b> with a 12-month price target of <b>{usd(target)}</b>, "
            f"{pct(abs(up or 0))} {direction} the {usd(price)} close on {rec['price_date']}. ")
-    if nz(an.get("peer_up")) and an.get("w_peer"):
-        th1 += (f"The target is anchored to the industry: analysts see {pct(an['peer_up'])} average upside across "
-                f"{', '.join(rec.get('anchor_peers') or [])}, and our final call stays within 15 points of that. ")
-    th1 += f"Before anchoring, our model value is {usd(val['model_value'])}. "
+    if nz(an.get("street")):
+        th1 += (f"For comparison, the Wall Street median target is {usd(an['street'])}"
+                + (f", so our target is {pct(abs(an['vs_street']))} {'above' if an['vs_street'] >= 0 else 'below'} the street. "
+                   if nz(an.get("vs_street")) else ". ")
+                + "The street's number is shown alongside, never blended into ours. ")
     th1 += (f"The target blends a perpetuity-growth DCF ({pct(val['w_dcf'], 0)}, {usd(val['dcf'])}), an exit-multiple DCF "
             f"({pct(val['w_exit'], 0)}, {usd(val['exit'])}) and an EV/EBITDA comparison against {len(m['comps'])} listed peers "
             f"in the same industry ({pct(val['w_comps'], 0)}, {usd(val['comps'])})." if has_comps else
@@ -346,33 +347,26 @@ def make(dest, rec, m, fin, rt, mkt, filings, recent, qs, peers, subs):
     blend[-1][3] = usd(val["model_value"])
     story.append(table(["Method", "Value / share", "Weight", "Contribution"], blend, [3.0 * inch, 1.4 * inch, 1.2 * inch, 1.4 * inch],
                        bold=("Model value (blended intrinsic)",)))
-    story.append(P("Peer &amp; consensus anchoring", "h2"))
-    story.append(P(f"A mechanical model can land far from where the market and the industry's analysts are. To keep each call "
-                   f"in line with its industry, the final target blends the model value ({pct(an.get('w_model'), 0)}) with "
-                   f"the street median target ({pct(an.get('w_street'), 0)}) and a peer-relative value "
-                   f"({pct(an.get('w_peer'), 0)}): today's price times the average upside analysts see for the peers. The "
-                   f"result is then kept within {pct(an.get('band'), 0)} of the peer average upside."))
-    story.append(table(["Anchoring step", "Value"],
-                       [["Model value (blended intrinsic)", usd(val["model_value"])],
-                        ["Street median target", usd(an.get("street")) if an.get("w_street") else "n/a"],
-                        ["Peer average upside to street median", pct(an.get("peer_up")) if an.get("w_peer") else "n/a"],
-                        ["Peer-relative value", usd(an.get("peer_value")) if an.get("w_peer") else "n/a"],
-                        ["Anchored value", usd(an.get("anchored"))],
-                        ["Allowed range", f"{usd(an.get('lo'))} – {usd(an.get('hi'))}"],
-                        ["Final price target", usd(target)]],
-                       [3.6 * inch, 1.6 * inch], bold=("Final price target",)))
+    story.append(P("Wall Street comparison", "h2"))
+    story.append(P("The price target is the blended model value above. Wall Street's median target is listed only as a "
+                   "reference point: a gap shows where this model's assumptions differ from the market's."))
+    story.append(table(["", "Value"],
+                       [["Model price target", usd(target)],
+                        ["Wall Street median target", usd(an.get("street")) if nz(an.get("street")) else "n/a"],
+                        ["Model vs. street", pct(an.get("vs_street")) if nz(an.get("street")) else "n/a"]],
+                       [3.6 * inch, 1.6 * inch], bold=("Model price target",)))
     story += [P("Scenarios", "h2"),
               P("Each case reruns the whole model with the Revenue Build selector switched: bull adds 3 points of revenue "
                 "growth a year and takes 1 point off cost of revenue, bear does the opposite, and terminal growth moves "
-                "between 2.0% and 3.0% with the exit multiple 10% higher or lower."),
+                "half a point either side of base with the exit multiple 10% higher or lower."),
               table(["", "Bear", "Base", "Bull"],
                     [["Revenue growth, year 1", *[pct(sc[k]["g1"]) for k in ("bear", "base", "bull")]],
                      ["Revenue growth, year 5", *[pct(sc[k]["g5"]) for k in ("bear", "base", "bull")]],
                      ["Cost of revenue % of revenue", *[pct(sc[k]["cogs"]) for k in ("bear", "base", "bull")]],
                      ["Terminal growth", *[pct(sc[k]["tg"], 2) for k in ("bear", "base", "bull")]],
-                     ["Final target (anchored)", *[usd(sc[k]["target"]) for k in ("bear", "base", "bull")]],
+                     ["Final target", *[usd(sc[k]["target"]) for k in ("bear", "base", "bull")]],
                      ["Upside / (downside)", *[pct(sc[k]["upside"]) for k in ("bear", "base", "bull")]]],
-                    [3.0 * inch, 1.33 * inch, 1.33 * inch, 1.34 * inch], bold=("Final target (anchored)",))]
+                    [3.0 * inch, 1.33 * inch, 1.33 * inch, 1.34 * inch], bold=("Final target",))]
 
     rows = []
     if closes:
@@ -432,10 +426,10 @@ def make(dest, rec, m, fin, rt, mkt, filings, recent, qs, peers, subs):
                       "the comps cross-check carries little weight."))
     mv = val.get("model_value")
     if nz(cons.get("target_median")) and nz(mv) and abs(mv / cons["target_median"] - 1) > 0.25:
-        risks.append(("Model far from consensus.", f"Before anchoring, the model value of {usd(mv)} differs from the street "
+        risks.append(("Model far from consensus.", f"The model value of {usd(mv)} differs from the street "
                       f"median of {usd(cons['target_median'])} by {pct(mv / cons['target_median'] - 1, 0)}. A gap this size "
-                      "usually means the automated assumptions miss something company-specific, which is why the final "
-                      "target is anchored to the industry."))
+                      "can mean the automated assumptions miss something company-specific; check the growth and margin "
+                      "path before relying on the call."))
     story += [P("Risks", "h1")] + [P(f"<b>{a}</b> {b}") for a, b in risks]
 
     story += [P("Recent SEC Filings", "h1"),
@@ -500,10 +494,10 @@ def make(dest, rec, m, fin, rt, mkt, filings, recent, qs, peers, subs):
               P("This report and the accompanying Excel model were generated automatically from public data: SEC EDGAR "
                 "XBRL company facts for financial statements, Yahoo Finance for prices and consensus, and the 10-year "
                 "Treasury yield for the risk-free rate. The model is a linked three-statement build (income statement, "
-                "balance sheet, cash flow with PP&E, equity, debt and revolver schedules), a WACC, a five-year DCF with a "
+                "balance sheet, cash flow with PP&E, equity, debt and revolver schedules), a WACC, a ten-year DCF (five years in full, five fading to terminal growth) with a "
                 "sensitivity grid and an exit-multiple cross-check, a same-industry comps table, and bull, base and bear "
-                "cases. The model value blends perpetuity DCF 40%, exit-multiple DCF 40% and comps 20%; the final target "
-                "anchors that value to the street median and the peers' average analyst upside. No analyst reviewed it.",
+                "cases. The target blends perpetuity DCF 40%, exit-multiple DCF 40% and comps 20%; Wall Street's median target is "
+                "shown for comparison only. No analyst reviewed it.",
                 "small"),
               P("For information and education only. This is not investment advice or a recommendation to buy or sell "
                 "any security. Projections are mechanical estimates and will differ from actual results.", "small")]
@@ -567,12 +561,10 @@ def tearsheet(dest, rec, m, fin, mkt, peers):
     blend_rows = [["DCF, perpetuity", usd(val["dcf"]), pct(val["w_dcf"], 0)],
                   ["DCF, exit multiple", usd(val["exit"]), pct(val["w_exit"], 0)],
                   ["Trading comps", usd(val["comps"]), pct(val["w_comps"], 0)],
-                  ["Model value", usd(val["model_value"]), pct(an.get("w_model"), 0)],
-                  ["Street median", usd(an.get("street")), pct(an.get("w_street"), 0)],
-                  ["Peer-relative", usd(an.get("peer_value")), pct(an.get("w_peer"), 0)],
-                  ["Final target", usd(target), ""]]
+                  ["Final target", usd(target), "100%"],
+                  ["Street median (reference)", usd(an.get("street")), "—"]]
     bt = table(["Valuation", "$/share", "Weight"], blend_rows, [1.35 * inch, 0.75 * inch, 0.6 * inch],
-               bold=("Model value", "Final target"), font=7)
+               bold=("Final target",), font=7)
     side = Table([[ct], [Spacer(1, 6)], [bt]], colWidths=[3.5 * inch])
     side.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0)]))
     chart = Image(price_chart(mkt.get("history") or [], target, T), width=3.75 * inch, height=1.95 * inch)
@@ -595,7 +587,7 @@ def tearsheet(dest, rec, m, fin, mkt, peers):
     qual = rec.get("quality") or {}
     thesis = (f"<b>The call.</b> {rec.get('rating')} with a {usd(target)} 12-month target, {pct(up)} versus "
               f"{usd(price)}. The model values {T} at {usd(val['model_value'])} (40% perpetuity DCF, 40% exit-multiple "
-              f"DCF, 20% comps); the target anchors that to the street median and the peers' average analyst upside. "
+              f"DCF, 20% comps), independent of the street's median target of {usd(an.get('street'))}. "
               f"Bear to bull spans {usd(cs['bear']['target'], 0)} to {usd(cs['bull']['target'], 0)}. {qline} "
               f"<b>Data quality:</b> {qual.get('grade', 'n/a')}"
               + (f" ({'; '.join(qual.get('reasons', [])[:2])})." if qual.get("reasons") else "."))

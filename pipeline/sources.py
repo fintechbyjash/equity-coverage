@@ -181,7 +181,7 @@ def _quote_summary(ticker: str) -> dict:
         else:
             data = _get(
                 f"https://query2.finance.yahoo.com/v10/finance/quoteSummary/{sym}"
-                f"?modules=financialData,defaultKeyStatistics,summaryProfile,price&crumb={_yahoo_crumb()}",
+                f"?modules=financialData,defaultKeyStatistics,summaryProfile,price,earningsTrend&crumb={_yahoo_crumb()}",
                 headers={"User-Agent": "Mozilla/5.0 (ModelPulse)"}, tries=2)
         res = data["quoteSummary"]["result"][0]
     except Exception as exc:  # noqa: BLE001
@@ -190,6 +190,7 @@ def _quote_summary(ticker: str) -> dict:
         return {}
     fd, ks, sp = res.get("financialData", {}), res.get("defaultKeyStatistics", {}), res.get("summaryProfile", {})
     pr = res.get("price", {})
+    trend = (res.get("earningsTrend") or {}).get("trend") or []
     raw = lambda d, k: (d.get(k) or {}).get("raw") if isinstance(d.get(k), dict) else d.get(k)  # noqa: E731
     return {
         "target_mean": raw(fd, "targetMeanPrice"), "target_median": raw(fd, "targetMedianPrice"),
@@ -200,6 +201,11 @@ def _quote_summary(ticker: str) -> dict:
         "website": sp.get("website"), "source": "Yahoo Finance",
         "market_cap": (raw(pr, "marketCap") / 1e6) if raw(pr, "marketCap") else None,
         "quote_currency": pr.get("currency"), "country": sp.get("country"),
+        # analysts' consensus revenue growth for the current and next fiscal year, with each year's end date
+        "revenue_growth_est": [{"period": t.get("period"), "end": t.get("endDate"),
+                                "growth": raw(t.get("revenueEstimate") or {}, "growth"),
+                                "analysts": raw(t.get("revenueEstimate") or {}, "numberOfAnalysts")}
+                               for t in trend if t.get("period") in ("0y", "+1y")],
     }
 
 

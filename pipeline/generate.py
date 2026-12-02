@@ -193,7 +193,9 @@ def read_model(path: Path, T: str) -> dict:
                  ("capex", 9), ("nwc", 10), ("ufcf", 11), ("df", 15), ("pv", 16))},
          "wacc": {k: g("WACC", f"D{r}") for k, r in (("rf", 5), ("beta", 6), ("erp", 7), ("ke", 9), ("kd", 11),
                   ("tax", 12), ("kd_at", 13), ("we", 18), ("wd", 19), ("wacc", 23))}}
-    m["dcf"].update({k: g("DCF", f"D{r}") for k, r in (("sum_pv", 18), ("g", 19), ("tv", 20), ("pv_tv", 21), ("ev", 22),
+    m["dcf"]["fade_ufcf"] = [g("DCF", f"{c}11") for c in "LMNOP"]
+    m["dcf"]["fade_growth"] = [g("DCF", f"{c}12") for c in "LMNOP"]
+    m["dcf"].update({k: g("DCF", f"D{r}") for k, r in (("sum_pv_fade", 17), ("sum_pv", 18), ("g", 19), ("tv", 20), ("pv_tv", 21), ("ev", 22),
                      ("debt", 23), ("cash", 24), ("eq", 25), ("nci", 26), ("eq_common", 27), ("shares", 28),
                      ("value", 29), ("tv_pct", 32), ("exit_mult", 33))})
     m["sens"] = {"g": [g("DCF", f"{c}36") for c in "DEFGH"], "wacc": [g("DCF", f"C{r}") for r in range(37, 42)],
@@ -203,9 +205,7 @@ def read_model(path: Path, T: str) -> dict:
                      "ev_exit": g("DCF", "D50"), "value_exit": g("DCF", "D52"), "implied_g": g("DCF", "D53")})
     m["val"] = {"dcf": vs(5), "comps": vs(6), "exit": vs(7), "w_dcf": vs(8), "w_comps": vs(9), "w_exit": vs(10),
                 "model_value": vs(13), "target": vs(43), "price": vs(14),
-                "anchor": {"street": vs(30), "peer_up": vs(31), "peer_value": vs(32), "w_model": vs(33), "w_street": vs(34),
-                           "w_peer": vs(35), "anchored": vs(39), "band": vs(40), "lo": vs(41), "hi": vs(42),
-                           "upside": vs(44)},
+                "anchor": {"street": vs(30), "vs_street": vs(31), "upside": vs(44), "method": "independent"},
                 "upside": vs(15), "cases": {n: {"g1": vs(19, c), "g5": vs(20, c), "cogs": vs(21, c), "tg": vs(22, c),
                                                 "model": vs(23, c), "target": vs(24, c), "upside": vs(25, c)}
                                             for n, c in (("bear", "D"), ("base", "E"), ("bull", "F"))}}
@@ -326,6 +326,7 @@ def detail_block(model, fin, me, mkt, rec) -> dict:
         "nci_ratio": (d["nci"] / d["eq"]) if d.get("eq") else 0, "shares": d["shares"],
         "comps_value": m["val"]["comps"], "w_dcf": m["val"]["w_dcf"], "w_exit": m["val"]["w_exit"],
         "w_comps": m["val"]["w_comps"], "anchored_base": m["val"]["anchored_base"],
+        "fade_index": [(u / d["ufcf"][-1]) if d["ufcf"][-1] else 1 for u in d.get("fade_ufcf") or []],
         "base_model": m["val"]["base_model"], "price": rec["price"],
         "check": {"dcf": m["val"]["dcf"], "exit": m["val"]["exit"], "model": m["val"]["model_value"],
                   "target": m["val"]["target"]},
@@ -407,7 +408,7 @@ def quality_badge(fin, peers, rec, model) -> dict:
     mv = model["val"]["model_value"]
     if street and mv and abs(mv / street - 1) > 0.5:
         score -= 0.5
-        why.append("model value far from the street before anchoring")
+        why.append("model value far from the street's target")
     grade = "High" if score >= 2.5 else "Medium" if score >= 1.5 else "Low"
     return {"grade": grade, "score": round(score, 1),
             "reasons": why or ["clean 10-K data, same-industry peers and a business that fits the DCF"]}
@@ -528,7 +529,7 @@ def market_inputs(T: str, me: dict, now) -> dict:
     if not beta or not 0.2 < beta < 3.5:
         reg = analytics.regression_beta(mkt["history"], spy)
         beta, beta_src = (reg, "1Y daily regression vs SPY") if reg and 0.2 < reg < 3.5 else (1.0, "default 1.0")
-    wacc = analytics.market_wacc(fin, rt["snapshot"], beta, rates["rf_10y"], 0.055)
+    wacc = analytics.market_wacc(fin, rt["snapshot"], beta, rates["rf_10y"], analytics.ERP)
     items = fin["items"]
     debt = (items["short_term_debt"][-1] or 0) + (items["long_term_debt"][-1] or 0)
     filings = sources.annual_filings(subs, me["cik"])
@@ -540,7 +541,8 @@ def market_inputs(T: str, me: dict, now) -> dict:
         "sources": f"SEC EDGAR XBRL (CIK {me['cik']}); prices & consensus: {mkt['source']}"
                    + (f"; {listing.note(fin)}" if listing.note(fin) else ""),
         "refreshed_at": now.strftime("%Y-%m-%d %H:%M UTC"), "financials": fin,
-        "market": {**wacc, "street_mean": qs.get("target_mean"), "street_median": qs.get("target_median"),
+        "market": {**wacc, "revenue_growth_est": qs.get("revenue_growth_est"),
+                   "street_mean": qs.get("target_mean"), "street_median": qs.get("target_median"),
                    "street_high": qs.get("target_high"), "street_low": qs.get("target_low"),
                    "analysts": qs.get("analysts")},
     }

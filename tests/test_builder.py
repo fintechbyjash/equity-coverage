@@ -100,16 +100,18 @@ for stance in ("Balanced", "Bearish"):
     vsh = wb["MSFT Target Price"]
     blend = vsh["D5"].value * vsh["D8"].value + vsh["D6"].value * vsh["D9"].value + vsh["D7"].value * vsh["D10"].value
     px_ = vsh["D14"].value
-    anchored = 0.5 * blend + 0.25 * 625.0 + 0.25 * px_ * 1.10
-    final = min(px_ * 1.25, max(px_ * 0.95, anchored))
-    print(f"   final cases {[round(vsh[c + '24'].value, 2) for c in 'DEF']} | model {blend:.2f} | anchored {anchored:.2f} | band {px_ * 0.95:.2f}-{px_ * 1.25:.2f} | final {res['target']:.2f}")
+    final = blend  # independent: the target is the model's own blended value (street shown for comparison only)
+    print(f"   final cases {[round(vsh[c + '24'].value, 2) for c in 'DEF']} | model {blend:.2f} | street {vsh['D30'].value} "
+          f"({vsh['D31'].value:+.1%} vs street) | final {res['target']:.2f}")
+    if dcf["L11"].value is None or dcf["P11"].value is None or abs(dcf["P12"].value - dcf["D19"].value) > 1e-9:
+        problems.append(f"[{stance}] DCF years 6-10 fade missing or not ending at terminal growth")
     if abs(final - res["target"]) > 0.01 or abs(blend - vsh["D13"].value) > 0.01 or abs(dcf["F39"].value - vsh["D5"].value) > 0.01:
         problems.append(f"[{stance}] blend/sensitivity mismatch {blend} {res['target']}")
     if abs(vsh["E23"].value - sc["base"]) > 0.01 or abs(vsh["F23"].value - sc["bull"]) > 0.01:
         problems.append(f"[{stance}] scenario table not filled")
     fin3 = [vsh[f"{c}24"].value for c in "DEF"]
     if not (fin3[0] < fin3[1] < fin3[2]) or abs(fin3[1] * sc["base"] / vsh["E23"].value - fin3[1]) > 0.01:
-        problems.append(f"[{stance}] anchored scenarios wrong {fin3}")
+        problems.append(f"[{stance}] scenario targets wrong {fin3}")
     if not vsh["D6"].value or vsh["D6"].value <= 0:
         problems.append(f"[{stance}] comps value missing: {vsh['D6'].value}")
     print(f"   comps median EV/EBITDA {wb['MSFT Comps']['D' + str(next(r for r in range(5, 40) if wb['MSFT Comps'][f'B{r}'].value == 'Peer median EV / EBITDA'))].value:.1f}x"
