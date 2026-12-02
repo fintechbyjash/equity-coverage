@@ -1,0 +1,981 @@
+{
+ "ticker": "HD",
+ "name": "HOME Depot, INC.",
+ "cik": 354950,
+ "sector": "Consumer Discretionary",
+ "industry": "Retail-Lumber & Other Building Materials Dealers",
+ "exchange": "NYSE",
+ "sic": "5211",
+ "city": "Atlanta",
+ "state": "GA",
+ "website": "https://www.homedepot.com",
+ "generated_at": "2026-12-02T23:23:03Z",
+ "version": 1,
+ "price": 356.33,
+ "price_date": "2026-12-02",
+ "target": 309.46,
+ "upside": -0.1315,
+ "rating": "Sell",
+ "scenarios": {
+  "bear": 239.91,
+  "base": 309.46,
+  "bull": 400.2
+ },
+ "model_scenarios": {
+  "base": 288.34,
+  "bull": 372.89,
+  "bear": 223.53
+ },
+ "dcf_value": 233.391994610131,
+ "comps_value": 285.592380782435,
+ "exit_value": 344.658285489495,
+ "model_value": 288.338588196338,
+ "peer_avg_upside": 0.09431682609279379,
+ "anchor_peers": [
+  "LOW",
+  "FND",
+  "BLDR"
+ ],
+ "wacc": 0.091,
+ "peers": [
+  "LOW",
+  "FND",
+  "BLDR"
+ ],
+ "peer_matches": {
+  "LOW": "Same industry (Yahoo Finance)",
+  "FND": "Same industry (Yahoo Finance)",
+  "BLDR": "Same SEC industry code"
+ },
+ "consensus": {
+  "target_mean": 375.34375,
+  "target_median": 385.0,
+  "analysts": 32
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2026",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 43398.0,
+    "prior": 41352.0,
+    "chg": 0.04947765525246672
+   },
+   "operating_income": {
+    "cur": 5479.0,
+    "prior": 5353.0,
+    "chg": 0.023538202876891567
+   },
+   "net_income": {
+    "cur": 3713.0,
+    "prior": 3601.0,
+    "chg": 0.03110247153568446
+   },
+   "eps_diluted": {
+    "cur": 3.72,
+    "prior": 3.62,
+    "chg": 0.027624309392265234
+   }
+  },
+  "ttm": {
+   "revenue": 171222.0,
+   "operating_income": 21148.0,
+   "net_income": 14339.0,
+   "eps_diluted": 14.4,
+   "cfo": 18843.0,
+   "capex": 3737.0
+  },
+  "fy": {
+   "revenue": 164683.0,
+   "operating_income": 20890.0,
+   "net_income": 14156.0,
+   "eps_diluted": 14.23,
+   "cfo": 16325.0,
+   "capex": 3679.0
+  },
+  "as_of": "2026-11-01",
+  "is_10q": true,
+  "label": "Quarter ended Nov 01, 2026"
+ },
+ "pe_ttm": 24.75,
+ "guidance": {
+  "filed": "2026-11-17",
+  "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm",
+  "sentences": [
+   "Our adjusted operating margin guidance for fiscal 2026 excludes an expected approximately 40 basis point impact from acquired intangible asset amortization.",
+   "Our adjusted diluted earnings per share guidance for fiscal 2026 excludes an expected after-tax impact of approximately $0.55 from acquired intangible asset amortization."
+  ],
+  "revenue_growth_range": null
+ },
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-11-20",
+  "accession": "0001628280-26-075287",
+  "period": "2026-11-01",
+  "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm"
+ },
+ "ev_ebitda": 16.7406819849205,
+ "ebitda_margin": 0.148187730366826,
+ "growth_next": 0.0453,
+ "quality": {
+  "grade": "High",
+  "score": 3.0,
+  "reasons": [
+   "clean 10-K data, same-industry peers and a business that fits the DCF"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2024A",
+   "FY2025A",
+   "FY2026A",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E",
+   "FY2031E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    152669,
+    159514,
+    164683,
+    172143.1399,
+    177221.36252705,
+    182467.114857851,
+    187886.388169129,
+    193485.402536569
+   ],
+   "growth": [
+    null,
+    0.044835559281845,
+    0.0324046792131099,
+    0.0452999999999999,
+    0.0295000000000001,
+    0.0296000000000001,
+    0.0297000000000001,
+    0.0298000000000001
+   ],
+   "gross": [
+    50960,
+    53308,
+    54865,
+    57461.38009862,
+    59156.4908115293,
+    60907.5229395506,
+    62716.4763708552,
+    64585.4273667067
+   ],
+   "gm": [
+    0.333794024982151,
+    0.33419010243615,
+    0.333155213349283,
+    0.3338,
+    0.3338,
+    0.3338,
+    0.3338,
+    0.3338
+   ],
+   "ebit": [
+    21689,
+    21526,
+    20890,
+    23170.46663054,
+    23853.9953961409,
+    24560.0736598667,
+    25289.5078475647,
+    26043.1351814222
+   ],
+   "ebit_m": [
+    0.142065514282533,
+    0.13494740273581,
+    0.126849765913907,
+    0.1346,
+    0.1346,
+    0.1346,
+    0.1346,
+    0.1346
+   ],
+   "ebitda": [
+    24750,
+    24862,
+    24404,
+    26858.03023054,
+    27550.1336375772,
+    28278.2269312566,
+    29041.8284049131,
+    29840.6738547142
+   ],
+   "ebitda_m": [
+    0.162115426183443,
+    0.155860927567486,
+    0.148187730366826,
+    0.156021496099944,
+    0.155456053631075,
+    0.15497711438736,
+    0.154571220874024,
+    0.154227003502625
+   ],
+   "ni": [
+    15143,
+    14806,
+    14156,
+    15878.4670230809,
+    16503.3602228089,
+    17178.616155291,
+    17876.7796815029,
+    18598.8955181073
+   ],
+   "eps": [
+    15.1127744510978,
+    14.9103726082578,
+    14.227135678392,
+    16.0143083940333,
+    16.7030081262492,
+    17.4474991531648,
+    18.2203617349892,
+    19.0229365259307
+   ]
+  },
+  "bs": {
+   "cash": [
+    3760,
+    1659,
+    1389
+   ],
+   "ta": [
+    76530,
+    96119,
+    105095
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    43518,
+    55947,
+    54364
+   ],
+   "tl": [
+    75486,
+    89479,
+    92282
+   ],
+   "equity": [
+    1044,
+    6640,
+    12813
+   ]
+  },
+  "cf": {
+   "cfo": [
+    21172,
+    19810,
+    16325
+   ],
+   "capex": [
+    -3226,
+    -3485,
+    -3679
+   ],
+   "div": [
+    -8383,
+    -8929,
+    -9152
+   ],
+   "buyback": [
+    -7951,
+    -649,
+    0
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-03-18",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/0001628280-26-019436-index.htm"
+   },
+   {
+    "filed": "2026-03-18",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/0001628280-26-019436-index.htm"
+   },
+   {
+    "filed": "2026-03-18",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/0001628280-26-019436-index.htm"
+   }
+  ],
+  "fcf": [
+   17311.3444413909,
+   17814.4669322783,
+   18253.8043690993,
+   18719.0832566681,
+   19209.6959868743
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.0753,
+     0.0595,
+     0.0596,
+     0.0597,
+     0.0598
+    ],
+    "growth_delta": [
+     0.030000000000000006,
+     0.03,
+     0.03,
+     0.030000000000000002,
+     0.03
+    ],
+    "cogs": 0.6562,
+    "margin_delta": 0.010000000000000009,
+    "tg": 0.035,
+    "exit_factor": 1.1,
+    "model": 372.886997538934,
+    "target": 400.19916346122,
+    "upside": 0.123113864847809
+   },
+   "base": {
+    "growth": [
+     0.0453,
+     0.0295,
+     0.0296,
+     0.0297,
+     0.0298
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.6662,
+    "margin_delta": -0.0,
+    "tg": 0.03,
+    "exit_factor": 1,
+    "model": 288.338588196338,
+    "target": 309.457992773575,
+    "upside": -0.131541007567214
+   },
+   "bear": {
+    "growth": [
+     0.0153,
+     -0.0005,
+     -0.0004,
+     -0.0003,
+     -0.0002
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.030000000000000002,
+     -0.030000000000000002,
+     -0.03
+    ],
+    "cogs": 0.6762,
+    "margin_delta": -0.010000000000000009,
+    "tg": 0.025,
+    "exit_factor": 0.9,
+    "model": 223.534405028648,
+    "target": 239.907217166846,
+    "upside": -0.326727423548828
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 164683,
+   "rev": [
+    172143.1399,
+    177221.36252705,
+    182467.114857851,
+    187886.388169129,
+    193485.402536569
+   ],
+   "ebit": [
+    23170.46663054,
+    23853.9953961409,
+    24560.0736598667,
+    25289.5078475647,
+    26043.1351814222
+   ],
+   "da": [
+    3687.5636,
+    3696.13824143631,
+    3718.1532713899,
+    3752.32055734838,
+    3797.53867329198
+   ],
+   "capex": [
+    -3752.72044982,
+    -3863.42570308969,
+    -3977.78310390115,
+    -4095.92326208701,
+    -4217.9817752972
+   ],
+   "nwc": [
+    -256.223814630004,
+    -171.136102531578,
+    -176.781853547986,
+    -182.629510590075,
+    -188.686784182733
+   ],
+   "tax": [
+    0.239,
+    0.239,
+    0.239,
+    0.239,
+    0.239
+   ],
+   "wacc": 0.0909801322447969,
+   "g": 0.03,
+   "ev_ebitda_now": 16.7406819849205,
+   "debt": -54364,
+   "cash": 1389,
+   "nci_ratio": 0.0,
+   "shares": 997.852,
+   "comps_value": 285.592380782435,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 309.457992773575,
+   "fade_index": [
+    1.0298400000000036,
+    1.0606116192000004,
+    1.0923451188464666,
+    1.1250717786071032,
+    1.1588239319653197
+   ],
+   "base_model": 288.338588196338,
+   "price": 356.33,
+   "check": {
+    "dcf": 233.391994610131,
+    "exit": 344.658285489495,
+    "model": 288.338588196338,
+    "target": 309.457992773575
+   }
+  },
+  "valuation": {
+   "dcf": 233.391994610131,
+   "exit": 344.658285489495,
+   "comps": 285.592380782435,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 288.338588196338,
+   "anchor": {
+    "street": 385,
+    "vs_street": -0.196213005782923,
+    "upside": -0.131541007567214,
+    "method": "independent"
+   },
+   "target": 309.457992773575
+  },
+  "comps": [
+   {
+    "name": "Lowes Companies Inc",
+    "ticker": "LOW",
+    "price": 236.47,
+    "mcap": 132671.4935,
+    "ev": 173939.4935,
+    "ebitda": 12347,
+    "ev_ebitda": 14.0875916011987,
+    "pe": 19.9552742616034,
+    "fwd_pe": 18.5758051846033
+   },
+   {
+    "name": "Floor & Decor Holdings, Inc.",
+    "ticker": "FND",
+    "price": 47.74,
+    "mcap": 4975.9402,
+    "ev": 4922.8402,
+    "ebitda": 511.2,
+    "ev_ebitda": 9.62996909233177,
+    "pe": 24.8645833333333,
+    "fwd_pe": 25.3936170212766
+   },
+   {
+    "name": "Builders FirstSource, Inc.",
+    "ticker": "BLDR",
+    "price": 58.76,
+    "mcap": 6323.1636,
+    "ev": 10582.7636,
+    "ebitda": 1377.7,
+    "ev_ebitda": 7.68147172824272,
+    "pe": 15.1053984575835,
+    "fwd_pe": 24.7932489451477
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 9.62996909233177,
+   "pe": 19.9552742616034,
+   "fwd_pe": 24.7932489451477
+  },
+  "comps_self": {
+   "ev_ebitda": 16.7406819849205,
+   "pe": 25.0458003673354,
+   "fwd_pe": 22.7251275510204,
+   "fwd_eps": 15.68
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 0.96449,
+   "erp": 0.05,
+   "ke": 0.0989845,
+   "kd_at": 0.0386280270938609,
+   "we": 0.8673817840938,
+   "wd": 0.1326182159062,
+   "wacc": 0.0909801322447969
+  },
+  "sens": {
+   "g": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+   ],
+   "wacc": [
+    0.0809801322447969,
+    0.0859801322447969,
+    0.0909801322447969,
+    0.0959801322447969,
+    0.100980132244797
+   ],
+   "grid": [
+    [
+     252.437426562834,
+     268.650305135613,
+     288.04341841138,
+     311.654247541577,
+     341.026607403094
+    ],
+    [
+     229.517388570475,
+     242.713420448551,
+     258.26672290619,
+     276.870881015391,
+     299.521168876928
+    ],
+    [
+     209.852611704305,
+     220.730391376165,
+     233.391994610131,
+     248.315400867105,
+     266.166105583274
+    ],
+    [
+     192.798572458685,
+     201.863844423352,
+     212.303056035644,
+     224.454171382481,
+     238.775898848221
+    ],
+    [
+     177.870055764027,
+     185.496954058864,
+     194.198364059108,
+     204.218566505532,
+     215.881960279617
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-03",
+    357.91
+   ],
+   [
+    "2025-12-10",
+    351.13
+   ],
+   [
+    "2025-12-17",
+    356.75
+   ],
+   [
+    "2025-12-24",
+    347.34
+   ],
+   [
+    "2026-01-02",
+    345.82
+   ],
+   [
+    "2026-01-09",
+    374.64
+   ],
+   [
+    "2026-01-16",
+    380.17
+   ],
+   [
+    "2026-01-26",
+    386.53
+   ],
+   [
+    "2026-02-02",
+    378.12
+   ],
+   [
+    "2026-02-09",
+    381.0
+   ],
+   [
+    "2026-02-17",
+    383.04
+   ],
+   [
+    "2026-02-24",
+    384.48
+   ],
+   [
+    "2026-03-03",
+    366.92
+   ],
+   [
+    "2026-03-10",
+    357.15
+   ],
+   [
+    "2026-03-17",
+    341.43
+   ],
+   [
+    "2026-03-24",
+    330.91
+   ],
+   [
+    "2026-03-31",
+    328.89
+   ],
+   [
+    "2026-04-08",
+    336.16
+   ],
+   [
+    "2026-04-15",
+    338.91
+   ],
+   [
+    "2026-04-22",
+    339.5
+   ],
+   [
+    "2026-04-29",
+    322.81
+   ],
+   [
+    "2026-05-06",
+    323.05
+   ],
+   [
+    "2026-05-13",
+    302.55
+   ],
+   [
+    "2026-05-20",
+    310.58
+   ],
+   [
+    "2026-05-28",
+    321.21
+   ],
+   [
+    "2026-06-04",
+    309.95
+   ],
+   [
+    "2026-06-11",
+    326.01
+   ],
+   [
+    "2026-06-18",
+    334.28
+   ],
+   [
+    "2026-06-26",
+    348.86
+   ],
+   [
+    "2026-07-06",
+    350.65
+   ],
+   [
+    "2026-07-13",
+    337.11
+   ],
+   [
+    "2026-07-20",
+    333.04
+   ],
+   [
+    "2026-07-27",
+    336.09
+   ],
+   [
+    "2026-08-03",
+    340.02
+   ],
+   [
+    "2026-08-10",
+    350.78
+   ],
+   [
+    "2026-08-17",
+    337.88
+   ],
+   [
+    "2026-08-24",
+    337.43
+   ],
+   [
+    "2026-08-31",
+    327.83
+   ],
+   [
+    "2026-09-08",
+    313.7
+   ],
+   [
+    "2026-09-15",
+    305.48
+   ],
+   [
+    "2026-09-22",
+    305.35
+   ],
+   [
+    "2026-09-29",
+    288.04
+   ],
+   [
+    "2026-10-06",
+    286.69
+   ],
+   [
+    "2026-10-13",
+    293.92
+   ],
+   [
+    "2026-10-20",
+    315.11
+   ],
+   [
+    "2026-10-27",
+    318.5
+   ],
+   [
+    "2026-11-03",
+    333.66
+   ],
+   [
+    "2026-11-10",
+    351.0
+   ],
+   [
+    "2026-11-17",
+    339.01
+   ],
+   [
+    "2026-11-24",
+    353.69
+   ],
+   [
+    "2026-12-02",
+    356.33
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-03-18",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:23:03Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=354950&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.005,
+   "growth_act": 0.0448,
+   "rev_fc": 153430.7,
+   "rev_act": 159514.0,
+   "rev_err": -0.0381,
+   "gm_fc": 0.3353,
+   "gm_act": 0.3342,
+   "gm_err_pts": 0.0011
+  },
+  {
+   "year": "FY2026",
+   "from": "FY2025",
+   "growth_fc": 0.0067,
+   "growth_act": 0.0324,
+   "rev_fc": 160580.1,
+   "rev_act": 164683.0,
+   "rev_err": -0.0249,
+   "gm_fc": 0.3342,
+   "gm_act": 0.3332,
+   "gm_err_pts": 0.001
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2026",
+   "made": "2026-12-02",
+   "version": 1,
+   "years": [
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030",
+    "FY2031"
+   ],
+   "revenue": [
+    172143.1399,
+    177221.3625,
+    182467.1149,
+    187886.3882,
+    193485.4025
+   ],
+   "gm": [
+    0.3338,
+    0.3338,
+    0.3338,
+    0.3338,
+    0.3338
+   ],
+   "ebit_m": [
+    0.1346,
+    0.1346,
+    0.1346,
+    0.1346,
+    0.1346
+   ],
+   "eps": [
+    16.0143,
+    16.703,
+    17.4475,
+    18.2204,
+    19.0229
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Should You Be Worried About Home Depot Stock?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/worried-home-depot-stock-155240163.html",
+    "published": "2026-12-02T15:52:40Z",
+    "tickers": [
+     "HD",
+     "^GSPC"
+    ]
+   },
+   {
+    "title": "Can Home Depot's Supply-Chain Investments Improve Efficiency?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/home-depots-supply-chain-investments-142400883.html",
+    "published": "2026-12-02T14:24:00Z",
+    "tickers": [
+     "HD",
+     "LOW",
+     "WSM"
+    ]
+   },
+   {
+    "title": "Home Depot CEO Targets $700 Billion Pro Market With AI and Faster Delivery",
+    "publisher": "MarketBeat",
+    "url": "https://finance.yahoo.com/real-estate/articles/home-depot-ceo-targets-700-191217894.html",
+    "published": "2026-12-01T19:12:17Z",
+    "tickers": [
+     "HD"
+    ]
+   },
+   {
+    "title": "Should Home Depot Shareholders Be Worried Now?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-shareholders-worried-now-180835941.html",
+    "published": "2026-12-01T18:08:35Z",
+    "tickers": [
+     "HD",
+     "^GSPC"
+    ]
+   },
+   {
+    "title": "Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/35a977f5-2a9f-35ce-9a87-1352c718a61d/dow-jones-leader-home-depot%2C.html",
+    "published": "2026-12-01T17:34:26Z",
+    "tickers": [
+     "HD",
+     "ULTA",
+     "^GSPC",
+     "^DJI",
+     "LYV",
+     "VIK"
+    ]
+   },
+   {
+    "title": "President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/president-donald-trumps-investment-team-092602887.html",
+    "published": "2026-12-01T09:26:02Z",
+    "tickers": [
+     "NVDA",
+     "HD"
+    ]
+   },
+   {
+    "title": "Home Depot (HD) Names New CEO CFO And COO",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-names-ceo-232015629.html",
+    "published": "2026-11-30T23:20:15Z",
+    "tickers": [
+     "HD"
+    ]
+   },
+   {
+    "title": "What Are Home Depot Stock Bulls Missing?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-stock-bulls-missing-191311834.html",
+    "published": "2026-11-30T19:13:11Z",
+    "tickers": [
+     "HD",
+     "^IXIC",
+     "^GSPC",
+     "LOW",
+     "WMT"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:23:14Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-02",
+   "version": 1,
+   "price": 356.33,
+   "target": 309.46,
+   "rating": "Sell"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/HD/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/HD/HD_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/HD/HD_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/HD/HD_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-02T23:23:03Z"
+}
