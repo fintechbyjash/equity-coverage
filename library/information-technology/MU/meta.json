@@ -1016,5 +1016,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_report_v1.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-01T19:18:23Z"
+ "first_generated_at": "2026-12-01T19:18:23Z",
+ "mark": {
+  "price": 734.13,
+  "date": "2026-12-02"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-K",
+  "filed": "2026-10-09",
+  "accession": "0000723125-26-000023",
+  "period": "2026-09-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+ }
 }

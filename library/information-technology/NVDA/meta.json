@@ -887,5 +887,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v1.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-01T17:27:42Z"
+ "first_generated_at": "2026-12-01T17:27:42Z",
+ "mark": {
+  "price": 151.73,
+  "date": "2026-12-02"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-08-26",
+  "accession": "0001045810-26-000075",
+  "period": "2026-07-26",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+ }
 }

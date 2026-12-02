@@ -976,5 +976,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_report_v1.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-01T23:06:17Z"
+ "first_generated_at": "2026-12-01T23:06:17Z",
+ "mark": {
+  "price": 95.17,
+  "date": "2026-12-02"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-09-04",
+  "accession": "0001856437-26-000021",
+  "period": "2026-08-01",
+  "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000021/vsco-20260801.htm"
+ }
 }

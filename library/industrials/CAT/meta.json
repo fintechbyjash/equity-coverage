@@ -900,5 +900,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_report_v1.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-01T17:11:49Z"
+ "first_generated_at": "2026-12-01T17:11:49Z",
+ "mark": {
+  "price": 594.54,
+  "date": "2026-12-02"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-11-04",
+  "accession": "0000018230-26-000057",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm"
+ }
 }

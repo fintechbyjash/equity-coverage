@@ -992,5 +992,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/STGW/STGW_report_v1.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-01T22:59:12Z"
+ "first_generated_at": "2026-12-01T22:59:12Z",
+ "mark": {
+  "price": 11.9,
+  "date": "2026-12-02"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-10-29",
+  "accession": "0000876883-26-000033",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/876883/000087688326000033/stgw-20260930.htm"
+ }
 }
