@@ -137,7 +137,41 @@ def _clip(x, lo, hi, default):
     return max(lo, min(hi, x))
 
 
-def _drivers(fin: dict, stance: str) -> dict:
+TG_BASE = 0.03       # long-run (terminal) nominal growth, base case
+FADE_KEEP = 0.4      # share of the year-2 growth premium over terminal growth still left in year 5
+PREMIUM_CAP = 0.15   # ...measured on at most 15 points of premium, so year-5 growth tops out near 9%
+EXIT_CAP = 25        # exit EV/EBITDA bounded 4x-25x
+
+
+def growth_path(g1: float, g2: float, tg: float) -> list[float]:
+    """Base-case revenue growth for years 1-5: consensus (or history) for years 1-2, then a straight-line fade
+    to a year-5 rate that still keeps 40% of the year-2 premium over long-run growth. Years 6-10 (DCF tab)
+    keep fading from there to the terminal rate."""
+    g5 = tg + min(g2 - tg, PREMIUM_CAP) * FADE_KEEP
+    return [g1, g2, g2 + (g5 - g2) / 3, g2 + 2 * (g5 - g2) / 3, g5]
+
+
+def _consensus_growth(fin: dict, est: list | None) -> tuple[float | None, float | None, str]:
+    """Match analysts' revenue-growth estimates to projection years 1 and 2 by fiscal-year end date."""
+    if not est:
+        return None, None, ""
+    last_end = (fin.get("periods") or [""])[-1][:4]
+    by_year = {}
+    for e in est:
+        if e.get("growth") is None or not e.get("end"):
+            continue
+        by_year[int(str(e["end"])[:4])] = e
+    if not last_end.isdigit():
+        return None, None, ""
+    y1, y2 = by_year.get(int(last_end) + 1), by_year.get(int(last_end) + 2)
+    clip = lambda v: max(-0.3, min(0.5, v))  # noqa: E731
+    g1 = clip(y1["growth"]) if y1 else None
+    g2 = clip(y2["growth"]) if y2 else None
+    n = max((e.get("analysts") or 0) for e in (y1, y2) if e) if (y1 or y2) else 0
+    return g1, g2, f"{n} analysts" if n else "analysts"
+
+
+def _drivers(fin: dict, stance: str, consensus: list | None = None) -> dict:
     it = {k: (v[-3:] if v else [None] * 3) for k, v in fin["items"].items()}
     g = lambda k, i=-1: it[k][i]  # noqa: E731
     rev = it["revenue"]
@@ -179,6 +213,8 @@ def _drivers(fin: dict, stance: str) -> dict:
         "rate": _clip((g("interest_expense") or 0) / ((debt_now + debt_prev) / 2) if debt_now + debt_prev else None,
                       0.02, 0.12, 0.05),
     }
+    c1, c2, who = _consensus_growth(fin, consensus)
+    d["consensus"] = {"g1": c1, "g2": c2, "who": who}
     st = stance.lower().split()[0].strip("/")
     d["selector"] = STANCES.get(st, 2)
     d["conservative"] = st in ("traditional", "conservative")
@@ -233,7 +269,7 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     live, fin = ctx["live"], ctx["fin"]
     label = dest.stem
     T = ticker.upper()
-    d = _drivers(fin, stance)
+    d = _drivers(fin, stance, (live.get("market") or {}).get("revenue_growth_est"))
     y0 = int(fin["labels"][-1][2:])
     years = [f"FY{y0 - 2}A", f"FY{y0 - 1}A", f"FY{y0}A"] + [f"FY{y0 + i}E" for i in range(1, 6)]
 
@@ -247,7 +283,7 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     WA = Sheet(wb, f"{T} WACC", label, f"{live['company']} ({T}) - Weighted Average Cost of Capital")
     DC = Sheet(wb, f"{T} DCF", label, f"{live['company']} ({T}) - Discounted Cash Flow")
     CO = Sheet(wb, f"{T} Comps", label, f"{live['company']} ({T}) - Comparable Companies")
-    VS = Sheet(wb, f"{T} Target Price", label, f"{live['company']} ({T}) - Target Price: Valuation Blend, Anchoring & Scenarios")
+    VS = Sheet(wb, f"{T} Target Price", label, f"{live['company']} ({T}) - Target Price: Valuation Blend & Scenarios")
     FR = Sheet(wb, f"{T} Financial Ratios", label, f"{live['company']} ({T}) - Financial Ratios")
     _write_live_data(wb, label, live, fin)
     for s in (IS, BS, CF, SC, RB, FR):
@@ -262,10 +298,21 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     RB.put("D6", {1: "Bullish", 2: "Traditional / Conservative" if d["conservative"] else "Balanced / Base case",
                   3: "Bearish"}[d["selector"]])
     RB.section(8, "Revenue growth")
-    fade = [d["base_growth"] + (0.03 - d["base_growth"]) * i / 4 for i in range(5)]
+    tg0 = TG_BASE - (0.005 if d["conservative"] else 0)
+    cg = d["consensus"]
+    if cg["g1"] is not None:
+        g1 = cg["g1"] - (0.01 if d["conservative"] else 0)
+        g2 = (cg["g2"] if cg["g2"] is not None else g1 + (tg0 - g1) * 0.25) - (0.01 if d["conservative"] else 0)
+        src = (f"Years 1-2: Wall Street consensus revenue growth ({cg['who']}, Yahoo Finance)"
+               + ("" if cg["g2"] is not None else "; year 2 eased a quarter of the way toward long-run growth")
+               + "; then fading toward long-run growth (40% of up to 15 points of premium left in year 5)")
+    else:
+        g1 = g2 = d["base_growth"]
+        src = ("No consensus available - years 1-2: 2-year revenue CAGR from the 10-K (clipped to -5%/+12%); "
+               "then fading toward long-run growth (40% of up to 15 points of premium left in year 5)")
+    fade = growth_path(g1, g2, tg0)
     RB.line(9, "Bull case growth", {c: round(v + 0.03, 4) for c, v in zip(PROJ, fade)}, PCT)
-    RB.line(10, "Base case growth", {c: round(v, 4) for c, v in zip(PROJ, fade)}, PCT,
-            note="Base: 2-year revenue CAGR from the 10-K (clipped to -5%/+12%), fading to 3% by year 5")
+    RB.line(10, "Base case growth", {c: round(v, 4) for c, v in zip(PROJ, fade)}, PCT, note=src)
     RB.line(11, "Bear case growth", {c: round(v - 0.03, 4) for c, v in zip(PROJ, fade)}, PCT)
     RB.line(12, "Selected revenue growth", {c: f"=CHOOSE($D$5,{c}9,{c}10,{c}11)" for c in PROJ}, PCT)
     RB.line(14, "Total Revenue", {**{c: f"={L('revenue', c)}" for c in HIST},
@@ -311,9 +358,9 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
         RB.put(f"{c}25", f"=IFERROR(-{CF.ref(c + '12')}/{IS.ref(c + '5')},0)", PCT)
     RB.line(37, "Interest rate on cash (10Y Treasury, live)", {c: f"={LM('risk_free')}" for c in PROJ}, PCT)
     RB.section(39, "Terminal growth rate")
-    RB.line(40, "Bull", {"D": 0.03}, PCT)
-    RB.line(41, "Base", {"D": 0.02 if d["conservative"] else 0.025}, PCT)
-    RB.line(42, "Bear", {"D": 0.02}, PCT)
+    RB.line(40, "Bull", {"D": round(tg0 + 0.005, 4)}, PCT)
+    RB.line(41, "Base", {"D": round(tg0, 4)}, PCT, note="Long-run nominal growth (roughly inflation + real GDP)")
+    RB.line(42, "Bear", {"D": round(tg0 - 0.005, 4)}, PCT)
     RB.line(43, "Selected terminal growth rate", {"D": "=CHOOSE($D$5,D40,D41,D42)"}, PCT)
     RB.line(44, "Exit multiple vs. current EV/EBITDA: bull / base / bear", {"D": 1.1, "E": 1.0, "F": 0.9}, '0.00"x"')
     RB.line(45, "Selected exit multiple factor", {"D": "=CHOOSE($D$5,D44,E44,F44)"}, '0.00"x"')
@@ -480,7 +527,10 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     # --------------------------------------------------------- WACC
     WA.section(4, "Cost of equity (CAPM)")
     WA.line(5, "Risk-free rate (10Y Treasury, live)", {"D": f"={LM('risk_free')}"}, PCT)
-    WA.line(6, "Beta (Yahoo Finance)", {"D": f"={LM('beta')}"}, '0.00')
+    WA.line(6, "Adjusted beta (0.67 x raw beta + 0.33, kept within 0.6-2.0)",
+            {"D": f"=MIN(2,MAX(0.6,0.67*{LM('beta')}+0.33))"}, '0.00',
+            note=f"Raw beta {(live.get('market') or {}).get('beta') or 1:.2f} (Yahoo Finance, 5Y monthly). Blume adjustment, "
+                 "as Bloomberg's 'adjusted beta': betas drift toward 1 over time")
     WA.line(7, "Equity risk premium", {"D": f"={LM('erp')}"}, PCT)
     WA.line(8, "Beta x equity risk premium", {"D": "=D6*D7"}, PCT)
     WA.line(9, "Cost of equity", {"D": "=D5+D8"}, PCT)
@@ -506,15 +556,32 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     DC.line(9, "Less: capital expenditures", {c: f"={CF.ref(c + '12')}" for c in PROJ})
     DC.line(10, "Less: increase in net working capital", {c: f"={CF.ref(c + '7')}+{CF.ref(c + '8')}" for c in PROJ})
     DC.line(11, "Unlevered Free Cash Flow", {c: f"={c}7+{c}8+{c}9+{c}10" for c in PROJ}, total=True)
-    DC.line(13, "Discount period (years)", {c: (1 if i == 0 else f"={PROJ[i - 1]}13+1") for i, c in enumerate(PROJ)}, '0.0')
+    DC.line(13, "Discount period (years, mid-year convention)", {c: (0.5 if i == 0 else f"={PROJ[i - 1]}13+1") for i, c in enumerate(PROJ)}, '0.0')
     DC.line(14, "WACC", {c: f"={WA.ref('$D$23')}" for c in PROJ}, PCT)
     DC.line(15, "Discount factor", {c: f"=1/(1+{c}14)^{c}13" for c in PROJ}, '0.0000')
     DC.line(16, "PV of unlevered free cash flow", {c: f"={c}11*{c}15" for c in PROJ})
-    DC.line(18, "Sum of PV of UFCF", {"D": "=SUM(G16:K16)"}, total=True)
+    FADE = ["L", "M", "N", "O", "P"]
+    for i, c in enumerate(FADE):
+        DC.put(f"{c}3", f"FY{y0 + 6 + i}E")
+        DC.ws[f"{c}3"].alignment = Alignment(horizontal="right")
+        DC.ws.column_dimensions[c].width = 12
+    banner(DC.ws, 3, last="P", fill=NAVY2)
+    DC.put("L4", "Years 6-10: cash flow grows at a rate fading to terminal growth")
+    DC.line(12, "Free cash flow growth (years 6-10 fade to terminal growth)",
+            {c: f"={rb('$K$12')}+($D$19-{rb('$K$12')})*{i + 1}/5" for i, c in enumerate(FADE)}, PCT)
+    for i, c in enumerate(FADE):
+        prev = "K" if i == 0 else FADE[i - 1]
+        DC.put(f"{c}11", f"={prev}11*(1+{c}12)", TOT, bold=True)
+        DC.put(f"{c}13", f"={prev}13+1", "0.0")
+        DC.put(f"{c}14", f"={WA.ref('$D$23')}", PCT)
+        DC.put(f"{c}15", f"=1/(1+{c}14)^{c}13", "0.0000")
+        DC.put(f"{c}16", f"={c}11*{c}15", NUM)
+    DC.line(17, "Sum of PV of UFCF, years 6-10 (fade)", {"D": "=SUM(L16:P16)"}, total=True)
+    DC.line(18, "Sum of PV of UFCF, years 1-5", {"D": "=SUM(G16:K16)"}, total=True)
     DC.line(19, "Terminal growth rate (selected scenario)", {"D": f"={rb('$D$43')}"}, PCT)
-    DC.line(20, "Terminal value (perpetuity growth)", {"D": "=K11*(1+D19)/(K14-D19)"})
-    DC.line(21, "PV of terminal value", {"D": "=D20*K15"})
-    DC.line(22, "Enterprise Value", {"D": "=D18+D21"}, total=True)
+    DC.line(20, "Terminal value (perpetuity growth, after year 10)", {"D": "=P11*(1+D19)/(P14-D19)"})
+    DC.line(21, "PV of terminal value (discounted from the end of year 10)", {"D": "=D20/(1+P14)^(P13+0.5)"})
+    DC.line(22, "Enterprise Value", {"D": "=D18+D17+D21"}, total=True)
     DC.line(23, "Less: total debt incl. revolver (latest 10-K)", {"D": f"=-({BS.ref('F13')}+{BS.ref('F14')})"})
     DC.line(24, "Plus: cash and equity-method / long-term investments (latest 10-K)",
             {"D": f"={BS.ref('F5')}+{L('equity_investments', 'F')}"})
@@ -526,7 +593,8 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     DC.line(30, "Current share price", {"D": "=Live_Data!$B$6"}, PS)
     DC.line(31, "Implied upside / (downside)", {"D": "=IFERROR(D29/D30-1,0)"}, PCT)
     DC.line(32, "PV of terminal value as % of enterprise value", {"D": "=IFERROR(D21/D22,0)"}, PCT)
-    DC.line(33, "Implied terminal EV / EBITDA", {"D": f"=IFERROR(D20/{IS.ref('K14')},0)"}, MULT)
+    DC.line(33, "Implied terminal EV / EBITDA (year-10 EBITDA grown with cash flow)",
+            {"D": f"=IFERROR(D20/({IS.ref('K14')}*P11/K11),0)"}, MULT)
 
     DC.section(35, "Sensitivity - implied value per share: WACC (rows) vs. terminal growth (columns)")
     DC.put("C36", "WACC \\ g")
@@ -539,18 +607,18 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
         DC.put(f"C{r}", f"=$K$14+({s})" if s else "=$K$14", PCT)
         for gc in gcols:
             w, g = f"$C{r}", f"{gc}$36"
-            pv = "+".join(f"${c}$11/(1+{w})^${c}$13" for c in PROJ)
-            tv = f"($K$11*(1+{g})/({w}-{g}))/(1+{w})^$K$13"
+            pv = "+".join(f"${c}$11/(1+{w})^${c}$13" for c in PROJ + FADE)
+            tv = f"($P$11*(1+{g})/({w}-{g}))/(1+{w})^($P$13+0.5)"
             DC.put(f"{gc}{r}", f"=IFERROR(({pv}+{tv}+$D$23+$D$24)*(1+$D$26/$D$25)/$D$28,0)", PS)
 
     DC.section(44, "Terminal value - exit multiple method")
     DC.line(45, "Current EV / EBITDA (market, latest FY)",
             {"D": f"=IFERROR((Live_Data!$B$9+{BS.ref('F13')}+{BS.ref('F14')}-{BS.ref('F5')})/{IS.ref('F14')},0)"}, MULT)
-    DC.line(46, "Exit multiple (current, bounded 4x-30x, scenario factor applied)",
-            {"D": f"=MIN(30,MAX(4,D45))*{rb('$D$45')}"}, MULT)
+    DC.line(46, f"Exit multiple (current, bounded 4x-{EXIT_CAP}x, scenario factor applied)",
+            {"D": f"=MIN({EXIT_CAP},MAX(4,D45))*{rb('$D$45')}"}, MULT)
     DC.line(47, "Final-year EBITDA", {"D": f"={IS.ref('K14')}"})
     DC.line(48, "Terminal value (exit multiple)", {"D": "=D46*D47"})
-    DC.line(49, "PV of terminal value", {"D": "=D48*K15"})
+    DC.line(49, "PV of terminal value (discounted from the end of year 5)", {"D": "=D48/(1+K14)^(K13+0.5)"})
     DC.line(50, "Enterprise Value (exit multiple)", {"D": "=D18+D49"}, total=True)
     DC.line(51, "Equity Value to Common (exit multiple)", {"D": "=(D50+D23+D24)*(1+D26/D25)"}, total=True)
     DC.line(52, "Exit-multiple value per share", {"D": "=IFERROR(MAX(0,D51/D28),0)"}, PS)
@@ -580,13 +648,13 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
 
     # --------------------------------------------------------- Comps
     peers = [p for p in (ctx.get("peers") or []) if p.get("price") and p.get("shares")]
-    for col, w in zip("DEFGHIJKL", (10, 11, 12, 12, 12, 12, 10, 11, 10)):
+    for col, w in zip("DEFGHIJKLMN", (10, 11, 12, 12, 12, 12, 10, 11, 10, 11, 10)):
         CO.ws.column_dimensions[col].width = w
     CO.ws.column_dimensions["C"].width = 9
     heads = ["Ticker", "Price", "Shares (mm)", "Market cap", "Net debt", "Enterprise value", "EBITDA (10-K)",
-             "Diluted EPS", "EV / EBITDA", "P / E"]
+             "Diluted EPS", "EV / EBITDA", "P / E", "Forward EPS (consensus)", "Forward P / E"]
     CO.put("B3", "Company ($ in millions, except per-share data)", bold=True)
-    for col, h in zip("CDEFGHIJKL", heads):
+    for col, h in zip("CDEFGHIJKLMN", heads):
         CO.put(f"{col}3", h, bold=True)
         CO.ws[f"{col}3"].alignment = Alignment(horizontal="right", wrap_text=True)
     first = 5
@@ -603,6 +671,8 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
         CO.put(f"J{r}", round(p.get("eps") or 0, 2), PS, note="SEC 10-K diluted EPS")
         CO.put(f"K{r}", f'=IF(I{r}>0,H{r}/I{r},"")', MULT)
         CO.put(f"L{r}", f'=IF(J{r}>0,D{r}/J{r},"")', MULT)
+        CO.put(f"M{r}", round(p.get("forward_eps") or 0, 2), PS, note="Yahoo Finance consensus EPS, next fiscal year")
+        CO.put(f"N{r}", f'=IF(M{r}>0,D{r}/M{r},"")', MULT)
         for col in "FH":
             CO.ws[f"{col}{r}"].number_format = NUM
     last = first + max(len(peers), 1) - 1
@@ -610,13 +680,17 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     CO.put(f"B{rm}", "Peer median")
     CO.put(f"K{rm}", f'=IFERROR(MEDIAN(K{first}:K{last}),0)', MULT)
     CO.put(f"L{rm}", f'=IFERROR(MEDIAN(L{first}:L{last}),0)', MULT)
+    CO.put(f"N{rm}", f'=IFERROR(MEDIAN(N{first}:N{last}),0)', MULT)
     rs = rm + 1
     CO.put(f"B{rs}", f"{live['company']} ({T}) at current price")
     CO.put(f"K{rs}", f"=IFERROR((Live_Data!$B$9+{BS.ref('F13')}+{BS.ref('F14')}-{BS.ref('F5')})/{IS.ref('F14')},0)", MULT)
     CO.put(f"L{rs}", f"=IFERROR(Live_Data!$B$6/{IS.ref('F25')},0)", MULT)
+    fwd = live.get("forward_eps")
+    CO.put(f"M{rs}", round(fwd, 2) if fwd else 0, PS, note="Yahoo Finance consensus EPS, next fiscal year")
+    CO.put(f"N{rs}", f'=IF(M{rs}>0,Live_Data!$B$6/M{rs},"")', MULT)
     r0 = rs + 2
-    CO.section(r0, "Comps-implied value (peer median EV / EBITDA)")
-    CO.line(r0 + 1, "Peer median EV / EBITDA", {"D": f"=K{rm}"}, MULT)
+    CO.section(r0, "Comps-implied value (peer median EV / EBITDA and forward P / E)")
+    CO.line(r0 + 1, f"Peer median EV / EBITDA (bounded 4x-{EXIT_CAP}x)", {"D": f"=MIN({EXIT_CAP},MAX(4,K{rm}))"}, MULT)
     CO.line(r0 + 2, "EBITDA, latest fiscal year", {"D": f"={IS.ref('F14')}"})
     CO.line(r0 + 3, "Implied enterprise value", {"D": f"=D{r0 + 1}*D{r0 + 2}"})
     CO.line(r0 + 4, "Less: total debt", {"D": f"=-({BS.ref('F13')}+{BS.ref('F14')})"})
@@ -625,11 +699,16 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     CO.line(r0 + 7, "Less: noncontrolling interests' share", {"D": f"=-D{r0 + 6}*{rb('G29')}"})
     CO.line(r0 + 8, "Implied Equity Value to Common", {"D": f"=D{r0 + 6}+D{r0 + 7}"}, total=True)
     CO.line(r0 + 9, "Shares outstanding (mm)", {"D": "=Live_Data!$B$8"}, '#,##0.0')
-    CO.line(r0 + 10, "Comps-implied value per share", {"D": f"=IFERROR(MAX(0,D{r0 + 8}/D{r0 + 9}),0)"}, PS)
-    CO.put(f"B{r0 + 12}", f"Peers: {len(peers)} NYSE/Nasdaq companies matched on Yahoo Finance industry first, then SEC industry "
+    CO.line(r0 + 10, "Value per share - peer median EV / EBITDA (latest FY)", {"D": f"=IFERROR(MAX(0,D{r0 + 8}/D{r0 + 9}),0)"}, PS)
+    CO.line(r0 + 11, "Value per share - peer median forward P / E x consensus forward EPS",
+            {"D": f'=IF(AND(N{rm}>0,M{rs}>0),N{rm}*M{rs},0)'}, PS,
+            note="Forward multiples price next year's earnings, as most analysts do for growing companies")
+    CO.line(r0 + 12, "Comps-implied value per share (average of the two)",
+            {"D": f"=IF(AND(D{r0 + 10}>0,D{r0 + 11}>0),(D{r0 + 10}+D{r0 + 11})/2,MAX(D{r0 + 10},D{r0 + 11}))"}, PS, total=True)
+    CO.put(f"B{r0 + 14}", f"Peers: {len(peers)} NYSE/Nasdaq companies matched on Yahoo Finance industry first, then SEC industry "
                           "code (" + "; ".join(f"{p['ticker']}: {p.get('match') or 'same SEC industry code'}" for p in peers)
                           + "). Inputs are hardcoded at generation (blue).")
-    comps_ref = CO.ref(f"$D${r0 + 10}")
+    comps_ref = CO.ref(f"$D${r0 + 12}")
 
     # --------------------------------------------------------- Valuation Summary
     VS.section(4, "Blended price target")
@@ -646,6 +725,9 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     VS.line(13, "Model value (blended intrinsic, per share)", {"D": "=D11+D12"}, PS)
     VS.line(14, "Current share price", {"D": "=Live_Data!$B$6"}, PS)
     VS.line(15, "Model upside / (downside)", {"D": "=IFERROR(D13/D14-1,0)"}, PCT)
+    VS.line(16, "12-month roll-forward (cost of equity - dividend yield)",
+            {"D": f"={WA.ref('$D$9')}-MIN(0.08,IFERROR(-{CF.ref('F19')}/Live_Data!$B$9,0))"}, PCT,
+            note="Model value is worth this much more in a year; a 12-month target rolls it forward")
     VS.section(17, "Scenario comparison")
     for col, name in zip("DEF", ("Bear", "Base", "Bull")):
         VS.put(f"{col}18", name, bold=True)
@@ -657,43 +739,26 @@ def build(ticker: str, dest: Path, ctx: dict, stance: str = "Balanced") -> Path:
     VS.put("B26", "Exit multiple factor bull / base / bear: Revenue Build row 44.")
     VS.line(23, "Model value per case (blended intrinsic)", {"D": 0, "E": 0, "F": 0}, PS,
             note="Recorded at generation by switching Revenue Build D5 to 3 / 2 / 1 and recalculating the model")
-    VS.line(24, "Final target per case (anchored base x case / base)",
+    VS.line(24, "Final target per case (base target x case / base)",
             {c: f"=IFERROR($D$45*{c}23/$E$23,0)" for c in "DEF"}, PS)
     VS.line(25, "Upside / (downside) vs current price", {c: f"=IFERROR({c}24/$D$14-1,0)" for c in "DEF"}, PCT)
     VS.put("B27", "To rerun a case yourself: set Revenue Build D5 to 1 (bull), 2 (base) or 3 (bear); every tab follows.")
 
-    # ---- peer & consensus anchoring: keep the call in line with what the industry's analysts see
+    # ---- final target: the model's own blended value; Wall Street shown alongside for comparison only
     anc = ctx.get("anchor") or {}
-    street, peer_up = anc.get("street_median"), anc.get("peer_avg_upside")
-    w_m, w_s, w_p = 0.5, 0.25 if street else 0.0, 0.25 if peer_up is not None else 0.0
-    tot = w_m + w_s + w_p
-    VS.section(28, "Peer & consensus anchoring (final price target)")
-    VS.line(29, "Model value - base case (the anchor is set on the base case)", {"D": "=IF(E23>0,E23,D13)"}, PS)
-    VS.line(30, "Street median price target", {"D": round(street, 2) if street else 0}, PS,
-            note=f"Yahoo Finance consensus, {anc.get('analysts') or 'n/a'} analysts, at generation" if street
-            else "No consensus available: weight set to 0")
-    VS.line(31, "Industry peers' average upside to their street median targets",
-            {"D": round(peer_up, 4) if peer_up is not None else 0}, PCT,
-            note=f"Average over {anc.get('peer_count', 0)} peers with consensus targets ({', '.join(anc.get('peers_used', []))})"
-            if peer_up is not None else "No peer consensus available: weight set to 0, band centred on street/model")
-    VS.line(32, "Peer-relative value (price x (1 + peer average upside))", {"D": "=D14*(1+D31)"}, PS)
-    VS.line(33, "Weight: model value", {"D": "=1-D34-D35"}, PCT)
-    VS.line(34, "Weight: street median target", {"D": round(w_s / tot, 4)}, PCT)
-    VS.line(35, "Weight: peer-relative value", {"D": round(w_p / tot, 4)}, PCT)
-    VS.line(36, "Model contribution", {"D": "=D29*D33"}, PS)
-    VS.line(37, "Street contribution", {"D": "=D30*D34"}, PS)
-    VS.line(38, "Peer-relative contribution", {"D": "=D32*D35"}, PS)
-    VS.line(39, "Anchored value", {"D": "=D36+D37+D38"}, PS)
-    centre = "D31" if peer_up is not None else ("(D30/D14-1)" if street else "D15")
-    VS.line(40, "Band around the peer average upside (+/-)", {"D": 0.15}, PCT)
-    VS.line(41, "Lower bound", {"D": f"=D14*(1+{centre}-D40)"}, PS)
-    VS.line(42, "Upper bound", {"D": f"=D14*(1+{centre}+D40)"}, PS)
-    VS.line(43, "Target Price (final, active case = anchored base x active / base model value)",
-            {"D": "=D45*IFERROR(D13/D29,1)"}, PS)
+    street = anc.get("street_median")
+    VS.section(28, "Final price target (independent of Wall Street)")
+    VS.line(29, "Model value - base case", {"D": "=IF(E23>0,E23,D13)"}, PS)
+    VS.line(30, "Wall Street consensus (median analyst target) - for comparison, not used",
+            {"D": round(street, 2) if street else 0}, PS,
+            note=f"Yahoo Finance, {anc.get('analysts') or 'n/a'} analysts, at generation" if street else "No consensus available")
+    VS.line(31, "Model target vs. Wall Street consensus", {"D": "=IFERROR(IF(D30>0,D45/D30-1,0),0)"}, PCT)
+    VS.line(43, "Target Price (final, active case)", {"D": "=D45*IFERROR(D13/D29,1)"}, PS)
     VS.line(44, "Upside / (downside) to final target", {"D": "=IFERROR(D43/D14-1,0)"}, PCT)
-    VS.line(45, "Anchored base-case target (anchored value kept inside the band)", {"D": "=MIN(D42,MAX(D41,D39))"}, PS)
-    VS.put("B46", "The final target blends the model with what the street and the industry's analysts see, then keeps the "
-                  "upside within 15 points of the peer average so no single call stands far outside its industry.")
+    VS.line(45, "Base-case 12-month target (model value x (1 + roll-forward); comps, then consensus, if not positive)",
+            {"D": "=IF(D29>0,D29*(1+D16),IF(D6>0,D6,D30))"}, PS)
+    VS.put("B46", "The target is the weighted model value (40% DCF perpetuity growth, 40% DCF exit multiple, "
+                  "20% trading comps), rolled forward 12 months. The street's target is shown only to compare against.")
 
     _cover(wb, T, label, live, ctx, VS, WA, RB, IS, BS, CF)
     SN = _scenarios(wb, T, label, live, d, RB, IS, DC, VS)
@@ -759,10 +824,13 @@ def _monte_carlo(wb, T, label, live, IS, RB, WA, DC, VS):
             ("Diluted shares (mm)", 21, f"={dc('D28')}", NUM), ("Comps value per share", 22, f"={vs('D6')}", PS),
             ("Weight: DCF perpetuity", 23, f"={vs('D8')}", PCT), ("Weight: DCF exit multiple", 24, f"={vs('D10')}", PCT),
             ("Weight: comps", 25, f"={vs('D9')}", PCT), ("Base-case model value per share", 26, f"={vs('D29')}", PS),
-            ("Anchored base-case target", 27, f"={vs('D45')}", PS), ("Share price today", 28, f"={vs('D14')}", PS))
+            ("Base-case target", 27, f"={vs('D45')}", PS), ("Share price today", 28, f"={vs('D14')}", PS))
     for lab, r, f, fmt in scal:
         put(f"B{r}", lab)
         put(f"D{r}", f, fmt)
+    put("B29", "Years 6-10 cash flow vs. year 5 (fade path, DCF tab)")
+    for i, (c, sc) in enumerate(zip(yrs[1:], ["L", "M", "N", "O", "P"])):
+        put(f"{c}29", f"=IFERROR({dc(sc + '11')}/{dc('K11')},1)", '0.000')
 
     MC.section(30, "How much each input can move (one standard deviation)")
     sds = (("Revenue growth, each year (+/- pts)", 31, f"=ABS({rb('G9')}-{rb('G11')})/2/1.2816", PCT),
@@ -850,12 +918,13 @@ def _monte_carlo(wb, T, label, live, IS, RB, WA, DC, VS):
             prevR, bprev = ("$C$9", "$C$9") if i == 0 else (f"{rv[i - 1]}{r}", f"${yrs[i]}$9")
             put(f"{c}{r}", f"={R}{r}*(${y}$10/${y}$9+$D{r})*(1-${y}$11)+${y}$12*(1+0.5*({R}{r}/${y}$9-1))"
                            f"+${y}$13*{R}{r}/${y}$9+${y}$14*IFERROR(({R}{r}-{prevR})/(${y}$9-{bprev}),{R}{r}/${y}$9)", NUM)
-        put(f"R{r}", "=" + "+".join(f"{c}{r}/(1+E{r})^{i + 1}" for i, c in enumerate(uf)), NUM)
-        put(f"S{r}", f"=((R{r}+Q{r}*(1+F{r})/(E{r}-F{r})/(1+E{r})^5+$D$18+$D$19)*(1+$D$20))/$D$21", PS)
+        put(f"R{r}", "=" + "+".join(f"{c}{r}/(1+E{r})^{i + 0.5}" for i, c in enumerate(uf)), NUM)
+        fade = "+".join(f"${c}$29/(1+E{r})^{5.5 + i}" for i, c in enumerate(yrs[1:]))
+        put(f"S{r}", f"=((R{r}+Q{r}*({fade})+Q{r}*$H$29*(1+F{r})/(E{r}-F{r})/(1+E{r})^10+$D$18+$D$19)*(1+$D$20))/$D$21", PS)
         put(f"T{r}", f"=L{r}*($H$10/$H$9+D{r})+$H$12*(1+0.5*(L{r}/$H$9-1))", NUM)
         put(f"U{r}", f"=MAX(0,((R{r}+G{r}*T{r}/(1+E{r})^5+$D$18+$D$19)*(1+$D$20))/$D$21)", PS)
         put(f"V{r}", f"=$D$23*S{r}+$D$24*U{r}+$D$25*$D$22", PS)
-        put(f"W{r}", f"=$D$27*V{r}/$D$26", PS)
+        put(f"W{r}", f"=IF($D$26>0,$D$27*V{r}/$D$26,$D$27)", PS)
 
     for c, h in zip(cols, hdr):
         put(f"{c}{first - 3}", h)
@@ -897,7 +966,7 @@ def _audit(wb, T, label, live, IS, BS, CF, VS):
          "The revolver funds any shortfall, so cash should stay at or above zero."),
         ("Cover target = Target Price tab ($/share)",
          f"ABS('{T} Cover'!$C$6-{vs('$D$43')})", 0.005,
-         "The headline on the Cover is the anchored final target."),
+         "The headline on the Cover is the final target."),
     ]
     AU.put("B4", "Check")
     AU.put("D4", "Result")
@@ -994,7 +1063,7 @@ def _scenarios(wb, T, label, live, d, RB, IS, DC, VS):
         (23, "DCF value per share - perpetuity growth", f"={vs('$D$5')}", PS, None),
         (24, "DCF value per share - exit multiple", f"={vs('$D$7')}", PS, None),
         (25, "Model value per share (40/40/20 blend)", f"={vs('$D$13')}", PS, "23"),
-        (26, "Final price target (anchored)", f"={vs('$D$43')}", PS, "24"),
+        (26, "Final price target", f"={vs('$D$43')}", PS, "24"),
         (27, "Upside / (downside) to current price", f"={vs('$D$44')}", PCT, "25"),
     ]
     for r, lab, f, fmt, rec in outs:
@@ -1010,8 +1079,8 @@ def _scenarios(wb, T, label, live, d, RB, IS, DC, VS):
     SN.put("B30", "How to read this: the Active column is the case the whole workbook is running. Flip D4 and the "
                   "statements, DCF and target price on every tab recalculate.")
     SN.put("B32", "Bull / Base / Bear valuation columns are recorded when the file is generated; Active is live.")
-    SN.put("B31", "The final target is anchored to the street and peers (Target Price tab), so it moves less than "
-                  "the model value.")
+    SN.put("B31", "The final target is the model's own blended value (Target Price tab); the street's target is "
+                  "shown there only for comparison.")
 
     cases = {c: [f"{col}9:{col}13", f"{col}18:{col}27"] for c, col in ((1, "D"), (2, "E"), (3, "F"))}
     _highlight_active(ws, "$D$4", cases)
@@ -1069,7 +1138,7 @@ def _cover(wb, T, label, live, ctx, VS, WA, RB, IS, BS, CF):
     import listing as _listing
     _note = _listing.note(ctx.get("fin") or {})
     if _note:
-        CV.put("C8", "Foreign filer: " + _note)
+        CV.put("C8", ("Foreign filer: " if (ctx.get("fin") or {}).get("foreign") else "Data note: ") + _note)
 
     band(9, "COMPANY SNAPSHOT")
     kv(10, "C", "Company:", live["company"]); kv(10, "F", "Ticker:", T); kv(10, "I", "Exchange:", ctx.get("exchange") or "NYSE")
@@ -1108,26 +1177,36 @@ def _cover(wb, T, label, live, ctx, VS, WA, RB, IS, BS, CF):
         CV.put(f"{col}30", t)
     banner(ws, 30, "C", "J", NAVY2)
     CV.put("C31", "Current share price"); CV.put("F31", "=D17", PS)
-    rows = [  # (label, value, weight, contribution)
-        ("DCF - perpetuity growth", "$D$5", "$D$8", None),
-        ("DCF - exit EV/EBITDA multiple", "$D$7", "$D$10", None),
-        ("Trading comps (peer median EV/EBITDA)", "$D$6", "$D$9", None),
-        ("Model value (step 1 blend)", "$D$13", "$D$33", "$D$36"),
-        ("Street median price target", "$D$30", "$D$34", "$D$37"),
-        ("Peer-relative value (peer avg analyst upside)", "$D$32", "$D$35", "$D$38"),
-        ("Anchored value (step 2 blend)", "$D$39", None, None),
+    dcf_ = lambda c: f"'{T} DCF'!{c}"  # noqa: E731
+    wacc_txt = f'="WACC: "&TEXT({wa("$D$23")},"0.00%")'
+    rows = [  # (label formula, WACC note, value, weight)
+        (f'="DCF - perpetuity growth (g = "&TEXT({dcf_("$D$19")},"0.0%")&")"', wacc_txt, "$D$5", "$D$8"),
+        (f'="DCF - exit EV/EBITDA multiple ("&TEXT({dcf_("$D$46")},"0.0")&"x)"', wacc_txt, "$D$7", "$D$10"),
+        ("Trading comps (EV/EBITDA LTM + forward P/E)", None, "$D$6", "$D$9"),
     ]
-    for i, (lab, v, w, contrib) in enumerate(rows):
+    for i, (lab, note, v, w) in enumerate(rows):
         r = 32 + i
-        CV.put(f"C{r}", lab, bold=lab.startswith(("Model value", "Anchored")))
+        CV.put(f"C{r}", lab)
+        if note:
+            CV.put(f"D{r}", note)
+            ws[f"D{r}"].alignment = Alignment(horizontal="right")
         CV.put(f"F{r}", f"={vs(v)}", PS)
         CV.put(f"G{r}", f"=IFERROR(F{r}/$D$17-1,0)", PCT)
-        if w:
-            CV.put(f"I{r}", f"={vs(w)}", PCT)
-            CV.put(f"J{r}", f"={vs(contrib)}" if contrib else f"=F{r}*I{r}", PS)
-    CV.put("C39", "Allowed range (peer avg upside +/-15 pts)")
-    CV.put("F39", f"={vs('$D$41')}", PS); CV.put("G39", f"={vs('$D$42')}", PS)
-    CV.put("I39", "low / high")
+        CV.put(f"I{r}", f"={vs(w)}", PCT)
+        CV.put(f"J{r}", f"=F{r}*I{r}", PS)
+    CV.put("C35", "Model value today (weighted blend)", bold=True)
+    CV.put("F35", f"={vs('$D$13')}", PS, bold=True)
+    CV.put("G35", "=IFERROR(F35/$D$17-1,0)", PCT)
+    CV.put("I35", "=SUM(I32:I34)", PCT)
+    CV.put("J35", "=SUM(J32:J34)", PS, bold=True)
+    CV.put("C36", f'="12-month roll-forward (cost of equity "&TEXT({wa("$D$9")},"0.0%")&" less dividend yield)"')
+    CV.put("I36", f"={vs('$D$16')}", PCT)
+    CV.put("J36", "=C6", PS)
+    CV.put("C38", "Wall Street consensus (median analyst target) - for comparison only")
+    CV.put("F38", f"=IF({vs('$D$30')}>0,{vs('$D$30')},\"n/a\")", PS)
+    CV.put("G38", f"=IFERROR(F38/$D$17-1,\"\")", PCT)
+    CV.put("I38", "Model vs. street")
+    CV.put("J38", f"=IFERROR(IF({vs('$D$30')}>0,C6/{vs('$D$30')}-1,\"\"),\"\")", PCT)
     CV.put("C41", "MODEL TARGET PRICE")
     _big(CV, "F41", "=C6", '$#,##0.00', 16)
     _big(CV, "G41", "=G6", PCT, 16)

@@ -184,7 +184,7 @@ def process(calc, path: Path | None, cfg: dict, now: str, ctx: dict) -> dict:
             beta_src = ("default 1.0; 1Y regression " + (f"{reg:.2f}" if reg is not None else "n/a")
                         + " not meaningful")
     wacc = analytics.market_wacc(fin, rt["snapshot"], beta, ctx["rates"]["rf_10y"],
-                                 SETTINGS.get("equity_risk_premium", 0.055))
+                                 SETTINGS.get("equity_risk_premium", analytics.ERP))
     wacc["beta_source"] = beta_src
 
     sec_title = subs.get("name") or sec_name
