@@ -1,0 +1,1050 @@
+{
+ "ticker": "KO",
+ "name": "COCA COLA Co",
+ "cik": 21344,
+ "sector": "Consumer Staples",
+ "industry": "Beverages",
+ "exchange": "NYSE",
+ "sic": "2080",
+ "city": "Atlanta",
+ "state": "GA",
+ "website": "https://www.coca-colacompany.com",
+ "generated_at": "2026-12-02T23:23:00Z",
+ "version": 17,
+ "price": 94.58,
+ "price_date": "2026-12-02",
+ "target": 53.43,
+ "upside": -0.435,
+ "rating": "Sell",
+ "scenarios": {
+  "bear": 42.96,
+  "base": 53.43,
+  "bull": 67.1
+ },
+ "model_scenarios": {
+  "base": 50.45,
+  "bull": 63.35,
+  "bear": 40.56
+ },
+ "dcf_value": 38.6599341377194,
+ "comps_value": 50.7661156365175,
+ "exit_value": 62.0763397799917,
+ "model_value": 50.4477326943879,
+ "peer_avg_upside": 0.12437958564729075,
+ "anchor_peers": [
+  "PEP",
+  "KDP",
+  "MNST",
+  "PRMB",
+  "DEO"
+ ],
+ "wacc": 0.077,
+ "peers": [
+  "PEP",
+  "KDP",
+  "MNST",
+  "PRMB",
+  "DEO"
+ ],
+ "peer_matches": {
+  "PEP": "Same industry (Yahoo Finance)",
+  "KDP": "Same industry (Yahoo Finance)",
+  "MNST": "Same industry (Yahoo Finance)",
+  "PRMB": "Same industry (Yahoo Finance)",
+  "DEO": "Same SEC industry code and sector"
+ },
+ "consensus": {
+  "target_mean": 99.84,
+  "target_median": 100.0,
+  "analysts": 25
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2025",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 13380.0,
+    "prior": 12455.0,
+    "chg": 0.07426736250501809
+   },
+   "operating_income": {
+    "cur": 4465.0,
+    "prior": 3982.0,
+    "chg": 0.12129583124058252
+   },
+   "net_income": {
+    "cur": 4009.0,
+    "prior": 3696.0,
+    "chg": 0.08468614718614709
+   },
+   "eps_diluted": {
+    "cur": 0.93,
+    "prior": 0.86,
+    "chg": 0.08139534883720945
+   },
+   "capex": {
+    "cur": 379.0,
+    "prior": 479.0,
+    "chg": -0.20876826722338204
+   }
+  },
+  "ttm": {
+   "revenue": 51054.0,
+   "operating_income": 15337.0,
+   "net_income": 14629.0,
+   "eps_diluted": 3.39,
+   "cfo": 16227.0,
+   "capex": 1945.0
+  },
+  "fy": {
+   "revenue": 47941.0,
+   "operating_income": 13762.0,
+   "net_income": 13107.0,
+   "eps_diluted": 3.04,
+   "cfo": 7408.0,
+   "capex": 2112.0
+  },
+  "as_of": "2026-10-02",
+  "is_10q": true,
+  "label": "Quarter ended Oct 02, 2026"
+ },
+ "pe_ttm": 27.9,
+ "guidance": null,
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-10-28",
+  "accession": "0001628280-26-067844",
+  "period": "2026-10-02",
+  "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm"
+ },
+ "ev_ebitda": 29.7424312152309,
+ "ebitda_margin": 0.30896310047767,
+ "growth_next": 0.0495,
+ "quality": {
+  "grade": "High",
+  "score": 3.0,
+  "reasons": [
+   "clean 10-K data, same-industry peers and a business that fits the DCF"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    45754,
+    47061,
+    47941,
+    50314.0795,
+    48824.7827468,
+    47960.5840921817,
+    47682.412704447,
+    47978.0436632146
+   ],
+   "growth": [
+    null,
+    0.0285658084539058,
+    0.0186991351649985,
+    0.0495000000000001,
+    -0.0296,
+    -0.0177000000000001,
+    -0.00580000000000003,
+    0.00619999999999998
+   ],
+   "gross": [
+    27234,
+    28737,
+    29544,
+    30721.7769427,
+    29812.4123451961,
+    29284.7326466861,
+    29114.8811973353,
+    29295.3934607588
+   ],
+   "gm": [
+    0.595226646850549,
+    0.61063300822337,
+    0.61625748315638,
+    0.6106,
+    0.6106,
+    0.6106,
+    0.6106,
+    0.6106
+   ],
+   "ebit": [
+    11311,
+    9992,
+    13762,
+    13212.4772767,
+    12821.3879493097,
+    12594.4493826069,
+    12521.4015761878,
+    12599.0342659601
+   ],
+   "ebit_m": [
+    0.247213358394894,
+    0.212320180191666,
+    0.287061179366304,
+    0.2626,
+    0.2626,
+    0.2626,
+    0.2626,
+    0.2626
+   ],
+   "ebitda": [
+    12439,
+    11067,
+    14812,
+    14192.0419767,
+    13926.2105127558,
+    13805.1037982252,
+    13823.2376633384,
+    13981.5162376463
+   ],
+   "ebitda_m": [
+    0.271866940595358,
+    0.235162873717091,
+    0.30896310047767,
+    0.282068997738496,
+    0.285228314992728,
+    0.287842695403613,
+    0.289902227662427,
+    0.291414888355819
+   ],
+   "ni": [
+    10714,
+    10631,
+    13107,
+    9884.19085339543,
+    9482.63081981676,
+    9437.28646667025,
+    9487.87950915437,
+    9633.63709028142
+   ],
+   "eps": [
+    2.46923254206038,
+    2.46087962962963,
+    3.03895200556457,
+    2.2986164273938,
+    2.2118672997325,
+    2.20791426337155,
+    2.22643012355734,
+    2.26743597179435
+   ]
+  },
+  "bs": {
+   "cash": [
+    9366,
+    10828,
+    10270
+   ],
+   "ta": [
+    97703,
+    100549,
+    104816
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    37507,
+    43023,
+    43941
+   ],
+   "tl": [
+    70223,
+    74177,
+    70541
+   ],
+   "equity": [
+    27480,
+    26372,
+    34275
+   ]
+  },
+  "cf": {
+   "cfo": [
+    11599,
+    6805,
+    7408
+   ],
+   "capex": [
+    -1852,
+    -2064,
+    -2112
+   ],
+   "div": [
+    -7952,
+    -8359,
+    -8779
+   ],
+   "buyback": [
+    -2289,
+    -1795,
+    -746
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-02-20",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.htm"
+   },
+   {
+    "filed": "2026-02-20",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.htm"
+   },
+   {
+    "filed": "2026-02-20",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.htm"
+   }
+  ],
+  "fcf": [
+   9557.25717127604,
+   9531.14511587237,
+   9471.42565010486,
+   9498.77503981472,
+   9614.47250580728
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.0795,
+     0.0004,
+     0.0123,
+     0.0242,
+     0.0362
+    ],
+    "growth_delta": [
+     0.03,
+     0.030000000000000002,
+     0.03,
+     0.03,
+     0.030000000000000002
+    ],
+    "cogs": 0.3794,
+    "margin_delta": 0.010000000000000009,
+    "tg": 0.035,
+    "exit_factor": 1.1,
+    "model": 63.3502693745273,
+    "target": 67.0995467316676,
+    "upside": -0.290552476933098
+   },
+   "base": {
+    "growth": [
+     0.0495,
+     -0.0296,
+     -0.0177,
+     -0.0058,
+     0.0062
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.3894,
+    "margin_delta": -0.0,
+    "tg": 0.03,
+    "exit_factor": 1,
+    "model": 50.4477326943879,
+    "target": 53.4333954828431,
+    "upside": -0.435045511917497
+   },
+   "bear": {
+    "growth": [
+     0.0195,
+     -0.0596,
+     -0.0477,
+     -0.0358,
+     -0.0238
+    ],
+    "growth_delta": [
+     -0.030000000000000002,
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.030000000000000002
+    ],
+    "cogs": 0.3994,
+    "margin_delta": -0.009999999999999953,
+    "tg": 0.025,
+    "exit_factor": 0.9,
+    "model": 40.5580587389937,
+    "target": 42.9584180868077,
+    "upside": -0.545798074785286
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 47941,
+   "rev": [
+    50314.0795,
+    48824.7827468,
+    47960.5840921817,
+    47682.412704447,
+    47978.0436632146
+   ],
+   "ebit": [
+    13212.4772767,
+    12821.3879493097,
+    12594.4493826069,
+    12521.4015761878,
+    12599.0342659601
+   ],
+   "da": [
+    979.5647,
+    1104.8225634461,
+    1210.6544156183,
+    1301.8360871506,
+    1382.48197168616
+   ],
+   "capex": [
+    -2208.78809005,
+    -2143.40796258452,
+    -2105.46964164677,
+    -2093.25791772522,
+    -2106.23611681512
+   ],
+   "nwc": [
+    -63.6057783000033,
+    40.8067310376828,
+    23.6790431365407,
+    7.62189602393119,
+    -8.10028827023052
+   ],
+   "tax": [
+    0.1788,
+    0.1788,
+    0.1788,
+    0.1788,
+    0.1788
+   ],
+   "wacc": 0.076951094462472,
+   "g": 0.03,
+   "ev_ebitda_now": 29.7424312152309,
+   "debt": -43941,
+   "cash": 30505,
+   "nci_ratio": -0.002299999999999996,
+   "shares": 4301.902,
+   "comps_value": 50.7661156365175,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 53.4333954828431,
+   "fade_index": [
+    1.0109600000000003,
+    1.0268522912,
+    1.0478822261237788,
+    1.0743307735111376,
+    1.1065606967164754
+   ],
+   "base_model": 50.4477326943879,
+   "price": 94.58,
+   "check": {
+    "dcf": 38.6599341377194,
+    "exit": 62.0763397799917,
+    "model": 50.4477326943879,
+    "target": 53.4333954828431
+   }
+  },
+  "valuation": {
+   "dcf": 38.6599341377194,
+   "exit": 62.0763397799917,
+   "comps": 50.7661156365175,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 50.4477326943879,
+   "anchor": {
+    "street": 100,
+    "vs_street": -0.465666045171569,
+    "upside": -0.435045511917497,
+    "method": "independent"
+   },
+   "target": 53.4333954828431
+  },
+  "comps": [
+   {
+    "name": "Pepsico Inc",
+    "ticker": "PEP",
+    "price": 141.37,
+    "mcap": 192650.5538,
+    "ev": 232673.5538,
+    "ebitda": 14949,
+    "ev_ebitda": 15.5644895176935,
+    "pe": 23.5616666666667,
+    "fwd_pe": 16.4575087310827
+   },
+   {
+    "name": "Keurig Dr Pepper Inc.",
+    "ticker": "KDP",
+    "price": 35.12,
+    "mcap": 47796.564,
+    "ev": 60701.564,
+    "ebitda": 4030,
+    "ev_ebitda": 15.0624228287841,
+    "pe": 22.9542483660131,
+    "fwd_pe": 13.8814229249012
+   },
+   {
+    "name": "Monster Beverage Corp",
+    "ticker": "MNST",
+    "price": 43.67,
+    "mcap": 85484.4617,
+    "ev": 83396.3617,
+    "ebitda": 2533.8,
+    "ev_ebitda": 32.9135534375247,
+    "pe": null,
+    "fwd_pe": 33.5923076923077
+   },
+   {
+    "name": "Primo Brands Corp",
+    "ticker": "PRMB",
+    "price": 23.17,
+    "mcap": 8377.1135,
+    "ev": 13158.3135,
+    "ebitda": 1040.6,
+    "ev_ebitda": 12.6449293676725,
+    "pe": 144.8125,
+    "fwd_pe": 16.3169014084507
+   },
+   {
+    "name": "Diageo Plc",
+    "ticker": "DEO",
+    "price": 103.6,
+    "mcap": 57705.2,
+    "ev": 79253.2,
+    "ebitda": 6053,
+    "ev_ebitda": 13.093209978523,
+    "pe": 24.4917257683215,
+    "fwd_pe": 14.7159090909091
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 15.0624228287841,
+   "pe": 24.0266962174941,
+   "fwd_pe": 16.3169014084507
+  },
+  "comps_self": {
+   "ev_ebitda": 29.7424312152309,
+   "pe": 31.1225711451896,
+   "fwd_pe": 26.7932011331445,
+   "fwd_eps": 3.53
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 0.6,
+   "erp": 0.05,
+   "ke": 0.08076,
+   "kd_at": 0.0416823427928491,
+   "we": 0.902529839050049,
+   "wd": 0.0974701609499514,
+   "wacc": 0.076951094462472
+  },
+  "sens": {
+   "g": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+   ],
+   "wacc": [
+    0.066951094462472,
+    0.071951094462472,
+    0.076951094462472,
+    0.081951094462472,
+    0.086951094462472
+   ],
+   "grid": [
+    [
+     41.5954755537322,
+     45.0910658989014,
+     49.5326607930615,
+     55.3643786138015,
+     63.3599112765919
+    ],
+    [
+     37.3893290685535,
+     40.0957478362508,
+     43.4473032332484,
+     47.7058832923709,
+     53.2973066017066
+    ],
+    [
+     33.9248409603524,
+     36.0645245354478,
+     38.6599341377194,
+     41.8740188033062,
+     45.9579247048652
+    ],
+    [
+     31.0221622244659,
+     32.7432001213608,
+     34.7955184108446,
+     37.2849550067237,
+     40.3678055832812
+    ],
+    [
+     28.5551891646893,
+     29.9596623912554,
+     31.6107460192233,
+     33.5796446316591,
+     35.9678941953298
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-03",
+    70.81
+   ],
+   [
+    "2025-12-10",
+    70.21
+   ],
+   [
+    "2025-12-17",
+    70.67
+   ],
+   [
+    "2025-12-24",
+    70.11
+   ],
+   [
+    "2026-01-02",
+    69.12
+   ],
+   [
+    "2026-01-09",
+    70.51
+   ],
+   [
+    "2026-01-16",
+    70.44
+   ],
+   [
+    "2026-01-26",
+    72.56
+   ],
+   [
+    "2026-02-02",
+    75.33
+   ],
+   [
+    "2026-02-09",
+    77.97
+   ],
+   [
+    "2026-02-17",
+    79.56
+   ],
+   [
+    "2026-02-24",
+    80.72
+   ],
+   [
+    "2026-03-03",
+    79.34
+   ],
+   [
+    "2026-03-10",
+    77.88
+   ],
+   [
+    "2026-03-17",
+    77.58
+   ],
+   [
+    "2026-03-24",
+    74.67
+   ],
+   [
+    "2026-03-31",
+    76.05
+   ],
+   [
+    "2026-04-08",
+    77.29
+   ],
+   [
+    "2026-04-15",
+    75.31
+   ],
+   [
+    "2026-04-22",
+    74.63
+   ],
+   [
+    "2026-04-29",
+    78.87
+   ],
+   [
+    "2026-05-06",
+    79.23
+   ],
+   [
+    "2026-05-13",
+    80.26
+   ],
+   [
+    "2026-05-20",
+    81.55
+   ],
+   [
+    "2026-05-28",
+    80.41
+   ],
+   [
+    "2026-06-04",
+    76.82
+   ],
+   [
+    "2026-06-11",
+    82.53
+   ],
+   [
+    "2026-06-18",
+    79.39
+   ],
+   [
+    "2026-06-26",
+    82.63
+   ],
+   [
+    "2026-07-06",
+    82.96
+   ],
+   [
+    "2026-07-13",
+    84.25
+   ],
+   [
+    "2026-07-20",
+    82.12
+   ],
+   [
+    "2026-07-27",
+    84.07
+   ],
+   [
+    "2026-08-03",
+    86.86
+   ],
+   [
+    "2026-08-10",
+    86.87
+   ],
+   [
+    "2026-08-17",
+    86.98
+   ],
+   [
+    "2026-08-24",
+    91.99
+   ],
+   [
+    "2026-08-31",
+    88.67
+   ],
+   [
+    "2026-09-08",
+    88.36
+   ],
+   [
+    "2026-09-15",
+    88.71
+   ],
+   [
+    "2026-09-22",
+    88.61
+   ],
+   [
+    "2026-09-29",
+    86.84
+   ],
+   [
+    "2026-10-06",
+    86.17
+   ],
+   [
+    "2026-10-13",
+    90.11
+   ],
+   [
+    "2026-10-20",
+    93.49
+   ],
+   [
+    "2026-10-27",
+    91.18
+   ],
+   [
+    "2026-11-03",
+    94.8
+   ],
+   [
+    "2026-11-10",
+    96.91
+   ],
+   [
+    "2026-11-17",
+    98.79
+   ],
+   [
+    "2026-11-24",
+    97.62
+   ],
+   [
+    "2026-12-02",
+    94.58
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-02-20",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:23:00Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=21344&type=10-K"
+ },
+ "changes": [
+  "Target fell from $93.95 to $53.43 (-43.1%) since v16 on 2026-11-25.",
+  "Share price moved -3.0% ($97.53 to $94.58), which moves the peer-relative value and the anchoring band with it.",
+  "Model value (DCF, exit multiple and comps) moved -26.3% to $50.45.",
+  "Peer set changed: added DEO; removed TAP.",
+  "Peers' average analyst upside went from 11.3% to 12.4%.",
+  "WACC moved from 6.08% to 7.70%.",
+  "Rating changed from Hold to Sell."
+ ],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": 0.088,
+   "growth_act": 0.0286,
+   "rev_fc": 49778.4,
+   "rev_act": 47061.0,
+   "rev_err": 0.0577,
+   "gm_fc": 0.5952,
+   "gm_act": 0.6106,
+   "gm_err_pts": -0.0154
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.0461,
+   "growth_act": 0.0187,
+   "rev_fc": 49230.8,
+   "rev_act": 47941.0,
+   "rev_err": 0.0269,
+   "gm_fc": 0.5952,
+   "gm_act": 0.6163,
+   "gm_err_pts": -0.021
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-02",
+   "version": 17,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    50314.0795,
+    48824.7827,
+    47960.5841,
+    47682.4127,
+    47978.0437
+   ],
+   "gm": [
+    0.6106,
+    0.6106,
+    0.6106,
+    0.6106,
+    0.6106
+   ],
+   "ebit_m": [
+    0.2626,
+    0.2626,
+    0.2626,
+    0.2626,
+    0.2626
+   ],
+   "eps": [
+    2.2986,
+    2.2119,
+    2.2079,
+    2.2264,
+    2.2674
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Coca-Cola partners with movie giant Regal Cinemas, a second jab at PepsiCo",
+    "publisher": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/article/coca-cola-partners-with-movie-giant-regal-cinemas-a-second-jab-at-pepsico-203901977.html",
+    "published": "2026-12-02T20:39:01Z",
+    "tickers": [
+     "KO",
+     "PEP",
+     "YUM"
+    ]
+   },
+   {
+    "title": "Coca-Cola Just Lost Its \u201cOracle of Omaha\u201d. Here\u2019s the Stake Greg Abel Now Controls",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-just-lost-oracle-202828853.html",
+    "published": "2026-12-02T20:28:28Z",
+    "tickers": [
+     "KO",
+     "BRK-B",
+     "KHC",
+     "AXP"
+    ]
+   },
+   {
+    "title": "America\u2019s Largest Coca-Cola Bottler Just Doubled Its Dividend",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/america-largest-coca-cola-bottler-191708719.html",
+    "published": "2026-12-02T19:17:08Z",
+    "tickers": [
+     "COKE",
+     "KO",
+     "PEP"
+    ]
+   },
+   {
+    "title": "Coca-Cola Eyes Balanced Growth in 2027 as CFO Warns of Potential Pivots",
+    "publisher": "MarketBeat",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-eyes-balanced-growth-191221521.html",
+    "published": "2026-12-02T19:12:21Z",
+    "tickers": [
+     "KO"
+    ]
+   },
+   {
+    "title": "Coca-Cola To Bring Its Beverage Brands To 7,600 Cinema Screens Across 9 Countries Under New Global Deal",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/media-advertising/articles/coca-cola-bring-beverage-brands-174306948.html",
+    "published": "2026-12-02T17:43:06Z",
+    "tickers": [
+     "KO"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:23:15Z"
+ },
+ "history": [
+  {
+   "date": "2026-11-24",
+   "version": 7,
+   "price": 98.07,
+   "target": 106.18,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 8,
+   "price": 98.08,
+   "target": 127.6,
+   "rating": "Buy"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 9,
+   "price": 98.05,
+   "target": 93.81,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 10,
+   "price": 97.97,
+   "target": 93.84,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 11,
+   "price": 97.94,
+   "target": 93.95,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 12,
+   "price": 97.82,
+   "target": 94.07,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 13,
+   "price": 97.83,
+   "target": 94.17,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 14,
+   "price": 97.8,
+   "target": 94.21,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-25",
+   "version": 15,
+   "price": 97.62,
+   "target": 94.23,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-25",
+   "version": 16,
+   "price": 97.53,
+   "target": 93.95,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 17,
+   "price": 94.58,
+   "target": 53.43,
+   "rating": "Sell"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_v17.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_tearsheet_v17.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_report_v17.pdf"
+ },
+ "times_generated": 7,
+ "first_generated_at": "2026-11-24T02:12:39Z"
+}
