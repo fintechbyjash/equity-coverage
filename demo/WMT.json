@@ -1,0 +1,1002 @@
+{
+ "ticker": "WMT",
+ "name": "Walmart Inc.",
+ "cik": 104169,
+ "sector": "Consumer Discretionary",
+ "industry": "Retail-Variety Stores",
+ "exchange": "Nasdaq",
+ "sic": "5331",
+ "city": "Bentonville",
+ "state": "AR",
+ "website": "https://www.stock.walmart.com",
+ "generated_at": "2026-12-02T23:23:00Z",
+ "version": 1,
+ "price": 126.64,
+ "price_date": "2026-12-02",
+ "target": 81.72,
+ "upside": -0.3547,
+ "rating": "Sell",
+ "scenarios": {
+  "bear": 57.06,
+  "base": 81.72,
+  "bull": 115.88
+ },
+ "model_scenarios": {
+  "base": 75.85,
+  "bull": 107.55,
+  "bear": 52.96
+ },
+ "dcf_value": 38.6074758172368,
+ "comps_value": 60.6054173145254,
+ "exit_value": 120.719507221426,
+ "model_value": 75.8518766783702,
+ "peer_avg_upside": 0.04079136854813699,
+ "anchor_peers": [
+  "COST",
+  "TGT",
+  "DG",
+  "BJ",
+  "DLTR"
+ ],
+ "wacc": 0.0835,
+ "peers": [
+  "COST",
+  "TGT",
+  "DG",
+  "BJ",
+  "DLTR"
+ ],
+ "peer_matches": {
+  "COST": "Same industry (Yahoo Finance)",
+  "TGT": "Same industry (Yahoo Finance)",
+  "DG": "Same industry (Yahoo Finance)",
+  "BJ": "Same industry (Yahoo Finance)",
+  "DLTR": "Same industry (Yahoo Finance)"
+ },
+ "consensus": {
+  "target_mean": 136.80489,
+  "target_median": 140.0,
+  "analysts": 41
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2026",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 188835.0,
+    "prior": 179496.0,
+    "chg": 0.052029014574140886
+   },
+   "operating_income": {
+    "cur": 7770.0,
+    "prior": 6696.0,
+    "chg": 0.16039426523297484
+   },
+   "net_income": {
+    "cur": 4945.0,
+    "prior": 6143.0,
+    "chg": -0.19501872049487223
+   },
+   "eps_diluted": {
+    "cur": 0.62,
+    "prior": 0.77,
+    "chg": -0.19480519480519487
+   }
+  },
+  "ttm": {
+   "revenue": 745179.0,
+   "operating_income": 33354.0,
+   "net_income": 20878.0,
+   "eps_diluted": 2.62,
+   "cfo": 43549.0,
+   "capex": 30636.0
+  },
+  "fy": {
+   "revenue": 713163.0,
+   "operating_income": 29825.0,
+   "net_income": 21893.0,
+   "eps_diluted": 2.73,
+   "cfo": 41565.0,
+   "capex": 26642.0
+  },
+  "as_of": "2026-10-31",
+  "is_10q": true,
+  "label": "Quarter ended Oct 31, 2026"
+ },
+ "pe_ttm": 48.34,
+ "guidance": {
+  "filed": "2026-11-19",
+  "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningspresentationfy27.htm",
+  "sentences": [
+   "Fiscal year 2027 The Company\u2019s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income1: $31.0 billion, and adjusted EPS1: $2.64.",
+   "Expect bundled offering to weigh on operating income growth until anniversary in Q3 FY28 21 Inventory +10.7%."
+  ],
+  "revenue_growth_range": null
+ },
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-11-30",
+  "accession": "0000104169-26-000174",
+  "period": "2026-10-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm"
+ },
+ "ev_ebitda": 23.3995194149178,
+ "ebitda_margin": 0.0617362370173439,
+ "growth_next": 0.0674,
+ "quality": {
+  "grade": "High",
+  "score": 3.0,
+  "reasons": [
+   "clean 10-K data, same-industry peers and a business that fits the DCF"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2024A",
+   "FY2025A",
+   "FY2026A",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E",
+   "FY2031E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    648125,
+    680985,
+    713163,
+    761230.1862,
+    792973.48496454,
+    824216.640272143,
+    854712.655962212,
+    884371.185124101
+   ],
+   "growth": [
+    null,
+    0.0507000964320155,
+    0.0472521421176677,
+    0.0673999999999999,
+    0.0417000000000001,
+    0.0394000000000001,
+    0.0369999999999999,
+    0.0347
+   ],
+   "gross": [
+    157983,
+    169232,
+    177768,
+    189165.7012707,
+    197053.911013688,
+    204817.835107628,
+    212396.09500661,
+    219766.239503339
+   ],
+   "gm": [
+    0.243753905496625,
+    0.248510613302789,
+    0.249266997867248,
+    0.2485,
+    0.2485,
+    0.2485,
+    0.2485,
+    0.2485
+   ],
+   "ebit": [
+    27012,
+    29348,
+    29825,
+    32809.02102522,
+    34177.1572019717,
+    35523.7371957294,
+    36838.1154719713,
+    38116.3980788488
+   ],
+   "ebit_m": [
+    0.0416771456123433,
+    0.043096397130627,
+    0.0418207338294331,
+    0.0431,
+    0.0431000000000001,
+    0.0431000000000001,
+    0.0431,
+    0.0431
+   ],
+   "ebitda": [
+    38865,
+    42321,
+    44028,
+    48921.24822522,
+    51527.2216276999,
+    54096.2473090825,
+    56617.4354201703,
+    59085.6559936418
+   ],
+   "ebitda_m": [
+    0.0599652844744455,
+    0.0621467433203375,
+    0.0617362370173439,
+    0.0642660381998656,
+    0.0649797535538078,
+    0.0656335296642649,
+    0.0662414848139016,
+    0.0668109239508414
+   ],
+   "ni": [
+    15511,
+    19436,
+    21893,
+    23007.1254110627,
+    23801.6294939029,
+    24587.1707062407,
+    25382.4907652896,
+    26186.1325141474
+   ],
+   "eps": [
+    1.91304884065121,
+    2.4051478777379,
+    2.7291199202194,
+    2.88328507720973,
+    2.99874679611326,
+    3.11422183246627,
+    3.2320874838598,
+    3.35218604598931
+   ]
+  },
+  "bs": {
+   "cash": [
+    9867,
+    9037,
+    10727
+   ],
+   "ta": [
+    252399,
+    260823,
+    284668
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    39579,
+    35999,
+    38166
+   ],
+   "tl": [
+    162050,
+    163402,
+    178781
+   ],
+   "equity": [
+    90349,
+    97421,
+    105887
+   ]
+  },
+  "cf": {
+   "cfo": [
+    35726,
+    36443,
+    41565
+   ],
+   "capex": [
+    -20606,
+    -23783,
+    -26642
+   ],
+   "div": [
+    -6140,
+    -6688,
+    -7507
+   ],
+   "buyback": [
+    -2779,
+    -4494,
+    -8088
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-03-13",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+   },
+   {
+    "filed": "2026-03-13",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+   },
+   {
+    "filed": "2026-03-13",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+   }
+  ],
+  "fcf": [
+   16302.3696549188,
+   16826.6630564771,
+   17955.477142995,
+   19060.0959715624,
+   20146.0262481987
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.0974,
+     0.0717,
+     0.0694,
+     0.067,
+     0.0647
+    ],
+    "growth_delta": [
+     0.03,
+     0.03,
+     0.030000000000000006,
+     0.030000000000000006,
+     0.029999999999999992
+    ],
+    "cogs": 0.7415,
+    "margin_delta": 0.009999999999999898,
+    "tg": 0.035,
+    "exit_factor": 1.1,
+    "model": 107.553569873085,
+    "target": 115.877670227312,
+    "upside": -0.0849836526586197
+   },
+   "base": {
+    "growth": [
+     0.0674,
+     0.0417,
+     0.0394,
+     0.037,
+     0.0347
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.7515,
+    "margin_delta": -0.0,
+    "tg": 0.03,
+    "exit_factor": 1,
+    "model": 75.8518766783702,
+    "target": 81.7224269006671,
+    "upside": -0.354687090171611
+   },
+   "bear": {
+    "growth": [
+     0.0374,
+     0.0117,
+     0.0094,
+     0.007,
+     0.0047
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.030000000000000002
+    ],
+    "cogs": 0.7615,
+    "margin_delta": -0.010000000000000009,
+    "tg": 0.025,
+    "exit_factor": 0.9,
+    "model": 52.9608983964867,
+    "target": 57.0598030969316,
+    "upside": -0.54943301407982
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 713163,
+   "rev": [
+    761230.1862,
+    792973.48496454,
+    824216.640272143,
+    854712.655962212,
+    884371.185124101
+   ],
+   "ebit": [
+    32809.02102522,
+    34177.1572019717,
+    35523.7371957294,
+    36838.1154719713,
+    38116.3980788488
+   ],
+   "da": [
+    16112.2272,
+    17350.0644257282,
+    18572.5101133531,
+    19779.319948199,
+    20969.257914793
+   ],
+   "capex": [
+    -26566.93349838,
+    -27674.7746252624,
+    -28765.1607454978,
+    -29829.4716930812,
+    -30864.5543608311
+   ],
+   "nwc": [
+    1963.29876454,
+    1323.69555848133,
+    1302.83957632704,
+    1271.68385427588,
+    1236.76066605077
+   ],
+   "tax": [
+    0.2443,
+    0.2443,
+    0.2443,
+    0.2443,
+    0.2443
+   ],
+   "wacc": 0.0834517112727959,
+   "g": 0.03,
+   "ev_ebitda_now": 23.3995194149178,
+   "debt": -38166,
+   "cash": 10727,
+   "nci_ratio": -0.016899999999999964,
+   "shares": 7918.47,
+   "comps_value": 60.6054173145254,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 81.7224269006671,
+   "fade_index": [
+    1.0337600000000007,
+    1.067688003200002,
+    1.1017258967420156,
+    1.1358132959872143,
+    1.1698876948668284
+   ],
+   "base_model": 75.8518766783702,
+   "price": 126.64,
+   "check": {
+    "dcf": 38.6074758172368,
+    "exit": 120.719507221426,
+    "model": 75.8518766783702,
+    "target": 81.7224269006671
+   }
+  },
+  "valuation": {
+   "dcf": 38.6074758172368,
+   "exit": 120.719507221426,
+   "comps": 60.6054173145254,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 75.8518766783702,
+   "anchor": {
+    "street": 140,
+    "vs_street": -0.416268379280949,
+    "upside": -0.354687090171611,
+    "method": "independent"
+   },
+   "target": 81.7224269006671
+  },
+  "comps": [
+   {
+    "name": "Costco Wholesale Corp",
+    "ticker": "COST",
+    "price": 1090.29,
+    "mcap": 483140.2077,
+    "ev": 469095.2077,
+    "ebitda": 14359,
+    "ev_ebitda": 32.6690721986211,
+    "pe": 52.5187861271676,
+    "fwd_pe": 43.5071827613727
+   },
+   {
+    "name": "Target Corp",
+    "ticker": "TGT",
+    "price": 176.26,
+    "mcap": 79799.9524,
+    "ev": 90839.9524,
+    "ebitda": 8251,
+    "ev_ebitda": 11.0095688280208,
+    "pe": 21.680196801968,
+    "fwd_pe": 18.0224948875256
+   },
+   {
+    "name": "Dollar General Corp",
+    "ticker": "DG",
+    "price": 133.32,
+    "mcap": 29413.0584,
+    "ev": 32854.8584,
+    "ebitda": 3250,
+    "ev_ebitda": 10.1091872,
+    "pe": 19.4627737226277,
+    "fwd_pe": 16.0240384615385
+   },
+   {
+    "name": "BJ's Wholesale Club Holdings, Inc.",
+    "ticker": "BJ",
+    "price": 100.18,
+    "mcap": 12651.7322,
+    "ev": 13124.6322,
+    "ebitda": 1105.2,
+    "ev_ebitda": 11.8753458197611,
+    "pe": 22.8721461187215,
+    "fwd_pe": 19.9165009940358
+   },
+   {
+    "name": "Dollar Tree, INC.",
+    "ticker": "DLTR",
+    "price": 147.69,
+    "mcap": 27458.5248,
+    "ev": 29172.4248,
+    "ebitda": 2301.2,
+    "ev_ebitda": 12.6770488440814,
+    "pe": 23.7443729903537,
+    "fwd_pe": 18.4843554443054
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 11.8753458197611,
+   "pe": 22.8721461187215,
+   "fwd_pe": 18.4843554443054
+  },
+  "comps_self": {
+   "ev_ebitda": 23.3995194149178,
+   "pe": 46.4032375645183,
+   "fwd_pe": 39.2074303405573,
+   "fwd_eps": 3.23
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 0.68242,
+   "erp": 0.05,
+   "ke": 0.084881,
+   "kd_at": 0.0458977719678734,
+   "we": 0.963335803642883,
+   "wd": 0.0366641963571169,
+   "wacc": 0.0834517112727959
+  },
+  "sens": {
+   "g": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+   ],
+   "wacc": [
+    0.0734517112727959,
+    0.0784517112727959,
+    0.0834517112727959,
+    0.0884517112727959,
+    0.0934517112727959
+   ],
+   "grid": [
+    [
+     41.5450337569132,
+     44.5300496289271,
+     48.2020386452836,
+     52.8289888050612,
+     58.8391118979198
+    ],
+    [
+     37.6715985013008,
+     40.0445825219052,
+     42.9073292275144,
+     46.4289099863181,
+     50.8663357471348
+    ],
+    [
+     34.4137600075647,
+     36.3312512301277,
+     38.6074758172368,
+     41.3534928074033,
+     44.731479611814
+    ],
+    [
+     31.6362970075947,
+     33.2072017307164,
+     35.0468590170933,
+     37.2306881255824,
+     39.8652400364495
+    ],
+    [
+     29.2408286275213,
+     30.5430274178295,
+     32.0504529489438,
+     33.8157709349221,
+     35.9113529936387
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-03",
+    114.41
+   ],
+   [
+    "2025-12-10",
+    113.18
+   ],
+   [
+    "2025-12-17",
+    115.66
+   ],
+   [
+    "2025-12-24",
+    111.61
+   ],
+   [
+    "2026-01-02",
+    112.76
+   ],
+   [
+    "2026-01-09",
+    114.53
+   ],
+   [
+    "2026-01-16",
+    119.7
+   ],
+   [
+    "2026-01-26",
+    117.64
+   ],
+   [
+    "2026-02-02",
+    124.06
+   ],
+   [
+    "2026-02-09",
+    129.02
+   ],
+   [
+    "2026-02-17",
+    128.85
+   ],
+   [
+    "2026-02-24",
+    126.75
+   ],
+   [
+    "2026-03-03",
+    127.91
+   ],
+   [
+    "2026-03-10",
+    125.12
+   ],
+   [
+    "2026-03-17",
+    125.08
+   ],
+   [
+    "2026-03-24",
+    122.05
+   ],
+   [
+    "2026-03-31",
+    124.28
+   ],
+   [
+    "2026-04-08",
+    127.26
+   ],
+   [
+    "2026-04-15",
+    124.76
+   ],
+   [
+    "2026-04-22",
+    129.98
+   ],
+   [
+    "2026-04-29",
+    128.01
+   ],
+   [
+    "2026-05-06",
+    130.08
+   ],
+   [
+    "2026-05-13",
+    131.47
+   ],
+   [
+    "2026-05-20",
+    130.85
+   ],
+   [
+    "2026-05-28",
+    118.9
+   ],
+   [
+    "2026-06-04",
+    117.74
+   ],
+   [
+    "2026-06-11",
+    120.5
+   ],
+   [
+    "2026-06-18",
+    117.18
+   ],
+   [
+    "2026-06-26",
+    115.69
+   ],
+   [
+    "2026-07-06",
+    110.65
+   ],
+   [
+    "2026-07-13",
+    114.78
+   ],
+   [
+    "2026-07-20",
+    112.2
+   ],
+   [
+    "2026-07-27",
+    111.74
+   ],
+   [
+    "2026-08-03",
+    110.71
+   ],
+   [
+    "2026-08-10",
+    112.66
+   ],
+   [
+    "2026-08-17",
+    114.33
+   ],
+   [
+    "2026-08-24",
+    106.49
+   ],
+   [
+    "2026-08-31",
+    104.87
+   ],
+   [
+    "2026-09-08",
+    106.05
+   ],
+   [
+    "2026-09-15",
+    108.09
+   ],
+   [
+    "2026-09-22",
+    110.12
+   ],
+   [
+    "2026-09-29",
+    106.8
+   ],
+   [
+    "2026-10-06",
+    107.2
+   ],
+   [
+    "2026-10-13",
+    112.28
+   ],
+   [
+    "2026-10-20",
+    117.85
+   ],
+   [
+    "2026-10-27",
+    119.32
+   ],
+   [
+    "2026-11-03",
+    124.86
+   ],
+   [
+    "2026-11-10",
+    125.55
+   ],
+   [
+    "2026-11-17",
+    127.52
+   ],
+   [
+    "2026-11-24",
+    132.31
+   ],
+   [
+    "2026-12-02",
+    126.64
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-03-13",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:23:00Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=104169&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.0638,
+   "growth_act": 0.0507,
+   "rev_fc": 689452.1,
+   "rev_act": 680985.0,
+   "rev_err": 0.0124,
+   "gm_fc": 0.2438,
+   "gm_act": 0.2485,
+   "gm_err_pts": -0.0048
+  },
+  {
+   "year": "FY2026",
+   "from": "FY2025",
+   "growth_fc": 0.0555,
+   "growth_act": 0.0473,
+   "rev_fc": 718758.6,
+   "rev_act": 713163.0,
+   "rev_err": 0.0078,
+   "gm_fc": 0.2438,
+   "gm_act": 0.2493,
+   "gm_err_pts": -0.0055
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2026",
+   "made": "2026-12-02",
+   "version": 1,
+   "years": [
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030",
+    "FY2031"
+   ],
+   "revenue": [
+    761230.1862,
+    792973.485,
+    824216.6403,
+    854712.656,
+    884371.1851
+   ],
+   "gm": [
+    0.2485,
+    0.2485,
+    0.2485,
+    0.2485,
+    0.2485
+   ],
+   "ebit_m": [
+    0.0431,
+    0.0431,
+    0.0431,
+    0.0431,
+    0.0431
+   ],
+   "eps": [
+    2.8833,
+    2.9987,
+    3.1142,
+    3.2321,
+    3.3522
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Walmart Sees Marketplace as Biggest Growth Opportunity, With Stores Speeding Delivery",
+    "publisher": "MarketBeat",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-sees-marketplace-biggest-growth-211215760.html",
+    "published": "2026-12-02T21:12:15Z",
+    "tickers": [
+     "WMT"
+    ]
+   },
+   {
+    "title": "Walmart (WMT): Why Buffett Moved On From the Retail Giant",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-why-buffett-moved-183626816.html",
+    "published": "2026-12-02T18:36:26Z",
+    "tickers": [
+     "WMT",
+     "BRK-B"
+    ]
+   },
+   {
+    "title": "Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-not-nvidia-biggest-holding-183358653.html",
+    "published": "2026-12-02T18:33:58Z",
+    "tickers": [
+     "WMT",
+     "IVV",
+     "NVDA",
+     "^GSPC",
+     "AAPL",
+     "MSFT",
+     "RWL"
+    ]
+   },
+   {
+    "title": "What Would Thinner Margins Do To Walmart Stock?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/thinner-margins-walmart-stock-162015564.html",
+    "published": "2026-12-02T16:20:15Z",
+    "tickers": [
+     "WMT",
+     "^GSPC"
+    ]
+   },
+   {
+    "title": "Trump Says \u201cDon\u2019t Let the Dummies Fool You\u201d on Tariffs. Walmart Gets Until February",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-don-t-let-144454936.html",
+    "published": "2026-12-02T14:44:54Z",
+    "tickers": [
+     "WMT",
+     "TGT",
+     "BBY",
+     "NKE"
+    ]
+   },
+   {
+    "title": "Walmart's Advertising Business Booms: Can It Sustain the Momentum?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/media-advertising/articles/walmarts-advertising-business-booms-sustain-132500482.html",
+    "published": "2026-12-02T13:25:00Z",
+    "tickers": [
+     "WMT",
+     "TGT",
+     "COST"
+    ]
+   },
+   {
+    "title": "Target, Walmart and BJ's Capex Plans Through Warren Buffett's Lens",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/target-walmart-bjs-capex-plans-131300607.html",
+    "published": "2026-12-02T13:13:00Z",
+    "tickers": [
+     "TGT",
+     "WMT",
+     "BJ",
+     "BRK-B"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:23:10Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-02",
+   "version": 1,
+   "price": 126.64,
+   "target": 81.72,
+   "rating": "Sell"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WMT/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WMT/WMT_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WMT/WMT_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WMT/WMT_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-02T23:23:00Z"
+}
