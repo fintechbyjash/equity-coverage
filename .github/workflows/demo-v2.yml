@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ticker: [NVDA, AAPL, KO, LNG, CAT, TXRH, GOOGL, MSFT, JPM, SAP]
+        ticker: [NVDA, AAPL, KO, LNG, CAT, TXRH, GOOGL, MSFT, JPM, SAP, PEP, AMZN, META, XOM, UNH, HD, COST, AVGO, PG, CRM]
     steps:
       - uses: actions/checkout@v5
       - name: Generate ${{ matrix.ticker }}
@@ -47,10 +47,15 @@ jobs:
                  f"growth base {[round(g*100,1) for g in cs['base']['growth']]} | fade {[round(f,2) for f in x.get('fade_index') or []]} | weights {v['w_dcf']:.0%}/{v['w_exit']:.0%}/{v['w_comps']:.0%}")
           print("::notice title=" + r["ticker"] + "::" + msg)
           PY
-      - name: Save the NVDA demo files
-        if: matrix.ticker == 'NVDA'
+      - name: Save demo output
+        env:
+          T: ${{ matrix.ticker }}
         run: |
-          mkdir -p demo && cp library/*/NVDA/NVDA_v*.xlsx library/*/NVDA/NVDA_report_v*.pdf library/*/NVDA/meta.json demo/ 2>/dev/null; ls demo
-          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
-          git add demo && git commit -qm "Demo output: NVDA valuation v2" && git push -q origin HEAD:valuation-v2 || echo "nothing to push"
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          mkdir -p demo
+          cp library/*/$T/meta.json demo/$T.json
+          if [ "$T" = "NVDA" ]; then cp library/*/NVDA/NVDA_v*.xlsx library/*/NVDA/NVDA_report_v*.pdf demo/; fi
+          git add demo
+          git commit -qm "Demo output: $T"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin valuation-v2 && git push -q origin HEAD:valuation-v2 && break; sleep $((RANDOM % 7 + 2)); done
