@@ -1,0 +1,994 @@
+{
+ "ticker": "CAT",
+ "name": "Caterpillar Inc",
+ "cik": 18230,
+ "sector": "Industrials",
+ "industry": "Construction Machinery & Equip",
+ "exchange": "NYSE",
+ "sic": "3531",
+ "city": "Irving",
+ "state": "TX",
+ "website": "https://www.caterpillar.com",
+ "generated_at": "2026-12-02T23:23:32Z",
+ "version": 2,
+ "price": 586.16,
+ "price_date": "2026-12-02",
+ "target": 543.74,
+ "upside": -0.0724,
+ "rating": "Hold",
+ "scenarios": {
+  "bear": 438.79,
+  "base": 543.74,
+  "bull": 675.17
+ },
+ "model_scenarios": {
+  "base": 489.0,
+  "bull": 607.19,
+  "bear": 394.62
+ },
+ "dcf_value": 289.873435699602,
+ "comps_value": 434.811946977556,
+ "exit_value": 715.222108971065,
+ "model_value": 489.000607263778,
+ "peer_avg_upside": 0.3697477349189455,
+ "anchor_peers": [
+  "DE",
+  "CNH",
+  "TEX",
+  "HY",
+  "MTW"
+ ],
+ "wacc": 0.1123,
+ "peers": [
+  "DE",
+  "CNH",
+  "TEX",
+  "HY",
+  "MTW"
+ ],
+ "peer_matches": {
+  "DE": "Same industry (Yahoo Finance)",
+  "CNH": "Same industry (Yahoo Finance)",
+  "TEX": "Same industry (Yahoo Finance)",
+  "HY": "Same industry (Yahoo Finance)",
+  "MTW": "Same industry (Yahoo Finance)"
+ },
+ "consensus": {
+  "target_mean": 807.2604,
+  "target_median": 792.5,
+  "analysts": 26
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2025",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 20682.0,
+    "prior": 17638.0,
+    "chg": 0.17258192538836603
+   },
+   "operating_income": {
+    "cur": 4214.0,
+    "prior": 3052.0,
+    "chg": 0.3807339449541285
+   },
+   "net_income": {
+    "cur": 3286.0,
+    "prior": 2299.0,
+    "chg": 0.4293170943888647
+   },
+   "eps_diluted": {
+    "cur": 7.13,
+    "prior": 4.88,
+    "chg": 0.46106557377049184
+   }
+  },
+  "ttm": {
+   "revenue": 77773.0,
+   "operating_income": 14254.0,
+   "net_income": 11828.0,
+   "eps_diluted": 25.48,
+   "cfo": 14184.0,
+   "capex": 2910.0
+  },
+  "fy": {
+   "revenue": 67589.0,
+   "operating_income": 11151.0,
+   "net_income": 8882.0,
+   "eps_diluted": 18.81,
+   "cfo": 11739.0,
+   "capex": 2821.0
+  },
+  "as_of": "2026-09-30",
+  "is_10q": true,
+  "label": "Quarter ended Sep 30, 2026"
+ },
+ "pe_ttm": 23.0,
+ "guidance": null,
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-11-04",
+  "accession": "0000018230-26-000057",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm"
+ },
+ "ev_ebitda": 21.9528292730933,
+ "ebitda_margin": 0.198449451833878,
+ "growth_next": 0.1742,
+ "quality": {
+  "grade": "High",
+  "score": 3.0,
+  "reasons": [
+   "clean 10-K data, same-industry peers and a business that fits the DCF"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    67060,
+    64809,
+    67589,
+    79363.0038,
+    88442.13143472,
+    97065.2392496052,
+    104888.697533123,
+    111580.596435737
+   ],
+   "growth": [
+    null,
+    -0.0335669549657024,
+    0.0428952768905553,
+    0.1742,
+    0.1144,
+    0.0974999999999999,
+    0.0806,
+    0.0638000000000001
+   ],
+   "gross": [
+    24293,
+    24610,
+    22837,
+    28753.21627674,
+    32042.5842187991,
+    35166.736180132,
+    38001.1751162506,
+    40425.6500886674
+   ],
+   "gm": [
+    0.36225767968983,
+    0.379731210171427,
+    0.337880424329403,
+    0.3623,
+    0.3623,
+    0.3623,
+    0.3623,
+    0.3623
+   ],
+   "ebit": [
+    12966,
+    13072,
+    11151,
+    15031.35291972,
+    16750.939693736,
+    18384.1563138752,
+    19865.9193127736,
+    21133.3649649285
+   ],
+   "ebit_m": [
+    0.193349239487027,
+    0.201700381119906,
+    0.16498246756129,
+    0.1894,
+    0.1894,
+    0.1894,
+    0.1894,
+    0.1894
+   ],
+   "ebitda": [
+    15110,
+    15225,
+    13413,
+    17594.55491972,
+    19292.6816010165,
+    20955.2601788064,
+    22506.2328450241,
+    23871.8334704844
+   ],
+   "ebitda_m": [
+    0.225320608410379,
+    0.234921075776513,
+    0.198449451833878,
+    0.221697189839984,
+    0.218139039483197,
+    0.215888410112703,
+    0.214572526633928,
+    0.213942515392747
+   ],
+   "ni": [
+    10332,
+    10788,
+    8882,
+    11261.4034145311,
+    12388.0641866351,
+    13575.8873562089,
+    14671.2114163135,
+    15624.2748237298
+   ],
+   "eps": [
+    20.1168224299065,
+    22.0433183489988,
+    18.8058437433834,
+    24.8631393253637,
+    28.5199189515416,
+    32.5907577963868,
+    36.7259975732399,
+    40.783912649083
+   ]
+  },
+  "bs": {
+   "cash": [
+    6978,
+    6889,
+    9980
+   ],
+   "ta": [
+    87476,
+    87764,
+    98585
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    29115,
+    31744,
+    36210
+   ],
+   "tl": [
+    67973,
+    68270,
+    77267
+   ],
+   "equity": [
+    19503,
+    19494,
+    21318
+   ]
+  },
+  "cf": {
+   "cfo": [
+    12885,
+    12035,
+    11739
+   ],
+   "capex": [
+    -1597,
+    -1988,
+    -2821
+   ],
+   "div": [
+    -2563,
+    -2646,
+    -2749
+   ],
+   "buyback": [
+    -4975,
+    -7697,
+    -5190
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-02-13",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/0000018230-26-000008-index.htm"
+   },
+   {
+    "filed": "2026-02-13",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/0000018230-26-000008-index.htm"
+   },
+   {
+    "filed": "2026-02-13",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/0000018230-26-000008-index.htm"
+   }
+  ],
+  "fcf": [
+   9554.62682843114,
+   11020.8127805642,
+   12104.3575643718,
+   13195.4438546695,
+   14243.5821874343
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.2042,
+     0.1444,
+     0.1275,
+     0.1106,
+     0.0938
+    ],
+    "growth_delta": [
+     0.03,
+     0.03,
+     0.03,
+     0.03,
+     0.03
+    ],
+    "cogs": 0.6277,
+    "margin_delta": 0.010000000000000009,
+    "tg": 0.035,
+    "exit_factor": 1.1,
+    "model": 607.18965439565,
+    "target": 675.165190009658,
+    "upside": 0.151844530520094
+   },
+   "base": {
+    "growth": [
+     0.1742,
+     0.1144,
+     0.0975,
+     0.0806,
+     0.0638
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.6377,
+    "margin_delta": -0.0,
+    "tg": 0.03,
+    "exit_factor": 1,
+    "model": 489.000607263778,
+    "target": 543.744751788795,
+    "upside": -0.072361212316099
+   },
+   "bear": {
+    "growth": [
+     0.1442,
+     0.0844,
+     0.0675,
+     0.0506,
+     0.0338
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.030000000000000006,
+     -0.03
+    ],
+    "cogs": 0.6477,
+    "margin_delta": -0.010000000000000009,
+    "tg": 0.025,
+    "exit_factor": 0.9,
+    "model": 394.615278464047,
+    "target": 438.792883798518,
+    "upside": -0.251411075818006
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 67589,
+   "rev": [
+    79363.0038,
+    88442.13143472,
+    97065.2392496052,
+    104888.697533123,
+    111580.596435737
+   ],
+   "ebit": [
+    15031.35291972,
+    16750.939693736,
+    18384.1563138752,
+    19865.9193127736,
+    21133.3649649285
+   ],
+   "da": [
+    2563.202,
+    2541.74190728054,
+    2571.10386493121,
+    2640.31353225058,
+    2738.46850555594
+   ],
+   "capex": [
+    -2436.44421666,
+    -2715.1734350459,
+    -2979.90284496288,
+    -3220.08301426689,
+    -3425.52431057712
+   ],
+   "nwc": [
+    -1998.96544448,
+    -1539.82004684851,
+    -1462.47908540453,
+    -1326.85852488469,
+    -1134.94605388321
+   ],
+   "tax": [
+    0.2398,
+    0.2398,
+    0.2398,
+    0.2398,
+    0.2398
+   ],
+   "wacc": 0.112254721099311,
+   "g": 0.03,
+   "ev_ebitda_now": 21.9528292730933,
+   "debt": -36210,
+   "cash": 9980,
+   "nci_ratio": 0.0,
+   "shares": 457.594,
+   "comps_value": 434.811946977556,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 543.744751788795,
+   "fade_index": [
+    1.0570399999999964,
+    1.110187971199997,
+    1.1585033517066237,
+    1.2010899349153568,
+    1.2371226329628169
+   ],
+   "base_model": 489.000607263778,
+   "price": 586.16,
+   "check": {
+    "dcf": 289.873435699602,
+    "exit": 715.222108971065,
+    "model": 489.000607263778,
+    "target": 543.744751788795
+   }
+  },
+  "valuation": {
+   "dcf": 289.873435699602,
+   "exit": 715.222108971065,
+   "comps": 434.811946977556,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 489.000607263778,
+   "anchor": {
+    "street": 792.5,
+    "vs_street": -0.313886748531488,
+    "upside": -0.072361212316099,
+    "method": "independent"
+   },
+   "target": 543.744751788795
+  },
+  "comps": [
+   {
+    "name": "Deere & Co",
+    "ticker": "DE",
+    "price": 645.51,
+    "mcap": 174042.4062,
+    "ev": 179562.4062,
+    "ebitda": 11656,
+    "ev_ebitda": 15.4051480954015,
+    "pe": 34.8924324324324,
+    "fwd_pe": 24.3221552373775
+   },
+   {
+    "name": "CNH Industrial N.V.",
+    "ticker": "CNH",
+    "price": 12.07,
+    "mcap": 14911.3987,
+    "ev": 12333.3987,
+    "ebitda": 887,
+    "ev_ebitda": 13.9046208568207,
+    "pe": 29.4390243902439,
+    "fwd_pe": 17.75
+   },
+   {
+    "name": "Terex Corp",
+    "ticker": "TEX",
+    "price": 60.26,
+    "mcap": 6773.224,
+    "ev": 8599.224,
+    "ebitda": 632,
+    "ev_ebitda": 13.6063670886076,
+    "pe": 18.0960960960961,
+    "fwd_pe": 10.336192109777
+   },
+   {
+    "name": "Hyster-Yale, INC.",
+    "ticker": "HY",
+    "price": 18.95,
+    "mcap": 334.8465,
+    "ev": 927.4465,
+    "ebitda": 23.7,
+    "ev_ebitda": 39.1327637130802,
+    "pe": null,
+    "fwd_pe": 9.02380952380952
+   },
+   {
+    "name": "Manitowoc Co Inc",
+    "ticker": "MTW",
+    "price": 23.74,
+    "mcap": 857.2514,
+    "ev": 1258.8514,
+    "ebitda": 113.7,
+    "ev_ebitda": 11.0716921723835,
+    "pe": 118.7,
+    "fwd_pe": 16.1496598639456
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 13.9046208568207,
+   "pe": 32.1657284113382,
+   "fwd_pe": 16.1496598639456
+  },
+  "comps_self": {
+   "ev_ebitda": 21.9528292730933,
+   "pe": 31.1690349020491,
+   "fwd_pe": 18.226368159204,
+   "fwd_eps": 32.16
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 1.4288,
+   "erp": 0.05,
+   "ke": 0.1222,
+   "kd_at": 0.0385856927475955,
+   "we": 0.881057689437441,
+   "wd": 0.118942310562559,
+   "wacc": 0.112254721099311
+  },
+  "sens": {
+   "g": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+   ],
+   "wacc": [
+    0.102254721099311,
+    0.107254721099311,
+    0.112254721099311,
+    0.117254721099311,
+    0.122254721099311
+   ],
+   "grid": [
+    [
+     311.685625603333,
+     324.300940315806,
+     338.662205261085,
+     355.158824380844,
+     374.305301829168
+    ],
+    [
+     289.834247268276,
+     300.557931715987,
+     312.669710547461,
+     326.457750617951,
+     342.295912946793
+    ],
+    [
+     270.394559297384,
+     279.575893703168,
+     289.873435699602,
+     301.503911379558,
+     314.744036298069
+    ],
+    [
+     252.992281565395,
+     260.903667696989,
+     269.721753893854,
+     279.611886300227,
+     290.782216507542
+    ],
+    [
+     237.326481777069,
+     244.183015720323,
+     251.782767339761,
+     260.25350353444,
+     269.754057359216
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-03",
+    591.49
+   ],
+   [
+    "2025-12-10",
+    615.35
+   ],
+   [
+    "2025-12-17",
+    561.89
+   ],
+   [
+    "2025-12-24",
+    583.76
+   ],
+   [
+    "2026-01-02",
+    598.41
+   ],
+   [
+    "2026-01-09",
+    617.62
+   ],
+   [
+    "2026-01-16",
+    646.89
+   ],
+   [
+    "2026-01-26",
+    635.92
+   ],
+   [
+    "2026-02-02",
+    690.91
+   ],
+   [
+    "2026-02-09",
+    742.12
+   ],
+   [
+    "2026-02-17",
+    764.76
+   ],
+   [
+    "2026-02-24",
+    768.23
+   ],
+   [
+    "2026-03-03",
+    722.18
+   ],
+   [
+    "2026-03-10",
+    716.68
+   ],
+   [
+    "2026-03-17",
+    702.0
+   ],
+   [
+    "2026-03-24",
+    716.63
+   ],
+   [
+    "2026-03-31",
+    708.46
+   ],
+   [
+    "2026-04-08",
+    771.58
+   ],
+   [
+    "2026-04-15",
+    770.17
+   ],
+   [
+    "2026-04-22",
+    808.87
+   ],
+   [
+    "2026-04-29",
+    810.05
+   ],
+   [
+    "2026-05-06",
+    926.93
+   ],
+   [
+    "2026-05-13",
+    902.3
+   ],
+   [
+    "2026-05-20",
+    872.56
+   ],
+   [
+    "2026-05-28",
+    887.67
+   ],
+   [
+    "2026-06-04",
+    940.48
+   ],
+   [
+    "2026-06-11",
+    897.63
+   ],
+   [
+    "2026-06-18",
+    985.82
+   ],
+   [
+    "2026-06-26",
+    997.47
+   ],
+   [
+    "2026-07-06",
+    969.92
+   ],
+   [
+    "2026-07-13",
+    931.47
+   ],
+   [
+    "2026-07-20",
+    864.3
+   ],
+   [
+    "2026-07-27",
+    873.28
+   ],
+   [
+    "2026-08-03",
+    830.03
+   ],
+   [
+    "2026-08-10",
+    837.58
+   ],
+   [
+    "2026-08-17",
+    881.65
+   ],
+   [
+    "2026-08-24",
+    811.02
+   ],
+   [
+    "2026-08-31",
+    797.47
+   ],
+   [
+    "2026-09-08",
+    822.48
+   ],
+   [
+    "2026-09-15",
+    783.54
+   ],
+   [
+    "2026-09-22",
+    808.01
+   ],
+   [
+    "2026-09-29",
+    826.64
+   ],
+   [
+    "2026-10-06",
+    863.44
+   ],
+   [
+    "2026-10-13",
+    772.78
+   ],
+   [
+    "2026-10-20",
+    725.24
+   ],
+   [
+    "2026-10-27",
+    713.31
+   ],
+   [
+    "2026-11-03",
+    623.94
+   ],
+   [
+    "2026-11-10",
+    584.57
+   ],
+   [
+    "2026-11-17",
+    570.79
+   ],
+   [
+    "2026-11-24",
+    540.63
+   ],
+   [
+    "2026-12-02",
+    586.16
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-02-13",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:23:32Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=18230&type=10-K"
+ },
+ "changes": [
+  "Target fell from $705.27 to $543.74 (-22.9%) since v1 on 2026-12-01.",
+  "Share price moved -0.5% ($589.15 to $586.16), which moves the peer-relative value and the anchoring band with it.",
+  "Model value (DCF, exit multiple and comps) moved +7.4% to $489.00.",
+  "Peers' average analyst upside went from 34.7% to 37.0%.",
+  "WACC moved from 12.86% to 11.23%.",
+  "Rating changed from Buy to Hold."
+ ],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": 0.12,
+   "growth_act": -0.0336,
+   "rev_fc": 75107.2,
+   "rev_act": 64809.0,
+   "rev_err": 0.1589,
+   "gm_fc": 0.3042,
+   "gm_act": 0.3797,
+   "gm_err_pts": -0.0755
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.0443,
+   "growth_act": 0.0429,
+   "rev_fc": 67680.1,
+   "rev_act": 67589.0,
+   "rev_err": 0.0013,
+   "gm_fc": 0.3623,
+   "gm_act": 0.3379,
+   "gm_err_pts": 0.0244
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-02",
+   "version": 2,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    79363.0038,
+    88442.1314,
+    97065.2392,
+    104888.6975,
+    111580.5964
+   ],
+   "gm": [
+    0.3623,
+    0.3623,
+    0.3623,
+    0.3623,
+    0.3623
+   ],
+   "ebit_m": [
+    0.1894,
+    0.1894,
+    0.1894,
+    0.1894,
+    0.1894
+   ],
+   "eps": [
+    24.8631,
+    28.5199,
+    32.5908,
+    36.726,
+    40.7839
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Is Caterpillar Stock Paying You Enough For The Swings?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stock-paying-enough-swings-135050185.html",
+    "published": "2026-12-02T13:50:50Z",
+    "tickers": [
+     "CAT",
+     "^GSPC"
+    ]
+   },
+   {
+    "title": "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong?",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/could-caterpillar-actually-climb-69-074719969.html",
+    "published": "2026-12-02T07:47:19Z",
+    "tickers": [
+     "CAT",
+     "JPM",
+     "GEV",
+     "CMI"
+    ]
+   },
+   {
+    "title": "Caterpillar\u2019s 2-Gigawatt Data Center Order Brings a 2027 Execution Test",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/technology/ai/articles/caterpillar-2-gigawatt-data-center-002650386.html",
+    "published": "2026-12-02T00:26:50Z",
+    "tickers": [
+     "CAT"
+    ]
+   },
+   {
+    "title": "What Has The Market Missed In CAT Stock's Drop?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/market-missed-cat-stocks-drop-180214032.html",
+    "published": "2026-12-01T18:02:14Z",
+    "tickers": [
+     "CAT"
+    ]
+   },
+   {
+    "title": "Is Cheaper Caterpillar Riskier Than Pricey Deere?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cheaper-caterpillar-riskier-pricey-deere-161638560.html",
+    "published": "2026-12-01T16:16:38Z",
+    "tickers": [
+     "CAT",
+     "DE",
+     "^IXIC",
+     "NVDA"
+    ]
+   },
+   {
+    "title": "Caterpillar Declines 37% in the Past 6 Months: How to Play the Stock?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-declines-37-past-6-131400348.html",
+    "published": "2026-12-01T13:14:00Z",
+    "tickers": [
+     "CAT",
+     "^GSPC",
+     "TEX",
+     "6301.T",
+     "KMTUF"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:23:48Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-01",
+   "version": 1,
+   "price": 589.15,
+   "target": 705.27,
+   "rating": "Buy"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 2,
+   "price": 586.16,
+   "target": 543.74,
+   "rating": "Hold"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_v2.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_tearsheet_v2.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/CAT/CAT_report_v2.pdf"
+ },
+ "times_generated": 2,
+ "first_generated_at": "2026-12-01T17:11:49Z"
+}
