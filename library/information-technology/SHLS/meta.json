@@ -1,0 +1,983 @@
+{
+ "ticker": "SHLS",
+ "name": "Shoals Technologies Group, Inc.",
+ "cik": 1831651,
+ "sector": "Information Technology",
+ "industry": "Semiconductors & Related Devices",
+ "exchange": "Nasdaq",
+ "sic": "3674",
+ "city": "Portland",
+ "state": "TN",
+ "website": "https://www.shoals.com",
+ "generated_at": "2026-12-02T20:24:22Z",
+ "version": 1,
+ "price": 7.79,
+ "price_date": "2026-12-02",
+ "target": 9.15,
+ "upside": 0.1744,
+ "rating": "Buy",
+ "scenarios": {
+  "bear": 7.77,
+  "base": 9.15,
+  "bull": 10.92
+ },
+ "model_scenarios": {
+  "base": 3.39,
+  "bull": 4.05,
+  "bear": 2.88
+ },
+ "dcf_value": 1.88624810000759,
+ "comps_value": 3.42775923799358,
+ "exit_value": 4.88259763472339,
+ "model_value": 3.39309014149111,
+ "peer_avg_upside": 0.3244171900903077,
+ "anchor_peers": [
+  "SEDG",
+  "ARRY",
+  "ENPH"
+ ],
+ "wacc": 0.1525,
+ "peers": [
+  "TOYO",
+  "SEDG",
+  "ARRY",
+  "ENPH",
+  "TYGO"
+ ],
+ "peer_matches": {
+  "TOYO": "Same industry (Yahoo Finance)",
+  "SEDG": "Same industry (Yahoo Finance)",
+  "ARRY": "Same industry (Yahoo Finance)",
+  "ENPH": "Same industry (Yahoo Finance)",
+  "TYGO": "Same industry (Yahoo Finance)"
+ },
+ "consensus": {
+  "target_mean": 11.41786,
+  "target_median": 11.925,
+  "analysts": 14
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2025",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 195.308,
+    "prior": 135.804,
+    "chg": 0.43816087891372857
+   },
+   "operating_income": {
+    "cur": 28.966,
+    "prior": 18.671,
+    "chg": 0.5513898559263029
+   },
+   "net_income": {
+    "cur": 17.87,
+    "prior": 11.879,
+    "chg": 0.504335381766142
+   },
+   "eps_diluted": {
+    "cur": 0.11,
+    "prior": 0.07,
+    "chg": 0.5714285714285714
+   }
+  },
+  "ttm": {
+   "revenue": 647.562,
+   "operating_income": 72.81,
+   "net_income": 37.833,
+   "eps_diluted": 0.22,
+   "cfo": -9.875,
+   "capex": 24.665
+  },
+  "fy": {
+   "revenue": 475.331,
+   "operating_income": 56.385,
+   "net_income": 33.574,
+   "eps_diluted": 0.2,
+   "cfo": 17.067,
+   "capex": 33.043
+  },
+  "as_of": "2026-09-30",
+  "is_10q": true,
+  "label": "Quarter ended Sep 30, 2026"
+ },
+ "pe_ttm": 35.43,
+ "guidance": null,
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-11-04",
+  "accession": "0001831651-26-000123",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000123/shls-20260930.htm"
+ },
+ "ev_ebitda": 18.5918707444232,
+ "ebitda_margin": 0.147690767065476,
+ "growth_next": -0.014,
+ "quality": {
+  "grade": "High",
+  "score": 2.5,
+  "reasons": [
+   "model value far from the street before anchoring"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    488.939,
+    399.208,
+    475.331,
+    468.676366,
+    467.270336902,
+    471.008499597216,
+    479.957661089563,
+    494.35639092225
+   ],
+   "growth": [
+    null,
+    -0.183521870826422,
+    0.190685056411695,
+    -0.014,
+    -0.003,
+    0.00800000000000001,
+    0.0189999999999999,
+    0.03
+   ],
+   "gross": [
+    168.304,
+    142.017,
+    166.508,
+    164.1773310098,
+    163.684799016771,
+    164.994277408905,
+    168.129168679674,
+    173.173043740064
+   ],
+   "gm": [
+    0.344222898971037,
+    0.355746878820064,
+    0.350299054763944,
+    0.3503,
+    0.3503,
+    0.3503,
+    0.3503,
+    0.3503
+   ],
+   "ebit": [
+    79.035,
+    51.172,
+    56.385,
+    57.5065901082,
+    57.3340703378754,
+    57.7927429005784,
+    58.8908050156894,
+    60.65752916616
+   ],
+   "ebit_m": [
+    0.161645931292043,
+    0.128183803931785,
+    0.118622601934231,
+    0.1227,
+    0.1227,
+    0.1227,
+    0.1227,
+    0.1227
+   ],
+   "ebitda": [
+    89.564,
+    63.798,
+    70.202,
+    83.6032493082,
+    75.6102264874971,
+    72.0624450294053,
+    71.155145428543,
+    71.9929735636607
+   ],
+   "ebitda_m": [
+    0.183180314926811,
+    0.159811426624717,
+    0.147690767065476,
+    0.178381619755497,
+    0.161812596512744,
+    0.152996060773913,
+    0.14825296311973,
+    0.145629701336224
+   ],
+   "ni": [
+    39.974,
+    24.127,
+    33.574,
+    40.0516820892744,
+    42.2536931740267,
+    44.4171404547766,
+    46.6832431526969,
+    49.1386648111882
+   ],
+   "eps": [
+    0.242997130768857,
+    0.14299599940732,
+    0.19939659575479,
+    0.235116800758651,
+    0.24517479887973,
+    0.254747540010014,
+    0.264648034478059,
+    0.275346306420885
+   ]
+  },
+  "bs": {
+   "cash": [
+    22.707,
+    23.511,
+    7.32
+   ],
+   "ta": [
+    843.993,
+    793.08,
+    904.101
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    181.445,
+    141.75,
+    0
+   ],
+   "tl": [
+    298.997,
+    236.28,
+    304.128
+   ],
+   "equity": [
+    544.996,
+    556.8,
+    599.973
+   ]
+  },
+  "cf": {
+   "cfo": [
+    91.955,
+    80.388,
+    17.067
+   ],
+   "capex": [
+    -10.578,
+    -8.393,
+    -33.043
+   ],
+   "div": [
+    0,
+    0,
+    0
+   ],
+   "buyback": [
+    0,
+    -25.331,
+    0
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-02-24",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000021/0001831651-26-000021-index.htm"
+   },
+   {
+    "filed": "2026-02-24",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000021/0001831651-26-000021-index.htm"
+   },
+   {
+    "filed": "2026-02-24",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000021/0001831651-26-000021-index.htm"
+   }
+  ],
+  "fcf": [
+   57.5298959820744,
+   48.2227362885499,
+   43.1195648541273,
+   40.3300693453597,
+   38.9002057639304
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.016,
+     0.027,
+     0.038,
+     0.049,
+     0.06
+    ],
+    "growth_delta": [
+     0.03,
+     0.03,
+     0.03,
+     0.030000000000000002,
+     0.03
+    ],
+    "cogs": 0.6397,
+    "margin_delta": 0.010000000000000009,
+    "tg": 0.03,
+    "exit_factor": 1.1,
+    "model": 4.04628665895967,
+    "target": 10.9167511819365,
+    "upside": 0.400481229241369
+   },
+   "base": {
+    "growth": [
+     -0.014,
+     -0.003,
+     0.008,
+     0.019,
+     0.03
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.6497,
+    "margin_delta": -0.0,
+    "tg": 0.025,
+    "exit_factor": 1,
+    "model": 3.39309014149111,
+    "target": 9.154448,
+    "upside": 0.1744
+   },
+   "bear": {
+    "growth": [
+     -0.044,
+     -0.033,
+     -0.022,
+     -0.011,
+     0
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.030000000000000002,
+     -0.03,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.6597,
+    "margin_delta": -0.009999999999999898,
+    "tg": 0.02,
+    "exit_factor": 0.9,
+    "model": 2.87941482838074,
+    "target": 7.76856853713195,
+    "upside": -0.00339082268993574
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 475.331,
+   "rev": [
+    468.676366,
+    467.270336902,
+    471.008499597216,
+    479.957661089563,
+    494.35639092225
+   ],
+   "ebit": [
+    57.5065901082,
+    57.3340703378754,
+    57.7927429005784,
+    58.8908050156894,
+    60.65752916616
+   ],
+   "da": [
+    26.0966592,
+    18.2761561496218,
+    14.2697021288269,
+    12.2643404128537,
+    11.3354443975006
+   ],
+   "capex": [
+    -10.1234095056,
+    -10.0930392770832,
+    -10.1737835912999,
+    -10.3670854795346,
+    -10.6780980439206
+   ],
+   "nwc": [
+    1.76208593280005,
+    0.364442742201575,
+    -0.968931770599966,
+    -2.31962265881639,
+    -3.73215077263242
+   ],
+   "tax": [
+    0.308,
+    0.308,
+    0.308,
+    0.308,
+    0.308
+   ],
+   "wacc": 0.152455,
+   "g": 0.025,
+   "ev_ebitda_now": 18.5918707444232,
+   "debt": 0,
+   "cash": 7.32,
+   "nci_ratio": 0.0,
+   "shares": 168.378,
+   "comps_value": 3.42775923799358,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 9.154448,
+   "base_model": 3.39309014149111,
+   "price": 7.79,
+   "check": {
+    "dcf": 1.88624810000759,
+    "exit": 4.88259763472339,
+    "model": 3.39309014149111,
+    "target": 9.154448
+   }
+  },
+  "valuation": {
+   "dcf": 1.88624810000759,
+   "exit": 4.88259763472339,
+   "comps": 3.42775923799358,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 3.39309014149111,
+   "anchor": {
+    "street": 11.93,
+    "peer_up": 0.3244,
+    "peer_value": 10.323698,
+    "w_model": 0.5,
+    "w_street": 0.25,
+    "w_peer": 0.25,
+    "anchored": 7.25996957074555,
+    "band": 0.15,
+    "lo": 9.154448,
+    "hi": 11.492948,
+    "upside": 0.1744
+   },
+   "target": 9.154448
+  },
+  "comps": [
+   {
+    "name": "TOYO Co., Ltd",
+    "ticker": "TOYO",
+    "price": 3.55,
+    "mcap": 134.048,
+    "ev": 80.648,
+    "ebitda": 95.6,
+    "ev_ebitda": 0.843598326359832,
+    "pe": 3.14159292035398
+   },
+   {
+    "name": "Solaredge Technologies, INC.",
+    "ticker": "SEDG",
+    "price": 21.14,
+    "mcap": 1308.7774,
+    "ev": 1185.2774,
+    "ebitda": -271.2,
+    "ev_ebitda": null,
+    "pe": null
+   },
+   {
+    "name": "Array Technologies, Inc.",
+    "ticker": "ARRY",
+    "price": 4.54,
+    "mcap": 700.3858,
+    "ev": 1124.9858,
+    "ebitda": -2.8,
+    "ev_ebitda": null,
+    "pe": null
+   },
+   {
+    "name": "Enphase Energy, Inc.",
+    "ticker": "ENPH",
+    "price": 22.19,
+    "mcap": 2935.9589,
+    "ev": 3666.0589,
+    "ebitda": 238.2,
+    "ev_ebitda": 15.3906754827876,
+    "pe": 17.2015503875969
+   },
+   {
+    "name": "TIGO Energy, INC.",
+    "ticker": "TYGO",
+    "price": 0.47,
+    "mcap": 36.4673,
+    "ev": 28.7673,
+    "ebitda": -3.2,
+    "ev_ebitda": null,
+    "pe": null
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 8.1171369045737,
+   "pe": 10.1715716539754
+  },
+  "comps_self": {
+   "ev_ebitda": 18.5918707444232,
+   "pe": 39.0929442425687
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 1.849,
+   "erp": 0.055,
+   "ke": 0.152455,
+   "kd_at": 0.0455053019497918,
+   "we": 1,
+   "wd": 0,
+   "wacc": 0.152455
+  },
+  "sens": {
+   "g": [
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.035
+   ],
+   "wacc": [
+    0.142455,
+    0.147455,
+    0.152455,
+    0.157455,
+    0.162455
+   ],
+   "grid": [
+    [
+     1.93833638485668,
+     1.98178207949765,
+     2.02892669667413,
+     2.08026362341235,
+     2.13637807811467
+    ],
+    [
+     1.87255996193017,
+     1.91203010231489,
+     1.95472347902191,
+     2.00105172667585,
+     2.05149968867365
+    ],
+    [
+     1.81149086560033,
+     1.84745848974203,
+     1.88624810000759,
+     1.92820537270143,
+     1.97373484519041
+    ],
+    [
+     1.75463491877675,
+     1.78750356792779,
+     1.82285371261702,
+     1.86097739657024,
+     1.90221436164332
+    ],
+    [
+     1.70156493597882,
+     1.73168076039034,
+     1.76398754361832,
+     1.79873340300258,
+     1.83620538999143
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-02",
+    7.82
+   ],
+   [
+    "2025-12-09",
+    8.08
+   ],
+   [
+    "2025-12-16",
+    8.54
+   ],
+   [
+    "2025-12-23",
+    9.11
+   ],
+   [
+    "2025-12-31",
+    8.5
+   ],
+   [
+    "2026-01-08",
+    8.6
+   ],
+   [
+    "2026-01-15",
+    9.37
+   ],
+   [
+    "2026-01-23",
+    9.22
+   ],
+   [
+    "2026-01-30",
+    9.44
+   ],
+   [
+    "2026-02-06",
+    10.29
+   ],
+   [
+    "2026-02-13",
+    10.24
+   ],
+   [
+    "2026-02-23",
+    9.9
+   ],
+   [
+    "2026-03-02",
+    5.96
+   ],
+   [
+    "2026-03-09",
+    5.75
+   ],
+   [
+    "2026-03-16",
+    6.2
+   ],
+   [
+    "2026-03-23",
+    6.24
+   ],
+   [
+    "2026-03-30",
+    6.25
+   ],
+   [
+    "2026-04-07",
+    6.41
+   ],
+   [
+    "2026-04-14",
+    7.22
+   ],
+   [
+    "2026-04-21",
+    6.87
+   ],
+   [
+    "2026-04-28",
+    7.65
+   ],
+   [
+    "2026-05-05",
+    8.13
+   ],
+   [
+    "2026-05-12",
+    8.63
+   ],
+   [
+    "2026-05-19",
+    9.28
+   ],
+   [
+    "2026-05-27",
+    12.12
+   ],
+   [
+    "2026-06-03",
+    12.39
+   ],
+   [
+    "2026-06-10",
+    9.25
+   ],
+   [
+    "2026-06-17",
+    9.44
+   ],
+   [
+    "2026-06-25",
+    9.86
+   ],
+   [
+    "2026-07-02",
+    9.95
+   ],
+   [
+    "2026-07-10",
+    10.02
+   ],
+   [
+    "2026-07-17",
+    10.3
+   ],
+   [
+    "2026-07-24",
+    9.39
+   ],
+   [
+    "2026-07-31",
+    8.74
+   ],
+   [
+    "2026-08-07",
+    8.93
+   ],
+   [
+    "2026-08-14",
+    8.45
+   ],
+   [
+    "2026-08-21",
+    7.095
+   ],
+   [
+    "2026-08-28",
+    7.14
+   ],
+   [
+    "2026-09-04",
+    7.13
+   ],
+   [
+    "2026-09-14",
+    7.05
+   ],
+   [
+    "2026-09-21",
+    7.835
+   ],
+   [
+    "2026-09-28",
+    7.42
+   ],
+   [
+    "2026-10-05",
+    8.15
+   ],
+   [
+    "2026-10-12",
+    8.64
+   ],
+   [
+    "2026-10-19",
+    7.31
+   ],
+   [
+    "2026-10-26",
+    7.335
+   ],
+   [
+    "2026-11-02",
+    7.6
+   ],
+   [
+    "2026-11-09",
+    8.72
+   ],
+   [
+    "2026-11-16",
+    8.02
+   ],
+   [
+    "2026-11-23",
+    6.54
+   ],
+   [
+    "2026-12-01",
+    8.48
+   ],
+   [
+    "2026-12-02",
+    7.795
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-02-24",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T20:24:22Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1831651&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": 0.12,
+   "growth_act": -0.1835,
+   "rev_fc": 547.6,
+   "rev_act": 399.2,
+   "rev_err": 0.3717,
+   "gm_fc": 0.3876,
+   "gm_act": 0.3557,
+   "gm_err_pts": 0.0319
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.105,
+   "growth_act": 0.1907,
+   "rev_fc": 441.1,
+   "rev_act": 475.3,
+   "rev_err": -0.072,
+   "gm_fc": 0.3557,
+   "gm_act": 0.3503,
+   "gm_err_pts": 0.0054
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-02",
+   "version": 1,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    468.6764,
+    467.2703,
+    471.0085,
+    479.9577,
+    494.3564
+   ],
+   "gm": [
+    0.3503,
+    0.3503,
+    0.3503,
+    0.3503,
+    0.3503
+   ],
+   "ebit_m": [
+    0.1227,
+    0.1227,
+    0.1227,
+    0.1227,
+    0.1227
+   ],
+   "eps": [
+    0.2351,
+    0.2452,
+    0.2547,
+    0.2646,
+    0.2753
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Shoals Technologies Group (SHLS) Stock Could Be 6% Undervalued As Merger Investigations Deepen",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shoals-technologies-group-shls-stock-180553465.html",
+    "published": "2026-11-29T18:05:53Z",
+    "tickers": [
+     "SHLS",
+     "ARRY"
+    ]
+   },
+   {
+    "title": "Mizuho Securities Upgrades Shoals Technologies Group to Outperform From Neutral",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-securities-upgrades-shoals-technologies-122248894.html",
+    "published": "2026-11-24T12:22:48Z",
+    "tickers": [
+     "SHLS"
+    ]
+   },
+   {
+    "title": "Shoals Technologies Group (SHLS) Stock Dropped, So What Is Driving Attention Now?",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shoals-technologies-group-shls-stock-161052728.html",
+    "published": "2026-11-18T16:10:52Z",
+    "tickers": [
+     "SHLS"
+    ]
+   },
+   {
+    "title": "Shoals Technologies (SHLS) Takes a Double Hit by Analysts and Investors",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shoals-technologies-shls-takes-double-060751792.html",
+    "published": "2026-11-18T06:07:51Z",
+    "tickers": [
+     "SHLS",
+     "ARRY"
+    ]
+   },
+   {
+    "title": "Shoals Technologies Group Shares Drop After Downgrade From UBS",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shoals-technologies-group-shares-drop-195607534.html",
+    "published": "2026-11-17T19:56:07Z",
+    "tickers": [
+     "SHLS"
+    ]
+   },
+   {
+    "title": "UBS Downgrades Shoals Technologies Group to Neutral From Buy, $9 Price Target",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-downgrades-shoals-technologies-group-121448502.html",
+    "published": "2026-11-17T12:14:48Z",
+    "tickers": [
+     "SHLS"
+    ]
+   },
+   {
+    "title": "UBS Downgrades Shoals Technologies to Neutral From Buy, Price Target is $9",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-downgrades-shoals-technologies-neutral-105409067.html",
+    "published": "2026-11-17T10:54:09Z",
+    "tickers": [
+     "SHLS"
+    ]
+   },
+   {
+    "title": "Earnings Jump May Reshape The Case For Shoals Technologies Group Stock (SHLS)",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-jump-may-reshape-case-150907700.html",
+    "published": "2026-11-11T15:09:07Z",
+    "tickers": [
+     "SHLS"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T20:24:39Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-02",
+   "version": 1,
+   "price": 7.79,
+   "target": 9.15,
+   "rating": "Buy"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-02T20:24:22Z"
+}
