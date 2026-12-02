@@ -1,0 +1,961 @@
+{
+ "ticker": "SAP",
+ "name": "SAP SE",
+ "cik": 1000184,
+ "sector": "Information Technology",
+ "industry": "Services-Prepackaged Software",
+ "exchange": "NYSE",
+ "sic": "7372",
+ "city": "Walldorf",
+ "state": "2M",
+ "website": "https://www.sap.com",
+ "generated_at": "2026-12-02T23:23:03Z",
+ "version": 1,
+ "price": 205.44,
+ "price_date": "2026-12-02",
+ "target": 165.29,
+ "upside": -0.1955,
+ "rating": "Sell",
+ "scenarios": {
+  "bear": 133.27,
+  "base": 165.29,
+  "bull": 206.48
+ },
+ "model_scenarios": {
+  "base": 153.19,
+  "bull": 191.36,
+  "bear": 123.52
+ },
+ "dcf_value": 126.173858422986,
+ "comps_value": 140.462814301008,
+ "exit_value": 186.558358674523,
+ "model_value": 153.185449699205,
+ "peer_avg_upside": 0.3576266476975186,
+ "anchor_peers": [
+  "CRM",
+  "ADBE",
+  "INTU",
+  "NOW",
+  "SHOP"
+ ],
+ "wacc": 0.0905,
+ "peers": [
+  "CRM",
+  "ADBE",
+  "INTU",
+  "NOW",
+  "SHOP"
+ ],
+ "peer_matches": {
+  "CRM": "Same industry (Yahoo Finance)",
+  "ADBE": "Same industry (Yahoo Finance)",
+  "INTU": "Same industry (Yahoo Finance)",
+  "NOW": "Same industry (Yahoo Finance)",
+  "SHOP": "Same industry (Yahoo Finance)"
+ },
+ "consensus": {
+  "target_mean": 284.5,
+  "target_median": 281.5,
+  "analysts": 12
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2025",
+ "listing": {
+  "currency": "EUR",
+  "fx_rate": 1.0842,
+  "fx_date": "2026-12-02",
+  "adr_ratio": 1.0,
+  "annual_form": "20-F",
+  "note": "Reported in EUR and converted to US dollars at 1.0842 USD per EUR (2026-12-02) for every year; annual figures come from the 20-F, which has no quarterly XBRL."
+ },
+ "sector_check": null,
+ "latest_quarter": null,
+ "guidance": null,
+ "last_filing": {
+  "form": "20-F",
+  "filed": "2026-02-26",
+  "accession": "0001104659-26-020058",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926020058/sap-20251231x20f.htm"
+ },
+ "ev_ebitda": 20.9657305414345,
+ "ebitda_margin": 0.296956506700994,
+ "growth_next": 0.0992,
+ "quality": {
+  "grade": "High",
+  "score": 3.0,
+  "reasons": [
+   "clean 10-K data, same-industry peers and a business that fits the DCF"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    33834.629,
+    37053.619,
+    39898.56,
+    43856.497152,
+    49106.1198610944,
+    54105.1228629538,
+    58639.1321588693,
+    62503.4509681388
+   ],
+   "growth": [
+    null,
+    0.0951389181775866,
+    0.076779032029233,
+    0.0992,
+    0.1197,
+    0.1018,
+    0.0838000000000001,
+    0.0659000000000001
+   ],
+   "gross": [
+    24430.278,
+    27032.358,
+    29071.739,
+    31953.8438249472,
+    35778.7189307934,
+    39420.9925179481,
+    42724.4716909522,
+    45540.0143753859
+   ],
+   "gm": [
+    0.722049530970178,
+    0.729547038306839,
+    0.728641309360538,
+    0.7286,
+    0.7286,
+    0.7286,
+    0.7286,
+    0.7286
+   ],
+   "ebit": [
+    6287.276,
+    5057.793,
+    10426.751,
+    8437.9900520448,
+    9448.01746127456,
+    10409.8256388323,
+    11282.1690273665,
+    12025.6639662699
+   ],
+   "ebit_m": [
+    0.185823701510071,
+    0.136499298489575,
+    0.261331511713706,
+    0.1924,
+    0.1924,
+    0.1924,
+    0.1924,
+    0.1924
+   ],
+   "ebitda": [
+    7775.883,
+    6445.569,
+    11848.137,
+    10082.6086952448,
+    11289.4969560656,
+    12438.7677461931,
+    13481.1364833241,
+    14369.5433775751
+   ],
+   "ebitda_m": [
+    0.229820253090406,
+    0.173952482212331,
+    0.296956506700994,
+    0.2299,
+    0.2299,
+    0.2299,
+    0.2299,
+    0.2299
+   ],
+   "ni": [
+    6655.904,
+    3387.041,
+    7763.956,
+    5869.98961785919,
+    6503.01896231735,
+    6943.45689443815,
+    7330.75175307031,
+    7689.40509892376
+   ],
+   "eps": [
+    5.64059661016949,
+    2.87037372881356,
+    6.60762212765958,
+    5.00624896781896,
+    5.55780248377169,
+    5.94671067387882,
+    6.29162103553787,
+    6.6133234123599
+   ]
+  },
+  "bs": {
+   "cash": [
+    8808.041,
+    10418.078,
+    8912.124
+   ],
+   "ta": [
+    74084.47,
+    80487.755,
+    76286.48
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    7168.73,
+    6229.813,
+    4933.11
+   ],
+   "tl": [
+    27023.685,
+    30824.89,
+    27417.25
+   ],
+   "equity": [
+    47060.785,
+    49662.865,
+    48869.23
+   ]
+  },
+  "cf": {
+   "cfo": [
+    6771.913,
+    5645.429,
+    9926.935
+   ],
+   "capex": [
+    -851.097,
+    -864.107,
+    -801.224
+   ],
+   "div": [
+    -2596.659,
+    -2780.973,
+    -2973.961
+   ],
+   "buyback": [
+    -1028.906,
+    -2283.325,
+    -2100.095
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-02-26",
+    "form": "20-F",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926020058/0001104659-26-020058-index.htm"
+   },
+   {
+    "filed": "2026-02-26",
+    "form": "20-F",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926020058/0001104659-26-020058-index.htm"
+   },
+   {
+    "filed": "2026-02-26",
+    "form": "20-F",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926020058/0001104659-26-020058-index.htm"
+   }
+  ],
+  "fcf": [
+   7220.40444730435,
+   8204.07259722429,
+   8924.47561170487,
+   9543.1190029393,
+   10030.4185208031
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.1292,
+     0.1497,
+     0.1318,
+     0.1138,
+     0.0959
+    ],
+    "growth_delta": [
+     0.030000000000000013,
+     0.03,
+     0.03,
+     0.03,
+     0.03
+    ],
+    "cogs": 0.2614,
+    "margin_delta": 0.009999999999999953,
+    "tg": 0.035,
+    "exit_factor": 1.1,
+    "model": 191.36370266744,
+    "target": 206.48019452522,
+    "upside": 0.00506325216715098
+   },
+   "base": {
+    "growth": [
+     0.0992,
+     0.1197,
+     0.1018,
+     0.0838,
+     0.0659
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.2714,
+    "margin_delta": -0.0,
+    "tg": 0.03,
+    "exit_factor": 1,
+    "model": 153.185449699205,
+    "target": 165.2861070905,
+    "upside": -0.195453139162284
+   },
+   "bear": {
+    "growth": [
+     0.0692,
+     0.0897,
+     0.0718,
+     0.0538,
+     0.0359
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.2814,
+    "margin_delta": -0.010000000000000009,
+    "tg": 0.025,
+    "exit_factor": 0.9,
+    "model": 123.515558110964,
+    "target": 133.272486423217,
+    "upside": -0.351282679014717
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 39898.56,
+   "rev": [
+    43856.497152,
+    49106.1198610944,
+    54105.1228629538,
+    58639.1321588693,
+    62503.4509681388
+   ],
+   "ebit": [
+    8437.9900520448,
+    9448.01746127456,
+    10409.8256388323,
+    11282.1690273665,
+    12025.6639662699
+   ],
+   "da": [
+    1644.6186432,
+    1841.47949479104,
+    2028.94210736077,
+    2198.9674559576,
+    2343.87941130521
+   ],
+   "capex": [
+    -1021.8563836416,
+    -1144.1725927635,
+    -1260.64936270682,
+    -1366.29177930166,
+    -1456.33040755763
+   ],
+   "nwc": [
+    578.823883622399,
+    767.494840069603,
+    730.854238871842,
+    662.872159062856,
+    564.963409915199
+   ],
+   "tax": [
+    0.2867,
+    0.2867,
+    0.2867,
+    0.2867,
+    0.2867
+   ],
+   "wacc": 0.0905154590443321,
+   "g": 0.03,
+   "ev_ebitda_now": 20.9657305414345,
+   "debt": -4933.11,
+   "cash": 8912.124,
+   "nci_ratio": -0.022500000000000065,
+   "shares": 1228.504,
+   "comps_value": 140.462814301008,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 165.2861070905,
+   "fade_index": [
+    1.0587200000000043,
+    1.113286428800004,
+    1.1626718147815691,
+    1.205899952855142,
+    1.2420769514408048
+   ],
+   "base_model": 153.185449699205,
+   "price": 205.44,
+   "check": {
+    "dcf": 126.173858422986,
+    "exit": 186.558358674523,
+    "model": 153.185449699205,
+    "target": 165.2861070905
+   }
+  },
+  "valuation": {
+   "dcf": 126.173858422986,
+   "exit": 186.558358674523,
+   "comps": 140.462814301008,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 153.185449699205,
+   "anchor": {
+    "street": 281.5,
+    "vs_street": -0.412837985468916,
+    "upside": -0.195453139162284,
+    "method": "independent"
+   },
+   "target": 165.2861070905
+  },
+  "comps": [
+   {
+    "name": "Salesforce, Inc.",
+    "ticker": "CRM",
+    "price": 192.37,
+    "mcap": 158320.51,
+    "ev": 165432.51,
+    "ebitda": 9531,
+    "ev_ebitda": 17.3573087818697,
+    "pe": 24.6628205128205,
+    "fwd_pe": 12.0006238303182
+   },
+   {
+    "name": "Adobe INC.",
+    "ticker": "ADBE",
+    "price": 222.81,
+    "mcap": 86717.652,
+    "ev": 87496.652,
+    "ebitda": 9524,
+    "ev_ebitda": 9.18696472070559,
+    "pe": 13.3419161676647,
+    "fwd_pe": 8.12878511492156
+   },
+   {
+    "name": "Intuit INC.",
+    "ticker": "INTU",
+    "price": 276.53,
+    "mcap": 73006.6853,
+    "ev": 75970.6853,
+    "ebitda": 6071,
+    "ev_ebitda": 12.5137020754406,
+    "pe": 16.8001215066829,
+    "fwd_pe": 10.6974854932302
+   },
+   {
+    "name": "ServiceNow, Inc.",
+    "ticker": "NOW",
+    "price": 90.04,
+    "mcap": 93461.52,
+    "ev": 89735.52,
+    "ebitda": 2562,
+    "ev_ebitda": 35.0255737704918,
+    "pe": 53.9161676646707,
+    "fwd_pe": 18.7193347193347
+   },
+   {
+    "name": "Shopify INC.",
+    "ticker": "SHOP",
+    "price": 142.56,
+    "mcap": 186033.672,
+    "ev": 184488.672,
+    "ebitda": 1499,
+    "ev_ebitda": 123.07449766511,
+    "pe": 151.659574468085,
+    "fwd_pe": 57.9512195121951
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 17.3573087818697,
+   "pe": 24.6628205128205,
+   "fwd_pe": 12.0006238303182
+  },
+  "comps_self": {
+   "ev_ebitda": 20.9657305414345,
+   "pe": 31.091366308619,
+   "fwd_pe": 21.602523659306,
+   "fwd_eps": 9.51
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 0.80034,
+   "erp": 0.05,
+   "ke": 0.090777,
+   "kd_at": 0.0771347080779299,
+   "we": 0.980828664482337,
+   "wd": 0.0191713355176631,
+   "wacc": 0.0905154590443321
+  },
+  "sens": {
+   "g": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+   ],
+   "wacc": [
+    0.0805154590443321,
+    0.0855154590443321,
+    0.0905154590443321,
+    0.0955154590443321,
+    0.100515459044332
+   ],
+   "grid": [
+    [
+     134.619532960086,
+     141.968370096526,
+     150.771977173786,
+     161.509785786548,
+     174.897893535994
+    ],
+    [
+     124.333082653038,
+     130.30678416074,
+     137.356528560013,
+     145.801834740302,
+     156.102621752293
+    ],
+    [
+     115.523342628756,
+     120.442188209237,
+     126.173858422986,
+     132.937974429748,
+     141.041109448656
+    ],
+    [
+     107.895971687028,
+     111.991321043116,
+     116.711767042931,
+     122.212252734151,
+     128.703540948832
+    ],
+    [
+     101.229806383027,
+     104.672491366336,
+     108.603393405872,
+     113.13429155272,
+     118.413907170839
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-03",
+    243.82
+   ],
+   [
+    "2025-12-10",
+    245.88
+   ],
+   [
+    "2025-12-17",
+    241.42
+   ],
+   [
+    "2025-12-24",
+    245.6
+   ],
+   [
+    "2026-01-02",
+    236.92
+   ],
+   [
+    "2026-01-09",
+    247.11
+   ],
+   [
+    "2026-01-16",
+    233.59
+   ],
+   [
+    "2026-01-26",
+    239.92
+   ],
+   [
+    "2026-02-02",
+    207.23
+   ],
+   [
+    "2026-02-09",
+    210.41
+   ],
+   [
+    "2026-02-17",
+    201.47
+   ],
+   [
+    "2026-02-24",
+    196.46
+   ],
+   [
+    "2026-03-03",
+    196.33
+   ],
+   [
+    "2026-03-10",
+    195.83
+   ],
+   [
+    "2026-03-17",
+    190.12
+   ],
+   [
+    "2026-03-24",
+    171.0
+   ],
+   [
+    "2026-03-31",
+    171.21
+   ],
+   [
+    "2026-04-08",
+    169.18
+   ],
+   [
+    "2026-04-15",
+    172.9
+   ],
+   [
+    "2026-04-22",
+    174.02
+   ],
+   [
+    "2026-04-29",
+    170.1
+   ],
+   [
+    "2026-05-06",
+    173.13
+   ],
+   [
+    "2026-05-13",
+    160.82
+   ],
+   [
+    "2026-05-20",
+    179.89
+   ],
+   [
+    "2026-05-28",
+    175.46
+   ],
+   [
+    "2026-06-04",
+    187.14
+   ],
+   [
+    "2026-06-11",
+    163.64
+   ],
+   [
+    "2026-06-18",
+    155.22
+   ],
+   [
+    "2026-06-26",
+    155.09
+   ],
+   [
+    "2026-07-06",
+    160.49
+   ],
+   [
+    "2026-07-13",
+    159.97
+   ],
+   [
+    "2026-07-20",
+    158.35
+   ],
+   [
+    "2026-07-27",
+    171.01
+   ],
+   [
+    "2026-08-03",
+    189.65
+   ],
+   [
+    "2026-08-10",
+    208.55
+   ],
+   [
+    "2026-08-17",
+    207.84
+   ],
+   [
+    "2026-08-24",
+    218.66
+   ],
+   [
+    "2026-08-31",
+    220.89
+   ],
+   [
+    "2026-09-08",
+    211.49
+   ],
+   [
+    "2026-09-15",
+    215.67
+   ],
+   [
+    "2026-09-22",
+    210.68
+   ],
+   [
+    "2026-09-29",
+    210.85
+   ],
+   [
+    "2026-10-06",
+    210.46
+   ],
+   [
+    "2026-10-13",
+    219.75
+   ],
+   [
+    "2026-10-20",
+    228.98
+   ],
+   [
+    "2026-10-27",
+    235.8
+   ],
+   [
+    "2026-11-03",
+    230.31
+   ],
+   [
+    "2026-11-10",
+    233.74
+   ],
+   [
+    "2026-11-17",
+    222.51
+   ],
+   [
+    "2026-11-24",
+    208.75
+   ],
+   [
+    "2026-12-02",
+    205.44
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-02-26",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:23:03Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1000184&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": 0.076,
+   "growth_act": 0.0951,
+   "rev_fc": 36406.9,
+   "rev_act": 37053.6,
+   "rev_err": -0.0175,
+   "gm_fc": 0.7277,
+   "gm_act": 0.7295,
+   "gm_err_pts": -0.0018
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.076,
+   "growth_act": 0.0768,
+   "rev_fc": 39868.8,
+   "rev_act": 39898.6,
+   "rev_err": -0.0007,
+   "gm_fc": 0.7277,
+   "gm_act": 0.7286,
+   "gm_err_pts": -0.0009
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-02",
+   "version": 1,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    43856.4972,
+    49106.1199,
+    54105.1229,
+    58639.1322,
+    62503.451
+   ],
+   "gm": [
+    0.7286,
+    0.7286,
+    0.7286,
+    0.7286,
+    0.7286
+   ],
+   "ebit_m": [
+    0.1924,
+    0.1924,
+    0.1924,
+    0.1924,
+    0.1924
+   ],
+   "eps": [
+    5.0062,
+    5.5578,
+    5.9467,
+    6.2916,
+    6.6133
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "New Relic Unveils New Relic Observability for SAP - Cloud Edition to Accelerate Cloud Modernization on AWS While Protecting Uptime",
+    "publisher": "Business Wire",
+    "url": "https://finance.yahoo.com/technology/articles/relic-unveils-relic-observability-sap-183000111.html",
+    "published": "2026-12-01T18:30:00Z",
+    "tickers": [
+     "SAP"
+    ]
+   },
+   {
+    "title": "Cloud Momentum and Easing AI Disruption Concerns Drive SAP SE\u2019s (SAP) Recovery",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/technology/articles/cloud-momentum-easing-ai-disruption-163452384.html",
+    "published": "2026-11-30T16:34:52Z",
+    "tickers": [
+     "SAP",
+     "SAP"
+    ]
+   },
+   {
+    "title": "SAP's Cloud Revenues Rise 25% in Q3: Can the Momentum Continue?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/technology/ai/articles/saps-cloud-revenues-rise-25-110400382.html",
+    "published": "2026-11-30T11:04:00Z",
+    "tickers": [
+     "SAP",
+     "SAP",
+     "CRM",
+     "WDAY"
+    ]
+   },
+   {
+    "title": "SAP weighs 10,000 job cuts again in brutal 2026 AI tech layoff cycle",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/technology/ai/articles/sap-weighs-10-000-job-153700744.html",
+    "published": "2026-11-28T15:37:00Z",
+    "tickers": [
+     "SAP"
+    ]
+   },
+   {
+    "title": "SAP Stock Puts AI Software Leaders On Watch",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/sap-stock-puts-ai-software-191301798.html",
+    "published": "2026-11-27T19:13:01Z",
+    "tickers": [
+     "SAP",
+     "SAP",
+     "DT",
+     "DDOG"
+    ]
+   },
+   {
+    "title": "SAP Stocks Climb 2.06% Despite Confirmed Cybersecurity Incident",
+    "publisher": "GuruFocus.com",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sap-stocks-climb-2-06-183155845.html",
+    "published": "2026-11-27T18:31:55Z",
+    "tickers": [
+     "SAP",
+     "SAP"
+    ]
+   },
+   {
+    "title": "SAP (XTRA:SAP) Is Planning To Cut 10,000 Jobs",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/sap-xtra-sap-planning-cut-181311391.html",
+    "published": "2026-11-27T18:13:11Z",
+    "tickers": [
+     "SAP",
+     "SAP"
+    ]
+   },
+   {
+    "title": "SAP Weighs 10,000 Job Cuts as AI Restructuring Accelerates",
+    "publisher": "GuruFocus.com",
+    "url": "https://finance.yahoo.com/technology/ai/articles/sap-weighs-10-000-job-170845834.html",
+    "published": "2026-11-27T17:08:45Z",
+    "tickers": [
+     "SAP",
+     "SAP"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:23:21Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-02",
+   "version": 1,
+   "price": 205.44,
+   "target": 165.29,
+   "rating": "Sell"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SAP/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SAP/SAP_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SAP/SAP_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SAP/SAP_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-02T23:23:03Z"
+}
