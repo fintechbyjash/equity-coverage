@@ -1,0 +1,1114 @@
+{
+ "ticker": "LNG",
+ "name": "Cheniere Energy, Inc.",
+ "cik": 3570,
+ "sector": "Utilities",
+ "industry": "Natural Gas Distribution",
+ "exchange": "NYSE",
+ "sic": "4924",
+ "city": "Houston",
+ "state": "TX",
+ "website": "https://www.cheniere.com",
+ "generated_at": "2026-12-02T23:23:04Z",
+ "version": 13,
+ "price": 326.09,
+ "price_date": "2026-12-02",
+ "target": 408.45,
+ "upside": 0.2526,
+ "rating": "Buy",
+ "scenarios": {
+  "bear": 335.06,
+  "base": 408.45,
+  "bull": 491.26
+ },
+ "model_scenarios": {
+  "base": 373.36,
+  "bull": 449.05,
+  "bear": 306.28
+ },
+ "dcf_value": 372.825070695439,
+ "comps_value": 506.362980268314,
+ "exit_value": 307.381899226348,
+ "model_value": 373.355384022378,
+ "peer_avg_upside": 0.17496297760434007,
+ "anchor_peers": [
+  "TRGP",
+  "KMI",
+  "VG",
+  "WMB",
+  "OKE"
+ ],
+ "wacc": 0.0857,
+ "peers": [
+  "TRGP",
+  "KMI",
+  "VG",
+  "WMB",
+  "OKE"
+ ],
+ "peer_matches": {
+  "TRGP": "Same industry (Yahoo Finance)",
+  "KMI": "Same industry (Yahoo Finance)",
+  "VG": "Same industry (Yahoo Finance)",
+  "WMB": "Same industry (Yahoo Finance)",
+  "OKE": "Same industry (Yahoo Finance)"
+ },
+ "consensus": {
+  "target_mean": 340.8,
+  "target_median": 347.0,
+  "analysts": 20
+ },
+ "beta_source": "default 1.0",
+ "fiscal_year": "FY2025",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 6173.0,
+    "prior": 4441.0,
+    "chg": 0.3900022517451025
+   },
+   "operating_income": {
+    "cur": 1915.0,
+    "prior": 1817.0,
+    "chg": 0.05393505778756191
+   },
+   "net_income": {
+    "cur": 1170.0,
+    "prior": 1049.0,
+    "chg": 0.11534795042898005
+   },
+   "eps_diluted": {
+    "cur": 5.65,
+    "prior": 4.75,
+    "chg": 0.18947368421052646
+   }
+  },
+  "ttm": {
+   "revenue": 23223.0,
+   "operating_income": 6521.0,
+   "net_income": 3038.0,
+   "eps_diluted": 14.05,
+   "cfo": 7179.0,
+   "capex": 3392.0
+  },
+  "fy": {
+   "revenue": 19976.0,
+   "operating_income": 9112.0,
+   "net_income": 5330.0,
+   "eps_diluted": 24.13,
+   "cfo": 5539.0,
+   "capex": 3078.0
+  },
+  "as_of": "2026-09-30",
+  "is_10q": true,
+  "label": "Quarter ended Sep 30, 2026"
+ },
+ "pe_ttm": 23.21,
+ "guidance": {
+  "filed": "2026-10-29",
+  "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/cei20263rdqtrerex991.htm",
+  "sentences": [
+   "Raising full year 2026 Consolidated Adjusted EBITDA 3 guidance from $7.90 billion - $8.40 billion to $8.75 billion - $9.25 billion and full year 2026 Distributable Cash Flow 3 guidance from $5.30 billion - $5.80 billion to $6.05 billion - $6.55 billion."
+  ],
+  "revenue_growth_range": null
+ },
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-10-29",
+  "accession": "0000003570-26-000038",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm"
+ },
+ "ev_ebitda": 8.45732040609137,
+ "ebitda_margin": 0.522677212655186,
+ "growth_next": 0.2041,
+ "quality": {
+  "grade": "High",
+  "score": 3.0,
+  "reasons": [
+   "clean 10-K data, same-industry peers and a business that fits the DCF"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    20394,
+    15703,
+    19976,
+    24053.1016,
+    23894.35112944,
+    23911.0771752306,
+    24102.3657926325,
+    24473.542225839
+   ],
+   "growth": [
+    null,
+    -0.230018632931254,
+    0.272113608864548,
+    0.2041,
+    -0.00660000000000005,
+    0.000699999999999923,
+    0.00800000000000001,
+    0.0154000000000001
+   ],
+   "gross": [
+    20394,
+    15703,
+    19976,
+    24053.1016,
+    23894.35112944,
+    23911.0771752306,
+    24102.3657926325,
+    24473.542225839
+   ],
+   "gm": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ebit": [
+    15489,
+    6128,
+    9112,
+    10970.61963976,
+    10898.2135501376,
+    10905.8422996227,
+    10993.0890380197,
+    11162.3826092052
+   ],
+   "ebit_m": [
+    0.759488084730803,
+    0.390243902439024,
+    0.456147376852223,
+    0.4561,
+    0.4561,
+    0.4561,
+    0.4561,
+    0.4561
+   ],
+   "ebitda": [
+    16685,
+    7348,
+    10441,
+    12386.51763976,
+    12393.7736416664,
+    12477.0140349504,
+    12636.9725811282,
+    12877.1780141744
+   ],
+   "ebitda_m": [
+    0.818132784152202,
+    0.467936063172642,
+    0.522677212655186,
+    0.514965506143291,
+    0.518690529595346,
+    0.521808948359518,
+    0.524304240083811,
+    0.526167315517522
+   ],
+   "ni": [
+    9881,
+    3252,
+    5330,
+    6486.52019139294,
+    6429.10193355867,
+    6476.20545467458,
+    6576.21992297757,
+    6731.39429006973
+   ],
+   "eps": [
+    40.7295960428689,
+    14.1946748144915,
+    24.1942805265547,
+    30.8993931533033,
+    32.1396512966684,
+    33.975365704952,
+    36.2053311076391,
+    38.8914287549941
+   ]
+  },
+  "bs": {
+   "cash": [
+    4066,
+    2638,
+    1099
+   ],
+   "ta": [
+    43076,
+    43858,
+    47882
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    23697,
+    22905,
+    22813
+   ],
+   "tl": [
+    34056,
+    33798,
+    34804
+   ],
+   "equity": [
+    9020,
+    10060,
+    13078
+   ]
+  },
+  "cf": {
+   "cfo": [
+    8418,
+    5394,
+    5539
+   ],
+   "capex": [
+    -2121,
+    -2238,
+    -3078
+   ],
+   "div": [
+    -393,
+    -412,
+    -451
+   ],
+   "buyback": [
+    -1473,
+    -2262,
+    -2724
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-02-26",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/0000003570-26-000005-index.htm"
+   },
+   {
+    "filed": "2026-02-26",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/0000003570-26-000005-index.htm"
+   },
+   {
+    "filed": "2026-02-26",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/0000003570-26-000005-index.htm"
+   }
+  ],
+  "fcf": [
+   7194.83318393513,
+   7022.33923180996,
+   7110.75703196855,
+   7236.66394617169,
+   7402.71097256842
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.2341,
+     0.0234,
+     0.0307,
+     0.038,
+     0.0454
+    ],
+    "growth_delta": [
+     0.03,
+     0.03,
+     0.030000000000000002,
+     0.03,
+     0.030000000000000002
+    ],
+    "cogs": 0,
+    "margin_delta": 0,
+    "tg": 0.035,
+    "exit_factor": 1.1,
+    "model": 449.050820486377,
+    "target": 491.255803786541,
+    "upside": 0.506503737577176
+   },
+   "base": {
+    "growth": [
+     0.2041,
+     -0.0066,
+     0.0007,
+     0.008,
+     0.0154
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0,
+    "margin_delta": 0,
+    "tg": 0.03,
+    "exit_factor": 1,
+    "model": 373.355384022378,
+    "target": 408.445972946419,
+    "upside": 0.252555959846725
+   },
+   "bear": {
+    "growth": [
+     0.1741,
+     -0.0366,
+     -0.0293,
+     -0.022,
+     -0.0146
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.01,
+    "margin_delta": -0.01,
+    "tg": 0.025,
+    "exit_factor": 0.9,
+    "model": 306.277296947678,
+    "target": 335.06341115385,
+    "upside": 0.0275182040352351
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 19976,
+   "rev": [
+    24053.1016,
+    23894.35112944,
+    23911.0771752306,
+    24102.3657926325,
+    24473.542225839
+   ],
+   "ebit": [
+    10970.61963976,
+    10898.2135501376,
+    10905.8422996227,
+    10993.0890380197,
+    11162.3826092052
+   ],
+   "da": [
+    1415.898,
+    1495.5600915288,
+    1571.17173532769,
+    1643.88354310854,
+    1714.79540496927
+   ],
+   "capex": [
+    -3427.566978,
+    -3404.9450359452,
+    -3407.32849747036,
+    -3434.58712545012,
+    -3487.47976718206
+   ],
+   "nwc": [
+    207.30287144,
+    -8.08039895150432,
+    0.851355730742398,
+    9.73659062575325,
+    18.8928804502134
+   ],
+   "tax": [
+    0.1797,
+    0.1797,
+    0.1797,
+    0.1797,
+    0.1797
+   ],
+   "wacc": 0.0856741664576779,
+   "g": 0.03,
+   "ev_ebitda_now": 8.45732040609137,
+   "debt": -22813,
+   "cash": 1177,
+   "nci_ratio": -0.21549999999999966,
+   "shares": 204.204,
+   "comps_value": 506.362980268314,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 408.445972946419,
+   "fade_index": [
+    1.0183199999999994,
+    1.0399491168000004,
+    1.065074287461888,
+    1.0939164991663564,
+    1.1267339941413468
+   ],
+   "base_model": 373.355384022378,
+   "price": 326.09,
+   "check": {
+    "dcf": 372.825070695439,
+    "exit": 307.381899226348,
+    "model": 373.355384022378,
+    "target": 408.445972946419
+   }
+  },
+  "valuation": {
+   "dcf": 372.825070695439,
+   "exit": 307.381899226348,
+   "comps": 506.362980268314,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 373.355384022378,
+   "anchor": {
+    "street": 347,
+    "vs_street": 0.177077731834059,
+    "upside": 0.252555959846725,
+    "method": "independent"
+   },
+   "target": 408.445972946419
+  },
+  "comps": [
+   {
+    "name": "Targa Resources Corp.",
+    "ticker": "TRGP",
+    "price": 307.45,
+    "mcap": 65963.3975,
+    "ev": 83229.7975,
+    "ebitda": 4846.5,
+    "ev_ebitda": 17.1731760033014,
+    "pe": 36.2131919905771,
+    "fwd_pe": 24.9149108589951
+   },
+   {
+    "name": "Kinder Morgan, INC.",
+    "ticker": "KMI",
+    "price": 33.5,
+    "mcap": 74628.62,
+    "ev": 106568.62,
+    "ebitda": 7177,
+    "ev_ebitda": 14.8486303469416,
+    "pe": 24.4525547445255,
+    "fwd_pe": 21.7532467532468
+   },
+   {
+    "name": "Venture Global, Inc.",
+    "ticker": "VG",
+    "price": 13.04,
+    "mcap": 34360.4,
+    "ev": 66210.4,
+    "ebitda": 6097,
+    "ev_ebitda": 10.85950467443,
+    "pe": 15.1627906976744,
+    "fwd_pe": 7.71597633136095
+   },
+   {
+    "name": "Williams Companies, INC.",
+    "ticker": "WMB",
+    "price": 72.29,
+    "mcap": 88422.9593,
+    "ev": 117020.9593,
+    "ebitda": 6543,
+    "ev_ebitda": 17.8849089561363,
+    "pe": 33.7803738317757,
+    "fwd_pe": 28.3490196078431
+   },
+   {
+    "name": "Oneok Inc",
+    "ticker": "OKE",
+    "price": 91.35,
+    "mcap": 57591.6075,
+    "ev": 89509.6075,
+    "ebitda": 7255,
+    "ev_ebitda": 12.3376440385941,
+    "pe": 16.8542435424354,
+    "fwd_pe": 14.9264705882353
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 14.8486303469416,
+   "pe": 24.4525547445255,
+   "fwd_pe": 21.7532467532468
+  },
+  "comps_self": {
+   "ev_ebitda": 8.45732040609137,
+   "pe": 13.4779787992495,
+   "fwd_pe": 14.1716644936984,
+   "fwd_eps": 23.01
+  },
+  "wacc": {
+   "rf": 0.05076,
+   "beta": 1,
+   "erp": 0.05,
+   "ke": 0.10076,
+   "kd_at": 0.0416401159140304,
+   "we": 0.744826401885617,
+   "wd": 0.255173598114383,
+   "wacc": 0.0856741664576779
+  },
+  "sens": {
+   "g": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+   ],
+   "wacc": [
+    0.0756741664576779,
+    0.0806741664576779,
+    0.0856741664576779,
+    0.0906741664576779,
+    0.0956741664576779
+   ],
+   "grid": [
+    [
+     403.637817463006,
+     433.091792389571,
+     468.994483781243,
+     513.724077975959,
+     570.9920433889
+    ],
+    [
+     364.308449905199,
+     387.902387580859,
+     416.152334289319,
+     450.587384941524,
+     493.488509677395
+    ],
+    [
+     331.003815306957,
+     350.191252645643,
+     372.825070695439,
+     399.92542852911,
+     432.95919685179
+    ],
+    [
+     302.442319663059,
+     318.247534156433,
+     336.657681756619,
+     358.374595990515,
+     384.377108933179
+    ],
+    [
+     277.681287438144,
+     290.844738354832,
+     306.012546787831,
+     323.680234381687,
+     344.521330527118
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-03",
+    208.46
+   ],
+   [
+    "2025-12-10",
+    192.91
+   ],
+   [
+    "2025-12-17",
+    190.35
+   ],
+   [
+    "2025-12-24",
+    190.33
+   ],
+   [
+    "2026-01-02",
+    197.8
+   ],
+   [
+    "2026-01-09",
+    194.18
+   ],
+   [
+    "2026-01-16",
+    206.7
+   ],
+   [
+    "2026-01-26",
+    206.51
+   ],
+   [
+    "2026-02-02",
+    207.76
+   ],
+   [
+    "2026-02-09",
+    215.65
+   ],
+   [
+    "2026-02-17",
+    219.01
+   ],
+   [
+    "2026-02-24",
+    220.96
+   ],
+   [
+    "2026-03-03",
+    246.07
+   ],
+   [
+    "2026-03-10",
+    245.76
+   ],
+   [
+    "2026-03-17",
+    251.5
+   ],
+   [
+    "2026-03-24",
+    294.58
+   ],
+   [
+    "2026-03-31",
+    283.76
+   ],
+   [
+    "2026-04-08",
+    275.21
+   ],
+   [
+    "2026-04-15",
+    256.75
+   ],
+   [
+    "2026-04-22",
+    257.48
+   ],
+   [
+    "2026-04-29",
+    272.23
+   ],
+   [
+    "2026-05-06",
+    261.42
+   ],
+   [
+    "2026-05-13",
+    239.38
+   ],
+   [
+    "2026-05-20",
+    243.66
+   ],
+   [
+    "2026-05-28",
+    229.57
+   ],
+   [
+    "2026-06-04",
+    241.07
+   ],
+   [
+    "2026-06-11",
+    240.14
+   ],
+   [
+    "2026-06-18",
+    227.03
+   ],
+   [
+    "2026-06-26",
+    241.64
+   ],
+   [
+    "2026-07-06",
+    246.09
+   ],
+   [
+    "2026-07-13",
+    263.29
+   ],
+   [
+    "2026-07-20",
+    264.95
+   ],
+   [
+    "2026-07-27",
+    255.88
+   ],
+   [
+    "2026-08-03",
+    258.08
+   ],
+   [
+    "2026-08-10",
+    265.68
+   ],
+   [
+    "2026-08-17",
+    266.93
+   ],
+   [
+    "2026-08-24",
+    280.79
+   ],
+   [
+    "2026-08-31",
+    291.69
+   ],
+   [
+    "2026-09-08",
+    276.02
+   ],
+   [
+    "2026-09-15",
+    270.98
+   ],
+   [
+    "2026-09-22",
+    272.96
+   ],
+   [
+    "2026-09-29",
+    267.29
+   ],
+   [
+    "2026-10-06",
+    275.26
+   ],
+   [
+    "2026-10-13",
+    286.92
+   ],
+   [
+    "2026-10-20",
+    283.35
+   ],
+   [
+    "2026-10-27",
+    299.74
+   ],
+   [
+    "2026-11-03",
+    311.17
+   ],
+   [
+    "2026-11-10",
+    293.49
+   ],
+   [
+    "2026-11-17",
+    301.97
+   ],
+   [
+    "2026-11-24",
+    296.01
+   ],
+   [
+    "2026-12-02",
+    326.09
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-02-26",
+   "price_date": "2026-12-02",
+   "generated_at": "2026-12-02T23:23:04Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=3570&type=10-K"
+ },
+ "changes": [
+  "Target rose from $338.03 to $408.45 (+20.8%) since v12 on 2026-12-01.",
+  "Share price moved +1.5% ($321.32 to $326.09), which moves the peer-relative value and the anchoring band with it.",
+  "Model value (DCF, exit multiple and comps) moved +21.7% to $373.36.",
+  "Peers' average analyst upside went from 20.2% to 17.5%.",
+  "WACC moved from 8.90% to 8.57%.",
+  "Rating changed from Hold to Buy."
+ ],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": 0.12,
+   "growth_act": -0.23,
+   "rev_fc": 22841.3,
+   "rev_act": 15703.0,
+   "rev_err": 0.4546,
+   "gm_fc": null,
+   "gm_act": null,
+   "gm_err_pts": null
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": -0.05,
+   "growth_act": 0.2721,
+   "rev_fc": 14917.8,
+   "rev_act": 19976.0,
+   "rev_err": -0.2532,
+   "gm_fc": null,
+   "gm_act": null,
+   "gm_err_pts": null
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-02",
+   "version": 13,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    24053.1016,
+    23894.3511,
+    23911.0772,
+    24102.3658,
+    24473.5422
+   ],
+   "gm": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ebit_m": [
+    0.4561,
+    0.4561,
+    0.4561,
+    0.4561,
+    0.4561
+   ],
+   "eps": [
+    30.8994,
+    32.1397,
+    33.9754,
+    36.2053,
+    38.8914
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "COP's Low-Cost Assets and LNG Portfolio to Fuel Cash Flow Growth",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/energy/articles/cops-low-cost-assets-lng-163300814.html",
+    "published": "2026-12-02T16:33:00Z",
+    "tickers": [
+     "COP",
+     "LNG",
+     "VG"
+    ]
+   },
+   {
+    "title": "US DOE grants 15.45% increase in Corpus Christi LNG exports",
+    "publisher": "Offshore Technology",
+    "url": "https://finance.yahoo.com/news/us-doe-grants-15-45-102416345.html",
+    "published": "2026-12-02T10:24:16Z",
+    "tickers": [
+     "LNG"
+    ]
+   },
+   {
+    "title": "The Zacks Analyst Blog Highlights Cheniere Energy, Kinder Morgan, Williams Companies and Enterprise Products Partners",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/energy/articles/zacks-analyst-blog-highlights-cheniere-080100781.html",
+    "published": "2026-12-02T08:01:00Z",
+    "tickers": [
+     "NG=F",
+     "KMI",
+     "WMB",
+     "EPD",
+     "LNG",
+     "CQP"
+    ]
+   },
+   {
+    "title": "Cheniere Energy's LNG Supply Deal With Enel Confirms Long-Term European Demand Growth, UBS Says",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/energy/articles/cheniere-energy-apos-lng-supply-195914583.html",
+    "published": "2026-12-01T19:59:14Z",
+    "tickers": [
+     "LNG",
+     "ENEL.MI"
+    ]
+   },
+   {
+    "title": "Cheniere takes FID on first phase of Sabine Pass LNG capacity expansion",
+    "publisher": "IntelliNews",
+    "url": "https://finance.yahoo.com/energy/articles/cheniere-takes-fid-first-phase-185123868.html",
+    "published": "2026-12-01T18:51:23Z",
+    "tickers": [
+     "LNG"
+    ]
+   },
+   {
+    "title": "Cheniere Approved by Energy Department for Additional LNG Exports From  Corpus Christi Facility",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/energy/articles/cheniere-approved-energy-department-additional-175617556.html",
+    "published": "2026-12-01T17:56:17Z",
+    "tickers": [
+     "LNG"
+    ]
+   },
+   {
+    "title": "Cheniere Partners Approves Phase 1 of the Sabine Pass LNG Expansion",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/energy/articles/cheniere-partners-approves-phase-1-124200075.html",
+    "published": "2026-12-01T12:42:00Z",
+    "tickers": [
+     "CQP",
+     "LNG",
+     "VG",
+     "EQNR"
+    ]
+   },
+   {
+    "title": "Cheniere Inks Expanded Enel LNG Deal, Advances Sabine Pass Project",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/energy/articles/cheniere-inks-expanded-enel-lng-122900318.html",
+    "published": "2026-12-01T12:29:00Z",
+    "tickers": [
+     "LNG",
+     "ENEL.MI",
+     "FTI",
+     "DK",
+     "CNQ"
+    ]
+   },
+   {
+    "title": "Baker Hughes Lands Major Order for LNG Canada Phase 2 Expansion",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/energy/articles/baker-hughes-lands-major-order-113800131.html",
+    "published": "2026-12-01T11:38:00Z",
+    "tickers": [
+     "BKR",
+     "LNG",
+     "VG",
+     "EQNR"
+    ]
+   },
+   {
+    "title": "Cheniere approves FID for phase 1 of Sabine Pass LNG expansion",
+    "publisher": "Offshore Technology",
+    "url": "https://finance.yahoo.com/news/cheniere-approves-fid-phase-1-102852080.html",
+    "published": "2026-12-01T10:28:52Z",
+    "tickers": [
+     "LNG"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-02T23:23:16Z"
+ },
+ "history": [
+  {
+   "date": "2026-11-24",
+   "version": 2,
+   "price": 294.95,
+   "target": 313.13,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 3,
+   "price": 296.07,
+   "target": 325.78,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 4,
+   "price": 296.01,
+   "target": 336.6,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 5,
+   "price": 296.24,
+   "target": 336.32,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 6,
+   "price": 296.89,
+   "target": 335.91,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 7,
+   "price": 296.73,
+   "target": 335.16,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 8,
+   "price": 296.76,
+   "target": 334.75,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-24",
+   "version": 9,
+   "price": 296.92,
+   "target": 335.01,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-25",
+   "version": 10,
+   "price": 296.01,
+   "target": 333.87,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-11-25",
+   "version": 11,
+   "price": 296.53,
+   "target": 336.21,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-12-01",
+   "version": 12,
+   "price": 321.32,
+   "target": 338.03,
+   "rating": "Hold"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 13,
+   "price": 326.09,
+   "target": 408.45,
+   "rating": "Buy"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_v13.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_tearsheet_v13.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_report_v13.pdf"
+ },
+ "times_generated": 3,
+ "first_generated_at": "2026-11-24T03:10:47Z"
+}
