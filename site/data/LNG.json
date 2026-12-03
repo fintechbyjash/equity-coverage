@@ -1843,10 +1843,6 @@
   [
    "2026-12-01",
    320.22
-  ],
-  [
-   "2026-12-02",
-   326.09
   ]
  ],
  "target_history": [
@@ -2025,6 +2021,6 @@
  "model_file": "LNG_Final_1.xlsx",
  "model_built": false,
  "model_updated": "2026-11-23",
- "refreshed_at": "2026-12-03 00:26 UTC",
+ "refreshed_at": "2026-12-03 01:10 UTC",
  "status": "ok"
 }

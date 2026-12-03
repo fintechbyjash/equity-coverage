@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 00:26 UTC",
+ "generated_at": "2026-12-03 01:10 UTC",
  "site": {
   "title": "Model Builder \u2014 JJ Rajgandhi",
   "tagline": "Full Excel models for any NYSE or Nasdaq company, built from SEC 10-K data.",
@@ -26,7 +26,7 @@
    "target": 344.44,
    "upside": 0.0563,
    "rating": "Hold",
-   "refreshed_at": "2026-12-03 00:26 UTC",
+   "refreshed_at": "2026-12-03 01:10 UTC",
    "status": "ok",
    "target_stale": false,
    "error": null,
@@ -38,6 +38,7 @@
    "street_median": 347.0,
    "street_mean": 340.8,
    "spark": [
+    276.02,
     275.93,
     277.84,
     278.34,
@@ -96,8 +97,7 @@
     301.99,
     305.04,
     311.16,
-    320.22,
-    326.09
+    320.22
    ],
    "has_report": true
   }
