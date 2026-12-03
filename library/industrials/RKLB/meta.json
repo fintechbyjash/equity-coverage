@@ -1024,5 +1024,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/RKLB/RKLB_report_v4.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-02T19:21:45Z"
+ "first_generated_at": "2026-12-02T19:21:45Z",
+ "mark": {
+  "price": 60.13,
+  "date": "2026-12-03"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-11-09",
+  "accession": "0001819994-26-000074",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+ }
 }

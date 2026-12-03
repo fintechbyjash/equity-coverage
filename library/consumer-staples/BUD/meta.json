@@ -888,5 +888,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/BUD/BUD_report_v1.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-03T01:23:46Z"
+ "first_generated_at": "2026-12-03T01:23:46Z",
+ "mark": {
+  "price": 78.46,
+  "date": "2026-12-03"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "20-F",
+  "filed": "2026-03-03",
+  "accession": "0001193125-26-088105",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm"
+ }
 }

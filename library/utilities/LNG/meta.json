@@ -1114,5 +1114,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/utilities/LNG/LNG_report_v15.pdf"
  },
  "times_generated": 2,
- "first_generated_at": "2026-11-24T03:10:47Z"
+ "first_generated_at": "2026-11-24T03:10:47Z",
+ "mark": {
+  "price": 323.51,
+  "date": "2026-12-03"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-10-29",
+  "accession": "0000003570-26-000038",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm"
+ }
 }

@@ -1024,5 +1024,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/TSLA/TSLA_report_v4.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-02T20:35:14Z"
+ "first_generated_at": "2026-12-02T20:35:14Z",
+ "mark": {
+  "price": 424.76,
+  "date": "2026-12-03"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-10-22",
+  "accession": "0001628280-26-066775",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+ }
 }

@@ -1059,5 +1059,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/KO/KO_report_v19.pdf"
  },
  "times_generated": 6,
- "first_generated_at": "2026-11-24T02:12:39Z"
+ "first_generated_at": "2026-11-24T02:12:39Z",
+ "mark": {
+  "price": 94.85,
+  "date": "2026-12-03"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-10-28",
+  "accession": "0001628280-26-067844",
+  "period": "2026-10-02",
+  "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm"
+ }
 }

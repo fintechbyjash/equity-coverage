@@ -9,28 +9,28 @@
  "city": "Reynoldsburg",
  "state": "OH",
  "website": "https://www.victoriassecretandco.com",
- "generated_at": "2026-12-03T00:25:34Z",
- "version": 4,
- "price": 96.63,
- "price_date": "2026-12-02",
- "target": 91.13,
- "upside": -0.0569,
+ "generated_at": "2026-12-03T21:33:29Z",
+ "version": 5,
+ "price": 69.26,
+ "price_date": "2026-12-03",
+ "target": 66.09,
+ "upside": -0.0458,
  "rating": "Hold",
  "scenarios": {
-  "bear": 66.65,
-  "base": 91.13,
-  "bull": 122.96
+  "bear": 48.57,
+  "base": 66.09,
+  "bull": 88.75
  },
  "model_scenarios": {
-  "base": 33.43,
-  "bull": 45.1,
-  "bear": 24.45
+  "base": 29.04,
+  "bull": 39.0,
+  "bear": 21.34
  },
- "dcf_value": 17.0619339006741,
- "comps_value": 34.9059030465551,
- "exit_value": 49.0512166494385,
- "model_value": 33.4264408293561,
- "peer_avg_upside": 0.09306783144771862,
+ "dcf_value": 17.6707926990757,
+ "comps_value": 33.7242569184613,
+ "exit_value": 38.0655958683899,
+ "model_value": 29.0394068106785,
+ "peer_avg_upside": 0.10417596199822525,
  "anchor_peers": [
   "URBN",
   "AEO",
@@ -38,7 +38,7 @@
   "GAP",
   "GCO"
  ],
- "wacc": 0.1562,
+ "wacc": 0.1524,
  "peers": [
   "URBN",
   "AEO",
@@ -54,9 +54,9 @@
   "GCO": "Same industry (Yahoo Finance)"
  },
  "consensus": {
-  "target_mean": 103.5,
-  "target_median": 105.5,
-  "analysts": 12
+  "target_mean": 103.36364,
+  "target_median": 106.0,
+  "analysts": 11
  },
  "beta_source": "Yahoo Finance",
  "fiscal_year": "FY2026",
@@ -65,33 +65,33 @@
  "latest_quarter": {
   "quarter": {
    "revenue": {
-    "cur": 1611.0,
-    "prior": 1459.0,
-    "chg": 0.10418094585332427
+    "cur": 1637.0,
+    "prior": 1472.0,
+    "chg": 0.1120923913043479
    },
    "operating_income": {
-    "cur": 257.0,
-    "prior": 41.0,
-    "chg": 5.2682926829268295
+    "cur": 12.0,
+    "prior": -19.0,
+    "chg": null
    },
    "net_income": {
-    "cur": 183.0,
-    "prior": 16.0,
-    "chg": 10.4375
+    "cur": -5.0,
+    "prior": -37.0,
+    "chg": null
    },
    "eps_diluted": {
-    "cur": 2.18,
-    "prior": 0.2,
-    "chg": 9.9
+    "cur": -0.06,
+    "prior": -0.46,
+    "chg": null
    }
   },
   "ttm": {
-   "revenue": 6911.0,
-   "operating_income": 543.0,
-   "net_income": 378.0,
-   "eps_diluted": 4.48,
-   "cfo": 758.0,
-   "capex": 204.0
+   "revenue": 7076.0,
+   "operating_income": 574.0,
+   "net_income": 410.0,
+   "eps_diluted": 4.88,
+   "cfo": 731.0,
+   "capex": 203.0
   },
   "fy": {
    "revenue": 6553.0,
@@ -101,36 +101,36 @@
    "cfo": 499.0,
    "capex": 187.0
   },
-  "as_of": "2026-08-01",
+  "as_of": "2026-10-31",
   "is_10q": true,
-  "label": "Quarter ended Aug 01, 2026"
+  "label": "Quarter ended Oct 31, 2026"
  },
- "pe_ttm": 21.57,
+ "pe_ttm": 14.19,
  "guidance": {
-  "filed": "2026-09-03",
-  "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000019/ex991vsxyq22026earningsrel.htm",
+  "filed": "2026-12-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/ex991vsxyq32026earningsrel.htm",
   "sentences": [
-   "Net Sales Increased 10% to $1.611 Billion, Near High-End of Guidance.",
-   "Operating Income Increased to $257 Million; Adjusted Operating Income of $124 Million Exceeds Guidance.",
-   "VS&Co Raises Full Year 2026 Net Sales and Adjusted Operating Income Guidance.",
-   "Net sales increased 10%, near the high-end of our guidance, while adjusted operating income exceeded our expectations."
+   "Net Sales Increased 11% to $1.637 Billion, Exceeding Guidance.",
+   "Operating Income Increased to $12 Million; Adjusted Operating Income of $18 Million Near High-End of Guidance.",
+   "Looking ahead, we are raising our full year 2026 net sales guidance and remain focused on continued execution of our Path to Potential strategy to create long-term value for shareholders.\u201d.",
+   "Net sales increased 11%, exceeding the high end of our guidance, supported by 9% growth in North America and 22% growth internationally."
   ],
   "revenue_growth_range": [
-   0.1,
-   0.1
+   0.11,
+   0.11
   ],
   "model_growth": 0.0296,
-  "gap": -0.0704,
+  "gap": -0.0804,
   "flag": true
  },
  "last_filing": {
   "form": "10-Q",
-  "filed": "2026-09-04",
-  "accession": "0001856437-26-000021",
-  "period": "2026-08-01",
-  "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000021/vsco-20260801.htm"
+  "filed": "2026-12-03",
+  "accession": "0001856437-26-000030",
+  "period": "2026-10-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000030/vsco-20261031.htm"
  },
- "ev_ebitda": 16.0404623182711,
+ "ev_ebitda": 11.7655357170923,
  "ebitda_margin": 0.0776743476270411,
  "growth_next": 0.0296,
  "quality": {
@@ -352,9 +352,9 @@
     "margin_delta": 0.010000000000000009,
     "tg": 0.03,
     "exit_factor": 1.1,
-    "model": 45.1026254728898,
-    "target": 122.964970911205,
-    "upside": 0.272534108570893
+    "model": 38.998591040252,
+    "target": 88.753006892434,
+    "upside": 0.281446822010309
    },
    "base": {
     "growth": [
@@ -375,9 +375,9 @@
     "margin_delta": -0.0,
     "tg": 0.025,
     "exit_factor": 1,
-    "model": 33.4264408293561,
-    "target": 91.131753,
-    "upside": -0.0569000000000001
+    "model": 29.0394068106785,
+    "target": 66.087892,
+    "upside": -0.0458
    },
    "bear": {
     "growth": [
@@ -398,9 +398,9 @@
     "margin_delta": -0.010000000000000009,
     "tg": 0.02,
     "exit_factor": 0.9,
-    "model": 24.4481696230201,
-    "target": 66.6539571700518,
-    "upside": -0.310214662423142
+    "model": 21.3402005996202,
+    "target": 48.5660358588118,
+    "upside": -0.298786661004739
    }
   },
   "dcf_inputs": {
@@ -447,109 +447,109 @@
     0.0913,
     0.0913
    ],
-   "wacc": 0.156233971086904,
+   "wacc": 0.152384486094921,
    "g": 0.025,
-   "ev_ebitda_now": 16.0404623182711,
+   "ev_ebitda_now": 11.7655357170923,
    "debt": -975,
    "cash": 571,
-   "nci_ratio": -0.14810000000000023,
-   "shares": 79.764,
-   "comps_value": 34.9059030465551,
+   "nci_ratio": -0.1481000000000004,
+   "shares": 79.868,
+   "comps_value": 33.7242569184613,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 91.131753,
-   "base_model": 33.4264408293561,
-   "price": 96.63,
+   "anchored_base": 66.087892,
+   "base_model": 29.0394068106785,
+   "price": 69.26,
    "check": {
-    "dcf": 17.0619339006741,
-    "exit": 49.0512166494385,
-    "model": 33.4264408293561,
-    "target": 91.131753
+    "dcf": 17.6707926990757,
+    "exit": 38.0655958683899,
+    "model": 29.0394068106785,
+    "target": 66.087892
    }
   },
   "valuation": {
-   "dcf": 17.0619339006741,
-   "exit": 49.0512166494385,
-   "comps": 34.9059030465551,
+   "dcf": 17.6707926990757,
+   "exit": 38.0655958683899,
+   "comps": 33.7242569184613,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 33.4264408293561,
+   "model_value": 29.0394068106785,
    "anchor": {
-    "street": 105.5,
-    "peer_up": 0.0931,
-    "peer_value": 105.626253,
+    "street": 106,
+    "peer_up": 0.1042,
+    "peer_value": 76.476892,
     "w_model": 0.5,
     "w_street": 0.25,
     "w_peer": 0.25,
-    "anchored": 69.494783664678,
+    "anchored": 60.1389264053393,
     "band": 0.15,
-    "lo": 91.131753,
-    "hi": 120.120753,
-    "upside": -0.0569000000000001
+    "lo": 66.087892,
+    "hi": 86.865892,
+    "upside": -0.0458
    },
-   "target": 91.131753
+   "target": 66.087892
   },
   "comps": [
    {
     "name": "Urban Outfitters Inc",
     "ticker": "URBN",
-    "price": 71.78,
-    "mcap": 6148.6748,
-    "ev": 5779.4748,
+    "price": 70.77,
+    "mcap": 6062.1582,
+    "ev": 5692.9582,
     "ebitda": 734.2,
-    "ev_ebitda": 7.87179896485971,
-    "pe": 14.1857707509881
+    "ev_ebitda": 7.7539610460365,
+    "pe": 13.9861660079051
    },
    {
     "name": "American Eagle Outfitters Inc",
     "ticker": "AEO",
-    "price": 21.01,
-    "mcap": 3520.6457,
-    "ev": 3281.7457,
+    "price": 20.45,
+    "mcap": 3426.8065,
+    "ev": 3187.9065,
     "ebitda": 448.4,
-    "ev_ebitda": 7.31879058876004,
-    "pe": 19.2752293577982
+    "ev_ebitda": 7.10951494201606,
+    "pe": 18.7614678899083
    },
    {
     "name": "Abercrombie & Fitch Co",
     "ticker": "ANF",
-    "price": 187.11,
-    "mcap": 7939.0773,
-    "ev": 7179.5773,
+    "price": 178.06,
+    "mcap": 7555.0858,
+    "ev": 6795.5858,
     "ebitda": 854.2,
-    "ev_ebitda": 8.40503078904238,
-    "pe": 17.8881453154876
+    "ev_ebitda": 7.95549730742215,
+    "pe": 17.0229445506692
    },
    {
     "name": "GAP Inc",
     "ticker": "GAP",
-    "price": 22.48,
-    "mcap": 7916.7816,
-    "ev": 6792.7816,
+    "price": 21.76,
+    "mcap": 7663.2192,
+    "ev": 6539.2192,
     "ebitda": 1611,
-    "ev_ebitda": 4.21650006207325,
-    "pe": 10.5539906103286
+    "ev_ebitda": 4.05910564866543,
+    "pe": 10.2159624413146
    },
    {
     "name": "Genesco Inc",
     "ticker": "GCO",
-    "price": 28.45,
-    "mcap": 307.829,
-    "ev": 205.829,
+    "price": 29.54,
+    "mcap": 319.6228,
+    "ev": 217.6228,
     "ebitda": 70.6,
-    "ev_ebitda": 2.91542492917847,
-    "pe": 22.76
+    "ev_ebitda": 3.08247592067989,
+    "pe": 23.632
    }
   ],
   "comps_median": {
-   "ev_ebitda": 7.31879058876004,
-   "pe": 17.8881453154876
+   "ev_ebitda": 7.10951494201606,
+   "pe": 17.0229445506692
   },
   "comps_self": {
-   "ev_ebitda": 16.0404623182711,
-   "pe": 49.8154658385093
+   "ev_ebitda": 11.7655357170923,
+   "pe": 35.7054658385093
   },
   "wacc": {
    "rf": 0.05076,
@@ -557,9 +557,9 @@
    "erp": 0.055,
    "ke": 0.167745,
    "kd_at": 0.0652366863905325,
-   "we": 0.88770638685024,
-   "wd": 0.11229361314976,
-   "wacc": 0.156233971086904
+   "we": 0.85015348156444,
+   "wd": 0.14984651843556,
+   "wacc": 0.152384486094921
   },
   "sens": {
    "g": [
@@ -570,268 +570,271 @@
     0.035
    ],
    "wacc": [
-    0.146233971086904,
-    0.151233971086904,
-    0.156233971086904,
-    0.161233971086904,
-    0.166233971086904
+    0.142384486094921,
+    0.147384486094921,
+    0.152384486094921,
+    0.157384486094921,
+    0.162384486094921
    ],
    "grid": [
     [
-     17.6889814674751,
-     18.2159471342704,
-     18.7863796331813,
-     19.4058883611478,
-     20.0810912913363
+     18.320865322945,
+     18.8876785276641,
+     19.5027786247636,
+     20.1726104840905,
+     20.9048193108627
     ],
     [
-     16.892413587174,
-     17.3722706214483,
-     17.8901409599181,
-     18.4507279011543,
-     19.0595440249602
+     17.4775844018255,
+     17.9925076813617,
+     18.5495051890919,
+     19.1539533886691,
+     19.8121855419377
     ],
     [
-     16.1521052847362,
-     16.5903235254783,
-     17.0619339006741,
-     17.5709042964044,
-     18.1218571819573
+     16.6955376566627,
+     17.1647480832537,
+     17.6707926990757,
+     18.2181860701174,
+     18.8122119553227
     ],
     [
-     15.4622882748671,
-     15.863553537476,
-     16.2942729266444,
-     16.7578130394105,
-     17.258073862836
+     15.9682768311861,
+     16.397043543677,
+     16.8581982440009,
+     17.3555547389436,
+     17.89355008533
     ],
     [
-     14.8179570423514,
-     15.1863043986929,
-     15.5807324035857,
-     16.0041126589155,
-     16.4597543974438
+     15.2902286321446,
+     15.6830710634227,
+     16.1045078755108,
+     16.5577789926991,
+     17.0466330235596
     ]
    ]
   },
   "price_history": [
    [
-    "2025-12-03",
-    42.51
+    "2025-12-04",
+    41.57
    ],
    [
-    "2025-12-10",
-    52.01
+    "2025-12-11",
+    52.75
    ],
    [
-    "2025-12-17",
-    53.09
+    "2025-12-18",
+    54.53
    ],
    [
-    "2025-12-24",
-    54.27
+    "2025-12-26",
+    53.81
    ],
    [
-    "2026-01-02",
-    53.36
+    "2026-01-05",
+    55.12
    ],
    [
-    "2026-01-09",
-    65.9
+    "2026-01-12",
+    63.11
    ],
    [
-    "2026-01-16",
-    59.86
+    "2026-01-20",
+    62.19
    ],
    [
-    "2026-01-26",
-    58.57
+    "2026-01-27",
+    55.89
    ],
    [
-    "2026-02-02",
-    57.65
+    "2026-02-03",
+    59.97
    ],
    [
-    "2026-02-09",
-    61.8
+    "2026-02-10",
+    59.22
    ],
    [
-    "2026-02-17",
-    60.36
+    "2026-02-18",
+    62.33
    ],
    [
-    "2026-02-24",
-    62.32
+    "2026-02-25",
+    62.16
    ],
    [
-    "2026-03-03",
-    62.12
+    "2026-03-04",
+    60.01
    ],
    [
-    "2026-03-10",
-    47.71
+    "2026-03-11",
+    45.17
    ],
    [
-    "2026-03-17",
-    46.02
+    "2026-03-18",
+    47.69
    ],
    [
-    "2026-03-24",
-    43.54
+    "2026-03-25",
+    44.56
    ],
    [
-    "2026-03-31",
-    46.36
+    "2026-04-01",
+    47.32
    ],
    [
-    "2026-04-08",
-    51.56
+    "2026-04-09",
+    51.54
    ],
    [
-    "2026-04-15",
-    49.56
+    "2026-04-16",
+    51.61
    ],
    [
-    "2026-04-22",
-    52.62
+    "2026-04-23",
+    52.18
    ],
    [
-    "2026-04-29",
-    50.88
+    "2026-04-30",
+    51.83
    ],
    [
-    "2026-05-06",
-    51.52
+    "2026-05-07",
+    47.55
    ],
    [
-    "2026-05-13",
-    45.19
+    "2026-05-14",
+    46.78
    ],
    [
-    "2026-05-20",
-    47.71
+    "2026-05-21",
+    50.55
    ],
    [
-    "2026-05-28",
-    59.6
+    "2026-05-29",
+    55.0
    ],
    [
-    "2026-06-04",
-    73.08
+    "2026-06-05",
+    74.6
    ],
    [
-    "2026-06-11",
-    78.78
+    "2026-06-12",
+    78.88
    ],
    [
-    "2026-06-18",
-    81.98
+    "2026-06-22",
+    80.57
    ],
    [
-    "2026-06-26",
-    88.5
+    "2026-06-29",
+    86.45
    ],
    [
-    "2026-07-06",
-    77.87
+    "2026-07-07",
+    78.25
    ],
    [
-    "2026-07-13",
-    78.98
+    "2026-07-14",
+    81.92
    ],
    [
-    "2026-07-20",
-    87.41
+    "2026-07-21",
+    87.09
    ],
    [
-    "2026-07-27",
-    85.32
+    "2026-07-28",
+    89.31
    ],
    [
-    "2026-08-03",
-    89.11
+    "2026-08-04",
+    89.21
    ],
    [
-    "2026-08-10",
-    99.97
+    "2026-08-11",
+    94.16
    ],
    [
-    "2026-08-17",
-    84.1
+    "2026-08-18",
+    83.93
    ],
    [
-    "2026-08-24",
-    87.12
+    "2026-08-25",
+    87.36
    ],
    [
-    "2026-08-31",
-    85.41
+    "2026-09-01",
+    84.17
    ],
    [
-    "2026-09-08",
-    78.47
+    "2026-09-09",
+    75.72
    ],
    [
-    "2026-09-15",
-    72.58
+    "2026-09-16",
+    73.96
    ],
    [
-    "2026-09-22",
-    83.82
+    "2026-09-23",
+    83.34
    ],
    [
-    "2026-09-29",
-    89.23
+    "2026-09-30",
+    88.46
    ],
    [
-    "2026-10-06",
-    85.09
+    "2026-10-07",
+    85.79
    ],
    [
-    "2026-10-13",
-    88.82
+    "2026-10-14",
+    88.39
    ],
    [
-    "2026-10-20",
-    88.01
+    "2026-10-21",
+    89.15
    ],
    [
-    "2026-10-27",
-    92.27
+    "2026-10-28",
+    95.4
    ],
    [
-    "2026-11-03",
-    100.53
+    "2026-11-04",
+    108.95
    ],
    [
-    "2026-11-10",
-    110.75
+    "2026-11-11",
+    109.86
    ],
    [
-    "2026-11-17",
-    98.7
+    "2026-11-18",
+    101.3
    ],
    [
-    "2026-11-24",
-    93.38
+    "2026-11-25",
+    91.54
    ],
    [
-    "2026-12-02",
-    96.63
+    "2026-12-03",
+    69.26
    ]
   ],
   "dates": {
    "tenk_filed": "2026-03-20",
-   "price_date": "2026-12-02",
-   "generated_at": "2026-12-03T00:25:34Z"
+   "price_date": "2026-12-03",
+   "generated_at": "2026-12-03T21:33:29Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1856437&type=10-K"
  },
  "changes": [
-  "Target rose from $51.82 to $91.13 (+75.9%) since v3 on 2026-12-02.",
-  "Model value (DCF, exit multiple and comps) moved -26.6% to $33.43.",
-  "WACC moved from 13.03% to 15.62%.",
-  "Rating changed from Sell to Hold."
+  "Rebuilt automatically after a new 10-Q filed 2026-12-03.",
+  "Target fell from $91.13 to $66.09 (-27.5%) since v4 on 2026-12-03.",
+  "Share price moved -28.3% ($96.63 to $69.26), which moves the peer-relative value and the anchoring band with it.",
+  "New 10-Q filed 2026-12-03.",
+  "Model value (DCF, exit multiple and comps) moved -13.1% to $29.04.",
+  "Peers' average analyst upside went from 9.3% to 10.4%.",
+  "WACC moved from 15.62% to 15.24%."
  ],
  "backtest": [
   {
@@ -864,7 +867,7 @@
   {
    "base_fy": "FY2026",
    "made": "2026-12-03",
-   "version": 4,
+   "version": 5,
    "years": [
     "FY2027",
     "FY2028",
@@ -905,65 +908,44 @@
  "news": {
   "items": [
    {
-    "title": "Victoria's Secret (VSXY) Earnings Expected to Grow: What to Know Ahead of Next Week's Release",
-    "publisher": "Zacks",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/victorias-secret-vsxy-earnings-expected-140007613.html",
-    "published": "2026-11-26T14:00:07Z",
+    "title": "Why Victoria's Secret Stock Crashed Today",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-victorias-secret-stock-crashed-181535448.html",
+    "published": "2026-12-03T18:15:35Z",
     "tickers": [
      "VSXY"
     ]
    },
    {
-    "title": "Amazon To Pull Unauthorized Victoria's Secret Listings On Thanksgiving",
-    "publisher": "MediaPost",
-    "url": "https://finance.yahoo.com/media-advertising/articles/amazon-pull-unauthorized-victorias-secret-130000075.html",
-    "published": "2026-11-24T13:00:00Z",
-    "tickers": [
-     "VSXY",
-     "AMZN"
-    ]
-   },
-   {
-    "title": "Victoria's Secret Chair Board Donna James to Step Down, Rod Little Named Successor",
-    "publisher": "MT Newswires",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/victoria-apos-secret-chair-board-122744263.html",
-    "published": "2026-11-24T12:27:44Z",
-    "tickers": [
-     "VSXY",
-     "EPC"
-    ]
-   },
-   {
-    "title": "Victoria's Secret Likely to Deliver Strong Q3, UBS Says",
-    "publisher": "MT Newswires",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/victoria-apos-secret-likely-deliver-175414533.html",
-    "published": "2026-11-23T17:54:14Z",
-    "tickers": [
-     "VSXY",
-     "UBS"
-    ]
-   },
-   {
-    "title": "UBS Adjusts Price Target on Victoria's Secret to $100 From $87, Maintains Neutral Rating",
-    "publisher": "MT Newswires",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-victoria-133437987.html",
-    "published": "2026-11-23T13:34:37Z",
+    "title": "What Victoria's Secret & Co. (VSXY) Said on Its Q3 Earnings Call",
+    "publisher": "MarketBeat",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/victorias-secret-co-vsxy-said-171556764.html",
+    "published": "2026-12-03T17:15:56Z",
     "tickers": [
      "VSXY"
     ]
    },
    {
-    "title": "Victoria's Secret (VSXY) Upgraded to Strong Buy: Here's Why",
-    "publisher": "Zacks",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/victorias-secret-vsxy-upgraded-strong-160004177.html",
-    "published": "2026-11-19T16:00:04Z",
+    "title": "Victoria's Secret Shares Slump as Profit Forecasts Miss Market Estimates",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/victoria-apos-secret-shares-slump-163452639.html",
+    "published": "2026-12-03T16:34:52Z",
+    "tickers": [
+     "VSXY"
+    ]
+   },
+   {
+    "title": "Victoria's Secret & Co (VSXY) (Q3 2026) Earnings Call Highlights: Record Sales, Fashion ...",
+    "publisher": "GuruFocus.com",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/victorias-secret-co-vsxy-q3-152036845.html",
+    "published": "2026-12-03T15:20:36Z",
     "tickers": [
      "VSXY"
     ]
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-03T00:25:48Z"
+  "fetched_at": "2026-12-03T21:33:40Z"
  },
  "history": [
   {
@@ -993,14 +975,22 @@
    "price": 96.63,
    "target": 91.13,
    "rating": "Hold"
+  },
+  {
+   "date": "2026-12-03",
+   "version": 5,
+   "price": 69.26,
+   "target": 66.09,
+   "rating": "Hold"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_v4.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_tearsheet_v4.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_report_v4.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_v5.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_tearsheet_v5.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/VSXY/VSXY_report_v5.pdf"
  },
  "times_generated": 1,
+ "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-03.",
  "first_generated_at": "2026-12-01T23:06:17Z"
 }

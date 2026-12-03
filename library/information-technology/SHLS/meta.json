@@ -1001,5 +1001,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/SHLS/SHLS_report_v4.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-02T20:24:22Z"
+ "first_generated_at": "2026-12-02T20:24:22Z",
+ "mark": {
+  "price": 7.38,
+  "date": "2026-12-03"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-11-04",
+  "accession": "0001831651-26-000123",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000123/shls-20260930.htm"
+ }
 }
