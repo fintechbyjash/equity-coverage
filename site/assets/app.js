@@ -1244,10 +1244,10 @@
   }
   async function fundPage(slug) {
     app.innerHTML = `<p class="muted loading">Loading…</p>`;
-    let f; try { f = await getJSON(`funds/${encodeURIComponent(slug)}.json`); } catch { app.innerHTML = `<a class="crumb" href="#/funds">← Funds</a><div class="warn">No data for that fund.</div>`; return; }
+    let f; try { f = await getJSON(`funds/${encodeURIComponent(slug)}.json`); } catch { app.innerHTML = `<a class="crumb" href="#/funds">← Markets · Funds</a><div class="warn">No data for that fund.</div>`; return; }
     document.title = `${f.name} · ${SITE}`;
     const H = f.holdings || [];
-    app.innerHTML = `<a class="crumb" href="#/funds">← Funds</a>
+    app.innerHTML = `<a class="crumb" href="#/funds">← Markets · Funds</a>
       <div class="dhead"><div><div class="note">${esc(f.person)} · 13F for the quarter ended ${esc(f.period)}, filed ${esc(f.filed)}</div><h1 class="dname">${esc(f.name)}</h1>
         <div class="note">SEC filer: ${esc(f.filer)} · <a href="${esc(f.url)}" target="_blank" rel="noopener">all 13F filings ↗</a></div></div></div>
       <div class="kpis"><div class="kpi hero-n"><div class="k">Reported US stock holdings</div><div class="v">${bn(f.value)}</div><div class="n">${f.positions} positions</div></div>
@@ -1882,7 +1882,7 @@
     app.innerHTML = `<p class="muted loading">Loading…</p>`;
     let S; try { S = await screenRows(); } catch { app.innerHTML = `<div class="warn">Sector data isn't available right now.</div>`; return; }
     const name = [...new Set(S.rows.map((r) => r.sector))].find((n) => secSlug(n) === slug);
-    if (!name) { app.innerHTML = `<a class="crumb" href="#/sectors">← Sectors</a><div class="card empty">No sector called “${esc(slug)}”.</div>`; return; }
+    if (!name) { app.innerHTML = `<a class="crumb" href="#/sectors">← Markets · Sectors</a><div class="card empty">No sector called “${esc(slug)}”.</div>`; return; }
     document.title = `${name} · ${SITE}`;
     const rs = S.rows.filter((r) => r.sector === name);
     const top = (f, k, dir, n = 6) => rs.filter(f).sort((a, b) => dir * ((a[k] ?? 0) - (b[k] ?? 0))).slice(0, n);
@@ -1890,7 +1890,7 @@
       ${xs.length ? xs.map((r) => `<div class="kv"><span>${starBtn(r.ticker)}<a class="tk" href="#/m/${esc(r.ticker)}">${esc(r.ticker)}</a> <span class="co-i">${esc(r.name)}</span></span><span class="num">${fmt(r[k])}</span></div>`).join("") : `<p class="note" style="padding:12px 18px">None qualify.</p>`}</section>`;
     const owners = await loadOwners().catch(() => ({}));
     const fav = rs.map((r) => ({ ...r, nf: (owners[r.ticker] || []).length })).filter((r) => r.nf).sort((a, b) => b.nf - a.nf || (b.mcap || 0) - (a.mcap || 0)).slice(0, 6);
-    app.innerHTML = `<a class="crumb" href="#/sectors">← Sectors</a>
+    app.innerHTML = `<a class="crumb" href="#/sectors">← Markets · Sectors</a>
       <section class="hero"><h1>${esc(name)}</h1><p>${rs.length.toLocaleString()} US-based NYSE and Nasdaq companies worth ${big(rs.reduce((x, r) => x + (r.mcap || 0), 0))} in total. <a href="#/screener?sector=${encodeURIComponent(name)}">Screen this sector →</a></p></section>
       <div class="kpis">${SEC_STAT.map(([k, l, f]) => `<div class="kpi"><div class="k">Median ${l}</div><div class="v">${f(medOf(rs.filter((r) => (r.mcap || 0) >= 300 && (k !== "pe" || r.pe > 0)).map((r) => r[k])))}</div></div>`).join("")}</div>
       <p class="note">Medians cover companies worth $300M or more (P/E: profitable ones only), so thousands of tiny companies don't drown out what's typical.</p>
@@ -2091,10 +2091,21 @@ ${esc(g.ex.ua || "")}</pre></details></td><td class="r num">${g.n}</td><td class
     if (h === "built" || h === "about") await bootIndex();
     navLib();
     if (!window.__mbChrome) { window.__mbChrome = true; initChrome(); }
+    if (h === "markets") {   // Markets tab: open the sub-tab the visitor used last (Sectors by default)
+      let last = "sectors"; try { last = localStorage.getItem("mb-markets") || "sectors"; } catch {}
+      history.replaceState(null, "", "#/" + (["sectors", "index", "funds"].includes(last) ? last : "sectors")); return route();
+    }
     const TABS = ["method", "library", "built", "update", "portfolio", "quiz", "screener", "funds", "track", "watch", "about", "sectors", "earnings", "index"];
     const hb = h.split("?")[0];
     const tab = TABS.includes(hb) ? hb : h.startsWith("funds/") ? "funds" : h.startsWith("sector/") ? "sectors" : h.startsWith("earnings/") ? "earnings" : h ? "__" : "";
-    document.querySelectorAll("nav a").forEach((a) => { const on = a.getAttribute("href") === "#/" + tab; a.classList.toggle("on", on);
+    const MARKETS = ["sectors", "index", "funds"], inMarkets = MARKETS.includes(tab);
+    if (inMarkets) { try { localStorage.setItem("mb-markets", tab); } catch {} }
+    const sub = document.getElementById("subnav");
+    if (sub) sub.hidden = !inMarkets;
+    document.querySelectorAll("#nav a").forEach((a) => { const href = a.getAttribute("href");
+      const on = href === "#/" + tab || (inMarkets && href === "#/markets"); a.classList.toggle("on", on);
+      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+    document.querySelectorAll("#subnav a").forEach((a) => { const on = a.getAttribute("href") === "#/" + tab; a.classList.toggle("on", on);
       if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     window.scrollTo(0, 0);
     GL_SEEN = new Set(); watchNav();

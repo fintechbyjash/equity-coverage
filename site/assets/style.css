@@ -519,3 +519,12 @@ ul.news li { padding: 9px 0; border-bottom: 1px solid var(--line, rgba(0,0,0,.08
 ul.news li:last-child { border-bottom: 0; }
 ul.news a { color: var(--ink); text-decoration: none; font-weight: 500; line-height: 1.35; }
 ul.news a:hover, ul.news a:focus-visible { text-decoration: underline; }
+
+/* Markets sub-tabs (Sectors · Index funds · Funds) */
+.subnav { padding-top: 14px; }
+.subnav nav { display: flex; gap: 6px; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 0; }
+.subnav nav a { margin: 0; padding: 8px 14px; border: 1px solid transparent; border-bottom: none; border-radius: 9px 9px 0 0;
+  color: var(--ink-2); font-size: 14px; text-decoration: none; position: relative; bottom: -1px; }
+.subnav nav a:hover { color: var(--ink); }
+.subnav nav a.on { color: var(--ink); background: var(--panel); border-color: var(--line); font-weight: 600; }
+@media (max-width: 520px) { .subnav nav a { padding: 8px 10px; font-size: 13px; } }
