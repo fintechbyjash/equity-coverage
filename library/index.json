@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T00:30:05Z",
- "count": 22,
+ "updated_at": "2026-12-03T01:24:04Z",
+ "count": 23,
  "sectors": {
   "Consumer Discretionary": [
    "F",
@@ -10,6 +10,7 @@
    "VSXY"
   ],
   "Consumer Staples": [
+   "BUD",
    "KO",
    "PEP"
   ],
@@ -38,6 +39,129 @@
   ]
  },
  "models": [
+  {
+   "ticker": "BUD",
+   "name": "Anheuser-Busch InBev SA",
+   "cik": 1668717,
+   "sector": "Consumer Staples",
+   "industry": "Malt Beverages",
+   "exchange": "NYSE",
+   "sic": "2082",
+   "city": "Leuven",
+   "state": null,
+   "website": "https://www.ab-inbev.com",
+   "generated_at": "2026-12-03T01:23:46Z",
+   "version": 1,
+   "price": 78.94,
+   "price_date": "2026-12-02",
+   "target": 81.48,
+   "upside": 0.0321,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 63.6,
+    "base": 81.48,
+    "bull": 104.4
+   },
+   "model_scenarios": {
+    "base": 73.69,
+    "bull": 94.42,
+    "bear": 57.52
+   },
+   "dcf_value": 73.2642178758621,
+   "comps_value": 107.843476456302,
+   "exit_value": 57.0424879701234,
+   "model_value": 73.6913776296547,
+   "peer_avg_upside": 0.05814913965570419,
+   "anchor_peers": [
+    "ABEV",
+    "TAP",
+    "KO",
+    "PEP",
+    "DEO"
+   ],
+   "wacc": 0.0784,
+   "peers": [
+    "ABEV",
+    "TAP",
+    "KO",
+    "PEP",
+    "DEO"
+   ],
+   "peer_matches": {
+    "ABEV": "Same industry (Yahoo Finance)",
+    "TAP": "Same industry (Yahoo Finance)",
+    "KO": "Related SEC industry code, same sector",
+    "PEP": "Related SEC industry code, same sector",
+    "DEO": "Related SEC industry code, same sector"
+   },
+   "consensus": {
+    "target_mean": 93.81818,
+    "target_median": 95.0,
+    "analysts": 11
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": {
+    "currency": "USD",
+    "fx_rate": null,
+    "fx_date": null,
+    "adr_ratio": 1.0,
+    "annual_form": "20-F",
+    "note": "annual figures come from the 20-F, which has no quarterly XBRL."
+   },
+   "sector_check": null,
+   "last_filing": {
+    "form": "20-F",
+    "filed": "2026-03-03",
+    "accession": "0001193125-26-088105",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm"
+   },
+   "ev_ebitda": 9.6521806525146,
+   "ebitda_margin": 0.354973027646662,
+   "growth_next": -0.0005,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "gaps in diluted shares (mm)"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.0457,
+     "growth_act": 0.0065,
+     "rev_fc": 62093.2,
+     "rev_act": 59768.0,
+     "rev_err": 0.0389,
+     "gm_fc": 0.5448,
+     "gm_act": 0.5525,
+     "gm_err_pts": -0.0078
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.017,
+     "growth_act": -0.0075,
+     "rev_fc": 60784.3,
+     "rev_act": 59320.0,
+     "rev_err": 0.0247,
+     "gm_fc": 0.5448,
+     "gm_act": 0.5593,
+     "gm_err_pts": -0.0145
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/BUD/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/BUD/BUD_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/BUD/BUD_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-staples/BUD/BUD_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-03T01:23:46Z"
+  },
   {
    "ticker": "GOOG",
    "name": "Alphabet Inc.",
