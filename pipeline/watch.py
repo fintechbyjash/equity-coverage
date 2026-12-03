@@ -33,7 +33,7 @@ def score(meta: dict, mark: float, mark_date: str, spy: list) -> dict | None:
     """Grade the most recent call that is at least 30 days old."""
     today = dt.date.fromisoformat(mark_date)
     calls = [h for h in (meta.get("history") or []) if h.get("price") and h.get("target") and h.get("date")
-             and h.get("rating") != "Not rated" and (today - dt.date.fromisoformat(h["date"])).days >= MIN_AGE_DAYS]
+             and (today - dt.date.fromisoformat(h["date"])).days >= MIN_AGE_DAYS]
     if not calls:
         return None
     c = calls[-1]

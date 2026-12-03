@@ -2,4 +2,3 @@ Rebuild requested 2026-11-24: guidance table-row filter.
 Rebuild requested 2026-11-25: forecast vs actual backtest.
 Rebuild requested 2026-11-25: Monte Carlo tab in every workbook.
 Rebuild requested 2026-12-02: valuation v2 (independent 40/40/20 target, 10-year DCF, forward comps).
-Rebuild requested 2026-12-02: Not rated when free cash flow is negative or the model is far from the price.
