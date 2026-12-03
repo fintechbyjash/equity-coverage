@@ -53,21 +53,6 @@ def share_basis(fin: dict, facts: dict, ticker: str, price: float, qs: dict | No
     it = fin["items"]
     ordinary = fundamentals.shares_outstanding(facts) or (it.get("shares_diluted") or [None])[-1]
     if not fin.get("foreign") or not price or not ordinary:
-        # US filers: the cover page can list only some share classes (Visa, Alphabet, Berkshire...). If it is far
-        # from the market's count (market cap / price), use the market's count and say so.
-        if price and not fin.get("foreign"):
-            try:
-                qs = qs if qs is not None else sources.quote_summary(ticker)
-            except Exception:  # noqa: BLE001
-                qs = {}
-            cap = (qs or {}).get("market_cap") or _nasdaq_cap(ticker)
-            if cap:
-                mkt = cap / price
-                if not ordinary or abs(ordinary / mkt - 1) > 0.25:
-                    print(f"  ! {ticker}: cover-page shares {ordinary} vs market cap / price {mkt:.1f}: using the market count")
-                    fin["share_note"] = (f"share count taken from market cap / price ({mkt:,.0f}mm); the SEC cover page "
-                                         f"showed {ordinary or 0:,.0f}mm, likely only some share classes")
-                    return round(mkt, 3)
         return ordinary
     if fin.get("adr_ratio"):
         return ordinary / fin["adr_ratio"]
@@ -122,8 +107,6 @@ def note(fin: dict) -> str | None:
         parts.append(f"per-share figures are per US-listed share (1 ADR = {r:g} ordinary shares)")
     elif fin.get("adr_ratio_note"):
         parts.append(f"US share basis {fin['adr_ratio_note']}")
-    if fin.get("share_note"):
-        parts.append(fin["share_note"])
     if fin.get("foreign"):
         parts.append(f"annual figures come from the {fin.get('annual_form', '20-F')}, which has no quarterly XBRL")
     return ("; ".join(parts) + ".") if parts else None

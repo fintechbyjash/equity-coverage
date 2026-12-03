@@ -7,7 +7,7 @@ site:
   portfolio: ""       # link to your Bloomberg-terminal-style portfolio site
   email: ""
   analytics_token: "e13e5274515c46c787775d6a5451300a"   # Cloudflare Web Analytics site token (free): dash.cloudflare.com → Analytics & Logs → Web Analytics
-equity_risk_premium: 0.05    # used for the market-data WACC (Live_Data) and built models
+equity_risk_premium: 0.055   # used for the market-data WACC (Live_Data) and built models
 ratings:              # rating = f(upside to target) unless a model's .yml sets `rating:`
   buy_above: 0.15
   sell_below: -0.10
@@ -16,8 +16,3 @@ ratings:              # rating = f(upside to target) unless a model's .yml sets 
 portfolio:
   name: ""            # e.g. "SMIF — $550K actively managed fund"
   holdings: []        # e.g. [{ticker: LNG, shares: 120, sector: Energy}, {ticker: NEE, shares: 300}]
-
-# Companies that reorganized under a new holding company (new SEC CIK, no XBRL history yet): read the predecessor's
-# filings until the new registrant has annual data.
-predecessor_ciks:
-  XOM: 34088      # Exxon Mobil Corp -> ExxonMobil Holdings Corp

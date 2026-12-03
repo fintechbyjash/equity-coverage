@@ -245,7 +245,7 @@
     return `<div class="card result">
       <div class="card-h"><h2>${starBtn(m.ticker)} <a href="#/m/${esc(m.ticker)}" class="plain">${esc(m.ticker)} · ${esc(m.name)}</a></h2><span class="note">${esc(m.exchange || "")} · ${esc(m.sector)} · ${esc(m.industry || "")}</span></div>
       <div class="kpis" style="padding:18px">
-        <div class="kpi hero-n"><div class="k">Price target</div><div class="v">${usd(m.target)}</div><div class="n">${pill(m.rating)} &nbsp;${nz(m.consensus?.target_median) ? `street ${usd(m.consensus.target_median)}` : "independent of the street"}</div></div>
+        <div class="kpi hero-n"><div class="k">Price target</div><div class="v">${usd(m.target)}</div><div class="n">${pill(m.rating)} &nbsp;anchored to street and peers</div></div>
         <div class="kpi"><div class="k">Price</div><div class="v">${usd(m.price)}</div><div class="n">${esc(m.price_date || "")}</div></div>
         <div class="kpi"><div class="k">Upside</div><div class="v">${signed(m.upside)}</div></div>
         <div class="kpi kpi-wide"><div class="k">Bear / Base / Bull</div><div class="v" style="font-size:17px">${usd(sc.bear, 0)} / ${usd(sc.base, 0)} / ${usd(sc.bull, 0)}</div></div>
@@ -387,16 +387,12 @@
       ufcf.push(ebit * (1 - x.tax[i]) + da + capex + nwc);
       if (i === 4) { ebitda5 = ebit + da; ebit5 = ebit; }
     }
-    const df = [0.5, 1.5, 2.5, 3.5, 4.5].map((t) => 1 / (1 + o.wacc) ** t);   // mid-year convention
+    const df = [1, 2, 3, 4, 5].map((t) => 1 / (1 + o.wacc) ** t);
     const spv = ufcf.reduce((a, u, i) => a + u * df[i], 0);
     const bridge = (ev) => ((ev + x.debt + x.cash) * (1 + x.nci_ratio)) / x.shares;   // nci_ratio is negative (DCF D26/D25)
     const g = Math.min(o.g, o.wacc - 0.005);
-    // years 6-10: cash flow keeps growing along the DCF tab's fade path, then the perpetuity starts after year 10
-    const fi = x.fade_index && x.fade_index.length === 5 ? x.fade_index : null;
-    const fadePV = fi ? fi.reduce((a, f, k) => a + (ufcf[4] * f) / (1 + o.wacc) ** (5.5 + k), 0) : 0;
-    const lastF = fi ? ufcf[4] * fi[4] : ufcf[4], lastT = fi ? 10 : 5;
-    const dcf = bridge(spv + fadePV + (lastF * (1 + g)) / (o.wacc - g) / (1 + o.wacc) ** lastT);
-    const exit = Math.max(0, bridge(spv + o.mult * ebitda5 / (1 + o.wacc) ** 5));
+    const dcf = bridge(spv + (ufcf[4] * (1 + g)) / (o.wacc - g) * df[4]);
+    const exit = Math.max(0, bridge(spv + o.mult * ebitda5 * df[4]));
     const model = x.w_dcf * dcf + x.w_exit * exit + x.w_comps * x.comps_value;
     const target = x.anchored_base * (x.base_model ? model / x.base_model : 1);
     return { dcf, exit, model, target, upside: target / x.price - 1, rev5: rev[5], margin5: ebit5 / rev[5], ufcf };
@@ -415,7 +411,7 @@
   function runMonteCarlo(m, seed, N = 10000) {
     const el = document.getElementById("mc-body"); if (!el) return;
     const d = m.detail || {}, x = d.dcf_inputs, cs = d.cases || {}, sd = mcSpreads(cs);
-    const bounded = Math.min(25, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4)), mult0 = bounded * (cs.base?.exit_factor || 1);
+    const bounded = Math.min(30, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4)), mult0 = bounded * (cs.base?.exit_factor || 1);
     const R = rng32(hashStr(m.ticker + ":" + (m.version || 0)) + seed * 7919);
     const norm = () => { let u = 0, v = 0; while (!u) u = R(); while (!v) v = R(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
     const out = new Float64Array(N); let n = 0;
@@ -775,18 +771,16 @@
     const g = cs.base?.growth || [];
     const lq = m.latest_quarter?.quarter?.revenue;
     const tvShare = (() => { try { if (!x.rev) return null; const S = { dg: 0, dm: 0, wacc: x.wacc, g: x.g, mult: 10 };
-      const r = valuate(x, S); const fi = x.fade_index || [1, 1, 1, 1, 1];
-      const tv = (r.ufcf[4] * fi[4] * (1 + x.g)) / (x.wacc - x.g) / (1 + x.wacc) ** 10;
-      const spv = r.ufcf.reduce((a, u, i) => a + u / (1 + x.wacc) ** (i + 1), 0) + fi.reduce((a, f, k) => a + (r.ufcf[4] * f) / (1 + x.wacc) ** (6 + k), 0);
-      return tv / (tv + spv); } catch { return null; } })();
+      const r = valuate(x, S); const df5 = 1 / (1 + x.wacc) ** 5; const tv = (r.ufcf[4] * (1 + x.g)) / (x.wacc - x.g) * df5;
+      const spv = r.ufcf.reduce((a, u, i) => a + u / (1 + x.wacc) ** (i + 1), 0); return tv / (tv + spv); } catch { return null; } })();
     return [
       { t: "The answer first", sel: ".kpis", b: `We think ${esc(m.name)} is worth <b>${usd(m.target)}</b> a share over the next 12 months, against ${usd(m.price)} today: ${signed(m.upside)}, so the rating is <b>${esc(m.rating)}</b> (Buy needs 15%+ upside, Sell 10%+ downside). The next steps show where that number comes from.` },
-      { t: "Where the revenue comes from", sel: "#sec-fin", b: `Revenue was ${big(is.revenue?.[hn - 1])} in ${esc(lastY)}${nz(is.growth?.[hn - 1]) ? `, up ${pct(is.growth[hn - 1])} on the year before` : ""}. The base case grows it ${pct(g[0])} next year (Wall Street's consensus, where available), fading to ${pct(g[4])} by ${esc(y5)} and on toward the long-run economy over years 6-10${lq && nz(lq.chg) ? `. For context, the latest quarter was ${signed(lq.chg)} year on year` : ""}.` },
+      { t: "Where the revenue comes from", sel: "#sec-fin", b: `Revenue was ${big(is.revenue?.[hn - 1])} in ${esc(lastY)}${nz(is.growth?.[hn - 1]) ? `, up ${pct(is.growth[hn - 1])} on the year before` : ""}. The base case grows it ${pct(g[0])} next year, fading to ${pct(g[4])} by ${esc(y5)} as growth settles toward the long-run economy${lq && nz(lq.chg) ? `. For context, the latest quarter was ${signed(lq.chg)} year on year` : ""}.` },
       { t: "How much of it is profit", sel: "#sec-fin", b: `Out of each dollar of sales, ${pct(is.gm?.[hn - 1])} is left after the direct cost of making the product (gross margin) and ${pct(is.ebitda_m?.[hn - 1])} after running the business (EBITDA margin). The model holds these near their three-year medians, so one unusual year doesn't drive the forecast.` },
       { t: "Turning profit into cash", sel: "#sec-fin", b: `What a business is worth depends on the cash it can hand back to owners. Free cash flow is operating profit after tax, plus non-cash charges like depreciation, minus what it spends on equipment (capex) and extra working capital. Year-one free cash flow comes to ${big(d.fcf?.[0])}.` },
-      { t: "The discount rate (WACC)", sel: ".kpis", b: `A dollar next year is worth less than a dollar today, and a risky dollar less still. The cost of equity is the risk-free rate ${pct(w.rf)} plus an adjusted beta of ${nz(w.beta) ? Number(w.beta).toFixed(2) : "—"} (raw betas drift toward 1, so it's 0.67 × raw + 0.33) × the market's extra return ${pct(w.erp)}, which gives ${pct(w.ke)}. Blended with the after-tax cost of debt (${pct(w.kd_at)}), the WACC is <b>${pct(w.wacc, 2)}</b>. A higher WACC means a lower value.` },
-      { t: "Three ways to value it", sel: "#ff", b: `<b>DCF, perpetuity growth:</b> discount ten years of cash flow (five forecast in full, five more with growth fading), then assume ${pct(x.g)} growth forever: ${usd(v.dcf)} a share${nz(tvShare) ? ` (about ${pct(tvShare, 0)} of that comes from after year 10, which is why terminal growth matters)` : ""}. <b>DCF, exit multiple:</b> assume it sells in year 5 at today's EV/EBITDA: ${usd(v.exit)}. <b>Comps:</b> price it like its peers: ${usd(v.comps)}. Blended 40/40/20, that's a <b>model value of ${usd(v.model_value)}</b>.` },
-      { t: "How it compares with Wall Street", sel: "#ff", b: `The target is the model's own number: nothing is borrowed from analysts. For comparison, the street's median target is ${usd(an.street)}${nz(an.vs_street) ? `, so this model is ${signed(an.vs_street)} versus the street` : ""}. A big gap isn't an error by itself: it shows where this model's assumptions differ from the market's.` },
+      { t: "The discount rate (WACC)", sel: ".kpis", b: `A dollar next year is worth less than a dollar today, and a risky dollar less still. The cost of equity is the risk-free rate ${pct(w.rf)} plus beta ${nz(w.beta) ? Number(w.beta).toFixed(2) : "—"} × the market's extra return ${pct(w.erp)}, which gives ${pct(w.ke)}. Blended with the after-tax cost of debt (${pct(w.kd_at)}), the WACC is <b>${pct(w.wacc, 2)}</b>. A higher WACC means a lower value.` },
+      { t: "Three ways to value it", sel: "#ff", b: `<b>DCF, perpetuity growth:</b> discount five years of cash flow, then assume ${pct(x.g)} growth forever: ${usd(v.dcf)} a share${nz(tvShare) ? ` (about ${pct(tvShare, 0)} of that comes from the years after year 5, which is normal and why terminal growth matters)` : ""}. <b>DCF, exit multiple:</b> assume it sells in year 5 at today's EV/EBITDA: ${usd(v.exit)}. <b>Comps:</b> price it like its peers: ${usd(v.comps)}. Blended 40/40/20, that's a <b>model value of ${usd(v.model_value)}</b>.` },
+      { t: "A sanity check against the market", sel: "#ff", b: `A formula can land far from what professionals expect. So the final target blends the model value with the street's median target (${usd(an.street)}) and a peer-relative value (today's price × the ${pct(an.peer_up)} average upside analysts see for its peers), then keeps the result within 15 points of that peer average. That's how ${usd(v.model_value)} becomes <b>${usd(m.target)}</b>.` },
       { t: "What could go better or worse", sel: "#sec-cases", b: `The bull case adds 3 points of growth a year and a little margin; the bear case takes them away. That moves the target from <b>${usd(cs.bear?.target)}</b> (bear) to <b>${usd(cs.bull?.target)}</b> (bull). In the Excel file you can flip between them on the Scenarios tab, cell D4.` },
       { t: "Now try it yourself", sel: "#sl", b: `Drag the sliders to see how much each assumption matters. Notice how sensitive the value is to WACC and terminal growth; that's the main lesson of any DCF. The reverse DCF line tells you what growth today's price already assumes.` },
     ];
@@ -849,7 +843,7 @@
   function modelQuestions(m) {
     const d = m.detail || {}, x = d.dcf_inputs, cs = d.cases || {}, T = esc(m.ticker), out = [];
     if (x) {
-      const S = { dg: 0, dm: 0, wacc: x.wacc, g: x.g, mult: Math.min(25, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4)) };
+      const S = { dg: 0, dm: 0, wacc: x.wacc, g: x.g, mult: Math.min(30, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4)) };
       const base = valuate(x, S), hi = valuate(x, { ...S, wacc: x.wacc + 0.01 });
       out.push({ q: `${T}'s WACC is ${pct(x.wacc, 1)}. If it rose to ${pct(x.wacc + 0.01, 1)}, what would happen to the perpetuity DCF value (now ${usd(base.dcf)})?`,
         o: ["It would fall", "It would rise", "It wouldn't change"], a: 0, e: `It falls to about ${usd(hi.dcf)} (${signed(hi.dcf / base.dcf - 1)}). Every future cash flow is discounted harder, and the terminal value shrinks most.` });
@@ -1358,7 +1352,7 @@
       <div class="kpis">
         <div class="kpi hero-n"><div class="k">12-month price target</div><div class="v">${usd(m.target)}</div><div class="n">${pill(m.rating)} &nbsp;${signed(m.upside)} vs ${usd(m.price)}</div></div>
         <div class="kpi kpi-wide"><div class="k">Bear / Base / Bull</div><div class="v" style="font-size:17px">${usd(sc.bear, 0)} / ${usd(sc.base, 0)} / ${usd(sc.bull, 0)}</div></div>
-        <div class="kpi"><div class="k">Wall Street consensus</div><div class="v">${usd(m.consensus?.target_median)}</div><div class="n">for comparison; not used in the target</div></div>
+        <div class="kpi"><div class="k">Model value</div><div class="v">${usd(m.model_value)}</div><div class="n">before street &amp; peer anchoring</div></div>
         <div class="kpi"><div class="k">Street median</div><div class="v">${usd(m.consensus?.target_median)}</div><div class="n">${m.consensus?.analysts || "n/a"} analysts</div></div>
         <div class="kpi"><div class="k">WACC</div><div class="v">${pct(m.wacc, 2)}</div><div class="n">beta: ${esc(m.beta_source || "")}</div></div>
       </div>
@@ -1370,7 +1364,7 @@
           <div><div class="note">Peer median P/FFO</div><b>${mult(chk.peer_multiple)}</b></div><div><div class="note">Implied value</div><b>${usd(chk.implied_value)}</b></div>`}</div></div>` : ""}
 
       <div id="stale-slot">${staleBanner(m, null)}</div>
-      ${m.listing?.note ? `<div class="note section fx-note"><b>${m.listing.annual_form && /20-F|40-F/.test(m.listing.annual_form) ? "Foreign filer." : "Data note."}</b> ${esc(m.listing.note)}</div>` : ""}
+      ${m.listing?.note ? `<div class="note section fx-note"><b>Foreign filer.</b> ${esc(m.listing.note)}</div>` : ""}
       ${changesPanel(m)}
       <section class="section card"><div class="card-h"><h2>Valuation range</h2><span class="note">bars show ranges; the dashed line is the target</span></div><div class="chart-wrap" id="ff"></div></section>
 
@@ -1401,7 +1395,7 @@
         </div>
         <div class="kpis slout" id="sl-out"></div>
         <p class="rdcf" id="rdcf"></p>
-        <p class="note" style="padding:0 18px 16px">At base settings this matches the Excel model exactly (target ${usd(x.check?.target)}). Away from base it re-runs the same DCF, exit-multiple and comps blend; it usually lands within 1% of the Excel engine (a few percent at most), since the workbook also re-runs its PP&amp;E, debt and interest schedules.</p></section>` : ""}
+        <p class="note" style="padding:0 18px 16px">At base settings this matches the Excel model exactly (target ${usd(x.check?.target)}). Away from base it re-runs the same DCF, exit-multiple and comps blend and the street/peer anchoring; it usually lands within 1% of the Excel engine (a few percent at most), since the workbook also re-runs its PP&amp;E, debt and interest schedules.</p></section>` : ""}
 
       ${x?.rev ? `<section class="section card" id="sec-mc"><div class="card-h"><h2>Monte Carlo: the range of outcomes</h2><span class="note">10,000 trials in your browser · the Excel file has a 1,000-trial tab</span></div>
         <div id="mc-body"><p class="muted loading" style="padding:12px 18px">Running…</p></div></section>` : ""}
@@ -1419,10 +1413,10 @@
         </tbody></table></div></section>
 
       <section class="section card"><div class="card-h"><h2>Peers</h2><span class="note">NYSE and Nasdaq · matched on Yahoo Finance industry first, then SEC industry code</span></div>
-        <div class="scroll"><table><thead><tr><th>Company</th><th class="hide-sm">Why it's a peer</th><th class="r">Price</th><th class="r">Market cap</th><th class="r">EV / EBITDA</th><th class="r">P / E</th><th class="r">Fwd P / E</th></tr></thead><tbody>
-          ${(d.comps || []).map((p) => `<tr><td><a class="tk" href="#/m/${esc(p.ticker)}">${esc(p.ticker)}</a><span class="co">${esc(p.name)}</span></td><td class="hide-sm note">${esc((m.peer_matches || {})[p.ticker] || "Same SEC industry code")}</td><td class="r num">${usd(p.price)}</td><td class="r num">${big(p.mcap)}</td><td class="r num">${mult(p.ev_ebitda)}</td><td class="r num">${mult(p.pe)}</td><td class="r num">${mult(p.fwd_pe)}</td></tr>`).join("")}
-          <tr class="tot"><td>Peer median</td><td class="hide-sm"></td><td></td><td></td><td class="r num">${mult(d.comps_median?.ev_ebitda)}</td><td class="r num">${mult(d.comps_median?.pe)}</td><td class="r num">${mult(d.comps_median?.fwd_pe)}</td></tr>
-          <tr class="tot"><td>${esc(m.ticker)}</td><td class="hide-sm"></td><td class="r num">${usd(m.price)}</td><td></td><td class="r num">${mult(d.comps_self?.ev_ebitda)}</td><td class="r num">${mult(d.comps_self?.pe)}</td><td class="r num">${mult(d.comps_self?.fwd_pe)}</td></tr>
+        <div class="scroll"><table><thead><tr><th>Company</th><th class="hide-sm">Why it's a peer</th><th class="r">Price</th><th class="r">Market cap</th><th class="r">EV / EBITDA</th><th class="r">P / E</th></tr></thead><tbody>
+          ${(d.comps || []).map((p) => `<tr><td><a class="tk" href="#/m/${esc(p.ticker)}">${esc(p.ticker)}</a><span class="co">${esc(p.name)}</span></td><td class="hide-sm note">${esc((m.peer_matches || {})[p.ticker] || "Same SEC industry code")}</td><td class="r num">${usd(p.price)}</td><td class="r num">${big(p.mcap)}</td><td class="r num">${mult(p.ev_ebitda)}</td><td class="r num">${mult(p.pe)}</td></tr>`).join("")}
+          <tr class="tot"><td>Peer median</td><td class="hide-sm"></td><td></td><td></td><td class="r num">${mult(d.comps_median?.ev_ebitda)}</td><td class="r num">${mult(d.comps_median?.pe)}</td></tr>
+          <tr class="tot"><td>${esc(m.ticker)}</td><td class="hide-sm"></td><td class="r num">${usd(m.price)}</td><td></td><td class="r num">${mult(d.comps_self?.ev_ebitda)}</td><td class="r num">${mult(d.comps_self?.pe)}</td></tr>
         </tbody></table></div></section>
 
       <section class="section card"><div class="card-h"><h2>Historical financials</h2><span class="note">$mm except per share · straight from the Excel model · <a href="${esc(d.filings_index)}" target="_blank" rel="noopener">all 10-K filings ↗</a></span></div>
@@ -1470,7 +1464,7 @@
     document.getElementById("stale-rebuild")?.addEventListener("click", () => sessionStorage.setItem("mb_prefill", m.ticker));
 
     if (x) {
-      const bounded = Math.min(25, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4));
+      const bounded = Math.min(30, Math.max(4, nz(x.ev_ebitda_now) ? x.ev_ebitda_now : 4));
       const S = { dg: 0, dm: 0, wacc: x.wacc, g: x.g, mult: bounded * (cs.base?.exit_factor || 1) };
       const el = (id) => document.getElementById(id);
       const sync = () => {
@@ -2021,12 +2015,12 @@ ${esc(g.ex.ua || "")}</pre></details></td><td class="r num">${g.n}</td><td class
       <h2>2. The workbook</h2>
       <p>Each model is a real, formula-driven Excel file built to one layout: Cover, Scenarios, Revenue Build, Income Statement, Balance Sheet, Cash Flow, Schedules (PP&amp;E, D&amp;A, retained earnings, revolver and interest), WACC, DCF, Comps, Target Price and Financial Ratios, with the raw SEC pull in a hidden tab. Blue cells are typed inputs, black are formulas on the same tab, green are links from another tab. The balance sheet balances in every year; a check row proves it.</p>
       <h2>3. Drivers</h2>
-      <p>Base-case growth uses Wall Street's consensus revenue growth for the next two years (from Yahoo Finance; the company's recent growth when there's no consensus), then fades toward 3% long-run growth, keeping 40% of the extra growth in year 5. Margins, capex, working capital and tax use three-year medians, so one odd year doesn't set the forecast. The bull case adds 3 points of growth a year and trims cost of revenue by 1 point; bear does the reverse, with higher and lower terminal growth and exit multiples. Everything else is held at base, so the cases isolate the demand and margin call. Flip cell D4 on the Scenarios tab and the whole workbook follows.</p>
+      <p>Base-case growth starts from recent revenue growth and fades toward long-run growth over five years. Margins, capex, working capital and tax use three-year medians, so one odd year doesn't set the forecast. The bull case adds 3 points of growth a year and trims cost of revenue by 1 point; bear does the reverse, with higher and lower terminal growth and exit multiples. Everything else is held at base, so the cases isolate the demand and margin call. Flip cell D4 on the Scenarios tab and the whole workbook follows.</p>
       <h2>4. Valuation</h2>
       <ol class="steps">
-        <li><b>WACC.</b> CAPM cost of equity: the live 10-year Treasury yield plus an adjusted beta (0.67 × raw + 0.33, kept within 0.6–2.0) times a 5% equity risk premium, blended with the after-tax cost of debt at market weights.</li>
-        <li><b>DCF.</b> Five years forecast in full through the three statements, then five more years where cash flow growth fades to the 3% terminal rate, then a perpetuity, with cash flows discounted mid-year. A second DCF sells the business at the end of year 5 at today's EV/EBITDA (bounded at 4–30×).</li>
-        <li><b>Price target.</b> 40% perpetuity DCF, 40% exit-multiple DCF and 20% trading comps (the average of peer median EV/EBITDA on the latest year and peer median forward P/E on consensus next-year EPS). The blend is rolled forward 12 months at the cost of equity less the dividend yield, since a price target is next year's value. The target is the model's own number. Wall Street's consensus is shown beside it for comparison, never blended in. If the model value isn't positive (negative cash flows), the comps value is used instead.</li>
+        <li><b>Model value.</b> 40% perpetuity-growth DCF, 40% exit-multiple DCF (today's EV/EBITDA, bounded at 4–30×) and 20% trading comps (peer median EV/EBITDA). Cash flows are discounted at a CAPM WACC.</li>
+        <li><b>Anchoring.</b> A mechanical model can land far from what the market and the industry's analysts expect. The final target blends 50% model value, 25% the street median target and 25% a peer-relative value (today's price times the average upside analysts see for the peers).</li>
+        <li><b>Guardrail.</b> The upside is then kept within 15 points of the peers' average analyst upside, so no call stands far outside its industry. Bull and bear targets scale from that anchored base by each case's model value.</li>
         <li><b>Rating.</b> Buy at 15%+ upside, Sell at 10%+ downside, otherwise Hold.</li>
       </ol>
       <h2>5. Current data, guidance and checks</h2>

@@ -164,7 +164,6 @@ def pick_peers(me: dict, uni: list[dict], my_rev: float | None, n: int = 5) -> l
         q = sources.quote_summary(p["c"]["ticker"])
         peers.append({"ticker": p["c"]["ticker"], "name": clean_name(p["c"]["name"]), "price": px, "shares": shares,
                       "street_median": q.get("target_median"), "street_mean": q.get("target_mean"),
-                      "forward_eps": q.get("forward_eps"),
                       "net_debt": last("short_term_debt") + last("long_term_debt") - last("cash"),
                       "ebitda": last("operating_income") + last("d_and_a"), "eps": last("eps_diluted"),
                       "revenue": p["rev"], "equity": last("equity"), "ni": last("net_income"),
@@ -194,9 +193,7 @@ def read_model(path: Path, T: str) -> dict:
                  ("capex", 9), ("nwc", 10), ("ufcf", 11), ("df", 15), ("pv", 16))},
          "wacc": {k: g("WACC", f"D{r}") for k, r in (("rf", 5), ("beta", 6), ("erp", 7), ("ke", 9), ("kd", 11),
                   ("tax", 12), ("kd_at", 13), ("we", 18), ("wd", 19), ("wacc", 23))}}
-    m["dcf"]["fade_ufcf"] = [g("DCF", f"{c}11") for c in "LMNOP"]
-    m["dcf"]["fade_growth"] = [g("DCF", f"{c}12") for c in "LMNOP"]
-    m["dcf"].update({k: g("DCF", f"D{r}") for k, r in (("sum_pv_fade", 17), ("sum_pv", 18), ("g", 19), ("tv", 20), ("pv_tv", 21), ("ev", 22),
+    m["dcf"].update({k: g("DCF", f"D{r}") for k, r in (("sum_pv", 18), ("g", 19), ("tv", 20), ("pv_tv", 21), ("ev", 22),
                      ("debt", 23), ("cash", 24), ("eq", 25), ("nci", 26), ("eq_common", 27), ("shares", 28),
                      ("value", 29), ("tv_pct", 32), ("exit_mult", 33))})
     m["sens"] = {"g": [g("DCF", f"{c}36") for c in "DEFGH"], "wacc": [g("DCF", f"C{r}") for r in range(37, 42)],
@@ -206,7 +203,9 @@ def read_model(path: Path, T: str) -> dict:
                      "ev_exit": g("DCF", "D50"), "value_exit": g("DCF", "D52"), "implied_g": g("DCF", "D53")})
     m["val"] = {"dcf": vs(5), "comps": vs(6), "exit": vs(7), "w_dcf": vs(8), "w_comps": vs(9), "w_exit": vs(10),
                 "model_value": vs(13), "target": vs(43), "price": vs(14),
-                "anchor": {"street": vs(30), "vs_street": vs(31), "upside": vs(44), "method": "independent"},
+                "anchor": {"street": vs(30), "peer_up": vs(31), "peer_value": vs(32), "w_model": vs(33), "w_street": vs(34),
+                           "w_peer": vs(35), "anchored": vs(39), "band": vs(40), "lo": vs(41), "hi": vs(42),
+                           "upside": vs(44)},
                 "upside": vs(15), "cases": {n: {"g1": vs(19, c), "g5": vs(20, c), "cogs": vs(21, c), "tg": vs(22, c),
                                                 "model": vs(23, c), "target": vs(24, c), "upside": vs(25, c)}
                                             for n, c in (("bear", "D"), ("base", "E"), ("bull", "F"))}}
@@ -228,14 +227,13 @@ def read_model(path: Path, T: str) -> dict:
     for r in range(5, 60):
         b = co[f"B{r}"].value
         if b == "Peer median":
-            m["comps_median"] = {"ev_ebitda": co[f"K{r}"].value, "pe": co[f"L{r}"].value, "fwd_pe": co[f"N{r}"].value}
-            m["comps_self"] = {"ev_ebitda": co[f"K{r + 1}"].value, "pe": co[f"L{r + 1}"].value, "fwd_pe": co[f"N{r + 1}"].value,
-                               "fwd_eps": co[f"M{r + 1}"].value}
+            m["comps_median"] = {"ev_ebitda": co[f"K{r}"].value, "pe": co[f"L{r}"].value}
+            m["comps_self"] = {"ev_ebitda": co[f"K{r + 1}"].value, "pe": co[f"L{r + 1}"].value}
             break
         if b and co[f"C{r}"].value:
             rows.append({"name": b, "ticker": co[f"C{r}"].value, "price": co[f"D{r}"].value, "mcap": co[f"F{r}"].value,
                          "ev": co[f"H{r}"].value, "ebitda": co[f"I{r}"].value, "ev_ebitda": co[f"K{r}"].value,
-                         "pe": co[f"L{r}"].value, "fwd_pe": co[f"N{r}"].value})
+                         "pe": co[f"L{r}"].value})
     m["comps"] = rows
     return m
 
@@ -328,7 +326,6 @@ def detail_block(model, fin, me, mkt, rec) -> dict:
         "nci_ratio": (d["nci"] / d["eq"]) if d.get("eq") else 0, "shares": d["shares"],
         "comps_value": m["val"]["comps"], "w_dcf": m["val"]["w_dcf"], "w_exit": m["val"]["w_exit"],
         "w_comps": m["val"]["w_comps"], "anchored_base": m["val"]["anchored_base"],
-        "fade_index": [(u / d["ufcf"][-1]) if d["ufcf"][-1] else 1 for u in d.get("fade_ufcf") or []],
         "base_model": m["val"]["base_model"], "price": rec["price"],
         "check": {"dcf": m["val"]["dcf"], "exit": m["val"]["exit"], "model": m["val"]["model_value"],
                   "target": m["val"]["target"]},
@@ -410,7 +407,7 @@ def quality_badge(fin, peers, rec, model) -> dict:
     mv = model["val"]["model_value"]
     if street and mv and abs(mv / street - 1) > 0.5:
         score -= 0.5
-        why.append("model value far from the street's target")
+        why.append("model value far from the street before anchoring")
     grade = "High" if score >= 2.5 else "Medium" if score >= 1.5 else "Low"
     return {"grade": grade, "score": round(score, 1),
             "reasons": why or ["clean 10-K data, same-industry peers and a business that fits the DCF"]}
@@ -506,25 +503,9 @@ def update_index():
          "sectors": {k: sorted(v) for k, v in sorted(by_sector.items())}, "models": entries}, indent=1))
 
 
-def _settings() -> dict:
-    try:
-        import yaml
-        return yaml.safe_load((ROOT / "config.yml").read_text()) or {}
-    except Exception:  # noqa: BLE001
-        return {}
-
-
 def market_inputs(T: str, me: dict, now) -> dict:
     """Latest 10-K financials, price, consensus, rates and the Live_Data payload for one company."""
     facts = sources.company_facts(me["cik"])
-    # a new holding company (e.g. after a reorganization) has no XBRL history yet: use its predecessor's filings
-    try:
-        fundamentals.build(facts, years=2)
-    except ValueError:
-        pred = (_settings().get("predecessor_ciks") or {}).get(T)
-        if pred:
-            print(f"  {T}: no annual XBRL under CIK {me['cik']} yet; using predecessor CIK {pred}")
-            facts = sources.company_facts(int(pred))
     subs = sources.submissions(me["cik"])
     mkt = sources.price_history(T)
     qs = sources.quote_summary(T)
@@ -547,7 +528,7 @@ def market_inputs(T: str, me: dict, now) -> dict:
     if not beta or not 0.2 < beta < 3.5:
         reg = analytics.regression_beta(mkt["history"], spy)
         beta, beta_src = (reg, "1Y daily regression vs SPY") if reg and 0.2 < reg < 3.5 else (1.0, "default 1.0")
-    wacc = analytics.market_wacc(fin, rt["snapshot"], beta, rates["rf_10y"], analytics.ERP)
+    wacc = analytics.market_wacc(fin, rt["snapshot"], beta, rates["rf_10y"], 0.055)
     items = fin["items"]
     debt = (items["short_term_debt"][-1] or 0) + (items["long_term_debt"][-1] or 0)
     filings = sources.annual_filings(subs, me["cik"])
@@ -559,8 +540,7 @@ def market_inputs(T: str, me: dict, now) -> dict:
         "sources": f"SEC EDGAR XBRL (CIK {me['cik']}); prices & consensus: {mkt['source']}"
                    + (f"; {listing.note(fin)}" if listing.note(fin) else ""),
         "refreshed_at": now.strftime("%Y-%m-%d %H:%M UTC"), "financials": fin,
-        "market": {**wacc, "revenue_growth_est": qs.get("revenue_growth_est"),
-                   "street_mean": qs.get("target_mean"), "street_median": qs.get("target_median"),
+        "market": {**wacc, "street_mean": qs.get("target_mean"), "street_median": qs.get("target_median"),
                    "street_high": qs.get("target_high"), "street_low": qs.get("target_low"),
                    "analysts": qs.get("analysts")},
     }
@@ -604,7 +584,6 @@ def generate(ticker: str, allow_any: bool = False, rebuild: bool = False, reason
     label = f"{T}_v{n}"
     work = Path(tempfile.mkdtemp())
     built = work / f"{label}.xlsx"
-    live["forward_eps"] = qs.get("forward_eps")
     builder.build(T, built, {"live": live, "fin": fin, "peers": peers, "anchor": anchor,
                                   "sector": me.get("sector"),
                                   "exchange": me.get("exchange", "NYSE"),
@@ -641,7 +620,7 @@ def generate(ticker: str, allow_any: bool = False, rebuild: bool = False, reason
         "listing": ({"currency": (fin.get("fx") or {}).get("currency") or fin.get("currency"),
                      "fx_rate": (fin.get("fx") or {}).get("rate"), "fx_date": (fin.get("fx") or {}).get("as_of"),
                      "adr_ratio": fin.get("adr_ratio"), "annual_form": fin.get("annual_form"),
-                     "note": listing.note(fin)} if fin.get("foreign") or fin.get("fx") or fin.get("share_note") else None),
+                     "note": listing.note(fin)} if fin.get("foreign") or fin.get("fx") else None),
     }
     rec["sector_check"] = sector_check(me, fin, facts, price, shares, peers)
     try:
