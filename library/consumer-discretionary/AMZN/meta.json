@@ -1,0 +1,1007 @@
+{
+ "ticker": "AMZN",
+ "name": "Amazon COM Inc",
+ "cik": 1018724,
+ "sector": "Consumer Discretionary",
+ "industry": "Retail-Catalog & Mail-Order Houses",
+ "exchange": "Nasdaq",
+ "sic": "5961",
+ "city": "Seattle",
+ "state": "WA",
+ "website": "https://www.amazon.com",
+ "generated_at": "2026-12-04T18:59:57Z",
+ "version": 1,
+ "price": 253.69,
+ "price_date": "2026-12-04",
+ "target": 307.9,
+ "upside": 0.2137,
+ "rating": "Buy",
+ "scenarios": {
+  "bear": 267.46,
+  "base": 307.9,
+  "bull": 358.02
+ },
+ "model_scenarios": {
+  "base": 168.82,
+  "bull": 196.3,
+  "bear": 146.64
+ },
+ "dcf_value": 52.0289785044601,
+ "comps_value": 301.314230906814,
+ "exit_value": 219.365571354249,
+ "model_value": 168.820666124846,
+ "peer_avg_upside": 0.36367097172804447,
+ "anchor_peers": [
+  "CPNG",
+  "VIPS",
+  "CHWY",
+  "W"
+ ],
+ "wacc": 0.1283,
+ "peers": [
+  "CPNG",
+  "VIPS",
+  "CHWY",
+  "W",
+  "QVCG"
+ ],
+ "peer_matches": {
+  "CPNG": "Same industry (Yahoo Finance)",
+  "VIPS": "Same industry (Yahoo Finance)",
+  "CHWY": "Same industry (Yahoo Finance)",
+  "W": "Same industry (Yahoo Finance)",
+  "QVCG": "Same SEC industry code and sector"
+ },
+ "consensus": {
+  "target_mean": 326.34033,
+  "target_median": 328.0,
+  "analysts": 60
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2025",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 201944.0,
+    "prior": 180169.0,
+    "chg": 0.1208587492853932
+   },
+   "operating_income": {
+    "cur": 28076.0,
+    "prior": 17422.0,
+    "chg": 0.6115256572150154
+   },
+   "net_income": {
+    "cur": 20685.0,
+    "prior": 21187.0,
+    "chg": -0.023693774484353614
+   },
+   "eps_diluted": {
+    "cur": 1.89,
+    "prior": 1.95,
+    "chg": -0.03076923076923077
+   },
+   "cfo": {
+    "cur": 42422.0,
+    "prior": 35525.0,
+    "chg": 0.19414496833216055
+   },
+   "capex": {
+    "cur": 77259.0,
+    "prior": 35095.0,
+    "chg": 1.2014247043738426
+   }
+  },
+  "ttm": {
+   "revenue": 797455.0,
+   "operating_income": 104366.0,
+   "net_income": 134779.0,
+   "eps_diluted": 12.37,
+   "cfo": 168300.0,
+   "capex": 215192.0
+  },
+  "fy": {
+   "revenue": 716924.0,
+   "operating_income": 79975.0,
+   "net_income": 134779.0,
+   "eps_diluted": 7.17,
+   "cfo": 168300.0,
+   "capex": 215192.0
+  },
+  "as_of": "2026-09-30",
+  "is_10q": true,
+  "label": "Quarter ended Sep 30, 2026"
+ },
+ "pe_ttm": 20.51,
+ "guidance": {
+  "filed": "2026-10-29",
+  "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+  "sentences": [
+   "\u201cOur AWS investment in functionality and infrastructure is working, with over 39% year-over-year revenue growth in Q3 ($184 billion revenue run rate) and projected revenue growth rates of over 40% both in 2027 and in 2028,\u201d said Andy Jassy, President and CEO, Amazon.",
+   "Net sales are expected to be between $240.0 billion and $247.0 billion, or to grow between 12% and 16% compared with fourth quarter 2025.",
+   "We expect year-over-year advertising revenue to grow in the high teens in fourth quarter 2026.",
+   "Operating income is expected to be between $28.5 billion and $33.5 billion, compared with $25.0 billion in fourth quarter 2025."
+  ],
+  "revenue_growth_range": [
+   0.39,
+   0.39
+  ],
+  "model_growth": 0.1168,
+  "gap": -0.2732,
+  "flag": true
+ },
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-10-30",
+  "accession": "0001018724-26-000040",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+ },
+ "ev_ebitda": 18.6972639947575,
+ "ebitda_margin": 0.203272592352885,
+ "growth_next": 0.1168,
+ "quality": {
+  "grade": "High",
+  "score": 3.0,
+  "reasons": [
+   "clean 10-K data, same-industry peers and a business that fits the DCF"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    574785,
+    637959,
+    716924,
+    800660.7232,
+    876803.55797632,
+    941160.939131782,
+    989818.959684895,
+    1019513.52847544
+   ],
+   "growth": [
+    null,
+    0.109908922466661,
+    0.123777546832947,
+    0.1168,
+    0.0951,
+    0.0733999999999999,
+    0.0517000000000001,
+    0.03
+   ],
+   "gross": [
+    270046,
+    311671,
+    360510,
+    391122.7632832,
+    428318.538071432,
+    459757.118765875,
+    483526.561806071,
+    498032.358660253
+   ],
+   "gm": [
+    0.469820889550006,
+    0.488543934641568,
+    0.502856648682427,
+    0.4885,
+    0.4885,
+    0.4885,
+    0.4885,
+    0.4885
+   ],
+   "ebit": [
+    36852,
+    68593,
+    79975,
+    77824.22229504,
+    85225.3058352984,
+    91480.8432836093,
+    96210.4028813719,
+    99096.714967813
+   ],
+   "ebit_m": [
+    0.0641144079960333,
+    0.107519448742004,
+    0.111552967957552,
+    0.0972,
+    0.0972000000000001,
+    0.0972000000000001,
+    0.0972000000000001,
+    0.0972000000000001
+   ],
+   "ebitda": [
+    85515,
+    121388,
+    145731,
+    170722.12729504,
+    181055.158769279,
+    192057.340064854,
+    202477.094134844,
+    211220.184376764
+   ],
+   "ebitda_m": [
+    0.148777368929252,
+    0.190275550623159,
+    0.203272592352885,
+    0.21322655445457,
+    0.206494552995608,
+    0.20406429132304,
+    0.204559724941319,
+    0.20717742185591
+   ],
+   "ni": [
+    30425,
+    59248,
+    77670,
+    63624.9087620093,
+    70889.0132879071,
+    77314.9417406507,
+    82739.5941023289,
+    87023.9654695447
+   ],
+   "eps": [
+    2.89982844071674,
+    5.52635015390355,
+    7.1737323358271,
+    5.78509942483975,
+    6.34533240160105,
+    6.81287892125406,
+    7.17748701188565,
+    7.43172601041973
+   ]
+  },
+  "bs": {
+   "cash": [
+    73387,
+    78779,
+    86810
+   ],
+   "ta": [
+    527854,
+    624894,
+    818042
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    66808,
+    57640,
+    68396
+   ],
+   "tl": [
+    325979,
+    338924,
+    406977
+   ],
+   "equity": [
+    201875,
+    285970,
+    411065
+   ]
+  },
+  "cf": {
+   "cfo": [
+    84946,
+    115877,
+    139514
+   ],
+   "capex": [
+    -52729,
+    -82999,
+    -131819
+   ],
+   "div": [
+    0,
+    0,
+    0
+   ],
+   "buyback": [
+    0,
+    0,
+    0
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-02-06",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm"
+   },
+   {
+    "filed": "2026-02-06",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm"
+   },
+   {
+    "filed": "2026-02-06",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm"
+   }
+  ],
+  "fcf": [
+   59898.1649087427,
+   58029.288265965,
+   58230.9256556348,
+   59793.0397691648,
+   62174.4850766779
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.1468,
+     0.1251,
+     0.1034,
+     0.0817,
+     0.06
+    ],
+    "growth_delta": [
+     0.030000000000000013,
+     0.029999999999999985,
+     0.03,
+     0.029999999999999992,
+     0.03
+    ],
+    "cogs": 0.5015,
+    "margin_delta": 0.010000000000000009,
+    "tg": 0.03,
+    "exit_factor": 1.1,
+    "model": 196.297634587017,
+    "target": 358.017418851677,
+    "upside": 0.411239776308397
+   },
+   "base": {
+    "growth": [
+     0.1168,
+     0.0951,
+     0.0734,
+     0.0517,
+     0.03
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.5115,
+    "margin_delta": -0.0,
+    "tg": 0.025,
+    "exit_factor": 1,
+    "model": 168.820666124846,
+    "target": 307.903553,
+    "upside": 0.2137
+   },
+   "bear": {
+    "growth": [
+     0.0868,
+     0.0651,
+     0.0434,
+     0.0217,
+     0
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.030000000000000006,
+     -0.030000000000000002,
+     -0.03
+    ],
+    "cogs": 0.5215,
+    "margin_delta": -0.010000000000000009,
+    "tg": 0.02,
+    "exit_factor": 0.9,
+    "model": 146.644223028076,
+    "target": 267.457049742227,
+    "upside": 0.0542672148773202
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 716924,
+   "rev": [
+    800660.7232,
+    876803.55797632,
+    941160.939131782,
+    989818.959684895,
+    1019513.52847544
+   ],
+   "ebit": [
+    77824.22229504,
+    85225.3058352984,
+    91480.8432836093,
+    96210.4028813719,
+    99096.714967813
+   ],
+   "da": [
+    92897.905,
+    95829.8529339808,
+    100576.496781245,
+    106266.691253473,
+    112123.469408951
+   ],
+   "capex": [
+    -104165.96008832,
+    -114072.142892719,
+    -122445.038181045,
+    -128775.446655005,
+    -132638.710054655
+   ],
+   "nwc": [
+    8603.32769408001,
+    7758.95486370701,
+    6558.01713974154,
+    4958.25229436223,
+    3025.87655975675
+   ],
+   "tax": [
+    0.1961,
+    0.1961,
+    0.1961,
+    0.1961,
+    0.1961
+   ],
+   "wacc": 0.128287145523659,
+   "g": 0.025,
+   "ev_ebitda_now": 18.6972639947575,
+   "debt": -68396,
+   "cash": 87469,
+   "nci_ratio": -0.0070999999999999995,
+   "shares": 10813.138,
+   "comps_value": 301.314230906814,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 307.903553,
+   "base_model": 168.820666124846,
+   "price": 253.69,
+   "check": {
+    "dcf": 52.0289785044601,
+    "exit": 219.365571354249,
+    "model": 168.820666124846,
+    "target": 307.903553
+   }
+  },
+  "valuation": {
+   "dcf": 52.0289785044601,
+   "exit": 219.365571354249,
+   "comps": 301.314230906814,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 168.820666124846,
+   "anchor": {
+    "street": 328,
+    "peer_up": 0.3637,
+    "peer_value": 345.957053,
+    "w_model": 0.5,
+    "w_street": 0.25,
+    "w_peer": 0.25,
+    "anchored": 252.899596312423,
+    "band": 0.15,
+    "lo": 307.903553,
+    "hi": 384.010553,
+    "upside": 0.2137
+   },
+   "target": 307.903553
+  },
+  "comps": [
+   {
+    "name": "Coupang, Inc.",
+    "ticker": "CPNG",
+    "price": 16.21,
+    "mcap": 30069.55,
+    "ev": 24399.55,
+    "ebitda": 990,
+    "ev_ebitda": 24.6460101010101,
+    "pe": 147.363636363636
+   },
+   {
+    "name": "Vipshop Holdings Ltd",
+    "ticker": "VIPS",
+    "price": 12.15,
+    "mcap": 6219.828,
+    "ev": 3642.828,
+    "ebitda": 1452.3,
+    "ev_ebitda": 2.50831646354059,
+    "pe": 5.70422535211268
+   },
+   {
+    "name": "Chewy, Inc.",
+    "ticker": "CHWY",
+    "price": 20.16,
+    "mcap": 8584.128,
+    "ev": 7724.028,
+    "ebitda": 383.6,
+    "ev_ebitda": 20.1356308654849,
+    "pe": 38.7692307692308
+   },
+   {
+    "name": "Wayfair Inc.",
+    "ticker": "W",
+    "price": 98.25,
+    "mcap": 12576,
+    "ev": 14372,
+    "ebitda": 322,
+    "ev_ebitda": 44.6335403726708,
+    "pe": null
+   },
+   {
+    "name": "QVC Group, Inc.",
+    "ticker": "QVCG",
+    "price": 9.55,
+    "mcap": 477.5,
+    "ev": 4028.5,
+    "ebitda": -1648,
+    "ev_ebitda": null,
+    "pe": null
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 22.3908204832475,
+   "pe": 38.7692307692308
+  },
+  "comps_self": {
+   "ev_ebitda": 18.6972639947575,
+   "pe": 35.3637392815759
+  },
+  "wacc": {
+   "rf": 0.05018,
+   "beta": 1.46,
+   "erp": 0.055,
+   "ke": 0.13048,
+   "kd_at": 0.0403374779829619,
+   "we": 0.975673473214713,
+   "wd": 0.0243265267852874,
+   "wacc": 0.128287145523659
+  },
+  "sens": {
+   "g": [
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.035
+   ],
+   "wacc": [
+    0.118287145523659,
+    0.123287145523659,
+    0.128287145523659,
+    0.133287145523659,
+    0.138287145523659
+   ],
+   "grid": [
+    [
+     53.6077667627171,
+     55.4057251570531,
+     57.3964173288291,
+     59.6125887773411,
+     62.0948482799673
+    ],
+    [
+     51.2069539952157,
+     52.8100134485749,
+     54.5761725061415,
+     56.5316565824609,
+     58.7086320281887
+    ],
+    [
+     49.0183269674029,
+     50.4541465280964,
+     52.0289785044601,
+     53.7640381451815,
+     55.6850890745184
+    ],
+    [
+     47.0149707443397,
+     48.3063622632457,
+     49.7170099978975,
+     51.2642330757345,
+     52.9688748139257
+    ],
+    [
+     45.1743368458998,
+     46.3402690327748,
+     47.6091195323573,
+     48.9951446507228,
+     50.5153612128869
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-04",
+    229.11
+   ],
+   [
+    "2025-12-11",
+    230.28
+   ],
+   [
+    "2025-12-18",
+    226.76
+   ],
+   [
+    "2025-12-26",
+    232.52
+   ],
+   [
+    "2026-01-05",
+    233.06
+   ],
+   [
+    "2026-01-12",
+    246.47
+   ],
+   [
+    "2026-01-20",
+    231.0
+   ],
+   [
+    "2026-01-27",
+    244.68
+   ],
+   [
+    "2026-02-03",
+    238.62
+   ],
+   [
+    "2026-02-10",
+    206.96
+   ],
+   [
+    "2026-02-18",
+    204.79
+   ],
+   [
+    "2026-02-25",
+    210.64
+   ],
+   [
+    "2026-03-04",
+    216.82
+   ],
+   [
+    "2026-03-11",
+    212.65
+   ],
+   [
+    "2026-03-18",
+    209.87
+   ],
+   [
+    "2026-03-25",
+    211.71
+   ],
+   [
+    "2026-04-01",
+    210.57
+   ],
+   [
+    "2026-04-09",
+    233.65
+   ],
+   [
+    "2026-04-16",
+    249.7
+   ],
+   [
+    "2026-04-23",
+    255.08
+   ],
+   [
+    "2026-04-30",
+    265.06
+   ],
+   [
+    "2026-05-07",
+    271.17
+   ],
+   [
+    "2026-05-14",
+    267.22
+   ],
+   [
+    "2026-05-21",
+    268.46
+   ],
+   [
+    "2026-05-29",
+    270.64
+   ],
+   [
+    "2026-06-05",
+    246.03
+   ],
+   [
+    "2026-06-12",
+    238.55
+   ],
+   [
+    "2026-06-22",
+    232.79
+   ],
+   [
+    "2026-06-29",
+    240.14
+   ],
+   [
+    "2026-07-07",
+    245.98
+   ],
+   [
+    "2026-07-14",
+    247.49
+   ],
+   [
+    "2026-07-21",
+    247.55
+   ],
+   [
+    "2026-07-28",
+    230.86
+   ],
+   [
+    "2026-08-04",
+    277.42
+   ],
+   [
+    "2026-08-11",
+    272.27
+   ],
+   [
+    "2026-08-18",
+    259.45
+   ],
+   [
+    "2026-08-25",
+    261.06
+   ],
+   [
+    "2026-09-01",
+    254.92
+   ],
+   [
+    "2026-09-09",
+    252.4
+   ],
+   [
+    "2026-09-16",
+    245.96
+   ],
+   [
+    "2026-09-23",
+    249.27
+   ],
+   [
+    "2026-09-30",
+    249.15
+   ],
+   [
+    "2026-10-07",
+    259.92
+   ],
+   [
+    "2026-10-14",
+    254.08
+   ],
+   [
+    "2026-10-21",
+    262.37
+   ],
+   [
+    "2026-10-28",
+    254.6
+   ],
+   [
+    "2026-11-04",
+    266.03
+   ],
+   [
+    "2026-11-11",
+    266.17
+   ],
+   [
+    "2026-11-18",
+    267.74
+   ],
+   [
+    "2026-11-25",
+    244.43
+   ],
+   [
+    "2026-12-03",
+    258.78
+   ],
+   [
+    "2026-12-04",
+    253.69
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-02-06",
+   "price_date": "2026-12-04",
+   "generated_at": "2026-12-04T18:59:57Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": 0.1061,
+   "growth_act": 0.1099,
+   "rev_fc": 635757.5,
+   "rev_act": 637959.0,
+   "rev_err": -0.0035,
+   "gm_fc": 0.4381,
+   "gm_act": 0.4885,
+   "gm_err_pts": -0.0505
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.1141,
+   "growth_act": 0.1238,
+   "rev_fc": 710746.6,
+   "rev_act": 716924.0,
+   "rev_err": -0.0086,
+   "gm_fc": 0.4698,
+   "gm_act": 0.5029,
+   "gm_err_pts": -0.033
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-04",
+   "version": 1,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    800660.7232,
+    876803.558,
+    941160.9391,
+    989818.9597,
+    1019513.5285
+   ],
+   "gm": [
+    0.4885,
+    0.4885,
+    0.4885,
+    0.4885,
+    0.4885
+   ],
+   "ebit_m": [
+    0.0972,
+    0.0972,
+    0.0972,
+    0.0972,
+    0.0972
+   ],
+   "eps": [
+    5.7851,
+    6.3453,
+    6.8129,
+    7.1775,
+    7.4317
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Billionaire who sued Zuckerberg considers Amazon over Cloudflare",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/billionaire-sued-zuckerberg-considers-amazon-180358098.html",
+    "published": "2026-12-04T18:03:58Z",
+    "tickers": [
+     "META",
+     "AMZN",
+     "BTC-USD",
+     "NET",
+     "GEMI"
+    ]
+   },
+   {
+    "title": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle\u2014Why Search Is Losing the Institutional Crowd",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/billionaires-sold-alphabet-piled-amazon-174526025.html",
+    "published": "2026-12-04T17:45:26Z",
+    "tickers": [
+     "GOOGN",
+     "ORCL",
+     "AMZN"
+    ]
+   },
+   {
+    "title": "Amazon cuts hundreds more jobs, hits popular reading platform",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/technology/articles/amazon-cuts-hundreds-more-jobs-171700770.html",
+    "published": "2026-12-04T17:17:00Z",
+    "tickers": [
+     "AMZN"
+    ]
+   },
+   {
+    "title": "Amazon vs. Alphabet: Which Is the Better AI Stock to Own for the Next 10 Years?",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/technology/ai/articles/amazon-vs-alphabet-better-ai-170502215.html",
+    "published": "2026-12-04T17:05:02Z",
+    "tickers": [
+     "GOOGN",
+     "AMZN",
+     "NVDA"
+    ]
+   },
+   {
+    "title": "Amazon Claims Bill Backed by NYC Mayor Mamdani \u2018Threatens\u2019 5,000 Jobs After Warning Customers of $5 Fee",
+    "publisher": "First for Money",
+    "url": "https://finance.yahoo.com/economy/policy/articles/amazon-claims-bill-backed-nyc-170034300.html",
+    "published": "2026-12-04T17:00:34Z",
+    "tickers": [
+     "AMZN"
+    ]
+   },
+   {
+    "title": "Inside Amazon\u2019s latest interim carbon intensity goal",
+    "publisher": "ESG Dive",
+    "url": "https://finance.yahoo.com/energy/articles/inside-amazon-latest-interim-carbon-164000663.html",
+    "published": "2026-12-04T16:40:00Z",
+    "tickers": [
+     "AMZN"
+    ]
+   },
+   {
+    "title": "Amazon retail division sees job cuts, again",
+    "publisher": "Retail Dive",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-retail-division-sees-job-162400830.html",
+    "published": "2026-12-04T16:24:00Z",
+    "tickers": [
+     "AMZN"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-04T19:00:12Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-04",
+   "version": 1,
+   "price": 253.69,
+   "target": 307.9,
+   "rating": "Buy"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/AMZN_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/AMZN_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/AMZN_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-04T18:59:57Z"
+}
