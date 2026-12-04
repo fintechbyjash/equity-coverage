@@ -1,13 +1,14 @@
 {
- "updated_at": "2026-12-04T11:03:04Z",
- "count": 23,
+ "updated_at": "2026-12-04T18:36:08Z",
+ "count": 24,
  "sectors": {
   "Consumer Discretionary": [
    "F",
    "SN",
    "TSLA",
    "TXRH",
-   "VSXY"
+   "VSXY",
+   "WMT"
   ],
   "Consumer Staples": [
    "BUD",
@@ -39,6 +40,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "WMT",
+   "name": "Walmart Inc.",
+   "cik": 104169,
+   "sector": "Consumer Discretionary",
+   "industry": "Retail-Variety Stores",
+   "exchange": "Nasdaq",
+   "sic": "5331",
+   "city": "Bentonville",
+   "state": "AR",
+   "website": "https://www.stock.walmart.com",
+   "generated_at": "2026-12-04T18:35:55Z",
+   "version": 1,
+   "price": 126.51,
+   "price_date": "2026-12-04",
+   "target": 110.41,
+   "upside": -0.1273,
+   "rating": "Sell",
+   "scenarios": {
+    "bear": 77.78,
+    "base": 110.41,
+    "bull": 154.96
+   },
+   "model_scenarios": {
+    "base": 76.84,
+    "bull": 107.85,
+    "bear": 54.14
+   },
+   "dcf_value": 39.0140172557832,
+   "comps_value": 62.4995068081325,
+   "exit_value": 121.844994521065,
+   "model_value": 76.8435060723657,
+   "peer_avg_upside": 0.022657032510250752,
+   "anchor_peers": [
+    "COST",
+    "TGT",
+    "DG",
+    "BJ",
+    "DLTR"
+   ],
+   "wacc": 0.0769,
+   "peers": [
+    "COST",
+    "TGT",
+    "DG",
+    "BJ",
+    "DLTR"
+   ],
+   "peer_matches": {
+    "COST": "Same industry (Yahoo Finance)",
+    "TGT": "Same industry (Yahoo Finance)",
+    "DG": "Same industry (Yahoo Finance)",
+    "BJ": "Same industry (Yahoo Finance)",
+    "DLTR": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 136.80489,
+    "target_median": 140.0,
+    "analysts": 41
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 48.29,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-30",
+    "accession": "0000104169-26-000174",
+    "period": "2026-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm"
+   },
+   "ev_ebitda": 23.3761388139366,
+   "ebitda_margin": 0.0617362370173439,
+   "growth_next": 0.049,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.0638,
+     "growth_act": 0.0507,
+     "rev_fc": 689452.1,
+     "rev_act": 680985.0,
+     "rev_err": 0.0124,
+     "gm_fc": 0.2438,
+     "gm_act": 0.2485,
+     "gm_err_pts": -0.0048
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.0555,
+     "growth_act": 0.0473,
+     "rev_fc": 718758.6,
+     "rev_act": 713163.0,
+     "rev_err": 0.0078,
+     "gm_fc": 0.2438,
+     "gm_act": 0.2493,
+     "gm_err_pts": -0.0055
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WMT/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WMT/WMT_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WMT/WMT_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WMT/WMT_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-04T18:35:55Z"
+  },
   {
    "ticker": "VSXY",
    "name": "Victoria's Secret & Co.",
