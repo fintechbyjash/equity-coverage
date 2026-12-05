@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T03:38:34Z",
+ "updated_at": "2026-12-05T18:29:58Z",
  "count": 25,
  "sectors": {
   "Consumer Discretionary": [
@@ -41,6 +41,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy Corp",
+   "cik": 1664703,
+   "sector": "Industrials",
+   "industry": "Electrical Industrial Apparatus",
+   "exchange": "NYSE",
+   "sic": "3620",
+   "city": "San Jose",
+   "state": "CA",
+   "website": "https://www.bloomenergy.com",
+   "generated_at": "2026-12-05T18:29:40Z",
+   "version": 15,
+   "price": 215.51,
+   "price_date": "2026-12-04",
+   "target": 274.78,
+   "upside": 0.275,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 202.56,
+    "base": 274.78,
+    "bull": 380.68
+   },
+   "model_scenarios": {
+    "base": 3.47,
+    "bull": 4.81,
+    "bear": 2.56
+   },
+   "dcf_value": -2.02435419187636,
+   "comps_value": 9.42522372032522,
+   "exit_value": 5.98575314245968,
+   "model_value": 3.46960432429837,
+   "peer_avg_upside": 0.4249593317373897,
+   "anchor_peers": [
+    "PLUG",
+    "EAF",
+    "VRT",
+    "WWD",
+    "FELE"
+   ],
+   "wacc": 0.1026,
+   "peers": [
+    "PLUG",
+    "EAF",
+    "VRT",
+    "WWD",
+    "FELE"
+   ],
+   "peer_matches": {
+    "PLUG": "Same industry (Yahoo Finance)",
+    "EAF": "Same industry (Yahoo Finance)",
+    "VRT": "Same industry (Yahoo Finance)",
+    "WWD": "Same SEC industry code and sector",
+    "FELE": "Related SEC industry code, same sector"
+   },
+   "consensus": {
+    "target_mean": 278.73077,
+    "target_median": 290.5,
+    "analysts": 26
+   },
+   "beta_source": "default 1.0",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 130.61,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-22",
+    "accession": "0001628280-26-066931",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
+   },
+   "ev_ebitda": 517.806976444459,
+   "ebitda_margin": 0.0609527498599304,
+   "growth_next": 0.12,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.12,
+     "growth_act": 0.1053,
+     "rev_fc": 1493.5,
+     "rev_act": 1473.9,
+     "rev_err": 0.0133,
+     "gm_fc": 0.1483,
+     "gm_act": 0.2746,
+     "gm_err_pts": -0.1262
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.1087,
+     "growth_act": 0.3733,
+     "rev_fc": 1634.0,
+     "rev_act": 2024.0,
+     "rev_err": -0.1927,
+     "gm_fc": 0.1483,
+     "gm_act": 0.2902,
+     "gm_err_pts": -0.1419
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_v15.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_tearsheet_v15.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v15.pdf"
+   },
+   "times_generated": 2,
+   "first_generated_at": "2026-11-24T02:49:22Z"
+  },
   {
    "ticker": "AMZN",
    "name": "Amazon COM Inc",
@@ -687,135 +804,6 @@
     "accession": "0001652044-26-000084",
     "period": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
-   }
-  },
-  {
-   "ticker": "BE",
-   "name": "Bloom Energy Corp",
-   "cik": 1664703,
-   "sector": "Industrials",
-   "industry": "Electrical Industrial Apparatus",
-   "exchange": "NYSE",
-   "sic": "3620",
-   "city": "San Jose",
-   "state": "CA",
-   "website": "https://www.bloomenergy.com",
-   "generated_at": "2026-12-03T00:29:35Z",
-   "version": 14,
-   "price": 225.79,
-   "price_date": "2026-12-02",
-   "target": 280.97,
-   "upside": 0.2444,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 207.09,
-    "base": 280.97,
-    "bull": 389.3
-   },
-   "model_scenarios": {
-    "base": 3.46,
-    "bull": 4.8,
-    "bear": 2.55
-   },
-   "dcf_value": -2.01534010851045,
-   "comps_value": 9.40508771168695,
-   "exit_value": 5.96539948490034,
-   "model_value": 3.46104129289335,
-   "peer_avg_upside": 0.394394236657958,
-   "anchor_peers": [
-    "PLUG",
-    "EAF",
-    "VRT",
-    "WWD",
-    "FELE"
-   ],
-   "wacc": 0.1033,
-   "peers": [
-    "PLUG",
-    "EAF",
-    "VRT",
-    "WWD",
-    "FELE"
-   ],
-   "peer_matches": {
-    "PLUG": "Same industry (Yahoo Finance)",
-    "EAF": "Same industry (Yahoo Finance)",
-    "VRT": "Same industry (Yahoo Finance)",
-    "WWD": "Same SEC industry code and sector",
-    "FELE": "Related SEC industry code, same sector"
-   },
-   "consensus": {
-    "target_mean": 278.73077,
-    "target_median": 290.5,
-    "analysts": 26
-   },
-   "beta_source": "default 1.0",
-   "fiscal_year": "FY2025",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 136.84,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-10-22",
-    "accession": "0001628280-26-066931",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
-   },
-   "ev_ebitda": 542.443462080929,
-   "ebitda_margin": 0.0609527498599304,
-   "growth_next": 0.12,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.12,
-     "growth_act": 0.1053,
-     "rev_fc": 1493.5,
-     "rev_act": 1473.9,
-     "rev_err": 0.0133,
-     "gm_fc": 0.1483,
-     "gm_act": 0.2746,
-     "gm_err_pts": -0.1262
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.1087,
-     "growth_act": 0.3733,
-     "rev_fc": 1634.0,
-     "rev_act": 2024.0,
-     "rev_err": -0.1927,
-     "gm_fc": 0.1483,
-     "gm_act": 0.2902,
-     "gm_err_pts": -0.1419
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_v14.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_tearsheet_v14.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v14.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-11-24T02:49:22Z",
-   "mark": {
-    "price": 215.51,
-    "date": "2026-12-04"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-22",
-    "accession": "0001628280-26-066931",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
    }
   },
   {
