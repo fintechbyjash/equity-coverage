@@ -1003,5 +1003,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/AMZN_report_v1.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-04T18:59:57Z"
+ "first_generated_at": "2026-12-04T18:59:57Z",
+ "mark": {
+  "price": 254.52,
+  "date": "2026-12-04"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-10-30",
+  "accession": "0001018724-26-000040",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+ }
 }
