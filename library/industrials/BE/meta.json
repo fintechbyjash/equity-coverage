@@ -9,28 +9,28 @@
  "city": "San Jose",
  "state": "CA",
  "website": "https://www.bloomenergy.com",
- "generated_at": "2026-12-03T00:29:35Z",
- "version": 14,
- "price": 225.79,
- "price_date": "2026-12-02",
- "target": 280.97,
- "upside": 0.2444,
+ "generated_at": "2026-12-05T18:29:40Z",
+ "version": 15,
+ "price": 215.51,
+ "price_date": "2026-12-04",
+ "target": 274.78,
+ "upside": 0.275,
  "rating": "Buy",
  "scenarios": {
-  "bear": 207.09,
-  "base": 280.97,
-  "bull": 389.3
+  "bear": 202.56,
+  "base": 274.78,
+  "bull": 380.68
  },
  "model_scenarios": {
-  "base": 3.46,
-  "bull": 4.8,
-  "bear": 2.55
+  "base": 3.47,
+  "bull": 4.81,
+  "bear": 2.56
  },
- "dcf_value": -2.01534010851045,
- "comps_value": 9.40508771168695,
- "exit_value": 5.96539948490034,
- "model_value": 3.46104129289335,
- "peer_avg_upside": 0.394394236657958,
+ "dcf_value": -2.02435419187636,
+ "comps_value": 9.42522372032522,
+ "exit_value": 5.98575314245968,
+ "model_value": 3.46960432429837,
+ "peer_avg_upside": 0.4249593317373897,
  "anchor_peers": [
   "PLUG",
   "EAF",
@@ -38,7 +38,7 @@
   "WWD",
   "FELE"
  ],
- "wacc": 0.1033,
+ "wacc": 0.1026,
  "peers": [
   "PLUG",
   "EAF",
@@ -105,7 +105,7 @@
   "is_10q": true,
   "label": "Quarter ended Sep 30, 2026"
  },
- "pe_ttm": 136.84,
+ "pe_ttm": 130.61,
  "guidance": {
   "filed": "2026-10-22",
   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
@@ -127,7 +127,7 @@
   "period": "2026-09-30",
   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
  },
- "ev_ebitda": 542.443462080929,
+ "ev_ebitda": 517.806976444459,
  "ebitda_margin": 0.0609527498599304,
  "growth_next": 0.12,
  "quality": {
@@ -234,21 +234,21 @@
     -307.937,
     -27.203,
     -87.14,
-    84.538830048,
-    84.5902248900559,
-    84.4242821941652,
-    84.2312350982149,
-    84.2352086175013
+    83.213611728,
+    83.2345872913109,
+    83.0332961560932,
+    82.7957495994437,
+    82.7416053536816
    ],
    "eps": [
     -1.44788203929829,
     -0.119644624282541,
     -0.362476185722249,
-    0.341413690514989,
-    0.331671117270534,
-    0.321379097082669,
-    0.311305069902519,
-    0.30225218969846
+    0.336061739498961,
+    0.326355776903795,
+    0.316084011055854,
+    0.305999746847266,
+    0.296892852855357
    ]
   },
   "bs": {
@@ -349,9 +349,9 @@
     "margin_delta": 0.010000000000000009,
     "tg": 0.03,
     "exit_factor": 1.1,
-    "model": 4.79547911806648,
-    "target": 389.304953241546,
-    "upside": 0.724190412514046
+    "model": 4.80685683092918,
+    "target": 380.678937417415,
+    "upside": 0.76640962098007
    },
    "base": {
     "growth": [
@@ -372,9 +372,9 @@
     "margin_delta": -0.0,
     "tg": 0.025,
     "exit_factor": 1,
-    "model": 3.46104129289335,
-    "target": 280.973076,
-    "upside": 0.2444
+    "model": 3.46960432429837,
+    "target": 274.77525,
+    "upside": 0.275
    },
    "bear": {
     "growth": [
@@ -395,9 +395,9 @@
     "margin_delta": -0.010000000000000009,
     "tg": 0.02,
     "exit_factor": 0.9,
-    "model": 2.55093506811464,
-    "target": 207.089142286788,
-    "upside": -0.0828241184871427
+    "model": 2.55774337547636,
+    "target": 202.560439099777,
+    "upside": -0.0600879815332163
    }
   },
   "dcf_inputs": {
@@ -444,49 +444,49 @@
     0,
     0
    ],
-   "wacc": 0.103282296371825,
+   "wacc": 0.10263324745827,
    "g": 0.025,
-   "ev_ebitda_now": 542.443462080929,
+   "ev_ebitda_now": 517.806976444459,
    "debt": -2617.879,
    "cash": 2464.145,
    "nci_ratio": -0.0,
    "shares": 295.657,
-   "comps_value": 9.40508771168695,
+   "comps_value": 9.42522372032522,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 280.973076,
-   "base_model": 3.46104129289335,
-   "price": 225.79,
+   "anchored_base": 274.77525,
+   "base_model": 3.46960432429837,
+   "price": 215.51,
    "check": {
-    "dcf": -2.01534010851045,
-    "exit": 5.96539948490034,
-    "model": 3.46104129289335,
-    "target": 280.973076
+    "dcf": -2.02435419187636,
+    "exit": 5.98575314245968,
+    "model": 3.46960432429837,
+    "target": 274.77525
    }
   },
   "valuation": {
-   "dcf": -2.01534010851045,
-   "exit": 5.96539948490034,
-   "comps": 9.40508771168695,
+   "dcf": -2.02435419187636,
+   "exit": 5.98575314245968,
+   "comps": 9.42522372032522,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 3.46104129289335,
+   "model_value": 3.46960432429837,
    "anchor": {
     "street": 290.5,
-    "peer_up": 0.3944,
-    "peer_value": 314.841576,
+    "peer_up": 0.425,
+    "peer_value": 307.10175,
     "w_model": 0.5,
     "w_street": 0.25,
     "w_peer": 0.25,
-    "anchored": 153.065914646447,
+    "anchored": 151.135239662149,
     "band": 0.15,
-    "lo": 280.973076,
-    "hi": 348.710076,
-    "upside": 0.2444
+    "lo": 274.77525,
+    "hi": 339.42825,
+    "upside": 0.275
    },
-   "target": 280.973076
+   "target": 274.77525
   },
   "comps": [
    {
@@ -502,9 +502,9 @@
    {
     "name": "Graftech International Ltd",
     "ticker": "EAF",
-    "price": 8.1,
-    "mcap": 217.89,
-    "ev": 1174.19,
+    "price": 7.64,
+    "mcap": 205.516,
+    "ev": 1161.816,
     "ebitda": -15.4,
     "ev_ebitda": null,
     "pe": null
@@ -512,51 +512,51 @@
    {
     "name": "Vertiv Holdings Co",
     "ticker": "VRT",
-    "price": 202.97,
-    "mcap": 78155.6282,
-    "ev": 79340.2282,
+    "price": 191.54,
+    "mcap": 73754.3924,
+    "ev": 74938.9924,
     "ebitda": 2138.3,
-    "ev_ebitda": 37.1043484076135,
-    "pe": 59.5219941348974
+    "ev_ebitda": 35.0460610765561,
+    "pe": 56.1700879765396
    },
    {
     "name": "Woodward, Inc.",
     "ticker": "WWD",
-    "price": 365.06,
-    "mcap": 21297.6004,
-    "ev": 21929.2004,
+    "price": 365.82,
+    "mcap": 21341.9388,
+    "ev": 21973.5388,
     "ebitda": 918.8,
-    "ev_ebitda": 23.8672185459295,
-    "pe": 38.4678609062171
+    "ev_ebitda": 23.9154754026992,
+    "pe": 38.5479452054795
    },
    {
     "name": "Franklin Electric Co Inc",
     "ticker": "FELE",
-    "price": 101.8,
-    "mcap": 4496.506,
-    "ev": 4563.806,
+    "price": 101.11,
+    "mcap": 4466.0287,
+    "ev": 4533.3287,
     "ebitda": 331.9,
-    "ev_ebitda": 13.7505453449834,
-    "pe": 31.6149068322981
+    "ev_ebitda": 13.6587185899367,
+    "pe": 31.4006211180124
    }
   ],
   "comps_median": {
-   "ev_ebitda": 23.8672185459295,
-   "pe": 38.4678609062171
+   "ev_ebitda": 23.9154754026992,
+   "pe": 38.5479452054795
   },
   "comps_self": {
-   "ev_ebitda": 542.443462080929,
-   "pe": -622.909887307781
+   "ev_ebitda": 517.806976444459,
+   "pe": -594.549403488639
   },
   "wacc": {
-   "rf": 0.05076,
+   "rf": 0.05022,
    "beta": 1,
    "erp": 0.055,
-   "ke": 0.10576,
-   "kd_at": 0.0401004,
-   "we": 0.962264411781758,
-   "wd": 0.0377355882182424,
-   "wacc": 0.103282296371825
+   "ke": 0.10522,
+   "kd_at": 0.0396738,
+   "we": 0.960535430860517,
+   "wd": 0.0394645691394826,
+   "wacc": 0.10263324745827
   },
   "sens": {
    "g": [
@@ -567,270 +567,267 @@
     0.035
    ],
    "wacc": [
-    0.0932822963718255,
-    0.0982822963718255,
-    0.103282296371825,
-    0.108282296371825,
-    0.113282296371825
+    0.0926332474582697,
+    0.0976332474582697,
+    0.10263324745827,
+    0.10763324745827,
+    0.11263324745827
    ],
    "grid": [
     [
-     -2.05806099302986,
-     -2.1112104983938,
-     -2.17214379372791,
-     -2.24270589503583,
-     -2.32537494917514
+     -2.06742361547442,
+     -2.12162498438567,
+     -2.18384036577572,
+     -2.25598903083137,
+     -2.34065627990536
     ],
     [
-     -1.99055780936253,
-     -2.03647961280566,
-     -2.08866784152701,
-     -2.14849908044199,
-     -2.21778497608488
+     -1.99888596239276,
+     -2.04566588819439,
+     -2.09888638046368,
+     -2.15997585644576,
+     -2.23081885447263
     ],
     [
-     -1.93025817788872,
-     -1.97024512108659,
-     -2.01534010851045,
-     -2.06658869505121,
-     -2.12534268039427
+     -1.9377218372058,
+     -1.97841702488693,
+     -2.02435419187636,
+     -2.07661589598851,
+     -2.13660482096854
     ],
     [
-     -1.87601387367448,
-     -1.91107425882257,
-     -1.95034446846823,
-     -1.99463116478659,
-     -2.04496116194443
+     -1.88274748495233,
+     -1.91839845799013,
+     -1.95836379287797,
+     -2.00347709415859,
+     -2.05480150438165
     ],
     [
-     -1.82691005143177,
-     -1.85784115255282,
-     -1.89227591209603,
-     -1.93084537505682,
-     -1.97434180934424
+     -1.83302135879328,
+     -1.86444947561435,
+     -1.89946391586091,
+     -1.93871568688213,
+     -1.98302350957018
     ]
    ]
   },
   "price_history": [
    [
-    "2025-12-03",
-    102.5
+    "2025-12-05",
+    119.18
    ],
    [
-    "2025-12-10",
-    101.29
+    "2025-12-12",
+    94.98
    ],
    [
-    "2025-12-17",
-    76.97
+    "2025-12-19",
+    88.82
    ],
    [
-    "2025-12-24",
-    91.88
+    "2025-12-29",
+    88.41
    ],
    [
-    "2026-01-02",
-    98.69
+    "2026-01-06",
+    103.05
    ],
    [
-    "2026-01-09",
-    134.07
+    "2026-01-13",
+    139.77
    ],
    [
-    "2026-01-16",
-    149.5
+    "2026-01-21",
+    150.56
    ],
    [
-    "2026-01-26",
-    139.62
+    "2026-01-28",
+    165.39
    ],
    [
-    "2026-02-02",
-    156.13
+    "2026-02-04",
+    147.35
    ],
    [
-    "2026-02-09",
-    155.17
+    "2026-02-11",
+    155.54
    ],
    [
-    "2026-02-17",
-    145.32
+    "2026-02-19",
+    159.0
    ],
    [
-    "2026-02-24",
-    166.2
+    "2026-02-26",
+    168.57
    ],
    [
-    "2026-03-03",
-    153.02
+    "2026-03-05",
+    159.99
    ],
    [
-    "2026-03-10",
-    154.0
+    "2026-03-12",
+    157.17
    ],
    [
-    "2026-03-17",
-    160.05
+    "2026-03-19",
+    166.69
    ],
    [
-    "2026-03-24",
-    145.88
+    "2026-03-26",
+    133.52
    ],
    [
-    "2026-03-31",
-    135.49
+    "2026-04-02",
+    135.63
    ],
    [
-    "2026-04-08",
-    146.78
+    "2026-04-10",
+    166.7
    ],
    [
-    "2026-04-15",
-    213.84
+    "2026-04-17",
+    207.86
    ],
    [
-    "2026-04-22",
-    229.75
+    "2026-04-24",
+    231.17
    ],
    [
-    "2026-04-29",
-    287.97
+    "2026-05-01",
+    290.52
    ],
    [
-    "2026-05-06",
-    285.47
+    "2026-05-08",
+    261.03
    ],
    [
-    "2026-05-13",
-    289.76
+    "2026-05-15",
+    275.95
    ],
    [
-    "2026-05-20",
-    282.31
+    "2026-05-22",
+    302.49
    ],
    [
-    "2026-05-28",
-    290.01
+    "2026-06-01",
+    273.51
    ],
    [
-    "2026-06-04",
-    291.37
+    "2026-06-08",
+    253.57
    ],
    [
-    "2026-06-11",
-    248.88
+    "2026-06-15",
+    274.5
    ],
    [
-    "2026-06-18",
-    328.91
+    "2026-06-23",
+    321.98
    ],
    [
-    "2026-06-26",
-    252.02
+    "2026-06-30",
+    302.7
    ],
    [
-    "2026-07-06",
-    295.05
+    "2026-07-08",
+    254.29
    ],
    [
-    "2026-07-13",
-    233.49
+    "2026-07-15",
+    239.38
    ],
    [
-    "2026-07-20",
-    197.06
+    "2026-07-22",
+    218.22
    ],
    [
-    "2026-07-27",
-    188.18
+    "2026-07-29",
+    163.75
    ],
    [
-    "2026-08-03",
-    218.32
+    "2026-08-05",
+    234.33
    ],
    [
-    "2026-08-10",
-    210.63
+    "2026-08-12",
+    237.16
    ],
    [
-    "2026-08-17",
-    232.16
+    "2026-08-19",
+    206.63
    ],
    [
-    "2026-08-24",
-    204.02
+    "2026-08-26",
+    218.21
    ],
    [
-    "2026-08-31",
-    206.3
+    "2026-09-02",
+    217.28
    ],
    [
-    "2026-09-08",
-    277.22
+    "2026-09-10",
+    258.49
    ],
    [
-    "2026-09-15",
-    259.35
+    "2026-09-17",
+    280.76
    ],
    [
-    "2026-09-22",
-    276.53
+    "2026-09-24",
+    266.65
    ],
    [
-    "2026-09-29",
-    291.25
+    "2026-10-01",
+    277.58
    ],
    [
-    "2026-10-06",
-    295.78
+    "2026-10-08",
+    272.82
    ],
    [
-    "2026-10-13",
-    263.45
+    "2026-10-15",
+    236.3
    ],
    [
-    "2026-10-20",
-    222.65
+    "2026-10-22",
+    217.77
    ],
    [
-    "2026-10-27",
-    218.5
+    "2026-10-29",
+    222.3
    ],
    [
-    "2026-11-03",
-    214.01
+    "2026-11-05",
+    167.52
    ],
    [
-    "2026-11-10",
-    185.42
+    "2026-11-12",
+    201.93
    ],
    [
-    "2026-11-17",
-    173.46
+    "2026-11-19",
+    168.11
    ],
    [
-    "2026-11-24",
-    156.41
+    "2026-11-27",
+    163.02
    ],
    [
-    "2026-12-02",
-    225.79
+    "2026-12-04",
+    215.51
    ]
   ],
   "dates": {
    "tenk_filed": "2026-02-09",
-   "price_date": "2026-12-02",
-   "generated_at": "2026-12-03T00:29:35Z"
+   "price_date": "2026-12-04",
+   "generated_at": "2026-12-05T18:29:40Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1664703&type=10-K"
  },
  "changes": [
-  "Target rose from $8.21 to $280.97 (+3322.3%) since v13 on 2026-12-02.",
-  "Model value (DCF, exit multiple and comps) moved -53.6% to $3.46.",
-  "Peer set changed: added FELE; removed FPS.",
-  "Peers' average analyst upside went from 49.4% to 39.4%.",
-  "WACC moved from 9.85% to 10.33%.",
-  "Rating changed from Not rated to Buy."
+  "Target fell from $280.97 to $274.78 (-2.2%) since v14 on 2026-12-03.",
+  "Share price moved -4.6% ($225.79 to $215.51), which moves the peer-relative value and the anchoring band with it.",
+  "Peers' average analyst upside went from 39.4% to 42.5%."
  ],
  "backtest": [
   {
@@ -862,8 +859,8 @@
  "forecasts": [
   {
    "base_fy": "FY2025",
-   "made": "2026-12-03",
-   "version": 14,
+   "made": "2026-12-05",
+   "version": 15,
    "years": [
     "FY2026",
     "FY2027",
@@ -893,31 +890,32 @@
     0.0156
    ],
    "eps": [
-    0.3414,
-    0.3317,
-    0.3214,
-    0.3113,
-    0.3023
+    0.3361,
+    0.3264,
+    0.3161,
+    0.306,
+    0.2969
    ]
   }
  ],
  "news": {
   "items": [
    {
-    "title": "If You\u2019d Invested $1,000 in Bloom Energy 8 Years Ago, Here\u2019s What You\u2019d Have Today",
-    "publisher": "Motley Fool",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/d-invested-1-000-bloom-191502867.html",
-    "published": "2026-12-02T19:15:02Z",
+    "title": "Bloom Energy Is Up 148% in 2026, Now \u201ca Standard for AI Onsite Power.\u201d Take Profits, or Buy More?",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-148-2026-now-165101481.html",
+    "published": "2026-12-05T16:51:01Z",
     "tickers": [
      "BE",
-     "NVDA"
+     "SPCX",
+     "ORCL"
     ]
    },
    {
-    "title": "What Triggered Bloom Energy Stock's Move?",
-    "publisher": "Trefis",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/triggered-bloom-energy-stocks-move-174727047.html",
-    "published": "2026-12-02T17:47:27Z",
+    "title": "Why Bloom Energy Stock Surged This Week",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-surged-154510564.html",
+    "published": "2026-12-05T15:45:10Z",
     "tickers": [
      "BE",
      "SPCX",
@@ -925,77 +923,68 @@
     ]
    },
    {
-    "title": "Bloom Energy\u2019s 138% Growth Attacks the Real AI Bottleneck\u2014While Vertiv Just Cools What Already Has Power",
-    "publisher": "24/7 Wall St.",
-    "url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-138-growth-attacks-174516374.html",
-    "published": "2026-12-02T17:45:16Z",
+    "title": "Bloom Energy (BE) Is Under Investigation Over Scandium Supply Chain Disclosures",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-under-investigation-over-151400335.html",
+    "published": "2026-12-05T15:14:00Z",
     "tickers": [
-     "BE",
-     "VRT",
-     "ORCL",
-     "NVDA"
+     "BE"
     ]
    },
    {
-    "title": "Bloom Energy\u2019s 2027 Bull Case: A 4.3GW SpaceX Catalyst Could Turn Today\u2019s ~$220 Price Into $350",
-    "publisher": "24/7 Wall St.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-2027-bull-case-174510833.html",
-    "published": "2026-12-02T17:45:10Z",
-    "tickers": [
-     "BE",
-     "SPCX",
-     "ORCL",
-     "AEP",
-     "GOOGN"
-    ]
-   },
-   {
-    "title": "Bloom Energy Just Gained 43% in a Week. Is SpaceX\u2019s 4.3GW Plan Really That Good?",
+    "title": "Redburn Sees a \u201cSubstantial Oversupply\u201d of Gas Turbines. Bloom Energy Has a Big Problem",
     "publisher": "TIKR",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-just-gained-43-152038160.html",
-    "published": "2026-12-02T15:20:38Z",
+    "url": "https://finance.yahoo.com/energy/articles/redburn-sees-substantial-oversupply-gas-145147420.html",
+    "published": "2026-12-05T14:51:47Z",
     "tickers": [
      "BE",
-     "SPCX",
-     "ORCL",
-     "GEV"
+     "BKR"
     ]
    },
    {
-    "title": "Is Bloom Energy Stock Still A Buy Today?",
-    "publisher": "Trefis",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-still-buy-151203761.html",
-    "published": "2026-12-02T15:12:03Z",
+    "title": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy\u2019s 328 MW of Fuel Cells Replace Them",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/energy/articles/vineland-lawsuit-targets-62-gas-041140576.html",
+    "published": "2026-12-05T04:11:40Z",
     "tickers": [
-     "BE"
+     "BE",
+     "MSFT"
     ]
    },
    {
-    "title": "Bloom Energy Is Down 53% From Its High. Here\u2019s What It Takes to Get Back to the Peak.",
+    "title": "Gas Turbines Are Sold Out. That\u2019s Bloom Energy\u2019s Opening, and Its Biggest Risk.",
     "publisher": "Motley Fool",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-down-53-high-150501338.html",
-    "published": "2026-12-02T15:05:01Z",
+    "url": "https://finance.yahoo.com/energy/articles/gas-turbines-sold-bloom-energy-030502453.html",
+    "published": "2026-12-05T03:05:02Z",
     "tickers": [
      "BE"
     ]
    },
    {
-    "title": "Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?",
-    "publisher": "24/7 Wall St.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-just-rallied-45-150500394.html",
-    "published": "2026-12-02T15:05:00Z",
+    "title": "Bloom Energy Has the Demand. Can It Build Fast Enough to Take Advantage?",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-demand-build-fast-191717655.html",
+    "published": "2026-12-04T19:17:17Z",
     "tickers": [
      "BE",
-     "SPCX",
-     "FCEL",
-     "ORCL",
-     "PLUG",
-     "^NDX"
+     "SPCX"
+    ]
+   },
+   {
+    "title": "Should You Buy BE as Growth Accelerates Despite a Premium Valuation?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/buy-growth-accelerates-despite-premium-160800769.html",
+    "published": "2026-12-04T16:08:00Z",
+    "tickers": [
+     "BE",
+     "CAT",
+     "CMI",
+     "VRT"
     ]
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-03T00:29:49Z"
+  "fetched_at": "2026-12-05T18:29:56Z"
  },
  "history": [
   {
@@ -1088,26 +1077,21 @@
    "price": 225.79,
    "target": 280.97,
    "rating": "Buy"
+  },
+  {
+   "date": "2026-12-05",
+   "version": 15,
+   "price": 215.51,
+   "target": 274.78,
+   "rating": "Buy"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_v14.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_tearsheet_v14.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v14.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_v15.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_tearsheet_v15.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v15.pdf"
  },
- "times_generated": 1,
- "first_generated_at": "2026-11-24T02:49:22Z",
- "mark": {
-  "price": 215.51,
-  "date": "2026-12-04"
- },
- "track": null,
- "latest_filing_seen": {
-  "form": "10-Q",
-  "filed": "2026-10-22",
-  "accession": "0001628280-26-066931",
-  "period": "2026-09-30",
-  "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
- }
+ "times_generated": 2,
+ "first_generated_at": "2026-11-24T02:49:22Z"
 }
