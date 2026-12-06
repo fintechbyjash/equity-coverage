@@ -9,28 +9,28 @@
  "city": "Cupertino",
  "state": "CA",
  "website": "https://www.apple.com",
- "generated_at": "2026-12-03T00:27:11Z",
- "version": 4,
- "price": 350.95,
- "price_date": "2026-12-02",
- "target": 397.28,
- "upside": 0.132,
+ "generated_at": "2026-12-06T12:38:08Z",
+ "version": 5,
+ "price": 345.87,
+ "price_date": "2026-12-04",
+ "target": 386.48,
+ "upside": 0.1174,
  "rating": "Hold",
  "scenarios": {
-  "bear": 330.74,
-  "base": 397.28,
-  "bull": 479.02
+  "bear": 322.54,
+  "base": 386.48,
+  "bull": 465.06
  },
  "model_scenarios": {
-  "base": 222.6,
-  "bull": 268.4,
-  "bear": 185.32
+  "base": 225.53,
+  "bull": 271.39,
+  "bear": 188.22
  },
- "dcf_value": 125.108129190679,
- "comps_value": 229.503158472038,
- "exit_value": 316.640816779077,
- "model_value": 222.60021008231,
- "peer_avg_upside": 0.28199686426166515,
+ "dcf_value": 127.488045515863,
+ "comps_value": 243.264976459712,
+ "exit_value": 314.702525915762,
+ "model_value": 225.529223864592,
+ "peer_avg_upside": 0.26744161692821056,
  "anchor_peers": [
   "DELL",
   "SMCI",
@@ -38,7 +38,7 @@
   "CSCO",
   "HPQ"
  ],
- "wacc": 0.1096,
+ "wacc": 0.1081,
  "peers": [
   "DELL",
   "SMCI",
@@ -115,7 +115,7 @@
   "is_10q": false,
   "label": "Quarter ended Sep 26, 2026"
  },
- "pe_ttm": 39.08,
+ "pe_ttm": 38.52,
  "guidance": null,
  "last_filing": {
   "form": "10-K",
@@ -124,7 +124,7 @@
   "period": "2026-09-26",
   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
  },
- "ev_ebitda": 29.984245203107,
+ "ev_ebitda": 29.553752424921,
  "ebitda_margin": 0.358132463442446,
  "growth_next": 0.1066,
  "quality": {
@@ -231,21 +231,21 @@
     93736,
     112010,
     132175,
-    140897.398428876,
-    153859.202615727,
-    165496.564204706,
-    175232.470864403,
-    182584.684308905
+    140881.124567406,
+    153837.113474929,
+    165462.629183833,
+    175180.474853735,
+    182508.488170872
    ],
    "eps": [
     6.08355542979194,
     7.46499579431694,
     8.97909323352381,
-    9.79295596155995,
-    10.9411247516933,
-    12.0407943765059,
-    13.0439284518064,
-    13.9054751548118
+    9.79182486041488,
+    10.9395539646294,
+    12.0383254152289,
+    13.0400579805428,
+    13.8996721297206
    ]
   },
   "bs": {
@@ -346,9 +346,9 @@
     "margin_delta": 0.010000000000000009,
     "tg": 0.03,
     "exit_factor": 1.1,
-    "model": 268.404616711349,
-    "target": 479.022690169158,
-    "upside": 0.36493144370753
+    "model": 271.390038410618,
+    "target": 465.06390945389,
+    "upside": 0.344620549495157
    },
    "base": {
     "growth": [
@@ -369,9 +369,9 @@
     "margin_delta": -0.0,
     "tg": 0.025,
     "exit_factor": 1,
-    "model": 222.60021008231,
-    "target": 397.2754,
-    "upside": 0.132
+    "model": 225.529223864592,
+    "target": 386.475138,
+    "upside": 0.1174
    },
    "bear": {
     "growth": [
@@ -392,9 +392,9 @@
     "margin_delta": -0.010000000000000009,
     "tg": 0.02,
     "exit_factor": 0.9,
-    "model": 185.32061908276,
-    "target": 330.74237911603,
-    "upside": -0.0575797717166847
+    "model": 188.219294144487,
+    "target": 322.539475959122,
+    "upside": -0.0674546044492955
    }
   },
   "dcf_inputs": {
@@ -441,119 +441,119 @@
     0.1699,
     0.1699
    ],
-   "wacc": 0.109621337680165,
+   "wacc": 0.108092942773698,
    "g": 0.025,
-   "ev_ebitda_now": 29.984245203107,
+   "ev_ebitda_now": 29.553752424921,
    "debt": -78114,
    "cash": 36305,
    "nci_ratio": 0.0,
    "shares": 14532.182,
-   "comps_value": 229.503158472038,
+   "comps_value": 243.264976459712,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 397.2754,
-   "base_model": 222.60021008231,
-   "price": 350.95,
+   "anchored_base": 386.475138,
+   "base_model": 225.529223864592,
+   "price": 345.87,
    "check": {
-    "dcf": 125.108129190679,
-    "exit": 316.640816779077,
-    "model": 222.60021008231,
-    "target": 397.2754
+    "dcf": 127.488045515863,
+    "exit": 314.702525915762,
+    "model": 225.529223864592,
+    "target": 386.475138
    }
   },
   "valuation": {
-   "dcf": 125.108129190679,
-   "exit": 316.640816779077,
-   "comps": 229.503158472038,
+   "dcf": 127.488045515863,
+   "exit": 314.702525915762,
+   "comps": 243.264976459712,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 222.60021008231,
+   "model_value": 225.529223864592,
    "anchor": {
     "street": 356.5,
-    "peer_up": 0.282,
-    "peer_value": 449.9179,
+    "peer_up": 0.2674,
+    "peer_value": 438.355638,
     "w_model": 0.5,
     "w_street": 0.25,
     "w_peer": 0.25,
-    "anchored": 312.904580041155,
+    "anchored": 311.478521432296,
     "band": 0.15,
-    "lo": 397.2754,
-    "hi": 502.5604,
-    "upside": 0.132
+    "lo": 386.475138,
+    "hi": 490.236138,
+    "upside": 0.1174
    },
-   "target": 397.2754
+   "target": 386.475138
   },
   "comps": [
    {
     "name": "Dell Technologies Inc.",
     "ticker": "DELL",
-    "price": 357.15,
-    "mcap": 244290.6,
-    "ev": 264265.6,
+    "price": 355.17,
+    "mcap": 242936.28,
+    "ev": 262911.28,
     "ebitda": 11178,
-    "ev_ebitda": 23.6415816782967,
-    "pe": 41.1463133640553
+    "ev_ebitda": 23.5204222580068,
+    "pe": 40.918202764977
    },
    {
     "name": "Super Micro Computer, Inc.",
     "ticker": "SMCI",
-    "price": 25.58,
-    "mcap": 16863.1034,
-    "ev": 9341.6034,
+    "price": 24.53,
+    "mcap": 16170.9119,
+    "ev": 8649.4119,
     "ebitda": 2823.5,
-    "ev_ebitda": 3.3085190012396,
-    "pe": 7.84662576687117
+    "ev_ebitda": 3.06336529130512,
+    "pe": 7.52453987730061
    },
    {
     "name": "International Business Machines Corp",
     "ticker": "IBM",
-    "price": 252.66,
-    "mcap": 238794.0192,
-    "ev": 286467.0192,
+    "price": 270.61,
+    "mcap": 255758.9232,
+    "ev": 303431.9232,
     "ebitda": 14547,
-    "ev_ebitda": 19.6925152402557,
-    "pe": 22.6195165622202
+    "ev_ebitda": 20.858728480099,
+    "pe": 24.2264995523724
    },
    {
     "name": "Cisco Systems, INC.",
     "ticker": "CSCO",
-    "price": 101.44,
-    "mcap": 399922.128,
-    "ev": 415576.128,
+    "price": 109.46,
+    "mcap": 431540.577,
+    "ev": 447194.577,
     "ebitda": 16068,
-    "ev_ebitda": 25.8635877520538,
-    "pe": 30.4624624624625
+    "ev_ebitda": 27.8313777072442,
+    "pe": 32.8708708708709
    },
    {
     "name": "HP Inc",
     "ticker": "HPQ",
-    "price": 31.78,
-    "mcap": 28658.8862,
-    "ev": 34577.8862,
-    "ebitda": 4090,
-    "ev_ebitda": 8.45425090464548,
-    "pe": 11.9924528301887
+    "price": 31.5,
+    "mcap": 27903.015,
+    "ev": 32764.015,
+    "ebitda": 4051,
+    "ev_ebitda": 8.08788323870649,
+    "pe": 12.0229007633588
    }
   ],
   "comps_median": {
-   "ev_ebitda": 19.6925152402557,
-   "pe": 22.6195165622202
+   "ev_ebitda": 20.858728480099,
+   "pe": 24.2264995523724
   },
   "comps_self": {
-   "ev_ebitda": 29.984245203107,
-   "pe": 39.0852384391905
+   "ev_ebitda": 29.553752424921,
+   "pe": 38.5194797519955
   },
   "wacc": {
-   "rf": 0.05076,
-   "beta": 1.089,
+   "rf": 0.05022,
+   "beta": 1.071,
    "erp": 0.055,
-   "ke": 0.110655,
-   "kd_at": 0.0421334426044198,
-   "we": 0.984914786541294,
-   "wd": 0.0150852134587065,
-   "wacc": 0.109621337680165
+   "ke": 0.109125,
+   "kd_at": 0.0416852144916069,
+   "we": 0.984696611673331,
+   "wd": 0.0153033883266688,
+   "wacc": 0.108092942773698
   },
   "sens": {
    "g": [
@@ -564,268 +564,269 @@
     0.035
    ],
    "wacc": [
-    0.0996213376801647,
-    0.104621337680165,
-    0.109621337680165,
-    0.114621337680165,
-    0.119621337680165
+    0.0980929427736978,
+    0.103092942773698,
+    0.108092942773698,
+    0.113092942773698,
+    0.118092942773698
    ],
    "grid": [
     [
-     129.340779846483,
-     135.483543819381,
-     142.449499142617,
-     150.416003371598,
-     159.615305390746
+     131.813437874648,
+     138.227209446352,
+     145.518462663796,
+     153.880495454048,
+     163.567879768993
     ],
     [
-     121.842188078028,
-     127.201398360208,
-     133.233695837143,
-     140.07438105738,
-     147.897622121581
+     124.0438167643,
+     129.627131836541,
+     135.925404608407,
+     143.085357391073,
+     151.29680721455
     ],
     [
-     115.137842495967,
-     119.84486327361,
-     125.108129190679,
-     131.032432220465,
-     137.750650665595
+     117.11060722575,
+     122.004823827147,
+     127.488045515863,
+     133.673407691793,
+     140.70500234123
     ],
     [
-     109.108118327578,
-     113.267176122939,
-     117.890303960437,
-     123.059763014651,
-     128.878477558014
+     110.885872541544,
+     115.202708833208,
+     120.009577147386,
+     125.394938430247,
+     131.469908926384
     ],
     [
-     103.656259811928,
-     107.351039220425,
-     111.436299201179,
-     115.977394821803,
-     121.055127624622
+     105.266496571835,
+     109.095338996172,
+     113.335473867632,
+     118.056933887051,
+     123.346608229108
     ]
    ]
   },
   "price_history": [
    [
-    "2025-12-03",
-    284.15
-   ],
-   [
-    "2025-12-10",
+    "2025-12-05",
     278.78
    ],
    [
-    "2025-12-17",
-    271.84
+    "2025-12-12",
+    278.28
    ],
    [
-    "2025-12-24",
-    273.81
+    "2025-12-19",
+    273.67
    ],
    [
-    "2026-01-02",
-    271.01
+    "2025-12-29",
+    273.76
    ],
    [
-    "2026-01-09",
-    259.37
+    "2026-01-06",
+    262.36
    ],
    [
-    "2026-01-16",
-    255.53
+    "2026-01-13",
+    261.05
    ],
    [
-    "2026-01-26",
-    255.41
+    "2026-01-21",
+    247.65
    ],
    [
-    "2026-02-02",
-    270.01
+    "2026-01-28",
+    256.44
    ],
    [
-    "2026-02-09",
-    274.62
+    "2026-02-04",
+    276.49
    ],
    [
-    "2026-02-17",
-    263.88
+    "2026-02-11",
+    275.5
    ],
    [
-    "2026-02-24",
-    272.14
+    "2026-02-19",
+    260.58
    ],
    [
-    "2026-03-03",
-    263.75
+    "2026-02-26",
+    272.95
    ],
    [
-    "2026-03-10",
-    260.83
+    "2026-03-05",
+    260.29
    ],
    [
-    "2026-03-17",
-    254.23
+    "2026-03-12",
+    255.76
    ],
    [
-    "2026-03-24",
-    251.64
+    "2026-03-19",
+    248.96
    ],
    [
-    "2026-03-31",
-    253.79
+    "2026-03-26",
+    252.89
    ],
    [
-    "2026-04-08",
-    258.9
+    "2026-04-02",
+    255.92
    ],
    [
-    "2026-04-15",
-    266.43
+    "2026-04-10",
+    260.48
    ],
    [
-    "2026-04-22",
-    273.17
+    "2026-04-17",
+    270.23
    ],
    [
-    "2026-04-29",
-    270.17
+    "2026-04-24",
+    271.06
    ],
    [
-    "2026-05-06",
-    287.51
+    "2026-05-01",
+    280.14
    ],
    [
-    "2026-05-13",
-    298.87
+    "2026-05-08",
+    293.32
    ],
    [
-    "2026-05-20",
+    "2026-05-15",
+    300.23
+   ],
+   [
+    "2026-05-22",
+    308.82
+   ],
+   [
+    "2026-06-01",
+    306.31
+   ],
+   [
+    "2026-06-08",
+    301.54
+   ],
+   [
+    "2026-06-15",
+    296.42
+   ],
+   [
+    "2026-06-23",
+    294.3
+   ],
+   [
+    "2026-06-30",
+    289.36
+   ],
+   [
+    "2026-07-08",
+    313.39
+   ],
+   [
+    "2026-07-15",
+    327.5
+   ],
+   [
+    "2026-07-22",
+    325.89
+   ],
+   [
+    "2026-07-29",
+    338.19
+   ],
+   [
+    "2026-08-05",
+    311.0
+   ],
+   [
+    "2026-08-12",
     302.25
    ],
    [
-    "2026-05-28",
-    312.51
+    "2026-08-19",
+    316.83
    ],
    [
-    "2026-06-04",
-    311.23
+    "2026-08-26",
+    313.45
    ],
    [
-    "2026-06-11",
-    295.63
+    "2026-09-02",
+    324.96
    ],
    [
-    "2026-06-18",
-    298.01
+    "2026-09-10",
+    326.57
    ],
    [
-    "2026-06-26",
-    283.78
+    "2026-09-17",
+    337.0
    ],
    [
-    "2026-07-06",
-    312.66
+    "2026-09-24",
+    335.92
    ],
    [
-    "2026-07-13",
-    317.31
+    "2026-10-01",
+    330.32
    ],
    [
-    "2026-07-20",
-    326.59
+    "2026-10-08",
+    340.42
    ],
    [
-    "2026-07-27",
-    336.91
+    "2026-10-15",
+    342.0
    ],
    [
-    "2026-08-03",
-    303.42
+    "2026-10-22",
+    348.22
    ],
    [
-    "2026-08-10",
-    308.26
+    "2026-10-29",
+    348.91
    ],
    [
-    "2026-08-17",
-    305.59
+    "2026-11-05",
+    344.17
    ],
    [
-    "2026-08-24",
-    310.34
+    "2026-11-12",
+    354.88
    ],
    [
-    "2026-08-31",
-    316.85
+    "2026-11-19",
+    349.21
    ],
    [
-    "2026-09-08",
-    316.22
+    "2026-11-27",
+    358.54
    ],
    [
-    "2026-09-15",
-    331.34
-   ],
-   [
-    "2026-09-22",
-    339.75
-   ],
-   [
-    "2026-09-29",
-    329.4
-   ],
-   [
-    "2026-10-06",
-    333.63
-   ],
-   [
-    "2026-10-13",
-    341.27
-   ],
-   [
-    "2026-10-20",
-    339.5
-   ],
-   [
-    "2026-10-27",
-    347.1
-   ],
-   [
-    "2026-11-03",
-    331.9
-   ],
-   [
-    "2026-11-10",
-    348.51
-   ],
-   [
-    "2026-11-17",
-    351.91
-   ],
-   [
-    "2026-11-24",
-    354.07
-   ],
-   [
-    "2026-12-02",
-    350.95
+    "2026-12-04",
+    345.87
    ]
   ],
   "dates": {
    "tenk_filed": "2026-11-03",
-   "price_date": "2026-12-02",
-   "generated_at": "2026-12-03T00:27:11Z"
+   "price_date": "2026-12-04",
+   "generated_at": "2026-12-06T12:38:08Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=320193&type=10-K"
  },
  "changes": [
-  "Target rose from $232.64 to $397.28 (+70.8%) since v3 on 2026-12-02.",
-  "Model value (DCF, exit multiple and comps) moved +5.3% to $222.60.",
-  "WACC moved from 10.28% to 10.96%.",
-  "Rating changed from Sell to Hold."
+  "Target fell from $397.28 to $386.48 (-2.7%) since v4 on 2026-12-03.",
+  "Share price moved -1.4% ($350.95 to $345.87), which moves the peer-relative value and the anchoring band with it.",
+  "Model value (DCF, exit multiple and comps) moved +1.3% to $225.53.",
+  "Peers' average analyst upside went from 28.2% to 26.7%.",
+  "WACC moved from 10.96% to 10.81%."
  ],
  "backtest": [
   {
@@ -857,8 +858,8 @@
  "forecasts": [
   {
    "base_fy": "FY2026",
-   "made": "2026-12-03",
-   "version": 4,
+   "made": "2026-12-06",
+   "version": 5,
    "years": [
     "FY2027",
     "FY2028",
@@ -888,38 +889,88 @@
     0.3198
    ],
    "eps": [
-    9.793,
-    10.9411,
-    12.0408,
-    13.0439,
-    13.9055
+    9.7918,
+    10.9396,
+    12.0383,
+    13.0401,
+    13.8997
    ]
   }
  ],
  "news": {
   "items": [
    {
-    "title": "Market Chatter: Apple Stores Run Short of iPhone Duo Screens, Repair Parts",
-    "publisher": "MT Newswires",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-apple-stores-run-223328085.html",
-    "published": "2026-12-02T22:33:28Z",
+    "title": "Dan Ives Calls Apple \u201cthe Single Best Buy Here.\u201d Here\u2019s What It Has to Deliver",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-calls-apple-single-062742208.html",
+    "published": "2026-12-06T06:27:42Z",
+    "tickers": [
+     "AAPL",
+     "META",
+     "QCOM"
+    ]
+   },
+   {
+    "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/technology/ai/articles/apple-google-microsoft-issue-rare-020300245.html",
+    "published": "2026-12-06T02:03:00Z",
+    "tickers": [
+     "AMZN",
+     "AAPL",
+     "GOOGN",
+     "MSFT",
+     "ORCL",
+     "ANT",
+     "NET",
+     "OPAI.PVT"
+    ]
+   },
+   {
+    "title": "What Apple Shareholders Got Right",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-shareholders-got-200951763.html",
+    "published": "2026-12-05T20:09:51Z",
     "tickers": [
      "AAPL"
     ]
    },
    {
-    "title": "Tim Cook on Warren Buffett: \u201cHe Believed in Apple When Others Didn\u2019t\u201d",
+    "title": "Billionaire Duan Yongping\u2019s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple",
     "publisher": "24/7 Wall St.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/tim-cook-warren-buffett-believed-202233386.html",
-    "published": "2026-12-02T20:22:33Z",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-duan-yongping-h-h-200132805.html",
+    "published": "2026-12-05T20:01:32Z",
+    "tickers": [
+     "BRK-B",
+     "AAPL",
+     "PDD"
+    ]
+   },
+   {
+    "title": "Siri, Buy Me an iPhone: What Apple\u2019s Bet on AI Commerce Means for AAPL Stock",
+    "publisher": "Barchart",
+    "url": "https://finance.yahoo.com/technology/ai/articles/siri-buy-iphone-apple-bet-183002371.html",
+    "published": "2026-12-05T18:30:02Z",
     "tickers": [
      "AAPL",
-     "BRK-B"
+     "ADBE",
+     "CRM"
+    ]
+   },
+   {
+    "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-apple-stock-worth-much-115002529.html",
+    "published": "2026-12-05T11:50:02Z",
+    "tickers": [
+     "AAPL",
+     "^IXIC",
+     "NVDA"
     ]
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-03T00:27:24Z"
+  "fetched_at": "2026-12-06T12:38:21Z"
  },
  "history": [
   {
@@ -949,26 +1000,21 @@
    "price": 350.95,
    "target": 397.28,
    "rating": "Hold"
+  },
+  {
+   "date": "2026-12-06",
+   "version": 5,
+   "price": 345.87,
+   "target": 386.48,
+   "rating": "Hold"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_v4.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_tearsheet_v4.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_report_v4.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_v5.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_tearsheet_v5.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_report_v5.pdf"
  },
- "times_generated": 1,
- "first_generated_at": "2026-12-01T17:27:12Z",
- "mark": {
-  "price": 345.87,
-  "date": "2026-12-04"
- },
- "track": null,
- "latest_filing_seen": {
-  "form": "10-K",
-  "filed": "2026-11-03",
-  "accession": "0000320193-26-000026",
-  "period": "2026-09-26",
-  "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
- }
+ "times_generated": 2,
+ "first_generated_at": "2026-12-01T17:27:12Z"
 }
