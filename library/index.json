@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T18:29:58Z",
+ "updated_at": "2026-12-06T12:38:22Z",
  "count": 25,
  "sectors": {
   "Consumer Discretionary": [
@@ -41,6 +41,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "cik": 320193,
+   "sector": "Information Technology",
+   "industry": "Electronic Computers",
+   "exchange": "Nasdaq",
+   "sic": "3571",
+   "city": "Cupertino",
+   "state": "CA",
+   "website": "https://www.apple.com",
+   "generated_at": "2026-12-06T12:38:08Z",
+   "version": 5,
+   "price": 345.87,
+   "price_date": "2026-12-04",
+   "target": 386.48,
+   "upside": 0.1174,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 322.54,
+    "base": 386.48,
+    "bull": 465.06
+   },
+   "model_scenarios": {
+    "base": 225.53,
+    "bull": 271.39,
+    "bear": 188.22
+   },
+   "dcf_value": 127.488045515863,
+   "comps_value": 243.264976459712,
+   "exit_value": 314.702525915762,
+   "model_value": 225.529223864592,
+   "peer_avg_upside": 0.26744161692821056,
+   "anchor_peers": [
+    "DELL",
+    "SMCI",
+    "IBM",
+    "CSCO",
+    "HPQ"
+   ],
+   "wacc": 0.1081,
+   "peers": [
+    "DELL",
+    "SMCI",
+    "IBM",
+    "CSCO",
+    "HPQ"
+   ],
+   "peer_matches": {
+    "DELL": "Same SEC industry code and sector",
+    "SMCI": "Same SEC industry code and sector",
+    "IBM": "Related SEC industry code, same sector",
+    "CSCO": "Related SEC industry code, same sector",
+    "HPQ": "Related SEC industry code, same sector"
+   },
+   "consensus": {
+    "target_mean": 347.35843,
+    "target_median": 356.5,
+    "analysts": 38
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 38.52,
+   "last_filing": {
+    "form": "10-K",
+    "filed": "2026-11-03",
+    "accession": "0000320193-26-000026",
+    "period": "2026-09-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+   },
+   "ev_ebitda": 29.553752424921,
+   "ebitda_margin": 0.358132463442446,
+   "growth_next": 0.1066,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "few same-industry peers"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.0042,
+     "growth_act": 0.0643,
+     "rev_fc": 389398.8,
+     "rev_act": 416161.0,
+     "rev_err": -0.0643,
+     "gm_fc": 0.4413,
+     "gm_act": 0.4691,
+     "gm_err_pts": -0.0277
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.042,
+     "growth_act": 0.1506,
+     "rev_fc": 433641.8,
+     "rev_act": 478834.0,
+     "rev_err": -0.0944,
+     "gm_fc": 0.4621,
+     "gm_act": 0.4879,
+     "gm_err_pts": -0.0258
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_v5.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_tearsheet_v5.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_report_v5.pdf"
+   },
+   "times_generated": 2,
+   "first_generated_at": "2026-12-01T17:27:12Z"
+  },
   {
    "ticker": "BE",
    "name": "Bloom Energy Corp",
@@ -1973,135 +2090,6 @@
     "accession": "0001628280-26-072316",
     "period": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930.htm"
-   }
-  },
-  {
-   "ticker": "AAPL",
-   "name": "Apple Inc.",
-   "cik": 320193,
-   "sector": "Information Technology",
-   "industry": "Electronic Computers",
-   "exchange": "Nasdaq",
-   "sic": "3571",
-   "city": "Cupertino",
-   "state": "CA",
-   "website": "https://www.apple.com",
-   "generated_at": "2026-12-03T00:27:11Z",
-   "version": 4,
-   "price": 350.95,
-   "price_date": "2026-12-02",
-   "target": 397.28,
-   "upside": 0.132,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 330.74,
-    "base": 397.28,
-    "bull": 479.02
-   },
-   "model_scenarios": {
-    "base": 222.6,
-    "bull": 268.4,
-    "bear": 185.32
-   },
-   "dcf_value": 125.108129190679,
-   "comps_value": 229.503158472038,
-   "exit_value": 316.640816779077,
-   "model_value": 222.60021008231,
-   "peer_avg_upside": 0.28199686426166515,
-   "anchor_peers": [
-    "DELL",
-    "SMCI",
-    "IBM",
-    "CSCO",
-    "HPQ"
-   ],
-   "wacc": 0.1096,
-   "peers": [
-    "DELL",
-    "SMCI",
-    "IBM",
-    "CSCO",
-    "HPQ"
-   ],
-   "peer_matches": {
-    "DELL": "Same SEC industry code and sector",
-    "SMCI": "Same SEC industry code and sector",
-    "IBM": "Related SEC industry code, same sector",
-    "CSCO": "Related SEC industry code, same sector",
-    "HPQ": "Related SEC industry code, same sector"
-   },
-   "consensus": {
-    "target_mean": 347.35843,
-    "target_median": 356.5,
-    "analysts": 38
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2026",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 39.08,
-   "last_filing": {
-    "form": "10-K",
-    "filed": "2026-11-03",
-    "accession": "0000320193-26-000026",
-    "period": "2026-09-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
-   },
-   "ev_ebitda": 29.984245203107,
-   "ebitda_margin": 0.358132463442446,
-   "growth_next": 0.1066,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "few same-industry peers"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": -0.0042,
-     "growth_act": 0.0643,
-     "rev_fc": 389398.8,
-     "rev_act": 416161.0,
-     "rev_err": -0.0643,
-     "gm_fc": 0.4413,
-     "gm_act": 0.4691,
-     "gm_err_pts": -0.0277
-    },
-    {
-     "year": "FY2026",
-     "from": "FY2025",
-     "growth_fc": 0.042,
-     "growth_act": 0.1506,
-     "rev_fc": 433641.8,
-     "rev_act": 478834.0,
-     "rev_err": -0.0944,
-     "gm_fc": 0.4621,
-     "gm_act": 0.4879,
-     "gm_err_pts": -0.0258
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_v4.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_tearsheet_v4.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/AAPL/AAPL_report_v4.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-01T17:27:12Z",
-   "mark": {
-    "price": 345.87,
-    "date": "2026-12-04"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-K",
-    "filed": "2026-11-03",
-    "accession": "0000320193-26-000026",
-    "period": "2026-09-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
    }
   },
   {
