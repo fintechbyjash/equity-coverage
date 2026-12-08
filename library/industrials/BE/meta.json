@@ -1093,5 +1093,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/industrials/BE/BE_report_v15.pdf"
  },
  "times_generated": 2,
- "first_generated_at": "2026-11-24T02:49:22Z"
+ "first_generated_at": "2026-11-24T02:49:22Z",
+ "mark": {
+  "price": 195.27,
+  "date": "2026-12-07"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-10-22",
+  "accession": "0001628280-26-066931",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
+ }
 }
