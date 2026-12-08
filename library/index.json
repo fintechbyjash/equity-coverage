@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T12:38:22Z",
+ "updated_at": "2026-12-08T00:11:55Z",
  "count": 25,
  "sectors": {
   "Consumer Discretionary": [
@@ -41,6 +41,122 @@
   ]
  },
  "models": [
+  {
+   "ticker": "AMZN",
+   "name": "Amazon COM Inc",
+   "cik": 1018724,
+   "sector": "Consumer Discretionary",
+   "industry": "Retail-Catalog & Mail-Order Houses",
+   "exchange": "Nasdaq",
+   "sic": "5961",
+   "city": "Seattle",
+   "state": "WA",
+   "website": "https://www.amazon.com",
+   "generated_at": "2026-12-08T00:11:36Z",
+   "version": 2,
+   "price": 255.26,
+   "price_date": "2026-12-07",
+   "target": 307.77,
+   "upside": 0.2057,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 267.44,
+    "base": 307.77,
+    "bull": 357.73
+   },
+   "model_scenarios": {
+    "base": 170.22,
+    "bull": 197.85,
+    "bear": 147.92
+   },
+   "dcf_value": 52.0902200068766,
+   "comps_value": 305.478646776593,
+   "exit_value": 220.718818142253,
+   "model_value": 170.219344614971,
+   "peer_avg_upside": 0.35569922010563854,
+   "anchor_peers": [
+    "CPNG",
+    "VIPS",
+    "CHWY",
+    "W"
+   ],
+   "wacc": 0.1282,
+   "peers": [
+    "CPNG",
+    "VIPS",
+    "CHWY",
+    "W",
+    "QVCG"
+   ],
+   "peer_matches": {
+    "CPNG": "Same industry (Yahoo Finance)",
+    "VIPS": "Same industry (Yahoo Finance)",
+    "CHWY": "Same industry (Yahoo Finance)",
+    "W": "Same industry (Yahoo Finance)",
+    "QVCG": "Same SEC industry code and sector"
+   },
+   "consensus": {
+    "target_mean": 326.67368,
+    "target_median": 328.0,
+    "analysts": 60
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 20.64,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-30",
+    "accession": "0001018724-26-000040",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+   },
+   "ev_ebitda": 18.8137568937289,
+   "ebitda_margin": 0.203272592352885,
+   "growth_next": 0.1168,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": 0.1061,
+     "growth_act": 0.1099,
+     "rev_fc": 635757.5,
+     "rev_act": 637959.0,
+     "rev_err": -0.0035,
+     "gm_fc": 0.4381,
+     "gm_act": 0.4885,
+     "gm_err_pts": -0.0505
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.1141,
+     "growth_act": 0.1238,
+     "rev_fc": 710746.6,
+     "rev_act": 716924.0,
+     "rev_err": -0.0086,
+     "gm_fc": 0.4698,
+     "gm_act": 0.5029,
+     "gm_err_pts": -0.033
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/AMZN_v2.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/AMZN_tearsheet_v2.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/AMZN_report_v2.pdf"
+   },
+   "times_generated": 2,
+   "first_generated_at": "2026-12-04T18:59:57Z"
+  },
   {
    "ticker": "AAPL",
    "name": "Apple Inc.",
@@ -274,134 +390,6 @@
    },
    "times_generated": 2,
    "first_generated_at": "2026-11-24T02:49:22Z"
-  },
-  {
-   "ticker": "AMZN",
-   "name": "Amazon COM Inc",
-   "cik": 1018724,
-   "sector": "Consumer Discretionary",
-   "industry": "Retail-Catalog & Mail-Order Houses",
-   "exchange": "Nasdaq",
-   "sic": "5961",
-   "city": "Seattle",
-   "state": "WA",
-   "website": "https://www.amazon.com",
-   "generated_at": "2026-12-04T18:59:57Z",
-   "version": 1,
-   "price": 253.69,
-   "price_date": "2026-12-04",
-   "target": 307.9,
-   "upside": 0.2137,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 267.46,
-    "base": 307.9,
-    "bull": 358.02
-   },
-   "model_scenarios": {
-    "base": 168.82,
-    "bull": 196.3,
-    "bear": 146.64
-   },
-   "dcf_value": 52.0289785044601,
-   "comps_value": 301.314230906814,
-   "exit_value": 219.365571354249,
-   "model_value": 168.820666124846,
-   "peer_avg_upside": 0.36367097172804447,
-   "anchor_peers": [
-    "CPNG",
-    "VIPS",
-    "CHWY",
-    "W"
-   ],
-   "wacc": 0.1283,
-   "peers": [
-    "CPNG",
-    "VIPS",
-    "CHWY",
-    "W",
-    "QVCG"
-   ],
-   "peer_matches": {
-    "CPNG": "Same industry (Yahoo Finance)",
-    "VIPS": "Same industry (Yahoo Finance)",
-    "CHWY": "Same industry (Yahoo Finance)",
-    "W": "Same industry (Yahoo Finance)",
-    "QVCG": "Same SEC industry code and sector"
-   },
-   "consensus": {
-    "target_mean": 326.34033,
-    "target_median": 328.0,
-    "analysts": 60
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 20.51,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-10-30",
-    "accession": "0001018724-26-000040",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
-   },
-   "ev_ebitda": 18.6972639947575,
-   "ebitda_margin": 0.203272592352885,
-   "growth_next": 0.1168,
-   "quality": {
-    "grade": "High",
-    "score": 3.0,
-    "reasons": [
-     "clean 10-K data, same-industry peers and a business that fits the DCF"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.1061,
-     "growth_act": 0.1099,
-     "rev_fc": 635757.5,
-     "rev_act": 637959.0,
-     "rev_err": -0.0035,
-     "gm_fc": 0.4381,
-     "gm_act": 0.4885,
-     "gm_err_pts": -0.0505
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.1141,
-     "growth_act": 0.1238,
-     "rev_fc": 710746.6,
-     "rev_act": 716924.0,
-     "rev_err": -0.0086,
-     "gm_fc": 0.4698,
-     "gm_act": 0.5029,
-     "gm_err_pts": -0.033
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/AMZN_v1.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/AMZN_tearsheet_v1.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/AMZN/AMZN_report_v1.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-12-04T18:59:57Z",
-   "mark": {
-    "price": 254.52,
-    "date": "2026-12-04"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-10-30",
-    "accession": "0001018724-26-000040",
-    "period": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
-   }
   },
   {
    "ticker": "WMT",
