@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:40:36Z",
+ "updated_at": "2026-12-09T06:44:40Z",
  "count": 25,
  "sectors": {
   "Consumer Discretionary": [
@@ -157,8 +157,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-12-04T18:59:57Z",
    "mark": {
-    "price": 255.26,
-    "date": "2026-12-07"
+    "price": 259.43,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -286,8 +286,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-12-01T17:27:12Z",
    "mark": {
-    "price": 349.46,
-    "date": "2026-12-07"
+    "price": 354.05,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -415,8 +415,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-11-24T02:49:22Z",
    "mark": {
-    "price": 195.27,
-    "date": "2026-12-07"
+    "price": 188.74,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -544,8 +544,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-04T18:35:55Z",
    "mark": {
-    "price": 125.72,
-    "date": "2026-12-07"
+    "price": 126.31,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -674,8 +674,8 @@
    "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-03.",
    "first_generated_at": "2026-12-01T23:06:17Z",
    "mark": {
-    "price": 80.06,
-    "date": "2026-12-07"
+    "price": 81.76,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -809,8 +809,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-03T01:23:46Z",
    "mark": {
-    "price": 79.53,
-    "date": "2026-12-07"
+    "price": 78.94,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -935,8 +935,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T17:39:09Z",
    "mark": {
-    "price": 283.98,
-    "date": "2026-12-07"
+    "price": 280.06,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1064,8 +1064,8 @@
    "times_generated": 6,
    "first_generated_at": "2026-11-24T02:12:39Z",
    "mark": {
-    "price": 96.34,
-    "date": "2026-12-07"
+    "price": 97.05,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1193,8 +1193,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T16:20:37Z",
    "mark": {
-    "price": 184.95,
-    "date": "2026-12-07"
+    "price": 184.04,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1333,8 +1333,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T16:21:42Z",
    "mark": {
-    "price": 378.46,
-    "date": "2026-12-07"
+    "price": 378.93,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1461,8 +1461,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T16:42:38Z",
    "mark": {
-    "price": 264.23,
-    "date": "2026-12-07"
+    "price": 254.95,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1587,8 +1587,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T22:03:48Z",
    "mark": {
-    "price": 287.75,
-    "date": "2026-12-07"
+    "price": 284.55,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1716,8 +1716,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-25T01:52:47Z",
    "mark": {
-    "price": 137.65,
-    "date": "2026-12-07"
+    "price": 137.1,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1845,8 +1845,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-11-24T03:10:47Z",
    "mark": {
-    "price": 320.56,
-    "date": "2026-12-07"
+    "price": 325.79,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1974,8 +1974,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T17:11:49Z",
    "mark": {
-    "price": 563.69,
-    "date": "2026-12-07"
+    "price": 563.4,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2104,8 +2104,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T17:25:41Z",
    "mark": {
-    "price": 0.33,
-    "date": "2026-12-07"
+    "price": 0.29,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2233,8 +2233,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T17:44:38Z",
    "mark": {
-    "price": 12.11,
-    "date": "2026-12-07"
+    "price": 11.79,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2362,8 +2362,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T19:18:23Z",
    "mark": {
-    "price": 678.12,
-    "date": "2026-12-07"
+    "price": 665.15,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2461,8 +2461,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T20:21:06Z",
    "mark": {
-    "price": 29.82,
-    "date": "2026-12-07"
+    "price": 29.7,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2590,8 +2590,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T22:51:32Z",
    "mark": {
-    "price": 190.94,
-    "date": "2026-12-07"
+    "price": 190.62,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2716,8 +2716,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T22:59:12Z",
    "mark": {
-    "price": 11.48,
-    "date": "2026-12-07"
+    "price": 11.35,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2845,8 +2845,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-02T19:21:45Z",
    "mark": {
-    "price": 54.49,
-    "date": "2026-12-07"
+    "price": 57.14,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2972,8 +2972,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-02T20:24:22Z",
    "mark": {
-    "price": 7.43,
-    "date": "2026-12-07"
+    "price": 7.39,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -3101,8 +3101,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-02T20:35:14Z",
    "mark": {
-    "price": 368.12,
-    "date": "2026-12-07"
+    "price": 364.7,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
@@ -3230,8 +3230,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-12-01T17:27:42Z",
    "mark": {
-    "price": 130.87,
-    "date": "2026-12-07"
+    "price": 129.86,
+    "date": "2026-12-08"
    },
    "track": null,
    "latest_filing_seen": {
