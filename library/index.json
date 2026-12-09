@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T06:44:40Z",
- "count": 25,
+ "updated_at": "2026-12-09T17:04:16Z",
+ "count": 26,
  "sectors": {
   "Consumer Discretionary": [
    "AMZN",
@@ -34,6 +34,7 @@
    "GOOGL",
    "MU",
    "NVDA",
+   "ORCL",
    "SHLS"
   ],
   "Utilities": [
@@ -41,6 +42,123 @@
   ]
  },
  "models": [
+  {
+   "ticker": "ORCL",
+   "name": "Oracle Corp",
+   "cik": 1341439,
+   "sector": "Information Technology",
+   "industry": "Services-Prepackaged Software",
+   "exchange": "NYSE",
+   "sic": "7372",
+   "city": "Austin",
+   "state": "TX",
+   "website": "https://www.oracle.com",
+   "generated_at": "2026-12-09T17:03:58Z",
+   "version": 1,
+   "price": 99.22,
+   "price_date": "2026-12-09",
+   "target": 136.8,
+   "upside": 0.3788,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 124.11,
+    "base": 136.8,
+    "bull": 149.18
+   },
+   "model_scenarios": {
+    "base": 94.99,
+    "bull": 103.59,
+    "bear": 86.18
+   },
+   "dcf_value": 39.736724162691,
+   "comps_value": 176.493078577754,
+   "exit_value": 109.489526275689,
+   "model_value": 94.9891158909028,
+   "peer_avg_upside": 0.33260906405835133,
+   "anchor_peers": [
+    "MSFT",
+    "SNPS",
+    "CRM",
+    "SAP",
+    "ADBE"
+   ],
+   "wacc": 0.1487,
+   "peers": [
+    "MSFT",
+    "SNPS",
+    "CRM",
+    "SAP",
+    "ADBE"
+   ],
+   "peer_matches": {
+    "MSFT": "Same industry (Yahoo Finance)",
+    "SNPS": "Same industry (Yahoo Finance)",
+    "CRM": "Same SEC industry code and sector",
+    "SAP": "Same SEC industry code and sector",
+    "ADBE": "Same SEC industry code and sector"
+   },
+   "consensus": {
+    "target_mean": 228.7161,
+    "target_median": 225.0,
+    "analysts": 41
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 15.55,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-09-11",
+    "accession": "0001193125-26-389274",
+    "period": "2026-08-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+   },
+   "ev_ebitda": 9.77452569768678,
+   "ebitda_margin": 0.419095268494737,
+   "growth_next": 0.12,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.1171,
+     "growth_act": 0.0838,
+     "rev_fc": 59162.5,
+     "rev_act": 57399.0,
+     "rev_err": 0.0307,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.0719,
+     "growth_act": 0.1735,
+     "rev_fc": 61527.8,
+     "rev_act": 67357.0,
+     "rev_err": -0.0865,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/ORCL/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/ORCL/ORCL_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/ORCL/ORCL_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/ORCL/ORCL_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-09T17:03:58Z"
+  },
   {
    "ticker": "AMZN",
    "name": "Amazon COM Inc",
