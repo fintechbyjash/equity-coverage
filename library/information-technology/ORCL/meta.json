@@ -1,0 +1,1022 @@
+{
+ "ticker": "ORCL",
+ "name": "Oracle Corp",
+ "cik": 1341439,
+ "sector": "Information Technology",
+ "industry": "Services-Prepackaged Software",
+ "exchange": "NYSE",
+ "sic": "7372",
+ "city": "Austin",
+ "state": "TX",
+ "website": "https://www.oracle.com",
+ "generated_at": "2026-12-09T17:03:58Z",
+ "version": 1,
+ "price": 99.22,
+ "price_date": "2026-12-09",
+ "target": 136.8,
+ "upside": 0.3788,
+ "rating": "Buy",
+ "scenarios": {
+  "bear": 124.11,
+  "base": 136.8,
+  "bull": 149.18
+ },
+ "model_scenarios": {
+  "base": 94.99,
+  "bull": 103.59,
+  "bear": 86.18
+ },
+ "dcf_value": 39.736724162691,
+ "comps_value": 176.493078577754,
+ "exit_value": 109.489526275689,
+ "model_value": 94.9891158909028,
+ "peer_avg_upside": 0.33260906405835133,
+ "anchor_peers": [
+  "MSFT",
+  "SNPS",
+  "CRM",
+  "SAP",
+  "ADBE"
+ ],
+ "wacc": 0.1487,
+ "peers": [
+  "MSFT",
+  "SNPS",
+  "CRM",
+  "SAP",
+  "ADBE"
+ ],
+ "peer_matches": {
+  "MSFT": "Same industry (Yahoo Finance)",
+  "SNPS": "Same industry (Yahoo Finance)",
+  "CRM": "Same SEC industry code and sector",
+  "SAP": "Same SEC industry code and sector",
+  "ADBE": "Same SEC industry code and sector"
+ },
+ "consensus": {
+  "target_mean": 228.7161,
+  "target_median": 225.0,
+  "analysts": 41
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2026",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "operating_income": {
+    "cur": 6728.0,
+    "prior": 4277.0,
+    "chg": 0.5730652326397008
+   },
+   "net_income": {
+    "cur": 4760.0,
+    "prior": 2927.0,
+    "chg": 0.6262384694226171
+   },
+   "eps_diluted": {
+    "cur": 1.56,
+    "prior": 1.01,
+    "chg": 0.5445544554455446
+   },
+   "cfo": {
+    "cur": 23103.0,
+    "prior": 8140.0,
+    "chg": 1.8382063882063884
+   },
+   "capex": {
+    "cur": 28499.0,
+    "prior": 8502.0,
+    "chg": 2.3520348153375674
+   }
+  },
+  "ttm": {
+   "revenue": 67357.0,
+   "operating_income": 23057.0,
+   "net_income": 18920.0,
+   "eps_diluted": 6.38,
+   "cfo": 46940.0,
+   "capex": 75660.0
+  },
+  "fy": {
+   "revenue": 67357.0,
+   "operating_income": 20606.0,
+   "net_income": 17087.0,
+   "eps_diluted": 5.83,
+   "cfo": 31977.0,
+   "capex": 55663.0
+  },
+  "as_of": "2026-05-31",
+  "is_10q": false,
+  "label": "Quarter ended May 31, 2026"
+ },
+ "pe_ttm": 15.55,
+ "guidance": {
+  "filed": "2026-09-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm",
+  "sentences": [
+   "Total revenues are expected to grow between 30% and 34% in constant currency and USD.",
+   "Total Cloud revenue is expected to grow between 64% and 70% in constant currency and between 65% and 71% in USD.",
+   "Non-GAAP earnings per share is expected to be between $1.83 and $1.91 in constant currency and between $1.85 and $1.93 in USD, which represents growth of 19% to 23% in constant currency and 21% to 25% in USD excluding a one-time gain from Q2 FY2026 1.",
+   "For fiscal year 2027, we now expect total revenue to be at least $90 billion, and non-GAAP EPS to be at $8.10."
+  ],
+  "revenue_growth_range": [
+   0.3,
+   0.34
+  ],
+  "model_growth": 0.12,
+  "gap": -0.18,
+  "flag": true
+ },
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-09-11",
+  "accession": "0001193125-26-389274",
+  "period": "2026-08-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+ },
+ "ev_ebitda": 9.77452569768678,
+ "ebitda_margin": 0.419095268494737,
+ "growth_next": 0.12,
+ "quality": {
+  "grade": "High",
+  "score": 2.5,
+  "reasons": [
+   "model value far from the street before anchoring"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2024A",
+   "FY2025A",
+   "FY2026A",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E",
+   "FY2031E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    52961,
+    57399,
+    67357,
+    75439.84,
+    82795.2244,
+    89004.86623,
+    93677.621707075,
+    96487.9503582873
+   ],
+   "growth": [
+    null,
+    0.0837975113762959,
+    0.173487342985069,
+    0.12,
+    0.0974999999999999,
+    0.075,
+    0.0525,
+    0.03
+   ],
+   "gross": [
+    52961,
+    57399,
+    67357,
+    75439.84,
+    82795.2244,
+    89004.86623,
+    93677.621707075,
+    96487.9503582873
+   ],
+   "gm": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ebit": [
+    15353,
+    17678,
+    20606,
+    23077.047056,
+    25327.05914396,
+    27226.588579757,
+    28655.9844801942,
+    29515.6640146001
+   ],
+   "ebit_m": [
+    0.289892562451615,
+    0.307984459659576,
+    0.305922175868878,
+    0.3059,
+    0.3059,
+    0.3059,
+    0.3059,
+    0.3059
+   ],
+   "ebitda": [
+    18482,
+    21545,
+    28229,
+    40589.513456,
+    44656.3667948528,
+    48530.716867393,
+    51991.0434793046,
+    54828.4138988765
+   ],
+   "ebitda_m": [
+    0.34897377315383,
+    0.375354971340964,
+    0.419095268494737,
+    0.538038169964305,
+    0.539359209646067,
+    0.545259140573094,
+    0.554999609638659,
+    0.568241046631035
+   ],
+   "ni": [
+    10467,
+    12443,
+    17087,
+    18776.16043194,
+    20178.6343525912,
+    21202.1441747556,
+    21688.3893372392,
+    22002.4993170107
+   ],
+   "eps": [
+    3.70775770456961,
+    4.34159106769016,
+    5.86376115305422,
+    6.34196048939007,
+    6.70833600729408,
+    6.9375976985024,
+    6.98494388737077,
+    6.9745136569197
+   ]
+  },
+  "bs": {
+   "cash": [
+    10454,
+    10786,
+    31289
+   ],
+   "ta": [
+    140976,
+    168361,
+    261759
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    10605,
+    7271,
+    7199
+   ],
+   "tl": [
+    131737,
+    147392,
+    218703
+   ],
+   "equity": [
+    9239,
+    20969,
+    43056
+   ]
+  },
+  "cf": {
+   "cfo": [
+    18673,
+    20821,
+    31977
+   ],
+   "capex": [
+    -6866,
+    -21215,
+    -55663
+   ],
+   "div": [
+    -4391,
+    -4743,
+    -5787
+   ],
+   "buyback": [
+    -1202,
+    -600,
+    -95
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-06-22",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm"
+   },
+   {
+    "filed": "2026-06-22",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm"
+   },
+   {
+    "filed": "2026-06-22",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm"
+   }
+  ],
+  "fcf": [
+   10179.73888624,
+   10843.1515285412,
+   11695.376127148,
+   12688.3149241631,
+   13773.0561290947
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.15,
+     0.1275,
+     0.105,
+     0.0825,
+     0.06
+    ],
+    "growth_delta": [
+     0.03,
+     0.03,
+     0.03,
+     0.030000000000000006,
+     0.03
+    ],
+    "cogs": 0,
+    "margin_delta": 0,
+    "tg": 0.03,
+    "exit_factor": 1.1,
+    "model": 103.5861668847,
+    "target": 149.180845815933,
+    "upside": 0.503536039265599
+   },
+   "base": {
+    "growth": [
+     0.12,
+     0.0975,
+     0.075,
+     0.0525,
+     0.03
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0,
+    "margin_delta": 0,
+    "tg": 0.025,
+    "exit_factor": 1,
+    "model": 94.9891158909028,
+    "target": 136.799700945451,
+    "upside": 0.378751269355487
+   },
+   "bear": {
+    "growth": [
+     0.09,
+     0.0675,
+     0.045,
+     0.0225,
+     0
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.01,
+    "margin_delta": -0.01,
+    "tg": 0.02,
+    "exit_factor": 0.9,
+    "model": 86.1784335367163,
+    "target": 124.110892339607,
+    "upside": 0.250865675666263
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 67357,
+   "rev": [
+    75439.84,
+    82795.2244,
+    89004.86623,
+    93677.621707075,
+    96487.9503582873
+   ],
+   "ebit": [
+    23077.047056,
+    25327.05914396,
+    27226.588579757,
+    28655.9844801942,
+    29515.6640146001
+   ],
+   "da": [
+    17512.4664,
+    19329.3076508928,
+    21304.128287636,
+    23335.0589991103,
+    25312.7498842764
+   ],
+   "capex": [
+    -27882.564864,
+    -30601.11493824,
+    -32896.198558608,
+    -34623.2489829349,
+    -35661.946452423
+   ],
+   "nwc": [
+    2318.97017600001,
+    2106.58209216,
+    1778.44142011199,
+    1338.27716863428,
+    804.878125707193
+   ],
+   "tax": [
+    0.21,
+    0.21,
+    0.21,
+    0.21,
+    0.21
+   ],
+   "wacc": 0.148661266534673,
+   "g": 0.025,
+   "ev_ebitda_now": 9.77452569768678,
+   "debt": -7199,
+   "cash": 31289,
+   "nci_ratio": 0.0,
+   "shares": 3023.736,
+   "comps_value": 176.493078577754,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 136.799700945451,
+   "base_model": 94.9891158909028,
+   "price": 99.22,
+   "check": {
+    "dcf": 39.736724162691,
+    "exit": 109.489526275689,
+    "model": 94.9891158909028,
+    "target": 136.799700945451
+   }
+  },
+  "valuation": {
+   "dcf": 39.736724162691,
+   "exit": 109.489526275689,
+   "comps": 176.493078577754,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 94.9891158909028,
+   "anchor": {
+    "street": 225,
+    "peer_up": 0.3326,
+    "peer_value": 132.220572,
+    "w_model": 0.5,
+    "w_street": 0.25,
+    "w_peer": 0.25,
+    "anchored": 136.799700945451,
+    "band": 0.15,
+    "lo": 117.337572,
+    "hi": 147.103572,
+    "upside": 0.378751269355487
+   },
+   "target": 136.799700945451
+  },
+  "comps": [
+   {
+    "name": "Microsoft Corp",
+    "ticker": "MSFT",
+    "price": 458.12,
+    "mcap": 3402086.1628,
+    "ev": 3421445.1628,
+    "ebitda": 189537,
+    "ev_ebitda": 18.0515950067797,
+    "pe": 25.5220055710306
+   },
+   {
+    "name": "Synopsys Inc",
+    "ticker": "SNPS",
+    "price": 454.99,
+    "mcap": 87194.2836,
+    "ev": 97790.7836,
+    "ebitda": 1575.4,
+    "ev_ebitda": 62.073621683382,
+    "pe": 56.5907960199005
+   },
+   {
+    "name": "Salesforce, Inc.",
+    "ticker": "CRM",
+    "price": 177.9,
+    "mcap": 141608.4,
+    "ev": 148720.4,
+    "ebitda": 9531,
+    "ev_ebitda": 15.6038610848809,
+    "pe": 22.8076923076923
+   },
+   {
+    "name": "SAP SE",
+    "ticker": "SAP",
+    "price": 209.54,
+    "mcap": 257419.89,
+    "ev": 253427.99,
+    "ebitda": 11886.4,
+    "ev_ebitda": 21.3208364180913,
+    "pe": 31.604826546003
+   },
+   {
+    "name": "Adobe INC.",
+    "ticker": "ADBE",
+    "price": 211,
+    "mcap": 82121.2,
+    "ev": 82900.2,
+    "ebitda": 9524,
+    "ev_ebitda": 8.70434691306174,
+    "pe": 12.6347305389222
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 18.0515950067797,
+   "pe": 25.5220055710306
+  },
+  "comps_self": {
+   "ev_ebitda": 9.77452569768678,
+   "pe": 16.9208802013226
+  },
+  "wacc": {
+   "rf": 0.04967,
+   "beta": 1.813,
+   "erp": 0.055,
+   "ke": 0.149385,
+   "kd_at": 0.1185,
+   "we": 0.976566829680216,
+   "wd": 0.0234331703197836,
+   "wacc": 0.148661266534673
+  },
+  "sens": {
+   "g": [
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.035
+   ],
+   "wacc": [
+    0.138661266534673,
+    0.143661266534673,
+    0.148661266534673,
+    0.153661266534673,
+    0.158661266534673
+   ],
+   "grid": [
+    [
+     40.7171654401631,
+     41.6404500381602,
+     42.6449658793193,
+     43.7419264225506,
+     44.9447086077415
+    ],
+    [
+     39.3851203706825,
+     40.2218502694953,
+     41.1290943237059,
+     42.1161583624962,
+     43.1940610294627
+    ],
+    [
+     38.1537301296941,
+     38.9144681991599,
+     39.736724162691,
+     40.6282745124649,
+     41.5982641034118
+    ],
+    [
+     37.0120843596754,
+     37.7058015708495,
+     38.4534368903913,
+     39.2615305361732,
+     40.1377250601424
+    ],
+    [
+     35.9507921814108,
+     36.5851519640617,
+     37.2669720019607,
+     38.0017854586454,
+     38.7960203879769
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-09",
+    221.53
+   ],
+   [
+    "2025-12-16",
+    188.65
+   ],
+   [
+    "2025-12-23",
+    195.34
+   ],
+   [
+    "2025-12-31",
+    194.91
+   ],
+   [
+    "2026-01-08",
+    189.65
+   ],
+   [
+    "2026-01-15",
+    189.85
+   ],
+   [
+    "2026-01-23",
+    177.16
+   ],
+   [
+    "2026-01-30",
+    164.58
+   ],
+   [
+    "2026-02-06",
+    142.82
+   ],
+   [
+    "2026-02-13",
+    160.14
+   ],
+   [
+    "2026-02-23",
+    141.31
+   ],
+   [
+    "2026-03-02",
+    149.25
+   ],
+   [
+    "2026-03-09",
+    151.56
+   ],
+   [
+    "2026-03-16",
+    155.97
+   ],
+   [
+    "2026-03-23",
+    154.34
+   ],
+   [
+    "2026-03-30",
+    138.8
+   ],
+   [
+    "2026-04-07",
+    143.17
+   ],
+   [
+    "2026-04-14",
+    163.0
+   ],
+   [
+    "2026-04-21",
+    181.17
+   ],
+   [
+    "2026-04-28",
+    165.96
+   ],
+   [
+    "2026-05-05",
+    185.35
+   ],
+   [
+    "2026-05-12",
+    186.83
+   ],
+   [
+    "2026-05-19",
+    181.46
+   ],
+   [
+    "2026-05-27",
+    190.96
+   ],
+   [
+    "2026-06-03",
+    230.33
+   ],
+   [
+    "2026-06-10",
+    201.26
+   ],
+   [
+    "2026-06-17",
+    183.53
+   ],
+   [
+    "2026-06-25",
+    152.46
+   ],
+   [
+    "2026-07-02",
+    140.27
+   ],
+   [
+    "2026-07-10",
+    140.64
+   ],
+   [
+    "2026-07-17",
+    126.41
+   ],
+   [
+    "2026-07-24",
+    114.99
+   ],
+   [
+    "2026-07-31",
+    129.87
+   ],
+   [
+    "2026-08-07",
+    147.02
+   ],
+   [
+    "2026-08-14",
+    150.52
+   ],
+   [
+    "2026-08-21",
+    146.47
+   ],
+   [
+    "2026-08-28",
+    150.85
+   ],
+   [
+    "2026-09-04",
+    158.78
+   ],
+   [
+    "2026-09-14",
+    144.79
+   ],
+   [
+    "2026-09-21",
+    148.56
+   ],
+   [
+    "2026-09-28",
+    132.6
+   ],
+   [
+    "2026-10-05",
+    142.48
+   ],
+   [
+    "2026-10-12",
+    137.39
+   ],
+   [
+    "2026-10-19",
+    129.59
+   ],
+   [
+    "2026-10-26",
+    126.06
+   ],
+   [
+    "2026-11-02",
+    119.22
+   ],
+   [
+    "2026-11-09",
+    119.79
+   ],
+   [
+    "2026-11-16",
+    119.09
+   ],
+   [
+    "2026-11-23",
+    113.68
+   ],
+   [
+    "2026-12-01",
+    109.23
+   ],
+   [
+    "2026-12-08",
+    97.18
+   ],
+   [
+    "2026-12-09",
+    99.22
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-06-22",
+   "price_date": "2026-12-09",
+   "generated_at": "2026-12-09T17:03:58Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1341439&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": 0.1171,
+   "growth_act": 0.0838,
+   "rev_fc": 59162.5,
+   "rev_act": 57399.0,
+   "rev_err": 0.0307,
+   "gm_fc": null,
+   "gm_act": null,
+   "gm_err_pts": null
+  },
+  {
+   "year": "FY2026",
+   "from": "FY2025",
+   "growth_fc": 0.0719,
+   "growth_act": 0.1735,
+   "rev_fc": 61527.8,
+   "rev_act": 67357.0,
+   "rev_err": -0.0865,
+   "gm_fc": null,
+   "gm_act": null,
+   "gm_err_pts": null
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2026",
+   "made": "2026-12-09",
+   "version": 1,
+   "years": [
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030",
+    "FY2031"
+   ],
+   "revenue": [
+    75439.84,
+    82795.2244,
+    89004.8662,
+    93677.6217,
+    96487.9504
+   ],
+   "gm": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ebit_m": [
+    0.3059,
+    0.3059,
+    0.3059,
+    0.3059,
+    0.3059
+   ],
+   "eps": [
+    6.342,
+    6.7083,
+    6.9376,
+    6.9849,
+    6.9745
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Oracle Stock Seen Facing 'Max Negative' Sentiment As Earnings Test Awaits",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/9de42d4b-4389-37ca-8df4-23d20537870f/oracle-stock-seen-facing-%27max.html",
+    "published": "2026-12-09T16:15:58Z",
+    "tickers": [
+     "ORCL"
+    ]
+   },
+   {
+    "title": "AI in Construction Market Forecast to Grow from $12.94 Billion (2026) to $27.92 Billion by 2031, Profiling Autodesk, Trimble, Oracle, Procore Technologies & 16 Other Key Players",
+    "publisher": "GlobeNewswire",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ai-construction-market-forecast-grow-153900600.html",
+    "published": "2026-12-09T15:39:00Z",
+    "tickers": [
+     "ADSK",
+     "ORCL",
+     "PCOR"
+    ]
+   },
+   {
+    "title": "Oracle, Palantir, and Dell Could Ride the Next Wave of AI Growth",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/oracle-palantir-dell-could-ride-153714223.html",
+    "published": "2026-12-09T15:37:14Z",
+    "tickers": [
+     "DELL",
+     "PLTR",
+     "ORCL"
+    ]
+   },
+   {
+    "title": "Some Banks Want Out of $18 Billion Oracle Data Center Loans. AMD Has a 50,000-GPU Problem",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/banks-want-18-billion-oracle-152109620.html",
+    "published": "2026-12-09T15:21:09Z",
+    "tickers": [
+     "ORCL",
+     "AMD",
+     "META"
+    ]
+   },
+   {
+    "title": "Wall Street analyst makes a fresh $150 call on Oracle stock",
+    "publisher": "GuruFocus.com",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analyst-makes-fresh-145008773.html",
+    "published": "2026-12-09T14:50:08Z",
+    "tickers": [
+     "ORCL",
+     "TFC"
+    ]
+   },
+   {
+    "title": "Oracle Sentiment Is Near \u2018Max Negative.\u2019 Wall Street May Be Too Positive.",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/043fa366-d54a-3c8c-b253-bfbf432ab764/oracle-sentiment-is-near-%E2%80%98max.html",
+    "published": "2026-12-09T14:45:00Z",
+    "tickers": [
+     "ORCL"
+    ]
+   },
+   {
+    "title": "Orbit Analytics Launches Fusion AI Thinkboxes, Bringing AI-Powered Analytics That Already Understands Oracle Fusion and Oracle E-Business Suite",
+    "publisher": "PR Newswire",
+    "url": "https://finance.yahoo.com/technology/ai/articles/orbit-analytics-launches-fusion-ai-143000551.html",
+    "published": "2026-12-09T14:30:00Z",
+    "tickers": [
+     "ORCL"
+    ]
+   },
+   {
+    "title": "Citi Cut Its Oracle Target to $270 From $330. It Still Sees 178% Upside",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-oracle-target-270-142102920.html",
+    "published": "2026-12-09T14:21:02Z",
+    "tickers": [
+     "C",
+     "ORCL",
+     "NBIS"
+    ]
+   },
+   {
+    "title": "Truist starts Oracle at Buy, says shares \u2019too cheap to ignore\u2019",
+    "publisher": "Investing.com",
+    "url": "https://finance.yahoo.com/technology/ai/articles/truist-starts-oracle-buy-says-140354306.html",
+    "published": "2026-12-09T14:03:54Z",
+    "tickers": [
+     "ORCL"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-09T17:04:14Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-09",
+   "version": 1,
+   "price": 99.22,
+   "target": 136.8,
+   "rating": "Buy"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/ORCL/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/ORCL/ORCL_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/ORCL/ORCL_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/ORCL/ORCL_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-09T17:03:58Z"
+}
