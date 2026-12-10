@@ -9,28 +9,28 @@
  "city": "Santa Clara",
  "state": "CA",
  "website": "https://www.nvidia.com",
- "generated_at": "2026-12-03T00:24:31Z",
- "version": 5,
- "price": 151.72,
- "price_date": "2026-12-02",
- "target": 219.28,
- "upside": 0.4453,
+ "generated_at": "2026-12-10T10:23:46Z",
+ "version": 6,
+ "price": 132.82,
+ "price_date": "2026-12-09",
+ "target": 198.21,
+ "upside": 0.4923,
  "rating": "Buy",
  "scenarios": {
-  "bear": 196.21,
-  "base": 219.28,
-  "bull": 247.05
+  "bear": 178.3,
+  "base": 198.21,
+  "bull": 222.13
  },
  "model_scenarios": {
-  "base": 106.96,
-  "bull": 120.51,
-  "bear": 95.71
+  "base": 99.65,
+  "bull": 111.67,
+  "bear": 89.64
  },
- "dcf_value": 37.0349765027912,
- "comps_value": 229.08447874385,
- "exit_value": 115.825971577302,
- "model_value": 106.961274980807,
- "peer_avg_upside": 0.5952626083060959,
+ "dcf_value": 36.5636439757949,
+ "comps_value": 219.850604971419,
+ "exit_value": 102.626994424587,
+ "model_value": 99.6463763544364,
+ "peer_avg_upside": 0.642328387900347,
  "anchor_peers": [
   "MU",
   "TSM",
@@ -38,7 +38,7 @@
   "INTC",
   "AMD"
  ],
- "wacc": 0.174,
+ "wacc": 0.1765,
  "peers": [
   "MU",
   "TSM",
@@ -54,9 +54,9 @@
   "AMD": "Same industry (Yahoo Finance)"
  },
  "consensus": {
-  "target_mean": 239.10759,
-  "target_median": 235.0,
-  "analysts": 58
+  "target_mean": 235.6312,
+  "target_median": 230.0,
+  "analysts": 59
  },
  "beta_source": "Yahoo Finance",
  "fiscal_year": "FY2026",
@@ -65,33 +65,33 @@
  "latest_quarter": {
   "quarter": {
    "revenue": {
-    "cur": 96221.0,
-    "prior": 46743.0,
-    "chg": 1.0585114348672526
+    "cur": 115844.0,
+    "prior": 57006.0,
+    "chg": 1.032136968038452
    },
    "operating_income": {
-    "cur": 63734.0,
-    "prior": 28440.0,
-    "chg": 1.240998593530239
+    "cur": 77520.0,
+    "prior": 36010.0,
+    "chg": 1.1527353512913079
    },
    "net_income": {
-    "cur": 59688.0,
-    "prior": 26422.0,
-    "chg": 1.2590265687684505
+    "cur": 65287.0,
+    "prior": 31910.0,
+    "chg": 1.0459730492008776
    },
    "eps_diluted": {
-    "cur": 2.46,
-    "prior": 1.08,
-    "chg": 1.2777777777777777
+    "cur": 2.7,
+    "prior": 1.3,
+    "chg": 1.076923076923077
    }
   },
   "ttm": {
-   "revenue": 302970.0,
-   "operating_income": 197579.0,
-   "net_income": 192880.0,
-   "eps_diluted": 7.91,
-   "cfo": 134360.0,
-   "capex": 7354.0
+   "revenue": 361808.0,
+   "operating_income": 239090.0,
+   "net_income": 226257.0,
+   "eps_diluted": 9.31,
+   "cfo": 158863.0,
+   "capex": 10140.0
   },
   "fy": {
    "revenue": 215938.0,
@@ -101,20 +101,20 @@
    "cfo": 102718.0,
    "capex": 6042.0
   },
-  "as_of": "2026-07-26",
+  "as_of": "2026-10-25",
   "is_10q": true,
-  "label": "Quarter ended Jul 26, 2026"
+  "label": "Quarter ended Oct 25, 2026"
  },
- "pe_ttm": 19.18,
+ "pe_ttm": 14.27,
  "guidance": null,
  "last_filing": {
   "form": "10-Q",
-  "filed": "2026-08-26",
-  "accession": "0001045810-26-000075",
-  "period": "2026-07-26",
-  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+  "filed": "2026-12-09",
+  "accession": "0001045810-26-000101",
+  "period": "2026-10-25",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
  },
- "ev_ebitda": 27.4286196802522,
+ "ev_ebitda": 23.910102829693,
  "ebitda_margin": 0.616982652428012,
  "growth_next": 0.12,
  "quality": {
@@ -221,21 +221,21 @@
     29760,
     72880,
     120067,
-    123714.552952992,
-    138457.400166311,
-    152027.640496296,
-    163779.643691569,
-    173145.020953077
+    123702.040834632,
+    138370.328196844,
+    151843.666719636,
+    163475.645863462,
+    172697.889344963
    ],
    "eps": [
     1.19326383319968,
     2.93823576842445,
     4.89789508036224,
-    5.09046779018956,
-    5.74650993187988,
-    6.36446100243774,
-    6.9159219267647,
-    7.37481707706864
+    5.08995295556438,
+    5.74289611321273,
+    6.35675915346342,
+    6.90308501249559,
+    7.35577226826581
    ]
   },
   "bs": {
@@ -336,9 +336,9 @@
     "margin_delta": 0.010000000000000009,
     "tg": 0.03,
     "exit_factor": 1.1,
-    "model": 120.506746853755,
-    "target": 247.05043801145,
-    "upside": 0.628331386840562
+    "model": 111.674129566869,
+    "target": 222.131771848179,
+    "upside": 0.672427133324642
    },
    "base": {
     "growth": [
@@ -359,9 +359,9 @@
     "margin_delta": -0.0,
     "tg": 0.025,
     "exit_factor": 1,
-    "model": 106.961274980807,
-    "target": 219.280916,
-    "upside": 0.4453
+    "model": 99.6463763544364,
+    "target": 198.207286,
+    "upside": 0.4923
    },
    "bear": {
     "growth": [
@@ -382,9 +382,9 @@
     "margin_delta": -0.010000000000000009,
     "tg": 0.02,
     "exit_factor": 0.9,
-    "model": 95.7069644715133,
-    "target": 196.208495463977,
-    "upside": 0.293227626311474
+    "model": 89.6365606397778,
+    "target": 178.296693374879,
+    "upside": 0.342393414959188
    }
   },
   "dcf_inputs": {
@@ -431,119 +431,119 @@
     0.1512,
     0.1512
    ],
-   "wacc": 0.174041720242084,
+   "wacc": 0.176502449523432,
    "g": 0.025,
-   "ev_ebitda_now": 27.4286196802522,
+   "ev_ebitda_now": 23.910102829693,
    "debt": -8468,
    "cash": 10605,
    "nci_ratio": 0.0,
-   "shares": 24100,
-   "comps_value": 229.08447874385,
+   "shares": 24000,
+   "comps_value": 219.850604971419,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 219.280916,
-   "base_model": 106.961274980807,
-   "price": 151.72,
+   "anchored_base": 198.207286,
+   "base_model": 99.6463763544364,
+   "price": 132.82,
    "check": {
-    "dcf": 37.0349765027912,
-    "exit": 115.825971577302,
-    "model": 106.961274980807,
-    "target": 219.280916
+    "dcf": 36.5636439757949,
+    "exit": 102.626994424587,
+    "model": 99.6463763544364,
+    "target": 198.207286
    }
   },
   "valuation": {
-   "dcf": 37.0349765027912,
-   "exit": 115.825971577302,
-   "comps": 229.08447874385,
+   "dcf": 36.5636439757949,
+   "exit": 102.626994424587,
+   "comps": 219.850604971419,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 106.961274980807,
+   "model_value": 99.6463763544364,
    "anchor": {
-    "street": 235,
-    "peer_up": 0.5953,
-    "peer_value": 242.038916,
+    "street": 230,
+    "peer_up": 0.6423,
+    "peer_value": 218.130286,
     "w_model": 0.5,
     "w_street": 0.25,
     "w_peer": 0.25,
-    "anchored": 172.740366490404,
+    "anchored": 161.855759677218,
     "band": 0.15,
-    "lo": 219.280916,
-    "hi": 264.796916,
-    "upside": 0.4453
+    "lo": 198.207286,
+    "hi": 238.053286,
+    "upside": 0.4923
    },
-   "target": 219.280916
+   "target": 198.207286
   },
   "comps": [
    {
     "name": "Micron Technology Inc",
     "ticker": "MU",
-    "price": 719.51,
-    "mcap": 814068.0042,
-    "ev": 778987.0042,
+    "price": 739.08,
+    "mcap": 836209.8936,
+    "ev": 801128.8936,
     "ebitda": 108843,
-    "ev_ebitda": 7.15697843866854,
-    "pe": 9.67994080452038
+    "ev_ebitda": 7.36040805196476,
+    "pe": 9.94322615363918
    },
    {
     "name": "Taiwan Semiconductor Manufacturing Co Lt",
     "ticker": "TSM",
-    "price": 370.61,
-    "mcap": 1922172.4711,
-    "ev": 1890291.0711,
+    "price": 341.43,
+    "mcap": 1770830.1093,
+    "ev": 1738948.7093,
     "ebitda": 59862.6,
-    "ev_ebitda": 31.5771628880136,
-    "pe": 54.7429837518464
+    "ev_ebitda": 29.0490006999362,
+    "pe": 50.4327917282127
    },
    {
     "name": "Broadcom Inc.",
     "ticker": "AVGO",
-    "price": 340.36,
-    "mcap": 1624752.7068,
-    "ev": 1673710.7068,
+    "price": 316.37,
+    "mcap": 1510233.3231,
+    "ev": 1559191.3231,
     "ebitda": 26058,
-    "ev_ebitda": 64.2302059559444,
-    "pe": 71.3542976939203
+    "ev_ebitda": 59.8354180328498,
+    "pe": 66.3249475890985
    },
    {
     "name": "Intel Corp",
     "ticker": "INTC",
-    "price": 60.5,
-    "mcap": 321557.5,
-    "ev": 353877.5,
+    "price": 57.55,
+    "mcap": 305878.25,
+    "ev": 338198.25,
     "ebitda": 8543,
-    "ev_ebitda": 41.4230949315229,
+    "ev_ebitda": 39.587761910336,
     "pe": null
    },
    {
     "name": "Advanced Micro Devices Inc",
     "ticker": "AMD",
-    "price": 457.75,
-    "mcap": 750751.1975,
-    "ev": 748434.1975,
+    "price": 437.85,
+    "mcap": 718113.4065,
+    "ev": 715796.4065,
     "ebitda": 4215,
-    "ev_ebitda": 177.564459667853,
-    "pe": 172.735849056604
+    "ev_ebitda": 169.821211506524,
+    "pe": 165.22641509434
    }
   ],
   "comps_median": {
-   "ev_ebitda": 41.4230949315229,
-   "pe": 63.0486407228834
+   "ev_ebitda": 39.587761910336,
+   "pe": 58.3788696586556
   },
   "comps_self": {
-   "ev_ebitda": 27.4286196802522,
-   "pe": 30.9765720805883
+   "ev_ebitda": 23.910102829693,
+   "pe": 27.1177715775359
   },
   "wacc": {
-   "rf": 0.05076,
-   "beta": 2.247,
+   "rf": 0.04937,
+   "beta": 2.318,
    "erp": 0.055,
-   "ke": 0.174345,
-   "kd_at": 0.0430866095440085,
-   "we": 0.997689444790064,
-   "wd": 0.00231055520993637,
-   "wacc": 0.174041720242084
+   "ke": 0.17686,
+   "kd_at": 0.0419067358784023,
+   "we": 0.997350560737488,
+   "wd": 0.00264943926251225,
+   "wacc": 0.176502449523432
   },
   "sens": {
    "g": [
@@ -554,55 +554,51 @@
     0.035
    ],
    "wacc": [
-    0.164041720242084,
-    0.169041720242084,
-    0.174041720242084,
-    0.179041720242084,
-    0.184041720242084
+    0.166502449523432,
+    0.171502449523432,
+    0.176502449523432,
+    0.181502449523432,
+    0.186502449523432
    ],
    "grid": [
     [
-     38.1201527128761,
-     38.9288647984782,
-     39.7957401522126,
-     40.7272875611974,
-     41.7310246005775
+     37.6299736085829,
+     38.4088399050687,
+     39.2427488032274,
+     40.1377488320632,
+     41.1008084318104
     ],
     [
-     36.8287506829959,
-     37.5721086762876,
-     38.3670738006273,
-     39.2192134998324,
-     40.1349259208488
+     36.3747326778068,
+     37.0914641488569,
+     37.8571184518038,
+     38.6768816627962,
+     39.5566997089841
     ],
     [
-     35.6193743063683,
-     36.3042010734343,
-     37.0349765027912,
-     37.8164855271183,
-     38.6542013520348
+     35.1980236982295,
+     35.8590191580451,
+     36.5636439757949,
+     37.316365246542,
+     38.1222814459482
     ],
     [
-     34.4845067798486,
-     35.1167471174612,
-     35.7900309033434,
-     36.5084888716484,
-     37.2768253034358
+     34.0927558368917,
+     34.7036019661452,
+     35.3534791860374,
+     36.0462518985066,
+     36.7863120600746
     ],
     [
-     33.4175210461105,
-     34.0023758105239,
-     34.624004244357,
-     35.2859872284286,
-     35.9923861641543
+     33.0526655611114,
+     33.6182592586537,
+     34.2188737066064,
+     34.8578654738778,
+     35.5390342336192
     ]
    ]
   },
   "price_history": [
-   [
-    "2025-12-03",
-    179.59
-   ],
    [
     "2025-12-10",
     183.78
@@ -802,19 +798,28 @@
    [
     "2026-12-02",
     151.72
+   ],
+   [
+    "2026-12-09",
+    132.82
    ]
   ],
   "dates": {
    "tenk_filed": "2026-02-25",
-   "price_date": "2026-12-02",
-   "generated_at": "2026-12-03T00:24:31Z"
+   "price_date": "2026-12-09",
+   "generated_at": "2026-12-10T10:23:46Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-K"
  },
  "changes": [
-  "Target fell from $259.52 to $219.28 (-15.5%) since v4 on 2026-12-02.",
-  "Model value (DCF, exit multiple and comps) moved -52.9% to $106.96.",
-  "WACC moved from 14.23% to 17.40%."
+  "Rebuilt automatically after a new 10-Q filed 2026-12-09.",
+  "Target fell from $219.28 to $198.21 (-9.6%) since v5 on 2026-12-03.",
+  "Share price moved -12.5% ($151.72 to $132.82), which moves the peer-relative value and the anchoring band with it.",
+  "New 10-Q filed 2026-12-09.",
+  "Model value (DCF, exit multiple and comps) moved -6.8% to $99.65.",
+  "Street median target moved -2.1% to $230.00.",
+  "Peers' average analyst upside went from 59.5% to 64.2%.",
+  "WACC moved from 17.40% to 17.65%."
  ],
  "backtest": [
   {
@@ -846,8 +851,8 @@
  "forecasts": [
   {
    "base_fy": "FY2026",
-   "made": "2026-12-03",
-   "version": 5,
+   "made": "2026-12-10",
+   "version": 6,
    "years": [
     "FY2027",
     "FY2028",
@@ -877,108 +882,130 @@
     0.6015
    ],
    "eps": [
-    5.0905,
-    5.7465,
-    6.3645,
-    6.9159,
-    7.3748
+    5.09,
+    5.7429,
+    6.3568,
+    6.9031,
+    7.3558
    ]
   }
  ],
  "news": {
   "items": [
    {
-    "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
-    "publisher": "Investor's Business Daily",
-    "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html",
-    "published": "2026-12-03T00:10:07Z",
+    "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
+    "publisher": "InvestorsHub",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-fall-nvidia-095731878.html",
+    "published": "2026-12-10T09:57:31Z",
     "tickers": [
-     "CRM",
-     "^DJI",
      "NVDA",
-     "NBIX",
-     "^GSPC",
-     "HEI",
+     "AVGO",
      "^IXIC",
-     "CHYM"
+     "^DJI",
+     "^NDX",
+     "^GSPC"
     ]
    },
    {
-    "title": "Jensen Huang made his first public remarks since the Nvidia scandal began. He did it in front of the friendliest crowd in DC",
-    "publisher": "CNN Business",
-    "url": "https://finance.yahoo.com/technology/articles/jensen-huang-makes-surprise-appearance-162008204.html",
-    "published": "2026-12-02T23:30:29Z",
-    "tickers": [
-     "NVDA"
-    ]
-   },
-   {
-    "title": "China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs",
-    "publisher": "International Business Times",
-    "url": "https://finance.yahoo.com/technology/ai/articles/chinas-tech-giants-rethink-billions-231301648.html",
-    "published": "2026-12-02T23:13:01Z",
+    "title": "How Nvidia's chips move across the world",
+    "publisher": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
+    "published": "2026-12-10T09:40:14Z",
     "tickers": [
      "NVDA",
-     "0700.HK",
-     "BABA",
-     "688256.SS"
+     "SMCI",
+     "INTC",
+     "TSM",
+     "2317.TW",
+     "HPE",
+     "DELL",
+     "3231.TW"
     ]
    },
    {
-    "title": "Suze Orman cut her Nvidia stake, and her reason is unsettling",
-    "publisher": "TheStreet",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/suze-orman-cut-her-nvidia-230700418.html",
-    "published": "2026-12-02T23:07:00Z",
-    "tickers": [
-     "NVDA"
-    ]
-   },
-   {
-    "title": "China\u2019s tech giants look to ditch Nvidia chips in wake of US restrictions: report",
-    "publisher": "NY Post",
-    "url": "https://finance.yahoo.com/technology/ai/articles/china-tech-giants-look-ditch-230602056.html",
-    "published": "2026-12-02T23:06:02Z",
+    "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+    "publisher": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+    "published": "2026-12-10T09:28:00Z",
     "tickers": [
      "NVDA",
-     "BABA",
-     "0700.HK"
+     "SMCI"
     ]
    },
    {
-    "title": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip?",
+    "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
+    "publisher": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
+    "published": "2026-12-10T09:26:20Z",
+    "tickers": [
+     "NVDA",
+     "SMCI"
+    ]
+   },
+   {
+    "title": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
     "publisher": "Motley Fool",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/down-16-2026-nvidia-stock-224101269.html",
-    "published": "2026-12-02T22:41:01Z",
+    "url": "https://finance.yahoo.com/technology/ai/articles/buy-nvidia-dip-jensen-huang-091502072.html",
+    "published": "2026-12-10T09:15:02Z",
     "tickers": [
      "NVDA"
     ]
    },
    {
-    "title": "Lutnick\u2019s Nvidia Briefing Plan Draws Fire",
-    "publisher": "The Wall Street Journal",
-    "url": "https://finance.yahoo.com/m/0de75986-7a3c-3c76-8a0c-730e863172c5/lutnick%E2%80%99s-nvidia-briefing.html",
-    "published": "2026-12-02T22:31:00Z",
+    "title": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+    "publisher": "Bloomberg",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-jump-30-091224983.html",
+    "published": "2026-12-10T09:12:24Z",
     "tickers": [
      "NVDA"
     ]
    },
    {
-    "title": "Stocks to Watch Recap: Nvidia, Salesforce, Snowflake, Marvell",
-    "publisher": "The Wall Street Journal",
-    "url": "https://finance.yahoo.com/m/1e32eaa5-53f3-315f-b37f-6ca2bb6e0ff8/stocks-to-watch-recap%3A.html",
-    "published": "2026-12-02T22:18:46Z",
+    "title": "European shares slip as hawkish Fed and Nvidia risk sour mood",
+    "publisher": "Investing.com",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html",
+    "published": "2026-12-10T08:49:44Z",
     "tickers": [
      "NVDA",
-     "CRM",
-     "SNOW",
-     "MRVL",
-     "AEO",
-     "ITX.MC"
+     "^STOXX",
+     "^GDAXI",
+     "FXXPc1",
+     "STOXX"
+    ]
+   },
+   {
+    "title": "LTM Named a Leader Across All Three Quadrants in ISG Provider Lens\u00ae NVIDIA Ecosystem 2026 U.S. Report",
+    "publisher": "Business Wire",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ltm-named-leader-across-three-083000104.html",
+    "published": "2026-12-10T08:30:00Z",
+    "tickers": [
+     "NVDA",
+     "III",
+     "LTM.BO"
+    ]
+   },
+   {
+    "title": "Dan Ives Cuts Jensen Huang\u2019s Odds Of Staying Nvidia CEO To 70% \u2014 Sees A Decision Within 4 Weeks",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-cuts-jensen-huang-080437671.html",
+    "published": "2026-12-10T08:04:37Z",
+    "tickers": [
+     "NVDA"
+    ]
+   },
+   {
+    "title": "Michael Burry Names His Suspect In Nvidia\u2019s Pay-Later Mystery \u2014 Gene Munster Calls The 10-Q A \u2018Material Positive\u2019",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-names-suspect-nvidia-070751350.html",
+    "published": "2026-12-10T07:07:51Z",
+    "tickers": [
+     "NVDA",
+     "CRWV"
     ]
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-03T00:24:48Z"
+  "fetched_at": "2026-12-10T10:23:59Z"
  },
  "history": [
   {
@@ -1015,26 +1042,22 @@
    "price": 151.72,
    "target": 219.28,
    "rating": "Buy"
+  },
+  {
+   "date": "2026-12-10",
+   "version": 6,
+   "price": 132.82,
+   "target": 198.21,
+   "rating": "Buy"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_v5.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_tearsheet_v5.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v5.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_v6.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_tearsheet_v6.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v6.pdf"
  },
  "times_generated": 2,
- "first_generated_at": "2026-12-01T17:27:42Z",
- "mark": {
-  "price": 129.86,
-  "date": "2026-12-08"
- },
- "track": null,
- "latest_filing_seen": {
-  "form": "10-Q",
-  "filed": "2026-08-26",
-  "accession": "0001045810-26-000075",
-  "period": "2026-07-26",
-  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
- }
+ "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-09.",
+ "first_generated_at": "2026-12-01T17:27:42Z"
 }

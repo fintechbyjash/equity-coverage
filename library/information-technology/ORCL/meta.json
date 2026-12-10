@@ -1018,5 +1018,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/ORCL/ORCL_report_v1.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-09T17:03:58Z"
+ "first_generated_at": "2026-12-09T17:03:58Z",
+ "mark": {
+  "price": 99.35,
+  "date": "2026-12-09"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-09-11",
+  "accession": "0001193125-26-389274",
+  "period": "2026-08-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+ }
 }
