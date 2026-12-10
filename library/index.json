@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T17:04:16Z",
+ "updated_at": "2026-12-10T10:24:01Z",
  "count": 26,
  "sectors": {
   "Consumer Discretionary": [
@@ -42,6 +42,124 @@
   ]
  },
  "models": [
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia Corp",
+   "cik": 1045810,
+   "sector": "Information Technology",
+   "industry": "Semiconductors & Related Devices",
+   "exchange": "Nasdaq",
+   "sic": "3674",
+   "city": "Santa Clara",
+   "state": "CA",
+   "website": "https://www.nvidia.com",
+   "generated_at": "2026-12-10T10:23:46Z",
+   "version": 6,
+   "price": 132.82,
+   "price_date": "2026-12-09",
+   "target": 198.21,
+   "upside": 0.4923,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 178.3,
+    "base": 198.21,
+    "bull": 222.13
+   },
+   "model_scenarios": {
+    "base": 99.65,
+    "bull": 111.67,
+    "bear": 89.64
+   },
+   "dcf_value": 36.5636439757949,
+   "comps_value": 219.850604971419,
+   "exit_value": 102.626994424587,
+   "model_value": 99.6463763544364,
+   "peer_avg_upside": 0.642328387900347,
+   "anchor_peers": [
+    "MU",
+    "TSM",
+    "AVGO",
+    "INTC",
+    "AMD"
+   ],
+   "wacc": 0.1765,
+   "peers": [
+    "MU",
+    "TSM",
+    "AVGO",
+    "INTC",
+    "AMD"
+   ],
+   "peer_matches": {
+    "MU": "Same industry (Yahoo Finance)",
+    "TSM": "Same industry (Yahoo Finance)",
+    "AVGO": "Same industry (Yahoo Finance)",
+    "INTC": "Same industry (Yahoo Finance)",
+    "AMD": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 235.6312,
+    "target_median": 230.0,
+    "analysts": 59
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 14.27,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-12-09",
+    "accession": "0001045810-26-000101",
+    "period": "2026-10-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+   },
+   "ev_ebitda": 23.910102829693,
+   "ebitda_margin": 0.616982652428012,
+   "growth_next": 0.12,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": 0.12,
+     "growth_act": 1.142,
+     "rev_fc": 68232.6,
+     "rev_act": 130497.0,
+     "rev_err": -0.4771,
+     "gm_fc": 0.6493,
+     "gm_act": 0.7499,
+     "gm_err_pts": -0.1006
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.12,
+     "growth_act": 0.6547,
+     "rev_fc": 146156.6,
+     "rev_act": 215938.0,
+     "rev_err": -0.3232,
+     "gm_fc": 0.7272,
+     "gm_act": 0.7107,
+     "gm_err_pts": 0.0165
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_v6.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_tearsheet_v6.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v6.pdf"
+   },
+   "times_generated": 2,
+   "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-09.",
+   "first_generated_at": "2026-12-01T17:27:42Z"
+  },
   {
    "ticker": "ORCL",
    "name": "Oracle Corp",
@@ -157,7 +275,19 @@
     "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/ORCL/ORCL_report_v1.pdf"
    },
    "times_generated": 1,
-   "first_generated_at": "2026-12-09T17:03:58Z"
+   "first_generated_at": "2026-12-09T17:03:58Z",
+   "mark": {
+    "price": 99.35,
+    "date": "2026-12-09"
+   },
+   "track": null,
+   "latest_filing_seen": {
+    "form": "10-Q",
+    "filed": "2026-09-11",
+    "accession": "0001193125-26-389274",
+    "period": "2026-08-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+   }
   },
   {
    "ticker": "AMZN",
@@ -275,8 +405,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-12-04T18:59:57Z",
    "mark": {
-    "price": 259.43,
-    "date": "2026-12-08"
+    "price": 257.55,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -404,8 +534,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-12-01T17:27:12Z",
    "mark": {
-    "price": 354.05,
-    "date": "2026-12-08"
+    "price": 352.27,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -533,8 +663,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-11-24T02:49:22Z",
    "mark": {
-    "price": 188.74,
-    "date": "2026-12-08"
+    "price": 193.59,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -662,8 +792,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-04T18:35:55Z",
    "mark": {
-    "price": 126.31,
-    "date": "2026-12-08"
+    "price": 126.22,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -792,8 +922,8 @@
    "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-03.",
    "first_generated_at": "2026-12-01T23:06:17Z",
    "mark": {
-    "price": 81.76,
-    "date": "2026-12-08"
+    "price": 79.36,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -927,8 +1057,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-03T01:23:46Z",
    "mark": {
-    "price": 78.94,
-    "date": "2026-12-08"
+    "price": 78.53,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1053,8 +1183,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T17:39:09Z",
    "mark": {
-    "price": 280.06,
-    "date": "2026-12-08"
+    "price": 278.59,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1182,8 +1312,8 @@
    "times_generated": 6,
    "first_generated_at": "2026-11-24T02:12:39Z",
    "mark": {
-    "price": 97.05,
-    "date": "2026-12-08"
+    "price": 96.08,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1311,8 +1441,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T16:20:37Z",
    "mark": {
-    "price": 184.04,
-    "date": "2026-12-08"
+    "price": 182.74,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1451,8 +1581,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T16:21:42Z",
    "mark": {
-    "price": 378.93,
-    "date": "2026-12-08"
+    "price": 372.12,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1579,8 +1709,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T16:42:38Z",
    "mark": {
-    "price": 254.95,
-    "date": "2026-12-08"
+    "price": 248.93,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1705,8 +1835,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T22:03:48Z",
    "mark": {
-    "price": 284.55,
-    "date": "2026-12-08"
+    "price": 282.54,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1834,8 +1964,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-25T01:52:47Z",
    "mark": {
-    "price": 137.1,
-    "date": "2026-12-08"
+    "price": 136.46,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1963,8 +2093,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-11-24T03:10:47Z",
    "mark": {
-    "price": 325.79,
-    "date": "2026-12-08"
+    "price": 323.4,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2092,8 +2222,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T17:11:49Z",
    "mark": {
-    "price": 563.4,
-    "date": "2026-12-08"
+    "price": 574.87,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2222,8 +2352,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T17:25:41Z",
    "mark": {
-    "price": 0.29,
-    "date": "2026-12-08"
+    "price": 0.28,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2351,8 +2481,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T17:44:38Z",
    "mark": {
-    "price": 11.79,
-    "date": "2026-12-08"
+    "price": 11.52,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2480,8 +2610,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T19:18:23Z",
    "mark": {
-    "price": 665.15,
-    "date": "2026-12-08"
+    "price": 739.08,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2579,8 +2709,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T20:21:06Z",
    "mark": {
-    "price": 29.7,
-    "date": "2026-12-08"
+    "price": 29.68,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2708,8 +2838,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T22:51:32Z",
    "mark": {
-    "price": 190.62,
-    "date": "2026-12-08"
+    "price": 189.24,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2834,8 +2964,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T22:59:12Z",
    "mark": {
-    "price": 11.35,
-    "date": "2026-12-08"
+    "price": 11.14,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2963,8 +3093,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-02T19:21:45Z",
    "mark": {
-    "price": 57.14,
-    "date": "2026-12-08"
+    "price": 58.06,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -3090,8 +3220,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-02T20:24:22Z",
    "mark": {
-    "price": 7.39,
-    "date": "2026-12-08"
+    "price": 7.57,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -3219,8 +3349,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-02T20:35:14Z",
    "mark": {
-    "price": 364.7,
-    "date": "2026-12-08"
+    "price": 349.02,
+    "date": "2026-12-09"
    },
    "track": null,
    "latest_filing_seen": {
@@ -3229,135 +3359,6 @@
     "accession": "0001628280-26-066775",
     "period": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
-   }
-  },
-  {
-   "ticker": "NVDA",
-   "name": "Nvidia Corp",
-   "cik": 1045810,
-   "sector": "Information Technology",
-   "industry": "Semiconductors & Related Devices",
-   "exchange": "Nasdaq",
-   "sic": "3674",
-   "city": "Santa Clara",
-   "state": "CA",
-   "website": "https://www.nvidia.com",
-   "generated_at": "2026-12-03T00:24:31Z",
-   "version": 5,
-   "price": 151.72,
-   "price_date": "2026-12-02",
-   "target": 219.28,
-   "upside": 0.4453,
-   "rating": "Buy",
-   "scenarios": {
-    "bear": 196.21,
-    "base": 219.28,
-    "bull": 247.05
-   },
-   "model_scenarios": {
-    "base": 106.96,
-    "bull": 120.51,
-    "bear": 95.71
-   },
-   "dcf_value": 37.0349765027912,
-   "comps_value": 229.08447874385,
-   "exit_value": 115.825971577302,
-   "model_value": 106.961274980807,
-   "peer_avg_upside": 0.5952626083060959,
-   "anchor_peers": [
-    "MU",
-    "TSM",
-    "AVGO",
-    "INTC",
-    "AMD"
-   ],
-   "wacc": 0.174,
-   "peers": [
-    "MU",
-    "TSM",
-    "AVGO",
-    "INTC",
-    "AMD"
-   ],
-   "peer_matches": {
-    "MU": "Same industry (Yahoo Finance)",
-    "TSM": "Same industry (Yahoo Finance)",
-    "AVGO": "Same industry (Yahoo Finance)",
-    "INTC": "Same industry (Yahoo Finance)",
-    "AMD": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 239.10759,
-    "target_median": 235.0,
-    "analysts": 58
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2026",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 19.18,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-08-26",
-    "accession": "0001045810-26-000075",
-    "period": "2026-07-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
-   },
-   "ev_ebitda": 27.4286196802522,
-   "ebitda_margin": 0.616982652428012,
-   "growth_next": 0.12,
-   "quality": {
-    "grade": "High",
-    "score": 2.5,
-    "reasons": [
-     "model value far from the street before anchoring"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": 0.12,
-     "growth_act": 1.142,
-     "rev_fc": 68232.6,
-     "rev_act": 130497.0,
-     "rev_err": -0.4771,
-     "gm_fc": 0.6493,
-     "gm_act": 0.7499,
-     "gm_err_pts": -0.1006
-    },
-    {
-     "year": "FY2026",
-     "from": "FY2025",
-     "growth_fc": 0.12,
-     "growth_act": 0.6547,
-     "rev_fc": 146156.6,
-     "rev_act": 215938.0,
-     "rev_err": -0.3232,
-     "gm_fc": 0.7272,
-     "gm_act": 0.7107,
-     "gm_err_pts": 0.0165
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_v5.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_tearsheet_v5.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/NVDA/NVDA_report_v5.pdf"
-   },
-   "times_generated": 2,
-   "first_generated_at": "2026-12-01T17:27:42Z",
-   "mark": {
-    "price": 129.86,
-    "date": "2026-12-08"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-08-26",
-    "accession": "0001045810-26-000075",
-    "period": "2026-07-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
    }
   }
  ]
