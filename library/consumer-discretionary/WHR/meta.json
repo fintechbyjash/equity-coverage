@@ -1,0 +1,1025 @@
+{
+ "ticker": "WHR",
+ "name": "Whirlpool Corp",
+ "cik": 106640,
+ "sector": "Consumer Discretionary",
+ "industry": "Household Appliances",
+ "exchange": "NYSE",
+ "sic": "3630",
+ "city": "Benton Harbor",
+ "state": "MI",
+ "website": "https://www.whirlpoolcorp.com",
+ "generated_at": "2026-12-11T08:24:38Z",
+ "version": 1,
+ "price": 20.49,
+ "price_date": "2026-12-10",
+ "target": 27.72,
+ "upside": 0.3527,
+ "rating": "Buy",
+ "scenarios": {
+  "bear": 10.8,
+  "base": 27.72,
+  "bull": 58.96
+ },
+ "model_scenarios": {
+  "base": 61.8,
+  "bull": 131.46,
+  "bear": 24.08
+ },
+ "dcf_value": 122.717936084504,
+ "comps_value": 44.2254133836642,
+ "exit_value": 9.66970489410179,
+ "model_value": 61.8001390681752,
+ "peer_avg_upside": 0.2026667830984803,
+ "anchor_peers": [
+  "SN",
+  "AOS",
+  "COOK",
+  "VIOT"
+ ],
+ "wacc": 0.0534,
+ "peers": [
+  "SN",
+  "AOS",
+  "HBB",
+  "COOK",
+  "VIOT"
+ ],
+ "peer_matches": {
+  "SN": "Same industry (Yahoo Finance)",
+  "AOS": "Same SEC industry code",
+  "HBB": "Same industry (Yahoo Finance)",
+  "COOK": "Same industry (Yahoo Finance)",
+  "VIOT": "Same industry (Yahoo Finance)"
+ },
+ "consensus": {
+  "target_mean": 35.18182,
+  "target_median": 26.0,
+  "analysts": 11
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2025",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 3677.0,
+    "prior": 4033.0,
+    "chg": -0.08827175799652864
+   },
+   "operating_income": {
+    "cur": 4.0,
+    "prior": 206.0,
+    "chg": -0.9805825242718447
+   },
+   "net_income": {
+    "cur": -237.0,
+    "prior": 73.0,
+    "chg": -4.2465753424657535
+   },
+   "eps_diluted": {
+    "cur": -3.8,
+    "prior": 1.29,
+    "chg": -3.945736434108527
+   }
+  },
+  "ttm": {
+   "revenue": 14565.0,
+   "operating_income": 428.0,
+   "net_income": -123.0,
+   "eps_diluted": -2.18,
+   "cfo": 313.0,
+   "capex": 405.0
+  },
+  "fy": {
+   "revenue": 15524.0,
+   "operating_income": 838.0,
+   "net_income": 318.0,
+   "eps_diluted": 5.66,
+   "cfo": 470.0,
+   "capex": 389.0
+  },
+  "as_of": "2026-09-30",
+  "is_10q": true,
+  "label": "Quarter ended Sep 30, 2026"
+ },
+ "pe_ttm": null,
+ "guidance": {
+  "filed": "2026-10-26",
+  "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000070/exhibit991pressrelease0930.htm",
+  "sentences": [
+   "2026 updated EPS outlook includes full-year GAAP earnings (loss) per diluted share of $(4.95), and ongoing earnings (loss) per diluted share (3) of $(1.30).",
+   "2026 updated cash flow outlook includes cash provided by operating activities of approximately $700 million and free cash flow (4) of approximately $300 million.",
+   "Additionally, in the full-year 2026 outlook, the Company calculated ongoing earnings per share using a full-year adjusted tax (non-GAAP) rate of approximately 25.0%."
+  ],
+  "revenue_growth_range": null
+ },
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-10-27",
+  "accession": "0000106640-26-000077",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000077/whr-20260930.htm"
+ },
+ "ev_ebitda": 5.82223735544218,
+ "ebitda_margin": 0.0757536717340892,
+ "growth_next": -0.05,
+ "quality": {
+  "grade": "High",
+  "score": 2.5,
+  "reasons": [
+   "model value far from the street before anchoring"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    19455,
+    16607,
+    15524,
+    14747.8,
+    14305.366,
+    14162.31234,
+    14303.9354634,
+    14733.053527302
+   ],
+   "growth": [
+    null,
+    -0.14638910305834,
+    -0.0652134642018426,
+    -0.05,
+    -0.03,
+    -0.01,
+    0.01,
+    0.03
+   ],
+   "gross": [
+    3170,
+    2581,
+    2386,
+    2291.80812,
+    2223.0538764,
+    2200.823337636,
+    2222.83157101236,
+    2289.51651814273
+   ],
+   "gm": [
+    0.162940118221537,
+    0.15541639067863,
+    0.153697500644164,
+    0.1554,
+    0.1554,
+    0.1554,
+    0.1554,
+    0.1554
+   ],
+   "ebit": [
+    1015,
+    143,
+    838,
+    657.75188,
+    638.0193236,
+    631.639130364001,
+    637.955521667639,
+    657.09418731767
+   ],
+   "ebit_m": [
+    0.052171678231817,
+    0.00861082675980008,
+    0.0539809327492914,
+    0.0446,
+    0.0446,
+    0.0446,
+    0.0445999999999999,
+    0.0446
+   ],
+   "ebitda": [
+    1376,
+    476,
+    1176,
+    983.78028,
+    975.209331136,
+    976.543847722871,
+    988.850331520274,
+    1013.66139125443
+   ],
+   "ebitda_m": [
+    0.0707273194551529,
+    0.0286626121515024,
+    0.0757536717340892,
+    0.0667069176419534,
+    0.0681708759591331,
+    0.068953700799602,
+    0.0691313473869119,
+    0.068801853558463
+   ],
+   "ni": [
+    481,
+    -323,
+    318,
+    222.669676393137,
+    221.097957722985,
+    221.600977627339,
+    225.36546090654,
+    232.507130054663
+   ],
+   "eps": [
+    8.71376811594203,
+    -5.86206896551724,
+    5.65836298932384,
+    3.92675310802665,
+    3.864257717823,
+    3.8385027646393,
+    3.8688899559666,
+    3.95588928870176
+   ]
+  },
+  "bs": {
+   "cash": [
+    1570,
+    1275,
+    669
+   ],
+   "ta": [
+    17312,
+    16301,
+    16001
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    7214,
+    6608,
+    6169
+   ],
+   "tl": [
+    14775,
+    13368,
+    13286
+   ],
+   "equity": [
+    2537,
+    2933,
+    2715
+   ]
+  },
+  "cf": {
+   "cfo": [
+    915,
+    835,
+    470
+   ],
+   "capex": [
+    -549,
+    -451,
+    -389
+   ],
+   "div": [
+    -384,
+    -384,
+    -300
+   ],
+   "buyback": [
+    0,
+    -50,
+    0
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-02-11",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000009/0000106640-26-000009-index.htm"
+   },
+   {
+    "filed": "2026-02-11",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000009/0000106640-26-000009-index.htm"
+   },
+   {
+    "filed": "2026-02-11",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000009/0000106640-26-000009-index.htm"
+   }
+  ],
+  "fcf": [
+   317.964862623999,
+   362.87031628128,
+   402.094984216698,
+   439.47073774304,
+   478.306030444237
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     -0.02,
+     0,
+     0.02,
+     0.04,
+     0.06
+    ],
+    "growth_delta": [
+     0.030000000000000002,
+     0.03,
+     0.03,
+     0.03,
+     0.03
+    ],
+    "cogs": 0.8346,
+    "margin_delta": 0.010000000000000009,
+    "tg": 0.03,
+    "exit_factor": 1.1,
+    "model": 131.456488702746,
+    "target": 58.957087872506,
+    "upside": 1.87735909577872
+   },
+   "base": {
+    "growth": [
+     -0.05,
+     -0.03,
+     -0.01,
+     0.01,
+     0.03
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0.8446,
+    "margin_delta": -0.0,
+    "tg": 0.025,
+    "exit_factor": 1,
+    "model": 61.8001390681752,
+    "target": 27.716823,
+    "upside": 0.3527
+   },
+   "bear": {
+    "growth": [
+     -0.08,
+     -0.06,
+     -0.04,
+     -0.02,
+     0
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.8546,
+    "margin_delta": -0.010000000000000009,
+    "tg": 0.02,
+    "exit_factor": 0.9,
+    "model": 24.0786621685006,
+    "target": 10.7990698316212,
+    "upside": -0.472959012609993
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 15524,
+   "rev": [
+    14747.8,
+    14305.366,
+    14162.31234,
+    14303.9354634,
+    14733.053527302
+   ],
+   "ebit": [
+    657.75188,
+    638.0193236,
+    631.639130364001,
+    637.955521667639,
+    657.09418731767
+   ],
+   "da": [
+    326.0284,
+    337.190007536,
+    344.90471735887,
+    350.894809852635,
+    356.567203936759
+   ],
+   "capex": [
+    -401.14016,
+    -389.1059552,
+    -385.214895648,
+    -389.06704460448,
+    -400.739055942614
+   ],
+   "nwc": [
+    -83.6619400000009,
+    -47.6501417999998,
+    -15.406879182,
+    15.2528103901805,
+    46.216015482245
+   ],
+   "tax": [
+    0.2752,
+    0.2752,
+    0.2752,
+    0.2752,
+    0.2752
+   ],
+   "wacc": 0.0534375487713865,
+   "g": 0.025,
+   "ev_ebitda_now": 5.82223735544218,
+   "debt": -6169,
+   "cash": 669,
+   "nci_ratio": -0.14969999999999956,
+   "shares": 65.737,
+   "comps_value": 44.2254133836642,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 27.716823,
+   "base_model": 61.8001390681752,
+   "price": 20.49,
+   "check": {
+    "dcf": 122.717936084504,
+    "exit": 9.66970489410179,
+    "model": 61.8001390681752,
+    "target": 27.716823
+   }
+  },
+  "valuation": {
+   "dcf": 122.717936084504,
+   "exit": 9.66970489410179,
+   "comps": 44.2254133836642,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": 61.8001390681752,
+   "anchor": {
+    "street": 26,
+    "peer_up": 0.2027,
+    "peer_value": 24.643323,
+    "w_model": 0.5,
+    "w_street": 0.25,
+    "w_peer": 0.25,
+    "anchored": 43.5609002840876,
+    "band": 0.15,
+    "lo": 21.569823,
+    "hi": 27.716823,
+    "upside": 0.3527
+   },
+   "target": 27.716823
+  },
+  "comps": [
+   {
+    "name": "SharkNinja, Inc.",
+    "ticker": "SN",
+    "price": 246.83,
+    "mcap": 34780.8153,
+    "ev": 34739.7153,
+    "ebitda": 1059.9,
+    "ev_ebitda": 32.776408434758,
+    "pe": 49.9655870445344
+   },
+   {
+    "name": "Smith A O Corp",
+    "ticker": "AOS",
+    "price": 63.58,
+    "mcap": 4814.9134,
+    "ev": 4795.4134,
+    "ebitda": 813.7,
+    "ev_ebitda": 5.89334324689689,
+    "pe": 16.5142857142857
+   },
+   {
+    "name": "Hamilton Beach Brands Holding Co",
+    "ticker": "HBB",
+    "price": 28.85,
+    "mcap": 391.4945,
+    "ev": 394.1945,
+    "ebitda": 42.5,
+    "ev_ebitda": 9.27516470588235,
+    "pe": 14.7948717948718
+   },
+   {
+    "name": "Traeger, Inc.",
+    "ticker": "COOK",
+    "price": 54.28,
+    "mcap": 151.984,
+    "ev": 532.184,
+    "ebitda": -62.5,
+    "ev_ebitda": null,
+    "pe": null
+   },
+   {
+    "name": "Viomi Technology Co., Ltd",
+    "ticker": "VIOT",
+    "price": 1.3,
+    "mcap": 91.403,
+    "ev": -17.897,
+    "ebitda": 25.6,
+    "ev_ebitda": -0.6991015625,
+    "pe": 4.33333333333333
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 7.58425397638962,
+   "pe": 15.6545787545788
+  },
+  "comps_self": {
+   "ev_ebitda": 5.82223735544218,
+   "pe": 3.62118867924528
+  },
+  "wacc": {
+   "rf": 0.04929,
+   "beta": 1.189,
+   "erp": 0.055,
+   "ke": 0.114685,
+   "kd_at": 0.0400646644073079,
+   "we": 0.17921233210573,
+   "wd": 0.82078766789427,
+   "wacc": 0.0534375487713865
+  },
+  "sens": {
+   "g": [
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.035
+   ],
+   "wacc": [
+    0.0434375487713865,
+    0.0484375487713865,
+    0.0534375487713865,
+    0.0584375487713865,
+    0.0634375487713865
+   ],
+   "grid": [
+    [
+     130.01571551028,
+     169.168979042351,
+     229.55785475777,
+     334.887126034028,
+     565.050367613904
+    ],
+    [
+     99.3996987409991,
+     126.323805385958,
+     164.735506961419,
+     223.980618689033,
+     327.314955866581
+    ],
+    [
+     76.7573948068853,
+     96.3013683062234,
+     122.717936084504,
+     160.405549327458,
+     218.533847886154
+    ],
+    [
+     59.3351098660197,
+     74.0974841512025,
+     93.2747676709448,
+     119.195699763886,
+     156.176206535808
+    ],
+    [
+     45.5161629108053,
+     57.0120563598381,
+     71.4987475617158,
+     90.3179008411589,
+     115.754767001108
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-11",
+    78.55
+   ],
+   [
+    "2025-12-18",
+    76.96
+   ],
+   [
+    "2025-12-26",
+    72.11
+   ],
+   [
+    "2026-01-05",
+    76.66
+   ],
+   [
+    "2026-01-12",
+    83.94
+   ],
+   [
+    "2026-01-20",
+    86.12
+   ],
+   [
+    "2026-01-27",
+    83.47
+   ],
+   [
+    "2026-02-03",
+    85.5
+   ],
+   [
+    "2026-02-10",
+    91.15
+   ],
+   [
+    "2026-02-18",
+    86.44
+   ],
+   [
+    "2026-02-25",
+    70.76
+   ],
+   [
+    "2026-03-04",
+    59.95
+   ],
+   [
+    "2026-03-11",
+    58.23
+   ],
+   [
+    "2026-03-18",
+    54.35
+   ],
+   [
+    "2026-03-25",
+    55.22
+   ],
+   [
+    "2026-04-01",
+    54.28
+   ],
+   [
+    "2026-04-09",
+    56.88
+   ],
+   [
+    "2026-04-16",
+    55.99
+   ],
+   [
+    "2026-04-23",
+    54.2
+   ],
+   [
+    "2026-04-30",
+    56.06
+   ],
+   [
+    "2026-05-07",
+    48.21
+   ],
+   [
+    "2026-05-14",
+    42.53
+   ],
+   [
+    "2026-05-21",
+    43.21
+   ],
+   [
+    "2026-05-29",
+    43.42
+   ],
+   [
+    "2026-06-05",
+    39.47
+   ],
+   [
+    "2026-06-12",
+    42.89
+   ],
+   [
+    "2026-06-22",
+    36.57
+   ],
+   [
+    "2026-06-29",
+    38.0
+   ],
+   [
+    "2026-07-07",
+    37.12
+   ],
+   [
+    "2026-07-14",
+    38.65
+   ],
+   [
+    "2026-07-21",
+    36.44
+   ],
+   [
+    "2026-07-28",
+    38.48
+   ],
+   [
+    "2026-08-04",
+    44.62
+   ],
+   [
+    "2026-08-11",
+    43.59
+   ],
+   [
+    "2026-08-18",
+    39.27
+   ],
+   [
+    "2026-08-25",
+    40.72
+   ],
+   [
+    "2026-09-01",
+    37.94
+   ],
+   [
+    "2026-09-09",
+    36.83
+   ],
+   [
+    "2026-09-16",
+    32.42
+   ],
+   [
+    "2026-09-23",
+    32.93
+   ],
+   [
+    "2026-09-30",
+    30.68
+   ],
+   [
+    "2026-10-07",
+    29.19
+   ],
+   [
+    "2026-10-14",
+    27.63
+   ],
+   [
+    "2026-10-21",
+    26.53
+   ],
+   [
+    "2026-10-28",
+    27.31
+   ],
+   [
+    "2026-11-04",
+    32.65
+   ],
+   [
+    "2026-11-11",
+    30.11
+   ],
+   [
+    "2026-11-18",
+    26.42
+   ],
+   [
+    "2026-11-25",
+    27.14
+   ],
+   [
+    "2026-12-03",
+    27.09
+   ],
+   [
+    "2026-12-10",
+    20.49
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-02-11",
+   "price_date": "2026-12-10",
+   "generated_at": "2026-12-11T08:24:38Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=106640&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": -0.05,
+   "growth_act": -0.1464,
+   "rev_fc": 18482.2,
+   "rev_act": 16607.0,
+   "rev_err": 0.1129,
+   "gm_fc": 0.1629,
+   "gm_act": 0.1554,
+   "gm_err_pts": 0.0075
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": -0.05,
+   "growth_act": -0.0652,
+   "rev_fc": 15776.6,
+   "rev_act": 15524.0,
+   "rev_err": 0.0163,
+   "gm_fc": 0.1558,
+   "gm_act": 0.1537,
+   "gm_err_pts": 0.0021
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-11",
+   "version": 1,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    14747.8,
+    14305.366,
+    14162.3123,
+    14303.9355,
+    14733.0535
+   ],
+   "gm": [
+    0.1554,
+    0.1554,
+    0.1554,
+    0.1554,
+    0.1554
+   ],
+   "ebit_m": [
+    0.0446,
+    0.0446,
+    0.0446,
+    0.0446,
+    0.0446
+   ],
+   "eps": [
+    3.9268,
+    3.8643,
+    3.8385,
+    3.8689,
+    3.9559
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Why Whirlpool Bears Were Right Before A 71% Drop",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-whirlpool-bears-were-71-091206448.html",
+    "published": "2026-12-10T09:12:06Z",
+    "tickers": [
+     "WHR"
+    ]
+   },
+   {
+    "title": "Whirlpool (WHR) Laps the Stock Market: Here's Why",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-laps-stock-market-221502142.html",
+    "published": "2026-12-09T22:15:02Z",
+    "tickers": [
+     "WHR",
+     "^GSPC",
+     "^DJI",
+     "^IXIC"
+    ]
+   },
+   {
+    "title": "Whirlpool Stock Has Collapsed 66%. These 3 Household Names Offer a Warning for Dividend Investors",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-stock-collapsed-66-3-131700192.html",
+    "published": "2026-12-07T13:17:00Z",
+    "tickers": [
+     "WHR",
+     "HAS",
+     "NWL"
+    ]
+   },
+   {
+    "title": "Whirlpool Stock Is Getting Kicked Out of the S&P MidCap 400",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-stock-getting-kicked-p-180230576.html",
+    "published": "2026-12-05T18:02:30Z",
+    "tickers": [
+     "WHR",
+     "^SP400",
+     "^SP600",
+     "^GSPC"
+    ]
+   },
+   {
+    "title": "Has Whirlpool (WHR) Fallen Far Enough To Look Undervalued On Sales?",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-fallen-far-enough-071637410.html",
+    "published": "2026-12-05T07:16:37Z",
+    "tickers": [
+     "WHR"
+    ]
+   },
+   {
+    "title": "BofA Adjusts Price Target on Whirlpool to $18 From $20, Keeps Underperform Rating",
+    "publisher": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-adjusts-price-target-whirlpool-132641654.html",
+    "published": "2026-12-04T13:26:41Z",
+    "tickers": [
+     "WHR"
+    ]
+   },
+   {
+    "title": "Whirlpool (WHR) Rises Higher Than Market: Key Facts",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-rises-higher-market-221502168.html",
+    "published": "2026-12-03T22:15:02Z",
+    "tickers": [
+     "WHR",
+     "^GSPC",
+     "^DJI",
+     "^IXIC"
+    ]
+   },
+   {
+    "title": "United Kingdom Major Home Appliances Market Report 2026-2035, Featuring Whirlpool, Electrolux, Haier Smart Home Co.., BSH Hausgerate, LG Electronics, Samsung Electronics, Miele & Cie., Arcelik, and Smeg",
+    "publisher": "GlobeNewswire",
+    "url": "https://finance.yahoo.com/real-estate/articles/united-kingdom-major-home-appliances-150300547.html",
+    "published": "2026-12-02T15:03:00Z",
+    "tickers": [
+     "WHR",
+     "ELUX-B.ST",
+     "600690.SS",
+     "066570.KS",
+     "005930.KS",
+     "ARCLK.IS"
+    ]
+   },
+   {
+    "title": "Trends & Strategies in the Global Household Appliances Market 2026-2035 Featuring Whirlpool, Samsung Electronics, Haier, LG Electronics, and Panasonic",
+    "publisher": "GlobeNewswire",
+    "url": "https://finance.yahoo.com/markets/articles/trends-strategies-global-household-appliances-152300514.html",
+    "published": "2026-11-26T15:23:00Z",
+    "tickers": [
+     "WHR",
+     "005930.KS",
+     "066570.KS",
+     "6752.T"
+    ]
+   },
+   {
+    "title": "Whirlpool (WHR) Down 6.4% Since Last Earnings Report: Can It Rebound?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-down-6-4-153005651.html",
+    "published": "2026-11-25T15:30:05Z",
+    "tickers": [
+     "WHR",
+     "^GSPC"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-11T08:24:53Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-11",
+   "version": 1,
+   "price": 20.49,
+   "target": 27.72,
+   "rating": "Buy"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WHR/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WHR/WHR_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WHR/WHR_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WHR/WHR_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-11T08:24:38Z"
+}
