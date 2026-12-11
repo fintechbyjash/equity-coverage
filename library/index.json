@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T10:24:01Z",
- "count": 26,
+ "updated_at": "2026-12-11T08:24:54Z",
+ "count": 27,
  "sectors": {
   "Consumer Discretionary": [
    "AMZN",
@@ -9,6 +9,7 @@
    "TSLA",
    "TXRH",
    "VSXY",
+   "WHR",
    "WMT"
   ],
   "Consumer Staples": [
@@ -42,6 +43,122 @@
   ]
  },
  "models": [
+  {
+   "ticker": "WHR",
+   "name": "Whirlpool Corp",
+   "cik": 106640,
+   "sector": "Consumer Discretionary",
+   "industry": "Household Appliances",
+   "exchange": "NYSE",
+   "sic": "3630",
+   "city": "Benton Harbor",
+   "state": "MI",
+   "website": "https://www.whirlpoolcorp.com",
+   "generated_at": "2026-12-11T08:24:38Z",
+   "version": 1,
+   "price": 20.49,
+   "price_date": "2026-12-10",
+   "target": 27.72,
+   "upside": 0.3527,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 10.8,
+    "base": 27.72,
+    "bull": 58.96
+   },
+   "model_scenarios": {
+    "base": 61.8,
+    "bull": 131.46,
+    "bear": 24.08
+   },
+   "dcf_value": 122.717936084504,
+   "comps_value": 44.2254133836642,
+   "exit_value": 9.66970489410179,
+   "model_value": 61.8001390681752,
+   "peer_avg_upside": 0.2026667830984803,
+   "anchor_peers": [
+    "SN",
+    "AOS",
+    "COOK",
+    "VIOT"
+   ],
+   "wacc": 0.0534,
+   "peers": [
+    "SN",
+    "AOS",
+    "HBB",
+    "COOK",
+    "VIOT"
+   ],
+   "peer_matches": {
+    "SN": "Same industry (Yahoo Finance)",
+    "AOS": "Same SEC industry code",
+    "HBB": "Same industry (Yahoo Finance)",
+    "COOK": "Same industry (Yahoo Finance)",
+    "VIOT": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 35.18182,
+    "target_median": 26.0,
+    "analysts": 11
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": null,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-10-27",
+    "accession": "0000106640-26-000077",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000077/whr-20260930.htm"
+   },
+   "ev_ebitda": 5.82223735544218,
+   "ebitda_margin": 0.0757536717340892,
+   "growth_next": -0.05,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": -0.05,
+     "growth_act": -0.1464,
+     "rev_fc": 18482.2,
+     "rev_act": 16607.0,
+     "rev_err": 0.1129,
+     "gm_fc": 0.1629,
+     "gm_act": 0.1554,
+     "gm_err_pts": 0.0075
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.05,
+     "growth_act": -0.0652,
+     "rev_fc": 15776.6,
+     "rev_act": 15524.0,
+     "rev_err": 0.0163,
+     "gm_fc": 0.1558,
+     "gm_act": 0.1537,
+     "gm_err_pts": 0.0021
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WHR/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WHR/WHR_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WHR/WHR_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/consumer-discretionary/WHR/WHR_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-11T08:24:38Z"
+  },
   {
    "ticker": "NVDA",
    "name": "Nvidia Corp",
