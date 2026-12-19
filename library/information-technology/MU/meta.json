@@ -9,53 +9,53 @@
  "city": "Boise",
  "state": "ID",
  "website": "https://www.micron.com",
- "generated_at": "2026-12-03T00:26:41Z",
- "version": 4,
- "price": 719.51,
- "price_date": "2026-12-02",
- "target": 1125.84,
- "upside": 0.5647,
+ "generated_at": "2026-12-19T01:16:22Z",
+ "version": 5,
+ "price": 806.37,
+ "price_date": "2026-12-18",
+ "target": 1069.56,
+ "upside": 0.3264,
  "rating": "Buy",
  "scenarios": {
-  "bear": 1101.07,
-  "base": 1125.84,
-  "bull": 1155.83
+  "bear": 1039.41,
+  "base": 1069.56,
+  "bull": 1106.04
  },
  "model_scenarios": {
-  "base": 950.65,
-  "bull": 975.98,
-  "bear": 929.74
+  "base": 824.33,
+  "bull": 852.45,
+  "bear": 801.1
  },
- "dcf_value": 83.3389331887276,
- "comps_value": 4015.91175151269,
- "exit_value": 285.337282571168,
- "model_value": 950.652836606497,
- "peer_avg_upside": 0.5038719496885797,
+ "dcf_value": 82.1613819384007,
+ "comps_value": 3330.80712908731,
+ "exit_value": 313.269023728193,
+ "model_value": 824.3335880841,
+ "peer_avg_upside": 0.42561661875380546,
  "anchor_peers": [
-  "NVDA",
   "AVGO",
+  "NVDA",
   "INTC",
   "AMD",
   "ASX"
  ],
- "wacc": 0.1821,
+ "wacc": 0.1846,
  "peers": [
-  "NVDA",
   "AVGO",
+  "NVDA",
   "INTC",
   "AMD",
   "ASX"
  ],
  "peer_matches": {
-  "NVDA": "Same industry (Yahoo Finance)",
   "AVGO": "Same industry (Yahoo Finance)",
+  "NVDA": "Same industry (Yahoo Finance)",
   "INTC": "Same industry (Yahoo Finance)",
   "AMD": "Same industry (Yahoo Finance)",
   "ASX": "Same industry (Yahoo Finance)"
  },
  "consensus": {
-  "target_mean": 1503.0222,
-  "target_median": 1520.0,
+  "target_mean": 1352.8,
+  "target_median": 1480.0,
   "analysts": 45
  },
  "beta_source": "Yahoo Finance",
@@ -65,43 +65,43 @@
  "latest_quarter": {
   "quarter": {
    "revenue": {
-    "cur": 54229.0,
-    "prior": 11315.0,
-    "chg": 3.7926646045072916
+    "cur": 63613.0,
+    "prior": 13643.0,
+    "chg": 3.662684160375284
    },
    "operating_income": {
-    "cur": 43751.0,
-    "prior": 3654.0,
-    "chg": 10.973453749315818
+    "cur": 52763.0,
+    "prior": 6136.0,
+    "chg": 7.598924380704041
    },
    "net_income": {
-    "cur": 37701.0,
-    "prior": 3201.0,
-    "chg": 10.777881911902531
+    "cur": 47211.0,
+    "prior": 5240.0,
+    "chg": 8.00973282442748
    },
    "eps_diluted": {
-    "cur": 32.93,
-    "prior": 2.84,
-    "chg": 10.595070422535212
+    "cur": 41.19,
+    "prior": 4.6,
+    "chg": 7.954347826086957
    },
    "cfo": {
-    "cur": 43973.0,
-    "prior": 5730.0,
-    "chg": 6.674171029668412
+    "cur": 48248.0,
+    "prior": 8411.0,
+    "chg": 4.736297705385804
    },
    "capex": {
-    "cur": 11110.0,
-    "prior": 5658.0,
-    "chg": 0.9635913750441851
+    "cur": 13210.0,
+    "prior": 5389.0,
+    "chg": 1.4512896641306363
    }
   },
   "ttm": {
-   "revenue": 133188.0,
-   "operating_income": 99340.0,
-   "net_income": 84969.0,
-   "eps_diluted": 74.33,
-   "cfo": 89675.0,
-   "capex": 30712.0
+   "revenue": 183158.0,
+   "operating_income": 145967.0,
+   "net_income": 126940.0,
+   "eps_diluted": 110.92,
+   "cfo": 129512.0,
+   "capex": 38533.0
   },
   "fy": {
    "revenue": 133188.0,
@@ -111,20 +111,27 @@
    "cfo": 89675.0,
    "capex": 30712.0
   },
-  "as_of": "2026-09-03",
-  "is_10q": false,
-  "label": "Quarter ended Sep 03, 2026"
+  "as_of": "2026-12-03",
+  "is_10q": true,
+  "label": "Quarter ended Dec 03, 2026"
  },
- "pe_ttm": 9.68,
- "guidance": null,
+ "pe_ttm": 7.27,
+ "guidance": {
+  "filed": "2026-12-17",
+  "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+  "sentences": [
+   "\u201cMicron delivered record revenue and EPS in fiscal Q1, both exceeding the high end of our guidance ranges, and we expect another record quarter in fiscal Q2,\u201d said Sanjay Mehrotra, Chairman and CEO of Micron Technology."
+  ],
+  "revenue_growth_range": null
+ },
  "last_filing": {
-  "form": "10-K",
-  "filed": "2026-10-09",
-  "accession": "0000723125-26-000023",
-  "period": "2026-09-03",
-  "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+  "form": "10-Q",
+  "filed": "2026-12-18",
+  "accession": "0000723125-26-000044",
+  "period": "2026-12-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
  },
- "ev_ebitda": 7.15699827026083,
+ "ev_ebitda": 8.05421820741803,
  "ebitda_margin": 0.817213262456077,
  "growth_next": 0.12,
  "quality": {
@@ -231,21 +238,21 @@
     778,
     8539,
     84969,
-    34821.3111443456,
-    37569.6637793556,
-    40079.9281944218,
-    42196.9852853315,
-    43795.6986364163
+    34789.6093214936,
+    37546.1592148786,
+    40059.8509707971,
+    42175.0412149651,
+    43766.0257048674
    ],
    "eps": [
     0.695885509838998,
     7.59022222222222,
     74.3385826771654,
-    30.1303917974573,
-    32.1516197783906,
-    33.923321885045,
-    35.3230952535162,
-    36.2589043190003
+    30.1029606550955,
+    32.1315048839759,
+    33.9063286879446,
+    35.3047258727995,
+    36.2343377971867
    ]
   },
   "bs": {
@@ -346,9 +353,9 @@
     "margin_delta": 0.010000000000000009,
     "tg": 0.03,
     "exit_factor": 1.1,
-    "model": 975.976417309322,
-    "target": 1155.83453520951,
-    "upside": 0.606419000722034
+    "model": 852.449971189309,
+    "target": 1106.03753128891,
+    "upside": 0.371625347283394
    },
    "base": {
     "growth": [
@@ -369,9 +376,9 @@
     "margin_delta": -0.0,
     "tg": 0.025,
     "exit_factor": 1,
-    "model": 950.652836606497,
-    "target": 1125.84419055325,
-    "upside": 0.564737377594819
+    "model": 824.3335880841,
+    "target": 1069.55706204205,
+    "upside": 0.326384987092836
    },
    "bear": {
     "growth": [
@@ -392,9 +399,9 @@
     "margin_delta": -0.010000000000000009,
     "tg": 0.02,
     "exit_factor": 0.9,
-    "model": 929.735278130913,
-    "target": 1101.07183330204,
-    "upside": 0.530307894681154
+    "model": 801.095225163497,
+    "target": 1039.40573067413,
+    "upside": 0.288993552183407
    }
   },
   "dcf_inputs": {
@@ -441,119 +448,119 @@
     0.1481,
     0.1481
    ],
-   "wacc": 0.182090052883792,
+   "wacc": 0.18457809484952,
    "g": 0.025,
-   "ev_ebitda_now": 7.15699827026083,
+   "ev_ebitda_now": 8.05421820741803,
    "debt": -3283,
    "cash": 38364,
    "nci_ratio": 0.0,
-   "shares": 1131.423,
-   "comps_value": 4015.91175151269,
+   "shares": 1130.655,
+   "comps_value": 3330.80712908731,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "anchored_base": 1125.84419055325,
-   "base_model": 950.652836606497,
-   "price": 719.51,
+   "anchored_base": 1069.55706204205,
+   "base_model": 824.3335880841,
+   "price": 806.37,
    "check": {
-    "dcf": 83.3389331887276,
-    "exit": 285.337282571168,
-    "model": 950.652836606497,
-    "target": 1125.84419055325
+    "dcf": 82.1613819384007,
+    "exit": 313.269023728193,
+    "model": 824.3335880841,
+    "target": 1069.55706204205
    }
   },
   "valuation": {
-   "dcf": 83.3389331887276,
-   "exit": 285.337282571168,
-   "comps": 4015.91175151269,
+   "dcf": 82.1613819384007,
+   "exit": 313.269023728193,
+   "comps": 3330.80712908731,
    "w_dcf": 0.4,
    "w_exit": 0.4,
    "w_comps": 0.2,
-   "model_value": 950.652836606497,
+   "model_value": 824.3335880841,
    "anchor": {
-    "street": 1520,
-    "peer_up": 0.5039,
-    "peer_value": 1082.071089,
+    "street": 1480,
+    "peer_up": 0.4256,
+    "peer_value": 1149.561072,
     "w_model": 0.5,
     "w_street": 0.25,
     "w_peer": 0.25,
-    "anchored": 1125.84419055325,
+    "anchored": 1069.55706204205,
     "band": 0.15,
-    "lo": 974.144589,
-    "hi": 1189.997589,
-    "upside": 0.564737377594819
+    "lo": 1028.605572,
+    "hi": 1270.516572,
+    "upside": 0.326384987092836
    },
-   "target": 1125.84419055325
+   "target": 1069.55706204205
   },
   "comps": [
    {
-    "name": "Nvidia Corp",
-    "ticker": "NVDA",
-    "price": 151.72,
-    "mcap": 3656452,
-    "ev": 3654315,
-    "ebitda": 133230,
-    "ev_ebitda": 27.4286196802522,
-    "pe": 30.9632653061224
-   },
-   {
     "name": "Broadcom Inc.",
     "ticker": "AVGO",
-    "price": 340.36,
-    "mcap": 1624752.7068,
-    "ev": 1673710.7068,
-    "ebitda": 26058,
-    "ev_ebitda": 64.2302059559444,
-    "pe": 71.3542976939203
+    "price": 391.05,
+    "mcap": 1870775.379,
+    "ev": 1899374.379,
+    "ebitda": 55411,
+    "ev_ebitda": 34.2779299958492,
+    "pe": 42.0032223415682
+   },
+   {
+    "name": "Nvidia Corp",
+    "ticker": "NVDA",
+    "price": 141.22,
+    "mcap": 3389280,
+    "ev": 3387143,
+    "ebitda": 133230,
+    "ev_ebitda": 25.4232755385424,
+    "pe": 28.8204081632653
    },
    {
     "name": "Intel Corp",
     "ticker": "INTC",
-    "price": 60.5,
-    "mcap": 321557.5,
-    "ev": 353877.5,
+    "price": 58.8,
+    "mcap": 312522,
+    "ev": 344842,
     "ebitda": 8543,
-    "ev_ebitda": 41.4230949315229,
+    "ev_ebitda": 40.3654453938897,
     "pe": null
    },
    {
     "name": "Advanced Micro Devices Inc",
     "ticker": "AMD",
-    "price": 457.75,
-    "mcap": 750751.1975,
-    "ev": 748434.1975,
+    "price": 512.84,
+    "mcap": 841103.7556,
+    "ev": 838786.7556,
     "ebitda": 4215,
-    "ev_ebitda": 177.564459667853,
-    "pe": 172.735849056604
+    "ev_ebitda": 199.000416512456,
+    "pe": 193.524528301887
    },
    {
     "name": "ASE Technology Holding Co., Ltd.",
     "ticker": "ASX",
-    "price": 33.96,
-    "mcap": 75213.9288,
-    "ev": 79969.1288,
-    "ebitda": 3601.5,
-    "ev_ebitda": 22.2043950576149,
-    "pe": 64.0754716981132
+    "price": 33.46,
+    "mcap": 74106.5388,
+    "ev": 78846.0388,
+    "ebitda": 3589.6,
+    "ev_ebitda": 21.9651322710051,
+    "pe": 63.1320754716981
    }
   ],
   "comps_median": {
-   "ev_ebitda": 41.4230949315229,
-   "pe": 67.7148846960168
+   "ev_ebitda": 34.2779299958492,
+   "pe": 52.5676489066332
   },
   "comps_self": {
-   "ev_ebitda": 7.15699827026083,
-   "pe": 9.67882321787946
+   "ev_ebitda": 8.05421820741803,
+   "pe": 10.847260883381
   },
   "wacc": {
-   "rf": 0.05076,
-   "beta": 2.398,
+   "rf": 0.04979,
+   "beta": 2.46,
    "erp": 0.055,
-   "ke": 0.18265,
-   "kd_at": 0.0432425841016946,
-   "we": 0.995983376403616,
-   "wd": 0.0040166235963835,
-   "wacc": 0.182090052883792
+   "ke": 0.18509,
+   "kd_at": 0.0424162384244163,
+   "we": 0.996412058217106,
+   "wd": 0.003587941782894,
+   "wacc": 0.18457809484952
   },
   "sens": {
    "g": [
@@ -564,267 +571,272 @@
     0.035
    ],
    "wacc": [
-    0.172090052883792,
-    0.177090052883792,
-    0.182090052883792,
-    0.187090052883792,
-    0.192090052883792
+    0.17457809484952,
+    0.17957809484952,
+    0.18457809484952,
+    0.18957809484952,
+    0.19457809484952
    ],
    "grid": [
     [
-     85.2604144347647,
-     86.949592461506,
-     88.7536102067479,
-     90.6845909383938,
-     92.7564265819042
+     84.0373316246477,
+     85.6606919261165,
+     87.3925815080994,
+     89.2442603004593,
+     91.2286016566947
     ],
     [
-     82.7311942634572,
-     84.2894008388437,
-     85.9500603061743,
-     87.723620641699,
-     89.6220004349922
+     81.5903121396404,
+     83.0893466605216,
+     84.6853570512593,
+     86.3880682521888,
+     88.2085504890903
     ],
     [
-     80.3666012839124,
-     81.8069234005643,
-     83.3389331887276,
-     84.9716734164637,
-     86.7154164071824
+     79.3005264882795,
+     80.6874967979907,
+     82.1613819384007,
+     83.7306159794326,
+     85.4047607055891
     ],
     [
-     78.1520118221287,
-     79.4859257684581,
-     80.9021343357464,
-     82.4084955601439,
-     84.01390081772
+     77.1541980162776,
+     78.4398765755636,
+     79.8036747995877,
+     81.2529357699436,
+     82.7959526487138
     ],
     [
-     76.0744607151989,
-     77.3120674072349,
-     78.6237423439496,
-     80.0163398859308,
-     81.4975870601717
+     75.1390911664159,
+     76.332976013032,
+     77.5972641064635,
+     78.9383721493899,
+     80.3635210529488
     ]
    ]
   },
   "price_history": [
    [
-    "2025-12-03",
-    234.16
+    "2025-12-19",
+    265.92
    ],
    [
-    "2025-12-10",
-    263.71
+    "2025-12-29",
+    294.37
    ],
    [
-    "2025-12-17",
-    225.52
+    "2026-01-06",
+    343.43
    ],
    [
-    "2025-12-24",
-    286.68
+    "2026-01-13",
+    338.13
    ],
    [
-    "2026-01-02",
-    315.42
+    "2026-01-21",
+    389.11
    ],
    [
-    "2026-01-09",
-    345.09
+    "2026-01-28",
+    435.28
    ],
    [
-    "2026-01-16",
-    362.75
+    "2026-02-04",
+    379.4
    ],
    [
-    "2026-01-26",
-    389.09
+    "2026-02-11",
+    410.34
    ],
    [
-    "2026-02-02",
-    437.8
+    "2026-02-19",
+    417.35
    ],
    [
-    "2026-02-09",
-    383.5
+    "2026-02-26",
+    415.56
    ],
    [
-    "2026-02-17",
-    399.78
+    "2026-03-05",
+    397.05
    ],
    [
-    "2026-02-24",
-    418.01
+    "2026-03-12",
+    405.35
    ],
    [
-    "2026-03-03",
-    379.68
+    "2026-03-19",
+    444.27
    ],
    [
-    "2026-03-10",
-    403.11
+    "2026-03-26",
+    355.46
    ],
    [
-    "2026-03-17",
-    461.69
+    "2026-04-02",
+    366.24
    ],
    [
-    "2026-03-24",
-    395.53
+    "2026-04-10",
+    420.59
    ],
    [
-    "2026-03-31",
-    337.84
+    "2026-04-17",
+    455.07
    ],
    [
-    "2026-04-08",
-    406.73
+    "2026-04-24",
+    496.72
    ],
    [
-    "2026-04-15",
-    456.23
+    "2026-05-01",
+    542.21
    ],
    [
-    "2026-04-22",
-    487.48
+    "2026-05-08",
+    746.81
    ],
    [
-    "2026-04-29",
-    518.46
+    "2026-05-15",
+    724.66
    ],
    [
-    "2026-05-06",
-    666.59
+    "2026-05-22",
+    751.0
    ],
    [
-    "2026-05-13",
-    803.63
+    "2026-06-01",
+    1035.5
    ],
    [
-    "2026-05-20",
-    731.99
+    "2026-06-08",
+    949.28
    ],
    [
-    "2026-05-28",
-    923.52
+    "2026-06-15",
+    1087.99
    ],
    [
-    "2026-06-04",
-    996.0
+    "2026-06-23",
+    1051.77
    ],
    [
-    "2026-06-11",
-    995.87
+    "2026-06-30",
+    1154.29
    ],
    [
-    "2026-06-18",
-    1133.99
+    "2026-07-08",
+    948.8
    ],
    [
-    "2026-06-26",
-    1132.33
+    "2026-07-15",
+    904.28
    ],
    [
-    "2026-07-06",
-    984.75
+    "2026-07-22",
+    959.48
    ],
    [
-    "2026-07-13",
-    937.0
+    "2026-07-29",
+    739.0
    ],
    [
-    "2026-07-20",
-    865.46
+    "2026-08-05",
+    893.19
    ],
    [
-    "2026-07-27",
-    900.2
+    "2026-08-12",
+    911.29
    ],
    [
-    "2026-08-03",
-    829.5
+    "2026-08-19",
+    937.11
    ],
    [
-    "2026-08-10",
-    861.0
+    "2026-08-26",
+    938.4
    ],
    [
-    "2026-08-17",
-    1011.75
+    "2026-09-02",
+    956.08
    ],
    [
-    "2026-08-24",
-    910.43
+    "2026-09-10",
+    977.41
    ],
    [
-    "2026-08-31",
-    958.73
+    "2026-09-17",
+    977.5
    ],
    [
-    "2026-09-08",
-    1000.26
+    "2026-09-24",
+    1080.53
    ],
    [
-    "2026-09-15",
-    927.6
+    "2026-10-01",
+    1097.39
    ],
    [
-    "2026-09-22",
-    1096.16
+    "2026-10-08",
+    1035.84
    ],
    [
-    "2026-09-29",
-    1065.08
+    "2026-10-15",
+    931.24
    ],
    [
-    "2026-10-06",
-    1045.5601
+    "2026-10-22",
+    856.49
    ],
    [
-    "2026-10-13",
-    953.19
+    "2026-10-29",
+    934.27
    ],
    [
-    "2026-10-20",
-    896.07
+    "2026-11-05",
+    656.39
    ],
    [
-    "2026-10-27",
-    928.76
+    "2026-11-12",
+    798.44
    ],
    [
-    "2026-11-03",
-    855.1
+    "2026-11-19",
+    690.44
    ],
    [
-    "2026-11-10",
-    725.11
+    "2026-11-27",
+    646.95
    ],
    [
-    "2026-11-17",
-    712.42
+    "2026-12-04",
+    727.08
    ],
    [
-    "2026-11-24",
-    629.79
+    "2026-12-11",
+    756.75
    ],
    [
-    "2026-12-02",
-    719.51
+    "2026-12-17",
+    859.81
    ]
   ],
   "dates": {
    "tenk_filed": "2026-10-09",
-   "price_date": "2026-12-02",
-   "generated_at": "2026-12-03T00:26:41Z"
+   "price_date": "2026-12-18",
+   "generated_at": "2026-12-19T01:16:22Z"
   },
   "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125&type=10-K"
  },
  "changes": [
-  "Target rose from $941.86 to $1,125.84 (+19.5%) since v3 on 2026-12-02.",
-  "Model value (DCF, exit multiple and comps) moved +15.8% to $950.65.",
-  "WACC moved from 14.72% to 18.21%."
+  "Rebuilt automatically after a new 10-Q filed 2026-12-18.",
+  "Target fell from $1,125.84 to $1,069.56 (-5.0%) since v4 on 2026-12-03.",
+  "Share price moved +12.1% ($719.51 to $806.37), which moves the peer-relative value and the anchoring band with it.",
+  "New 10-Q filed 2026-12-18.",
+  "Model value (DCF, exit multiple and comps) moved -13.3% to $824.33.",
+  "Street median target moved -2.6% to $1,480.00.",
+  "Peers' average analyst upside went from 50.4% to 42.6%.",
+  "WACC moved from 18.21% to 18.46%."
  ],
  "backtest": [
   {
@@ -856,8 +868,8 @@
  "forecasts": [
   {
    "base_fy": "FY2026",
-   "made": "2026-12-03",
-   "version": 4,
+   "made": "2026-12-19",
+   "version": 5,
    "years": [
     "FY2027",
     "FY2028",
@@ -887,93 +899,114 @@
     0.2614
    ],
    "eps": [
-    30.1304,
-    32.1516,
-    33.9233,
-    35.3231,
-    36.2589
+    30.103,
+    32.1315,
+    33.9063,
+    35.3047,
+    36.2343
    ]
   }
  ],
  "news": {
   "items": [
    {
-    "title": "Micron Is Up Over 140% This Year. Here\u2019s Why It\u2019s Still Undervalued.",
-    "publisher": "Motley Fool",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-over-140-why-still-234401231.html",
-    "published": "2026-12-02T23:44:01Z",
-    "tickers": [
-     "MU"
-    ]
-   },
-   {
-    "title": "Micron (MU) Falls More Steeply Than Broader Market: What Investors Need to Know",
-    "publisher": "Zacks",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-falls-more-steeply-214501082.html",
-    "published": "2026-12-02T21:45:01Z",
-    "tickers": [
-     "MU",
-     "^GSPC",
-     "^DJI"
-    ]
-   },
-   {
-    "title": "Micron at $730: Buy Now or Wait?",
-    "publisher": "Motley Fool",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-730-buy-now-wait-211701598.html",
-    "published": "2026-12-02T21:17:01Z",
-    "tickers": [
-     "MU"
-    ]
-   },
-   {
-    "title": "Micron Just Gained 16% in a Week. Will MU Stock Hit $500 or $1,000 First?",
-    "publisher": "24/7 Wall St.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-just-gained-16-week-195709803.html",
-    "published": "2026-12-02T19:57:09Z",
-    "tickers": [
-     "MU",
-     "STX",
-     "WDC",
-     "SNDK"
-    ]
-   },
-   {
-    "title": "What Is Behind The Move In Micron Stock?",
-    "publisher": "Trefis",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/behind-move-micron-stock-181444072.html",
-    "published": "2026-12-02T18:14:44Z",
-    "tickers": [
-     "MU"
-    ]
-   },
-   {
-    "title": "Micron\u2019s Bumper Memory Demand Lifts the Stock. How Long the CEO Sees the Boom Lasting.",
-    "publisher": "Barrons.com",
-    "url": "https://finance.yahoo.com/m/21e89ed4-ba39-3962-a5d6-5552b783c559/micron%E2%80%99s-bumper-memory-demand.html",
-    "published": "2026-12-02T17:57:00Z",
+    "title": "Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst",
+    "publisher": "TipRanks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-marvell-one-ai-232408760.html",
+    "published": "2026-12-18T23:24:08Z",
     "tickers": [
      "MU",
      "MRVL",
-     "SKHY",
-     "005930.KS",
-     "NVDA"
+     "LITE"
     ]
    },
    {
-    "title": "Micron Stock Just Had Its Worst November Since 2008. Time to Buy the Dip?",
-    "publisher": "24/7 Wall St.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-just-had-worst-172226930.html",
-    "published": "2026-12-02T17:22:26Z",
+    "title": "Wells Fargo's blunt Micron call didn't take long to land",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargos-blunt-micron-call-231700850.html",
+    "published": "2026-12-18T23:17:00Z",
     "tickers": [
      "MU",
-     "SKHY",
-     "SPY"
+     "WFC"
+    ]
+   },
+   {
+    "title": "Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-sinks-q1-231422973.html",
+    "published": "2026-12-18T23:14:22Z",
+    "tickers": [
+     "MU"
+    ]
+   },
+   {
+    "title": "Sam Altman Says AI Could Make \u201cLots of Cheap RAM.\u201d Micron Owners Should Hope He\u2019s Not Early",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/technology/ai/articles/sam-altman-says-ai-could-230621793.html",
+    "published": "2026-12-18T23:06:21Z",
+    "tickers": [
+     "MU",
+     "OPAI.PVT",
+     "005930.KS"
+    ]
+   },
+   {
+    "title": "Why Goldman Sachs Upgraded Micron (MU) Despite a Lower Target",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-goldman-sachs-upgraded-micron-223733229.html",
+    "published": "2026-12-18T22:37:33Z",
+    "tickers": [
+     "MU"
+    ]
+   },
+   {
+    "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html",
+    "published": "2026-12-18T22:23:29Z",
+    "tickers": [
+     "AVGO",
+     "SPCX",
+     "MU",
+     "^GSPC",
+     "^IXIC",
+     "NVDA",
+     "MRVL"
+    ]
+   },
+   {
+    "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html",
+    "published": "2026-12-18T22:15:10Z",
+    "tickers": [
+     "AAPL",
+     "MU",
+     "^GSPC",
+     "^IXIC",
+     "MSFT",
+     "GOOGN"
+    ]
+   },
+   {
+    "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html",
+    "published": "2026-12-18T22:14:00Z",
+    "tickers": [
+     "MU",
+     "SNDK",
+     "NVDA",
+     "CRWD",
+     "TSLA",
+     "^GSPC",
+     "QCOM",
+     "WDC"
     ]
    }
   ],
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-03T00:26:55Z"
+  "fetched_at": "2026-12-19T01:17:41Z"
  },
  "history": [
   {
@@ -1003,26 +1036,22 @@
    "price": 719.51,
    "target": 1125.84,
    "rating": "Buy"
+  },
+  {
+   "date": "2026-12-19",
+   "version": 5,
+   "price": 806.37,
+   "target": 1069.56,
+   "rating": "Buy"
   }
  ],
  "files": {
   "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/card.png",
-  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_v4.xlsx",
-  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_tearsheet_v4.pdf",
-  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_report_v4.pdf"
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_v5.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_tearsheet_v5.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/MU/MU_report_v5.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-01T19:18:23Z",
- "mark": {
-  "price": 859.81,
-  "date": "2026-12-17"
- },
- "track": null,
- "latest_filing_seen": {
-  "form": "10-K",
-  "filed": "2026-10-09",
-  "accession": "0000723125-26-000023",
-  "period": "2026-09-03",
-  "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
- }
+ "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-18.",
+ "first_generated_at": "2026-12-01T19:18:23Z"
 }
