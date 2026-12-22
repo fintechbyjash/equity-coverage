@@ -1053,5 +1053,17 @@
  },
  "times_generated": 1,
  "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-18.",
- "first_generated_at": "2026-12-01T19:18:23Z"
+ "first_generated_at": "2026-12-01T19:18:23Z",
+ "mark": {
+  "price": 800.0,
+  "date": "2026-12-21"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-12-18",
+  "accession": "0000723125-26-000044",
+  "period": "2026-12-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+ }
 }
