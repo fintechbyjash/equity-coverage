@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T03:20:05Z",
- "count": 27,
+ "updated_at": "2026-12-22T18:00:37Z",
+ "count": 28,
  "sectors": {
   "Consumer Discretionary": [
    "AMZN",
@@ -38,11 +38,131 @@
    "ORCL",
    "SHLS"
   ],
+  "Real Estate": [
+   "COMP"
+  ],
   "Utilities": [
    "LNG"
   ]
  },
  "models": [
+  {
+   "ticker": "COMP",
+   "name": "Compass, Inc.",
+   "cik": 1563190,
+   "sector": "Real Estate",
+   "industry": "Real Estate Agents & Managers (For Others)",
+   "exchange": "NYSE",
+   "sic": "6531",
+   "city": "New York",
+   "state": "NY",
+   "website": "https://www.compass.com",
+   "generated_at": "2026-12-22T17:59:15Z",
+   "version": 1,
+   "price": 10.4,
+   "price_date": "2026-12-22",
+   "target": 14.39,
+   "upside": 0.3832,
+   "rating": "Buy",
+   "scenarios": {
+    "bear": 20.84,
+    "base": 14.39,
+    "bull": 17.07
+   },
+   "model_scenarios": {
+    "base": -0.43,
+    "bull": -0.51,
+    "bear": -0.62
+   },
+   "dcf_value": -1.58553001712124,
+   "comps_value": 1.04097104205149,
+   "exit_value": 0,
+   "model_value": -0.426017798438196,
+   "peer_avg_upside": 0.5331608729005233,
+   "anchor_peers": [
+    "AGNT",
+    "OPEN",
+    "BEKE",
+    "NMRK",
+    "JLL"
+   ],
+   "wacc": 0.1754,
+   "peers": [
+    "AGNT",
+    "OPEN",
+    "BEKE",
+    "NMRK",
+    "JLL"
+   ],
+   "peer_matches": {
+    "AGNT": "Same industry (Yahoo Finance)",
+    "OPEN": "Same industry (Yahoo Finance)",
+    "BEKE": "Same industry (Yahoo Finance)",
+    "NMRK": "Same industry (Yahoo Finance)",
+    "JLL": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 12.54167,
+    "target_median": 13.0,
+    "analysts": 12
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2025",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 69.33,
+   "last_filing": {
+    "form": "10-Q",
+    "filed": "2026-11-06",
+    "accession": "0001563190-26-000181",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1563190/000156319026000181/comp-20260930.htm"
+   },
+   "ev_ebitda": 157.740446247463,
+   "ebitda_margin": 0.00708170535509084,
+   "growth_next": 0.12,
+   "quality": {
+    "grade": "High",
+    "score": 2.5,
+    "reasons": [
+     "model value far from the street before anchoring"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2024",
+     "from": "FY2023",
+     "growth_fc": -0.05,
+     "growth_act": 0.1523,
+     "rev_fc": 4640.8,
+     "rev_act": 5629.1,
+     "rev_err": -0.1756,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    },
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.0329,
+     "growth_act": 0.2367,
+     "rev_fc": 5444.2,
+     "rev_act": 6961.6,
+     "rev_err": -0.218,
+     "gm_fc": null,
+     "gm_act": null,
+     "gm_err_pts": null
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/real-estate/COMP/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/real-estate/COMP/COMP_v1.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/real-estate/COMP/COMP_tearsheet_v1.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/real-estate/COMP/COMP_report_v1.pdf"
+   },
+   "times_generated": 1,
+   "first_generated_at": "2026-12-22T17:59:15Z"
+  },
   {
    "ticker": "A",
    "name": "Agilent Technologies, INC.",
