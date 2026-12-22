@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:17:43Z",
+ "updated_at": "2026-12-22T03:20:05Z",
  "count": 27,
  "sectors": {
   "Consumer Discretionary": [
@@ -43,6 +43,124 @@
   ]
  },
  "models": [
+  {
+   "ticker": "A",
+   "name": "Agilent Technologies, INC.",
+   "cik": 1090872,
+   "sector": "Information Technology",
+   "industry": "Laboratory Analytical Instruments",
+   "exchange": "NYSE",
+   "sic": "3826",
+   "city": "Santa Clara",
+   "state": "CA",
+   "website": "https://www.agilent.com",
+   "generated_at": "2026-12-22T03:19:52Z",
+   "version": 15,
+   "price": 186.86,
+   "price_date": "2026-12-21",
+   "target": 172.58,
+   "upside": -0.0764,
+   "rating": "Hold",
+   "scenarios": {
+    "bear": 148.02,
+    "base": 172.58,
+    "bull": 202.94
+   },
+   "model_scenarios": {
+    "base": 133.65,
+    "bull": 157.16,
+    "bear": 114.63
+   },
+   "dcf_value": 54.9397689161118,
+   "comps_value": 228.136492212551,
+   "exit_value": 165.111159372562,
+   "model_value": 133.64766975798,
+   "peer_avg_upside": 0.07356302952830829,
+   "anchor_peers": [
+    "ILMN",
+    "MTD",
+    "WAT",
+    "RVTY",
+    "DHR"
+   ],
+   "wacc": 0.1119,
+   "peers": [
+    "ILMN",
+    "MTD",
+    "WAT",
+    "RVTY",
+    "DHR"
+   ],
+   "peer_matches": {
+    "ILMN": "Same industry (Yahoo Finance)",
+    "MTD": "Same industry (Yahoo Finance)",
+    "WAT": "Same industry (Yahoo Finance)",
+    "RVTY": "Same industry (Yahoo Finance)",
+    "DHR": "Same industry (Yahoo Finance)"
+   },
+   "consensus": {
+    "target_mean": 201.60667,
+    "target_median": 205.0,
+    "analysts": 21
+   },
+   "beta_source": "Yahoo Finance",
+   "fiscal_year": "FY2026",
+   "listing": null,
+   "sector_check": null,
+   "pe_ttm": 36.28,
+   "last_filing": {
+    "form": "10-K",
+    "filed": "2026-12-21",
+    "accession": "0001090872-26-000108",
+    "period": "2026-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000108/a-20261031.htm"
+   },
+   "ev_ebitda": 27.5066738725986,
+   "ebitda_margin": 0.26195205932989,
+   "growth_next": 0.077,
+   "quality": {
+    "grade": "High",
+    "score": 3.0,
+    "reasons": [
+     "clean 10-K data, same-industry peers and a business that fits the DCF"
+    ]
+   },
+   "backtest": [
+    {
+     "year": "FY2025",
+     "from": "FY2024",
+     "growth_fc": -0.025,
+     "growth_act": 0.0673,
+     "rev_fc": 6347.3,
+     "rev_act": 6948.0,
+     "rev_err": -0.0865,
+     "gm_fc": 0.543,
+     "gm_act": 0.5243,
+     "gm_err_pts": 0.0187
+    },
+    {
+     "year": "FY2026",
+     "from": "FY2025",
+     "growth_fc": 0.0084,
+     "growth_act": 0.0868,
+     "rev_fc": 7006.2,
+     "rev_act": 7551.0,
+     "rev_err": -0.0721,
+     "gm_fc": 0.5243,
+     "gm_act": 0.5456,
+     "gm_err_pts": -0.0213
+    }
+   ],
+   "files": {
+    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/card.png",
+    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_v15.xlsx",
+    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_tearsheet_v15.pdf",
+    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_report_v15.pdf"
+   },
+   "times_generated": 1,
+   "rebuilt_for": "Rebuilt automatically after a new 10-K filed 2026-12-21.",
+   "first_generated_at": "2026-11-24T16:20:37Z"
+  },
   {
    "ticker": "MU",
    "name": "Micron Technology Inc",
@@ -159,7 +277,19 @@
    },
    "times_generated": 1,
    "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-18.",
-   "first_generated_at": "2026-12-01T19:18:23Z"
+   "first_generated_at": "2026-12-01T19:18:23Z",
+   "mark": {
+    "price": 800.0,
+    "date": "2026-12-21"
+   },
+   "track": null,
+   "latest_filing_seen": {
+    "form": "10-Q",
+    "filed": "2026-12-18",
+    "accession": "0000723125-26-000044",
+    "period": "2026-12-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+   }
   },
   {
    "ticker": "ORCL",
@@ -279,8 +409,8 @@
    "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-15.",
    "first_generated_at": "2026-12-09T17:03:58Z",
    "mark": {
-    "price": 120.46,
-    "date": "2026-12-18"
+    "price": 120.98,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -407,8 +537,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-11T08:24:38Z",
    "mark": {
-    "price": 22.18,
-    "date": "2026-12-18"
+    "price": 22.23,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -537,8 +667,8 @@
    "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-09.",
    "first_generated_at": "2026-12-01T17:27:42Z",
    "mark": {
-    "price": 141.22,
-    "date": "2026-12-18"
+    "price": 141.44,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -665,8 +795,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-12-04T18:59:57Z",
    "mark": {
-    "price": 264.38,
-    "date": "2026-12-18"
+    "price": 269.62,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -794,8 +924,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-12-01T17:27:12Z",
    "mark": {
-    "price": 337.76,
-    "date": "2026-12-18"
+    "price": 342.01,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -923,8 +1053,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-11-24T02:49:22Z",
    "mark": {
-    "price": 212.87,
-    "date": "2026-12-18"
+    "price": 210.72,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1052,8 +1182,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-04T18:35:55Z",
    "mark": {
-    "price": 121.78,
-    "date": "2026-12-18"
+    "price": 121.66,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1182,8 +1312,8 @@
    "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-03.",
    "first_generated_at": "2026-12-01T23:06:17Z",
    "mark": {
-    "price": 80.54,
-    "date": "2026-12-18"
+    "price": 77.94,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1317,8 +1447,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-03T01:23:46Z",
    "mark": {
-    "price": 74.76,
-    "date": "2026-12-18"
+    "price": 75.06,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1443,8 +1573,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T17:39:09Z",
    "mark": {
-    "price": 278.61,
-    "date": "2026-12-18"
+    "price": 285.87,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1572,8 +1702,8 @@
    "times_generated": 6,
    "first_generated_at": "2026-11-24T02:12:39Z",
    "mark": {
-    "price": 93.38,
-    "date": "2026-12-18"
+    "price": 92.78,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1582,135 +1712,6 @@
     "accession": "0001628280-26-067844",
     "period": "2026-10-02",
     "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm"
-   }
-  },
-  {
-   "ticker": "A",
-   "name": "Agilent Technologies, INC.",
-   "cik": 1090872,
-   "sector": "Information Technology",
-   "industry": "Laboratory Analytical Instruments",
-   "exchange": "NYSE",
-   "sic": "3826",
-   "city": "Santa Clara",
-   "state": "CA",
-   "website": "https://www.agilent.com",
-   "generated_at": "2026-12-03T00:29:07Z",
-   "version": 14,
-   "price": 183.92,
-   "price_date": "2026-12-02",
-   "target": 178.77,
-   "upside": -0.028,
-   "rating": "Hold",
-   "scenarios": {
-    "bear": 153.22,
-    "base": 178.77,
-    "bull": 210.45
-   },
-   "model_scenarios": {
-    "base": 109.06,
-    "bull": 128.39,
-    "bear": 93.48
-   },
-   "dcf_value": 44.2054336027777,
-   "comps_value": 186.232925361853,
-   "exit_value": 135.331024879995,
-   "model_value": 109.06116846548,
-   "peer_avg_upside": 0.1219821866575225,
-   "anchor_peers": [
-    "ILMN",
-    "MTD",
-    "WAT",
-    "RVTY",
-    "DHR"
-   ],
-   "wacc": 0.1144,
-   "peers": [
-    "ILMN",
-    "MTD",
-    "WAT",
-    "RVTY",
-    "DHR"
-   ],
-   "peer_matches": {
-    "ILMN": "Same industry (Yahoo Finance)",
-    "MTD": "Same industry (Yahoo Finance)",
-    "WAT": "Same industry (Yahoo Finance)",
-    "RVTY": "Same industry (Yahoo Finance)",
-    "DHR": "Same industry (Yahoo Finance)"
-   },
-   "consensus": {
-    "target_mean": 199.337,
-    "target_median": 205.0,
-    "analysts": 20
-   },
-   "beta_source": "Yahoo Finance",
-   "fiscal_year": "FY2025",
-   "listing": null,
-   "sector_check": null,
-   "pe_ttm": 36.28,
-   "last_filing": {
-    "form": "10-Q",
-    "filed": "2026-09-01",
-    "accession": "0001090872-26-000064",
-    "period": "2026-07-31",
-    "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm"
-   },
-   "ev_ebitda": 30.2305499037917,
-   "ebitda_margin": 0.254317789291883,
-   "growth_next": 0.0084,
-   "quality": {
-    "grade": "High",
-    "score": 3.0,
-    "reasons": [
-     "clean 10-K data, same-industry peers and a business that fits the DCF"
-    ]
-   },
-   "backtest": [
-    {
-     "year": "FY2024",
-     "from": "FY2023",
-     "growth_fc": 0.0399,
-     "growth_act": -0.0473,
-     "rev_fc": 7105.5,
-     "rev_act": 6510.0,
-     "rev_err": 0.0915,
-     "gm_fc": 0.5392,
-     "gm_act": 0.543,
-     "gm_err_pts": -0.0038
-    },
-    {
-     "year": "FY2025",
-     "from": "FY2024",
-     "growth_fc": -0.025,
-     "growth_act": 0.0673,
-     "rev_fc": 6347.3,
-     "rev_act": 6948.0,
-     "rev_err": -0.0865,
-     "gm_fc": 0.543,
-     "gm_act": 0.5243,
-     "gm_err_pts": 0.0187
-    }
-   ],
-   "files": {
-    "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/card.png",
-    "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_v14.xlsx",
-    "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_tearsheet_v14.pdf",
-    "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/information-technology/A/A_report_v14.pdf"
-   },
-   "times_generated": 1,
-   "first_generated_at": "2026-11-24T16:20:37Z",
-   "mark": {
-    "price": 184.58,
-    "date": "2026-12-18"
-   },
-   "track": null,
-   "latest_filing_seen": {
-    "form": "10-Q",
-    "filed": "2026-09-01",
-    "accession": "0001090872-26-000064",
-    "period": "2026-07-31",
-    "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000064/a-20260731.htm"
    }
   },
   {
@@ -1841,8 +1842,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T16:21:42Z",
    "mark": {
-    "price": 354.56,
-    "date": "2026-12-18"
+    "price": 355.37,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -1969,8 +1970,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T16:42:38Z",
    "mark": {
-    "price": 253.02,
-    "date": "2026-12-18"
+    "price": 253.36,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2095,8 +2096,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-24T22:03:48Z",
    "mark": {
-    "price": 282.49,
-    "date": "2026-12-18"
+    "price": 290.16,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2224,8 +2225,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-11-25T01:52:47Z",
    "mark": {
-    "price": 139.37,
-    "date": "2026-12-18"
+    "price": 136.83,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2353,8 +2354,8 @@
    "times_generated": 2,
    "first_generated_at": "2026-11-24T03:10:47Z",
    "mark": {
-    "price": 306.63,
-    "date": "2026-12-18"
+    "price": 315.28,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2482,8 +2483,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T17:11:49Z",
    "mark": {
-    "price": 571.11,
-    "date": "2026-12-18"
+    "price": 581.44,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2612,8 +2613,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T17:25:41Z",
    "mark": {
-    "price": 0.25,
-    "date": "2026-12-18"
+    "price": 0.28,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2741,8 +2742,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T17:44:38Z",
    "mark": {
-    "price": 11.86,
-    "date": "2026-12-18"
+    "price": 12.5,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2840,8 +2841,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T20:21:06Z",
    "mark": {
-    "price": 30.78,
-    "date": "2026-12-18"
+    "price": 30.91,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -2969,8 +2970,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T22:51:32Z",
    "mark": {
-    "price": 182.68,
-    "date": "2026-12-18"
+    "price": 179.69,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -3095,8 +3096,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-01T22:59:12Z",
    "mark": {
-    "price": 10.58,
-    "date": "2026-12-18"
+    "price": 11.07,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -3224,8 +3225,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-02T19:21:45Z",
    "mark": {
-    "price": 59.93,
-    "date": "2026-12-18"
+    "price": 61.12,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -3351,8 +3352,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-02T20:24:22Z",
    "mark": {
-    "price": 6.94,
-    "date": "2026-12-18"
+    "price": 7.05,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
@@ -3480,8 +3481,8 @@
    "times_generated": 1,
    "first_generated_at": "2026-12-02T20:35:14Z",
    "mark": {
-    "price": 393.33,
-    "date": "2026-12-18"
+    "price": 391.54,
+    "date": "2026-12-21"
    },
    "track": null,
    "latest_filing_seen": {
