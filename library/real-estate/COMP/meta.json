@@ -1,0 +1,1017 @@
+{
+ "ticker": "COMP",
+ "name": "Compass, Inc.",
+ "cik": 1563190,
+ "sector": "Real Estate",
+ "industry": "Real Estate Agents & Managers (For Others)",
+ "exchange": "NYSE",
+ "sic": "6531",
+ "city": "New York",
+ "state": "NY",
+ "website": "https://www.compass.com",
+ "generated_at": "2026-12-22T17:59:15Z",
+ "version": 1,
+ "price": 10.4,
+ "price_date": "2026-12-22",
+ "target": 14.39,
+ "upside": 0.3832,
+ "rating": "Buy",
+ "scenarios": {
+  "bear": 20.84,
+  "base": 14.39,
+  "bull": 17.07
+ },
+ "model_scenarios": {
+  "base": -0.43,
+  "bull": -0.51,
+  "bear": -0.62
+ },
+ "dcf_value": -1.58553001712124,
+ "comps_value": 1.04097104205149,
+ "exit_value": 0,
+ "model_value": -0.426017798438196,
+ "peer_avg_upside": 0.5331608729005233,
+ "anchor_peers": [
+  "AGNT",
+  "OPEN",
+  "BEKE",
+  "NMRK",
+  "JLL"
+ ],
+ "wacc": 0.1754,
+ "peers": [
+  "AGNT",
+  "OPEN",
+  "BEKE",
+  "NMRK",
+  "JLL"
+ ],
+ "peer_matches": {
+  "AGNT": "Same industry (Yahoo Finance)",
+  "OPEN": "Same industry (Yahoo Finance)",
+  "BEKE": "Same industry (Yahoo Finance)",
+  "NMRK": "Same industry (Yahoo Finance)",
+  "JLL": "Same industry (Yahoo Finance)"
+ },
+ "consensus": {
+  "target_mean": 12.54167,
+  "target_median": 13.0,
+  "analysts": 12
+ },
+ "beta_source": "Yahoo Finance",
+ "fiscal_year": "FY2025",
+ "listing": null,
+ "sector_check": null,
+ "latest_quarter": {
+  "quarter": {
+   "revenue": {
+    "cur": 3897.0,
+    "prior": 1846.0,
+    "chg": 1.1110509209100758
+   },
+   "operating_income": {
+    "cur": 87.0,
+    "prior": -6.0,
+    "chg": null
+   },
+   "net_income": {
+    "cur": 62.0,
+    "prior": -4.0,
+    "chg": null
+   },
+   "eps_diluted": {
+    "cur": 0.07,
+    "prior": -0.01,
+    "chg": null
+   }
+  },
+  "ttm": {
+   "revenue": 12606.6,
+   "operating_income": -182.4,
+   "net_income": 133.5,
+   "eps_diluted": 0.15,
+   "cfo": 327.7,
+   "capex": 33.4
+  },
+  "fy": {
+   "revenue": 6961.6,
+   "operating_income": -63.4,
+   "net_income": -58.5,
+   "eps_diluted": -0.1,
+   "cfo": 216.7,
+   "capex": 13.4
+  },
+  "as_of": "2026-09-30",
+  "is_10q": true,
+  "label": "Quarter ended Sep 30, 2026"
+ },
+ "pe_ttm": 69.33,
+ "guidance": {
+  "filed": "2026-11-05",
+  "url": "https://www.sec.gov/Archives/edgar/data/1563190/000156319026000175/exhibit9918-k3q26pr.htm",
+  "sentences": [
+   "Reffkin added, \u201cAdjusted EBITDA 2 surpassed the high-end of our guidance range driven by solid OPEX 2 discipline and ongoing cost synergy realization, while organic 3 Brokerage GTV outperformed the market by 680 basis points on a pro forma 1 basis."
+  ],
+  "revenue_growth_range": null
+ },
+ "last_filing": {
+  "form": "10-Q",
+  "filed": "2026-11-06",
+  "accession": "0001563190-26-000181",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1563190/000156319026000181/comp-20260930.htm"
+ },
+ "ev_ebitda": 157.740446247463,
+ "ebitda_margin": 0.00708170535509084,
+ "growth_next": 0.12,
+ "quality": {
+  "grade": "High",
+  "score": 2.5,
+  "reasons": [
+   "model value far from the street before anchoring"
+  ]
+ },
+ "detail": {
+  "years": [
+   "FY2023A",
+   "FY2024A",
+   "FY2025A",
+   "FY2026E",
+   "FY2027E",
+   "FY2028E",
+   "FY2029E",
+   "FY2030E"
+  ],
+  "hist_n": 3,
+  "is": {
+   "revenue": [
+    4885,
+    5629.1,
+    6961.6,
+    7796.992,
+    8557.19872,
+    9198.988624,
+    9681.93552676,
+    9972.3935925628
+   ],
+   "growth": [
+    null,
+    0.152323439099284,
+    0.236716348972305,
+    0.12,
+    0.0974999999999999,
+    0.075,
+    0.0525,
+    0.03
+   ],
+   "gross": [
+    4885,
+    5629.1,
+    6961.6,
+    7796.992,
+    8557.19872,
+    9198.988624,
+    9681.93552676,
+    9972.3935925628
+   ],
+   "gm": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ebit": [
+    -314.9,
+    -154.8,
+    -63.3999999999996,
+    -214.417280000001,
+    -235.322964800002,
+    -252.972187160001,
+    -266.2532269859,
+    -274.240823795479
+   ],
+   "ebit_m": [
+    -0.0644626407369498,
+    -0.0274999555879271,
+    -0.00910710181567451,
+    -0.0275000000000001,
+    -0.0275000000000002,
+    -0.0275000000000001,
+    -0.0275,
+    -0.0275000000000002
+   ],
+   "ebitda": [
+    -224.9,
+    -72.4000000000002,
+    49.3000000000004,
+    -157.517280000001,
+    -197.906424000002,
+    -224.423138232001,
+    -241.3998656043,
+    -250.679917248905
+   ],
+   "ebitda_m": [
+    -0.0460388945752302,
+    -0.0128617363344052,
+    0.00708170535509084,
+    -0.0202023139179828,
+    -0.0231274778669627,
+    -0.0243965013334711,
+    -0.0249330172605563,
+    -0.0251373870196877
+   ],
+   "ni": [
+    -321.3,
+    -154.4,
+    -58.5,
+    -200.663150285001,
+    -234.992825802522,
+    -269.108988102692,
+    -300.548806414317,
+    -327.691389514261
+   ],
+   "eps": [
+    -0.688712024916242,
+    -0.307867162497632,
+    -0.104064196046272,
+    -0.346557952211781,
+    -0.394026672947112,
+    -0.438088644762452,
+    -0.475019650816843,
+    -0.502833696808617
+   ]
+  },
+  "bs": {
+   "cash": [
+    166.9,
+    223.8,
+    199
+   ],
+   "ta": [
+    1160.3,
+    1178,
+    1539.5
+   ],
+   "revolver": [
+    0,
+    0,
+    0
+   ],
+   "debt": [
+    0,
+    0,
+    0
+   ],
+   "tl": [
+    728.3,
+    765.6,
+    752.2
+   ],
+   "equity": [
+    432,
+    412.4,
+    787.3
+   ]
+  },
+  "cf": {
+   "cfo": [
+    -25.9,
+    121.5,
+    216.7
+   ],
+   "capex": [
+    -11.2,
+    -15.7,
+    -13.4
+   ],
+   "div": [
+    0,
+    0,
+    0
+   ],
+   "buyback": [
+    0,
+    0,
+    0
+   ]
+  },
+  "tenk_links": [
+   {
+    "filed": "2026-02-27",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1563190/000156319026000057/0001563190-26-000057-index.htm"
+   },
+   {
+    "filed": "2026-02-27",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1563190/000156319026000057/0001563190-26-000057-index.htm"
+   },
+   {
+    "filed": "2026-02-27",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1563190/000156319026000057/0001563190-26-000057-index.htm"
+   }
+  ],
+  "fcf": [
+   -141.451328320001,
+   -186.019105631202,
+   -217.924748041541,
+   -241.453133497801,
+   -258.144568515843
+  ],
+  "cases": {
+   "bull": {
+    "growth": [
+     0.15,
+     0.1275,
+     0.105,
+     0.0825,
+     0.06
+    ],
+    "growth_delta": [
+     0.03,
+     0.03,
+     0.03,
+     0.030000000000000006,
+     0.03
+    ],
+    "cogs": 0,
+    "margin_delta": 0,
+    "tg": 0.03,
+    "exit_factor": 1.1,
+    "model": -0.505423621511958,
+    "target": 17.0665646851333,
+    "upside": 0.641015835108968
+   },
+   "base": {
+    "growth": [
+     0.12,
+     0.0975,
+     0.075,
+     0.0525,
+     0.03
+    ],
+    "growth_delta": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cogs": 0,
+    "margin_delta": 0,
+    "tg": 0.025,
+    "exit_factor": 1,
+    "model": -0.426017798438196,
+    "target": 14.38528,
+    "upside": 0.3832
+   },
+   "bear": {
+    "growth": [
+     0.09,
+     0.0675,
+     0.045,
+     0.0225,
+     0
+    ],
+    "growth_delta": [
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03,
+     -0.03
+    ],
+    "cogs": 0.01,
+    "margin_delta": -0.01,
+    "tg": 0.02,
+    "exit_factor": 0.9,
+    "model": -0.617271956517968,
+    "target": 20.8433308730574,
+    "upside": 1.00416643010167
+   }
+  },
+  "dcf_inputs": {
+   "rev0": 6961.6,
+   "rev": [
+    7796.992,
+    8557.19872,
+    9198.988624,
+    9681.93552676,
+    9972.3935925628
+   ],
+   "ebit": [
+    -214.417280000001,
+    -235.322964800002,
+    -252.972187160001,
+    -266.2532269859,
+    -274.240823795479
+   ],
+   "da": [
+    56.9,
+    37.4165408,
+    28.549048928,
+    24.8533613816,
+    23.560906546574
+   ],
+   "capex": [
+    -17.9330816,
+    -19.681557056,
+    -21.1576738352,
+    -22.268451711548,
+    -22.9365052628944
+   ],
+   "nwc": [
+    30.0323136,
+    27.215400576,
+    22.9760785632,
+    17.289499118808,
+    10.3983987557403
+   ],
+   "tax": [
+    0.0185,
+    0.0185,
+    0.0185,
+    0.0185,
+    0.0185
+   ],
+   "wacc": 0.1754,
+   "g": 0.025,
+   "ev_ebitda_now": 157.740446247463,
+   "debt": 0,
+   "cash": 199,
+   "nci_ratio": -0.0,
+   "shares": 766.885,
+   "comps_value": 1.04097104205149,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "anchored_base": 14.38528,
+   "base_model": -0.426017798438196,
+   "price": 10.4,
+   "check": {
+    "dcf": -1.58553001712124,
+    "exit": 0,
+    "model": -0.426017798438196,
+    "target": 14.38528
+   }
+  },
+  "valuation": {
+   "dcf": -1.58553001712124,
+   "exit": 0,
+   "comps": 1.04097104205149,
+   "w_dcf": 0.4,
+   "w_exit": 0.4,
+   "w_comps": 0.2,
+   "model_value": -0.426017798438196,
+   "anchor": {
+    "street": 13,
+    "peer_up": 0.5332,
+    "peer_value": 15.94528,
+    "w_model": 0.5,
+    "w_street": 0.25,
+    "w_peer": 0.25,
+    "anchored": 7.0233111007809,
+    "band": 0.15,
+    "lo": 14.38528,
+    "hi": 17.50528,
+    "upside": 0.3832
+   },
+   "target": 14.38528
+  },
+  "comps": [
+   {
+    "name": "AGNT, Inc.",
+    "ticker": "AGNT",
+    "price": 2.49,
+    "mcap": 410.1279,
+    "ev": 285.9279,
+    "ebitda": -14.6,
+    "ev_ebitda": null,
+    "pe": null
+   },
+   {
+    "name": "Opendoor Technologies Inc.",
+    "ticker": "OPEN",
+    "price": 1.08,
+    "mcap": 1004.6592,
+    "ev": 42.6592000000001,
+    "ebitda": -256,
+    "ev_ebitda": null,
+    "pe": null
+   },
+   {
+    "name": "KE Holdings Inc.",
+    "ticker": "BEKE",
+    "price": 18.96,
+    "mcap": 21943.5456,
+    "ev": 20809.5456,
+    "ebitda": 454.9,
+    "ev_ebitda": 45.7453189712025,
+    "pe": 48.6153846153846
+   },
+   {
+    "name": "Newmark Group, INC.",
+    "ticker": "NMRK",
+    "price": 10.6,
+    "mcap": 2686.57,
+    "ev": 3129.17,
+    "ebitda": 415.3,
+    "ev_ebitda": 7.53472188779196,
+    "pe": 15.5882352941176
+   },
+   {
+    "name": "Jones LANG Lasalle Inc",
+    "ticker": "JLL",
+    "price": 354.95,
+    "mcap": 16214.116,
+    "ev": 16420.716,
+    "ebitda": 1350.8,
+    "ev_ebitda": 12.1562896061593,
+    "pe": 21.6432926829268
+   }
+  ],
+  "comps_median": {
+   "ev_ebitda": 12.1562896061593,
+   "pe": 21.6432926829268
+  },
+  "comps_self": {
+   "ev_ebitda": 157.740446247463,
+   "pe": -99.9383111111111
+  },
+  "wacc": {
+   "rf": 0.05011,
+   "beta": 2.278,
+   "erp": 0.055,
+   "ke": 0.1754,
+   "kd_at": 0.0639083053691275,
+   "we": 1,
+   "wd": 0,
+   "wacc": 0.1754
+  },
+  "sens": {
+   "g": [
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.035
+   ],
+   "wacc": [
+    0.1654,
+    0.1704,
+    0.1754,
+    0.1804,
+    0.1854
+   ],
+   "grid": [
+    [
+     -1.64094837570935,
+     -1.68267280980059,
+     -1.72736906968181,
+     -1.77536638273002,
+     -1.82704447131875
+    ],
+    [
+     -1.57458228329333,
+     -1.61295889691559,
+     -1.6539748924926,
+     -1.69791225527596,
+     -1.7450946226962
+    ],
+    [
+     -1.51242657898463,
+     -1.54780224531586,
+     -1.58553001712124,
+     -1.62585254627224,
+     -1.669047050434
+    ],
+    [
+     -1.45409801668512,
+     -1.48677531029828,
+     -1.52155538985823,
+     -1.55864797470806,
+     -1.59829163141828
+    ],
+    [
+     -1.3992583664142,
+     -1.42950227840395,
+     -1.46163172106638,
+     -1.49582869543167,
+     -1.53229940479465
+    ]
+   ]
+  },
+  "price_history": [
+   [
+    "2025-12-22",
+    10.72
+   ],
+   [
+    "2025-12-30",
+    10.61
+   ],
+   [
+    "2026-01-07",
+    11.84
+   ],
+   [
+    "2026-01-14",
+    12.3
+   ],
+   [
+    "2026-01-22",
+    13.28
+   ],
+   [
+    "2026-01-29",
+    13.03
+   ],
+   [
+    "2026-02-05",
+    12.04
+   ],
+   [
+    "2026-02-12",
+    10.32
+   ],
+   [
+    "2026-02-20",
+    10.3
+   ],
+   [
+    "2026-02-27",
+    9.75
+   ],
+   [
+    "2026-03-06",
+    8.7
+   ],
+   [
+    "2026-03-13",
+    8.28
+   ],
+   [
+    "2026-03-20",
+    7.77
+   ],
+   [
+    "2026-03-27",
+    7.08
+   ],
+   [
+    "2026-04-06",
+    6.8
+   ],
+   [
+    "2026-04-13",
+    7.13
+   ],
+   [
+    "2026-04-20",
+    8.08
+   ],
+   [
+    "2026-04-27",
+    8.09
+   ],
+   [
+    "2026-05-04",
+    7.06
+   ],
+   [
+    "2026-05-11",
+    8.76
+   ],
+   [
+    "2026-05-18",
+    7.91
+   ],
+   [
+    "2026-05-26",
+    8.3
+   ],
+   [
+    "2026-06-02",
+    8.63
+   ],
+   [
+    "2026-06-09",
+    8.17
+   ],
+   [
+    "2026-06-16",
+    9.42
+   ],
+   [
+    "2026-06-24",
+    10.65
+   ],
+   [
+    "2026-07-01",
+    12.55
+   ],
+   [
+    "2026-07-09",
+    11.92
+   ],
+   [
+    "2026-07-16",
+    12.18
+   ],
+   [
+    "2026-07-23",
+    10.78
+   ],
+   [
+    "2026-07-30",
+    11.46
+   ],
+   [
+    "2026-08-06",
+    12.58
+   ],
+   [
+    "2026-08-13",
+    13.35
+   ],
+   [
+    "2026-08-20",
+    11.92
+   ],
+   [
+    "2026-08-27",
+    11.1
+   ],
+   [
+    "2026-09-03",
+    11.06
+   ],
+   [
+    "2026-09-11",
+    10.51
+   ],
+   [
+    "2026-09-18",
+    10.08
+   ],
+   [
+    "2026-09-25",
+    9.38
+   ],
+   [
+    "2026-10-02",
+    9.22
+   ],
+   [
+    "2026-10-09",
+    9.39
+   ],
+   [
+    "2026-10-16",
+    9.13
+   ],
+   [
+    "2026-10-23",
+    9.75
+   ],
+   [
+    "2026-10-30",
+    9.0
+   ],
+   [
+    "2026-11-06",
+    10.21
+   ],
+   [
+    "2026-11-13",
+    10.21
+   ],
+   [
+    "2026-11-20",
+    9.64
+   ],
+   [
+    "2026-11-30",
+    10.53
+   ],
+   [
+    "2026-12-07",
+    10.9
+   ],
+   [
+    "2026-12-14",
+    10.38
+   ],
+   [
+    "2026-12-21",
+    10.78
+   ],
+   [
+    "2026-12-22",
+    10.4
+   ]
+  ],
+  "dates": {
+   "tenk_filed": "2026-02-27",
+   "price_date": "2026-12-22",
+   "generated_at": "2026-12-22T17:59:15Z"
+  },
+  "filings_index": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1563190&type=10-K"
+ },
+ "changes": [],
+ "backtest": [
+  {
+   "year": "FY2024",
+   "from": "FY2023",
+   "growth_fc": -0.05,
+   "growth_act": 0.1523,
+   "rev_fc": 4640.8,
+   "rev_act": 5629.1,
+   "rev_err": -0.1756,
+   "gm_fc": null,
+   "gm_act": null,
+   "gm_err_pts": null
+  },
+  {
+   "year": "FY2025",
+   "from": "FY2024",
+   "growth_fc": -0.0329,
+   "growth_act": 0.2367,
+   "rev_fc": 5444.2,
+   "rev_act": 6961.6,
+   "rev_err": -0.218,
+   "gm_fc": null,
+   "gm_act": null,
+   "gm_err_pts": null
+  }
+ ],
+ "forecast_check": [],
+ "forecasts": [
+  {
+   "base_fy": "FY2025",
+   "made": "2026-12-22",
+   "version": 1,
+   "years": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030"
+   ],
+   "revenue": [
+    7796.992,
+    8557.1987,
+    9198.9886,
+    9681.9355,
+    9972.3936
+   ],
+   "gm": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ebit_m": [
+    -0.0275,
+    -0.0275,
+    -0.0275,
+    -0.0275,
+    -0.0275
+   ],
+   "eps": [
+    -0.3466,
+    -0.394,
+    -0.4381,
+    -0.475,
+    -0.5028
+   ]
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "title": "Can Compass (CMP) Climb 36.28% to Reach the Level Wall Street Analysts Expect?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/compass-cmp-climb-36-28-135503508.html",
+    "published": "2026-12-22T13:55:03Z",
+    "tickers": [
+     "CMP",
+     "COMP"
+    ]
+   },
+   {
+    "title": "Why Compass Pathways Stock Jumped This Week, and the 1 Event That Decides What Comes Next",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-compass-pathways-stock-jumped-164428613.html",
+    "published": "2026-12-18T16:44:28Z",
+    "tickers": [
+     "CMPS",
+     "^GSPC",
+     "COMP"
+    ]
+   },
+   {
+    "title": "Gallagher's Gorst & Compass Deal Expands Wholesale Insurance Business",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/gallaghers-gorst-compass-deal-expands-140500443.html",
+    "published": "2026-12-18T14:05:00Z",
+    "tickers": [
+     "AJG",
+     "COMP",
+     "AON",
+     "MRSH"
+    ]
+   },
+   {
+    "title": "Compass (COMPS) Shares Keep Running. Here\u2019s What\u2019s Driving the Rally",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/compass-comps-shares-keep-running-025123222.html",
+    "published": "2026-12-18T02:51:23Z",
+    "tickers": [
+     "CMPS",
+     "COMP"
+    ]
+   },
+   {
+    "title": "Compass Pathways Plans To Donate Yet-To-Be-Approved Depression Treatment To Veterans \u2013 Retail Says Move Sets The Stage For FDA Approval",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/healthcare/articles/compass-pathways-plans-donate-yet-165319772.html",
+    "published": "2026-12-17T16:53:19Z",
+    "tickers": [
+     "CMPS",
+     "COMP"
+    ]
+   },
+   {
+    "title": "Compass: 3 Key Takeaways for Long-Term Investors",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/compass-3-key-takeaways-long-161502025.html",
+    "published": "2026-12-17T16:15:02Z",
+    "tickers": [
+     "COMP"
+    ]
+   },
+   {
+    "title": "ValidiFI Marks 2026 with Compass Launch, Inc. 5000 Honor and Three Industry Awards",
+    "publisher": "Business Wire",
+    "url": "https://finance.yahoo.com/small-business/articles/validifi-marks-2026-compass-launch-130000878.html",
+    "published": "2026-12-17T13:00:00Z",
+    "tickers": [
+     "COMP"
+    ]
+   },
+   {
+    "title": "Compass Pathways Expands Long-Standing Relationship with U.S. Department of Veterans Affairs with Plans to Donate COMP360 Psilocybin Post Approval",
+    "publisher": "Business Wire",
+    "url": "https://finance.yahoo.com/healthcare/articles/compass-pathways-expands-long-standing-113000186.html",
+    "published": "2026-12-17T11:30:00Z",
+    "tickers": [
+     "CMPS",
+     "COMP"
+    ]
+   },
+   {
+    "title": "Evertern Wealth Introduces Evertern Compass Portfolios Developed Exclusively for Evertern by Goldman Sachs Asset Management",
+    "publisher": "Business Wire",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/evertern-wealth-introduces-evertern-compass-150000647.html",
+    "published": "2026-12-16T15:00:00Z",
+    "tickers": [
+     "COMP"
+    ]
+   },
+   {
+    "title": "Compass (COMP) Dropped, So What Is Driving Attention Now?",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/compass-comp-dropped-driving-attention-200947552.html",
+    "published": "2026-12-15T20:09:47Z",
+    "tickers": [
+     "COMP"
+    ]
+   }
+  ],
+  "source": "Yahoo Finance",
+  "fetched_at": "2026-12-22T18:00:35Z"
+ },
+ "history": [
+  {
+   "date": "2026-12-22",
+   "version": 1,
+   "price": 10.4,
+   "target": 14.39,
+   "rating": "Buy"
+  }
+ ],
+ "files": {
+  "card": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/real-estate/COMP/card.png",
+  "xlsx": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/real-estate/COMP/COMP_v1.xlsx",
+  "tearsheet": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/real-estate/COMP/COMP_tearsheet_v1.pdf",
+  "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/real-estate/COMP/COMP_report_v1.pdf"
+ },
+ "times_generated": 1,
+ "first_generated_at": "2026-12-22T17:59:15Z"
+}
