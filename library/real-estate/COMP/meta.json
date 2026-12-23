@@ -1013,5 +1013,17 @@
   "pdf": "https://raw.githubusercontent.com/fintechbyjash/equity-coverage/main/library/real-estate/COMP/COMP_report_v1.pdf"
  },
  "times_generated": 1,
- "first_generated_at": "2026-12-22T17:59:15Z"
+ "first_generated_at": "2026-12-22T17:59:15Z",
+ "mark": {
+  "price": 10.39,
+  "date": "2026-12-22"
+ },
+ "track": null,
+ "latest_filing_seen": {
+  "form": "10-Q",
+  "filed": "2026-11-06",
+  "accession": "0001563190-26-000181",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1563190/000156319026000181/comp-20260930.htm"
+ }
 }
