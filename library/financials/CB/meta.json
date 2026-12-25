@@ -1035,10 +1035,23 @@
  "times_generated": 1,
  "first_generated_at": "2026-11-24T16:21:42Z",
  "mark": {
-  "price": 360.47,
-  "date": "2026-12-23"
+  "price": 362.98,
+  "date": "2026-12-24"
  },
- "track": null,
+ "track": {
+  "call_date": "2026-11-24",
+  "call_price": 373.3,
+  "call_target": 432.28,
+  "rating": "Buy",
+  "version": 9,
+  "mark": 362.98,
+  "mark_date": "2026-12-24",
+  "ret": -0.0276,
+  "spy_ret": 0.0298,
+  "excess": -0.0575,
+  "days": 30,
+  "hit": false
+ },
  "latest_filing_seen": {
   "form": "10-Q",
   "filed": "2026-10-28",
