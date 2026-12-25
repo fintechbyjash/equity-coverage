@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 01:52 UTC",
+ "generated_at": "2026-12-25 01:47 UTC",
  "site": {
   "title": "Model Builder \u2014 JJ Rajgandhi",
   "tagline": "Full Excel models for any NYSE or Nasdaq company, built from SEC 10-K data.",
@@ -15,30 +15,29 @@
  },
  "rates": {
   "rf_10y": 0.05028,
-  "tbill_3m": 0.04335
+  "tbill_3m": 0.0433
  },
  "coverage": [
   {
    "ticker": "LNG",
    "name": "Cheniere Energy, Inc.",
    "sector": "Energy",
-   "price": 309.48,
-   "target": 340.68,
-   "upside": 0.1008,
+   "price": 314.6,
+   "target": 342.35,
+   "upside": 0.0882,
    "rating": "Hold",
-   "refreshed_at": "2026-12-24 01:52 UTC",
+   "refreshed_at": "2026-12-25 01:47 UTC",
    "status": "ok",
    "target_stale": false,
    "error": null,
    "needs_review": false,
-   "pe": 12.8255,
-   "ev_ebitda": 8.1325,
+   "pe": 13.0377,
+   "ev_ebitda": 8.2326,
    "op_margin": 0.4561,
-   "market_cap": 63197.054,
+   "market_cap": 64242.578,
    "street_median": 350.0,
    "street_mean": 344.3,
    "spark": [
-    267.29,
     269.03,
     272.4,
     269.95,
@@ -97,7 +96,8 @@
     305.67,
     306.63,
     315.28,
-    311.44
+    311.44,
+    309.48
    ],
    "has_report": true
   }
