@@ -949,21 +949,21 @@
  "times_generated": 1,
  "first_generated_at": "2026-11-24T22:03:48Z",
  "mark": {
-  "price": 292.91,
-  "date": "2026-12-24"
+  "price": 290.16,
+  "date": "2026-12-28"
  },
  "track": {
-  "call_date": "2026-11-24",
-  "call_price": 279.05,
-  "call_target": 324.59,
+  "call_date": "2026-11-25",
+  "call_price": 267.33,
+  "call_target": 319.35,
   "rating": "Buy",
-  "version": 1,
-  "mark": 292.91,
-  "mark_date": "2026-12-24",
-  "ret": 0.0497,
-  "spy_ret": 0.0298,
-  "excess": 0.0198,
-  "days": 30,
+  "version": 3,
+  "mark": 290.16,
+  "mark_date": "2026-12-28",
+  "ret": 0.0854,
+  "spy_ret": 0.0305,
+  "excess": 0.0549,
+  "days": 33,
   "hit": true
  },
  "latest_filing_seen": {

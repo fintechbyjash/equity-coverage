@@ -1095,21 +1095,21 @@
  "times_generated": 2,
  "first_generated_at": "2026-11-24T02:49:22Z",
  "mark": {
-  "price": 212.42,
-  "date": "2026-12-24"
+  "price": 214.14,
+  "date": "2026-12-28"
  },
  "track": {
-  "call_date": "2026-11-24",
-  "call_price": 155.91,
-  "call_target": 193.81,
+  "call_date": "2026-11-25",
+  "call_price": 143.82,
+  "call_target": 187.47,
   "rating": "Buy",
-  "version": 9,
-  "mark": 212.42,
-  "mark_date": "2026-12-24",
-  "ret": 0.3625,
-  "spy_ret": 0.0298,
-  "excess": 0.3326,
-  "days": 30,
+  "version": 11,
+  "mark": 214.14,
+  "mark_date": "2026-12-28",
+  "ret": 0.4889,
+  "spy_ret": 0.0305,
+  "excess": 0.4584,
+  "days": 33,
   "hit": true
  },
  "latest_filing_seen": {

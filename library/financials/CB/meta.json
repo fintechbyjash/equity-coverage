@@ -1035,22 +1035,22 @@
  "times_generated": 1,
  "first_generated_at": "2026-11-24T16:21:42Z",
  "mark": {
-  "price": 362.98,
-  "date": "2026-12-24"
+  "price": 363.79,
+  "date": "2026-12-28"
  },
  "track": {
-  "call_date": "2026-11-24",
-  "call_price": 373.3,
-  "call_target": 432.28,
-  "rating": "Buy",
-  "version": 9,
-  "mark": 362.98,
-  "mark_date": "2026-12-24",
-  "ret": -0.0276,
-  "spy_ret": 0.0298,
-  "excess": -0.0575,
-  "days": 30,
-  "hit": false
+  "call_date": "2026-11-25",
+  "call_price": 379.63,
+  "call_target": 436.27,
+  "rating": "Hold",
+  "version": 11,
+  "mark": 363.79,
+  "mark_date": "2026-12-28",
+  "ret": -0.0417,
+  "spy_ret": 0.0305,
+  "excess": -0.0723,
+  "days": 33,
+  "hit": true
  },
  "latest_filing_seen": {
   "form": "10-Q",

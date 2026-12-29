@@ -1198,21 +1198,21 @@
  "rebuilt_for": "Rebuilt automatically after a new 10-K filed 2026-12-21.",
  "first_generated_at": "2026-11-24T16:20:37Z",
  "mark": {
-  "price": 185.35,
-  "date": "2026-12-24"
+  "price": 184.84,
+  "date": "2026-12-28"
  },
  "track": {
-  "call_date": "2026-11-24",
-  "call_price": 184.39,
-  "call_target": 184.85,
+  "call_date": "2026-11-25",
+  "call_price": 178.85,
+  "call_target": 185.5,
   "rating": "Hold",
-  "version": 9,
-  "mark": 185.35,
-  "mark_date": "2026-12-24",
-  "ret": 0.0052,
-  "spy_ret": 0.0298,
-  "excess": -0.0246,
-  "days": 30,
+  "version": 11,
+  "mark": 184.84,
+  "mark_date": "2026-12-28",
+  "ret": 0.0335,
+  "spy_ret": 0.0305,
+  "excess": 0.003,
+  "days": 33,
   "hit": true
  },
  "latest_filing_seen": {

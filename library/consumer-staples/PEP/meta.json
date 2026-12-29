@@ -993,10 +993,23 @@
  "times_generated": 1,
  "first_generated_at": "2026-11-25T01:52:47Z",
  "mark": {
-  "price": 141.93,
-  "date": "2026-12-24"
+  "price": 141.34,
+  "date": "2026-12-28"
  },
- "track": null,
+ "track": {
+  "call_date": "2026-11-25",
+  "call_price": 144.1,
+  "call_target": 152.1,
+  "rating": "Hold",
+  "version": 3,
+  "mark": 141.34,
+  "mark_date": "2026-12-28",
+  "ret": -0.0192,
+  "spy_ret": 0.0305,
+  "excess": -0.0497,
+  "days": 33,
+  "hit": true
+ },
  "latest_filing_seen": {
   "form": "10-Q",
   "filed": "2026-10-08",
