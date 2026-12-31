@@ -993,8 +993,8 @@
  "times_generated": 1,
  "first_generated_at": "2026-11-25T01:52:47Z",
  "mark": {
-  "price": 141.85,
-  "date": "2026-12-29"
+  "price": 138.78,
+  "date": "2026-12-30"
  },
  "track": {
   "call_date": "2026-11-25",
@@ -1002,12 +1002,12 @@
   "call_target": 152.1,
   "rating": "Hold",
   "version": 3,
-  "mark": 141.85,
-  "mark_date": "2026-12-29",
-  "ret": -0.0156,
-  "spy_ret": 0.0273,
-  "excess": -0.0429,
-  "days": 34,
+  "mark": 138.78,
+  "mark_date": "2026-12-30",
+  "ret": -0.0369,
+  "spy_ret": 0.018,
+  "excess": -0.0549,
+  "days": 35,
   "hit": true
  },
  "latest_filing_seen": {
