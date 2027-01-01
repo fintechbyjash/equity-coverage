@@ -1061,10 +1061,23 @@
  "rebuilt_for": "Rebuilt automatically after a new 10-Q filed 2026-12-09.",
  "first_generated_at": "2026-12-01T17:27:42Z",
  "mark": {
-  "price": 136.67,
-  "date": "2026-12-30"
+  "price": 134.85,
+  "date": "2026-12-31"
  },
- "track": null,
+ "track": {
+  "call_date": "2026-12-01",
+  "call_price": 157.18,
+  "call_target": 228.55,
+  "rating": "Buy",
+  "version": 1,
+  "mark": 134.85,
+  "mark_date": "2026-12-31",
+  "ret": -0.1421,
+  "spy_ret": -0.0212,
+  "excess": -0.1209,
+  "days": 30,
+  "hit": false
+ },
  "latest_filing_seen": {
   "form": "10-Q",
   "filed": "2026-12-09",
