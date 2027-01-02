@@ -61,7 +61,7 @@
   "weight_equity": 0.7362040579154029,
   "weight_debt": 0.2637959420845971,
   "wacc": 0.09002666452623852,
-  "beta_source": "default 1.0; 1Y regression -0.25 not meaningful"
+  "beta_source": "default 1.0; 1Y regression -0.24 not meaningful"
  },
  "peers": {
   "rows": [
@@ -1843,6 +1843,10 @@
   [
    "2026-12-30",
    317.86
+  ],
+  [
+   "2026-12-31",
+   311.78
   ]
  ],
  "target_history": [
@@ -2382,6 +2386,6 @@
  "model_file": "LNG_Final_1.xlsx",
  "model_built": false,
  "model_updated": "2026-11-23",
- "refreshed_at": "2027-01-01 02:08 UTC",
+ "refreshed_at": "2027-01-02 02:14 UTC",
  "status": "ok"
 }
